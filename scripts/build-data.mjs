@@ -213,8 +213,22 @@ if (old) {
     .map((x) => `🚀 ${x.name} ${x.release.tag} yayınlandı\n${x.release.url}`);
   if (notes.length) writeFileSync('new-releases.txt', notes.join('\n\n'));
 }
-if (old && JSON.stringify(old.repos) === JSON.stringify(repos) && JSON.stringify(old.hide || []) === JSON.stringify(cfg.hide || []) && existsSync('feed.xml') && existsSync('profile-readme.md')) { console.log('Değişiklik yok.'); process.exit(0); }
+if (old && JSON.stringify(old.repos) === JSON.stringify(repos) && JSON.stringify(old.hide || []) === JSON.stringify(cfg.hide || []) && existsSync('feed.xml') && existsSync('profile-readme.md') && existsSync('stats.json')) { console.log('Değişiklik yok.'); process.exit(0); }
 writeFileSync('data.json', JSON.stringify({ generated: new Date().toISOString(), user: USER, hide: cfg.hide || [], repos }, null, 1));
 writeFileSync('profile-readme.md', profileReadme(repos));
 writeFileSync('feed.xml', atomFeed(repos));
+
+// Günlük indirme geçmişi (son 90 gün): sayfadaki grafik bunu kullanır
+{
+  const today = new Date().toISOString().slice(0, 10);
+  let stats = { days: {} };
+  try { if (existsSync('stats.json')) stats = JSON.parse(readFileSync('stats.json', 'utf8')); } catch { stats = { days: {} }; }
+  if (!stats.days) stats.days = {};
+  const per = {};
+  let total = 0;
+  for (const r of repos) { const n = (r.release && r.release.downloadsTotal) || 0; per[r.name] = n; total += n; }
+  stats.days[today] = { total, repos: per };
+  for (const k of Object.keys(stats.days).sort().slice(0, -90)) delete stats.days[k];
+  writeFileSync('stats.json', JSON.stringify(stats));
+}
 console.log(`${repos.length} proje yazıldı.`);

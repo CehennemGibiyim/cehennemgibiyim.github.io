@@ -388,6 +388,19 @@
   dialog.priv p { color: #c4c9d8; font-size: 15px; margin-bottom: 10px; }
   .rss { margin-left: 10px; font-size: 13px; font-weight: 500; color: var(--ember2); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 1px 10px; vertical-align: middle; }
   .rss:hover { border-color: var(--ember); }
+  #langBtn { margin-left: 0; }
+  .dlchart { margin-top: 16px; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+  .dlchart[hidden] { display: none; }
+  .dlchart h4 { font-size: 16px; margin-bottom: 8px; }
+  .dlchart svg { width: 100%; height: auto; display: block; aspect-ratio: 600 / 140; }
+  .dlcap { color: var(--mute); font-size: 13px; margin-top: 6px; }
+  dialog.cmdk { padding: 0; max-width: 560px; }
+  .cmdk input { width: 100%; background: transparent; border: 0; border-bottom: 1px solid var(--line); color: var(--text); font: inherit; font-size: 17px; padding: 16px 18px; outline: none; }
+  .cmdk ul { list-style: none; max-height: 52vh; overflow-y: auto; padding: 6px; }
+  .cmdk li { display: flex; justify-content: space-between; gap: 12px; padding: 9px 12px; border-radius: 8px; cursor: pointer; font-size: 15px; }
+  .cmdk li.sel, .cmdk li:hover { background: rgba(255,90,54,.16); }
+  .cmdk li .s { color: var(--mute); font-size: 13px; }
+  .cmdk .hint { color: var(--mute); font-size: 12px; padding: 8px 14px 12px; margin: 0; }
 </style>
 </head>
 <body>
@@ -396,6 +409,7 @@
 <header>
   <div class="wrap bar">
     <a class="logo" href="#home">Mustafa <b class="glow-text">UYGUR</b></a>
+    <button class="langbtn" id="cmdBtn" type="button" aria-label="Ara">Ara</button>
     <button class="langbtn" id="langBtn" type="button" aria-label="Language">EN</button>
     <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menü</button>
     <nav id="menu" aria-label="Ana menü">
@@ -472,6 +486,11 @@
         <div class="stat"><b id="statRepos">–</b><span>Herkese açık depo</span></div>
         <div class="stat"><b id="statRel">–</b><span>Sürümü olan proje</span></div>
         <div class="stat"><b id="statDl">–</b><span>Toplam indirme</span></div>
+      </div>
+      <div class="dlchart" id="dlChart" hidden>
+        <h4>İndirme geçmişi</h4>
+        <svg id="dlSvg" viewBox="0 0 600 140" aria-hidden="true"></svg>
+        <p class="dlcap" id="dlCap"></p>
       </div>
 
       <div class="two">
@@ -602,6 +621,11 @@
     </div>
   </div>
 </div>
+<dialog id="cmd" class="priv cmdk" aria-label="Hızlı arama">
+  <input id="cmdInput" type="search" placeholder="Proje veya bölüm ara…" aria-label="Hızlı arama" autocomplete="off">
+  <ul id="cmdList"></ul>
+  <p class="hint">↑ ↓ ile seç · Enter ile aç · Esc ile kapat</p>
+</dialog>
 <dialog id="privacy" class="priv">
   <h3>Gizlilik ve veri kullanımı</h3>
   <p>Bu site çerez kullanmaz ve ziyaretçiyi izlemez. Tarayıcında yalnızca dil tercihin ve proje bilgilerinin geçici bir kopyası saklanır.</p>
@@ -1979,6 +2003,90 @@
     }).then(function () { btn.disabled = false; });
   });
   var topDlName = '';
+  /* ---------- İndirme geçmişi grafiği ---------- */
+  function loadStats() {
+    var box = document.getElementById('dlChart'), svg = document.getElementById('dlSvg'), cap = document.getElementById('dlCap');
+    fetch('stats.json?v=' + Math.floor(Date.now() / 300000), { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (st) {
+        var days = (st && st.days) || {}, keys = Object.keys(days).sort();
+        if (!keys.length) return;
+        var DAY = 86400000, n = new Date(), end = Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate()), pts = [], i, k;
+        for (i = 29; i >= 0; i--) {
+          var key = new Date(end - i * DAY).toISOString().slice(0, 10), v = null;
+          for (k = keys.length - 1; k >= 0; k--) { if (keys[k] <= key) { v = days[keys[k]].total; break; } }
+          pts.push(v);
+        }
+        var vals = pts.filter(function (v) { return v !== null; }), lastV = vals[vals.length - 1];
+        if (!vals.length || !lastV) return;   // henüz indirme yok
+        box.hidden = false;
+        if (vals.length < 2) { cap.textContent = 'Toplam ' + lastV + ' indirme · grafik birkaç günlük veri biriktikçe oluşacak.'; return; }
+        var W = 600, H = 140, P = 10, mn = Math.min.apply(null, vals), mx = Math.max.apply(null, vals), span = Math.max(1, mx - mn);
+        var step = (W - 2 * P) / (pts.length - 1), line = '', fx = 0, lx = 0, ly = 0, first = true;
+        pts.forEach(function (v, idx) {
+          if (v === null) return;
+          var x = P + idx * step, y = H - P - (v - mn) / span * (H - 2 * P);
+          line += (first ? 'M' : 'L') + x.toFixed(1) + ' ' + y.toFixed(1) + ' ';
+          if (first) fx = x;
+          first = false; lx = x; ly = y;
+        });
+        svg.innerHTML = '<defs><linearGradient id="dlg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7a45" stop-opacity=".35"/><stop offset="1" stop-color="#ff7a45" stop-opacity="0"/></linearGradient></defs>'
+          + '<path d="' + line + 'L' + lx.toFixed(1) + ' ' + (H - P) + ' L' + fx.toFixed(1) + ' ' + (H - P) + ' Z" fill="url(#dlg)"/>'
+          + '<path d="' + line + '" fill="none" stroke="#ffa24a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>'
+          + '<circle cx="' + lx.toFixed(1) + '" cy="' + ly.toFixed(1) + '" r="4" fill="#ffd27a"/>';
+        cap.textContent = 'Son 30 günde +' + (lastV - vals[0]) + ' indirme · toplam ' + lastV;
+      })
+      .catch(function () {});
+  }
+  loadStats();
+
+  /* ---------- Ctrl+K: hızlı arama ---------- */
+  var cmd = document.getElementById('cmd'), cmdInput = document.getElementById('cmdInput'), cmdList = document.getElementById('cmdList'), cmdSel = 0, cmdRes = [];
+  var CMD_SECTIONS = ['home', 'about', 'resume', 'services', 'portfolio', 'contact'];
+  function cmdOpen() {
+    if (cmd.showModal) { if (!cmd.open) cmd.showModal(); } else cmd.setAttribute('open', '');
+    cmdInput.value = ''; cmdBuild(''); cmdInput.focus();
+  }
+  function cmdClose() { if (cmd.close) cmd.close(); else cmd.removeAttribute('open'); }
+  function cmdBuild(q) {
+    q = q.trim().toLowerCase(); cmdRes = [];
+    currentItems.forEach(function (it, i) {
+      var hay = (it.name + ' ' + (it.desc || '') + ' ' + (it.lang || '')).toLowerCase();
+      if (!q || hay.indexOf(q) > -1) cmdRes.push({ t: it.name, s: [it.lang, it.rel && it.rel.tag].filter(Boolean).join(' · '), go: function () { openPreview(i, true); } });
+    });
+    CMD_SECTIONS.forEach(function (id) {
+      var a = document.querySelector('nav a[href="#' + id + '"]'), label = a ? a.textContent : id;
+      if (!q || label.toLowerCase().indexOf(q) > -1) cmdRes.push({ t: label, s: '#' + id, go: function () { document.getElementById(id).scrollIntoView({ behavior: 'smooth' }); } });
+    });
+    cmdRes = cmdRes.slice(0, 14); cmdSel = 0; cmdDraw();
+  }
+  function cmdDraw() {
+    cmdList.innerHTML = '';
+    if (!cmdRes.length) { T(cmdList, 'li', '', 'Sonuç yok'); return; }
+    cmdRes.forEach(function (r, i) {
+      var li = T(cmdList, 'li', i === cmdSel ? 'sel' : '');
+      T(li, 'span', '', r.t); T(li, 'span', 's', r.s);
+      li.onclick = function () { cmdRun(i); };
+    });
+    var cur = cmdList.children[cmdSel];
+    if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: 'nearest' });
+  }
+  function cmdRun(i) { var r = cmdRes[i]; if (!r) return; cmdClose(); setTimeout(r.go, 30); }
+  cmdInput.addEventListener('input', function () { cmdBuild(cmdInput.value); });
+  cmdInput.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowDown') { e.preventDefault(); cmdSel = Math.min(cmdRes.length - 1, cmdSel + 1); cmdDraw(); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); cmdSel = Math.max(0, cmdSel - 1); cmdDraw(); }
+    else if (e.key === 'Enter') { e.preventDefault(); cmdRun(cmdSel); }
+    else if (e.key === 'Escape') { e.preventDefault(); cmdClose(); }
+  });
+  cmd.addEventListener('click', function (e) { if (e.target === cmd) cmdClose(); });
+  document.getElementById('cmdBtn').addEventListener('click', cmdOpen);
+  document.addEventListener('keydown', function (e) {
+    var inField = e.target.closest && e.target.closest('input,textarea,select,[contenteditable]');
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); cmdOpen(); }
+    else if (e.key === '/' && !inField && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); cmdOpen(); }
+  });
+
   /* ---------- Uygulamayı yükle (ana ekrana ekle) ---------- */
   var deferredInstall = null, pwaBtn = document.getElementById('pwaBtn');
   var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone;
@@ -2025,8 +2133,10 @@
   });
 
   /* ---------- Dil: Türkçe / İngilizce (sayfa yeniden yüklenerek değişir) ---------- */
-  var EN = {"Sorun bildir":"Report an issue","Uygulamayı yükle":"Install app","Siteler kontrol ediliyor…":"Checking sites…","Numarayı göster": "Show number", "E-postayı göster": "Show email", "Gizlilik": "Privacy", "Sürüm geçmişi": "Release history", "En çok indirilen": "Most downloaded", "Gizlilik ve veri kullanımı": "Privacy and data use", "Bu site çerez kullanmaz ve ziyaretçiyi izlemez. Tarayıcında yalnızca dil tercihin ve proje bilgilerinin geçici bir kopyası saklanır.": "This site uses no cookies and does not track visitors. Your browser only stores your language choice and a temporary copy of project information.", "İletişim formunu doldurursan adın, e-postan ve mesajın FormSubmit servisi üzerinden bana e-posta olarak iletilir; yalnızca sana yanıt vermek için kullanılır.": "If you fill in the contact form, your name, email and message are sent to me by email through the FormSubmit service and are used only to reply to you.", "Proje bilgileri GitHub'dan alınır; bu sırada IP adresin GitHub tarafından görülür. \"Telefona QR\" düğmesine basarsan bağlantı, QR görseli üretmesi için api.qrserver.com'a gönderilir. Proje önizlemeleri ilgili proje sitelerini yükler.": "Project information is fetched from GitHub, so GitHub can see your IP address. If you press \"QR for phone\", the link is sent to api.qrserver.com to generate the QR image. Project previews load the respective project sites.", "Ziyaret sayacı etkinleştirilirse GoatCounter kullanılır; bu servis çerez kullanmaz ve kişisel veri toplamaz.": "If the visit counter is enabled, GoatCounter is used; it uses no cookies and collects no personal data.", "Verilerinin silinmesini istersen iletişim bölümünden bana yaz.": "If you want your data deleted, write to me from the contact section.","Verileri yenile":"Refresh data","Sürümü olan proje":"Projects with releases","Toplam indirme":"Total downloads","Kişi kartını indir":"Save contact card","Menü": "Menu", "Ana menü": "Main menu", "Ana sayfa": "Home", "Hakkımda": "About", "Özgeçmiş": "Resume", "Hizmetler": "Services", "Portfolyo": "Portfolio", "İletişim": "Contact", "Merhaba!": "Hello!", "Ben": "I'm", "Projeleri gör": "View projects", "İletişime geç": "Get in touch", "WhatsApp'tan yaz": "Message on WhatsApp", "E-posta": "Email", "Son güncellenen projeler": "Recently updated projects", "Savaşta": "In battle", "Çözüldü": "Solved", "Beni biraz daha yakından tanı": "Get to know me a little better", "Mustafa UYGUR profil fotoğrafı": "Mustafa UYGUR profile photo", "Fareni üzerine getir": "Hover over me", "Artvin Devlet Hastanesi Temizlik Personeliyim": "I'm Cleaning Staff at Artvin State Hospital", "Artvin Devlet Hastanesi'nde temizlik personeli olarak çalışıyorum.": "I work as cleaning staff at Artvin State Hospital.", "Mesai dışında kendi teknik projelerimi geliştiriyorum: web siteleri, sistem araçları ve uygulamalar. Bir fikri kullanılabilir bir araca dönüştürmeyi seviyorum.": "Outside work hours I build my own technical projects: websites, system tools and applications. I enjoy turning an idea into a tool people can actually use.", "Çalışma:": "Work:", "Artvin Devlet Hastanesi": "Artvin State Hospital", "Alanlar:": "Areas:", "Web, sistem, uygulama": "Web, systems, apps", "Telefon:": "Phone:", "Bana ulaş": "Reach me", "Herkese açık depo": "Public repositories", "Öne çıkan proje": "Featured projects", "Çalışma alanı": "Fields of work", "Yetenekler": "Skills", "Oranlar, GitHub'daki tüm projelerimde yazdığım kod miktarına göre otomatik hesaplanır. Hiç yazmadığım diller 0% görünür; kullandıkça payı artar ve sıralamada yukarı çıkar.": "Percentages are calculated automatically from the amount of code I have written across all my GitHub projects. Languages I have never written show 0%; as I use them their share grows and they move up the list.", "Yetenekler yükleniyor…": "Loading skills…", "İlgi alanları": "Interests", "Yazılım geliştirme": "Software development", "Oyun araçları": "Game tools", "Sistem ve ağ": "Systems and networks", "Problem çözme": "Problem solving", "Çalışmalarım ve yaklaşımım": "My work and approach", "Deneyim": "Experience", "Temizlik Personeli": "Cleaning Staff", "Artvin Devlet Hastanesi'nde temizlik personeli olarak görev yapıyorum.": "I serve as cleaning staff at Artvin State Hospital.", "Bağımsız Geliştirici": "Independent Developer", "Kendi projeleri": "Own projects", "Fikirden yayına kadar tüm süreci tek başıma yürütüyorum: tasarım, geliştirme, test ve GitHub üzerinden yayın.": "I run the whole process on my own, from idea to release: design, development, testing and publishing on GitHub.", "Geliştirici": "Developer", "Paket yakalama istemcisi, ingest API'si ve PostgreSQL ile topluluk kaynaklı pazar verisi.": "Packet-capture client, ingest API and PostgreSQL for community-sourced market data.", "Puantaj ve nöbet sistemi; Windows kurulum paketi ve GitHub Pages paneli.": "Timesheet and duty roster system; Windows installer and GitHub Pages panel.", "Çalışma biçimi": "How I work", "Önce çalışan hâli": "Working version first", "Yaklaşım": "Approach", "Küçük ve çalışan bir sürümü önce yayına alır, sonra geliştiririm.": "I release a small working version first, then improve it.", "Ücretsiz altyapı": "Free infrastructure", "Barındırmayı mümkün olduğunca ücretsiz kaynaklarla, GitHub üzerinde çözerim.": "I host as much as possible on free resources, on GitHub.", "Hata avcılığı": "Bug hunting", "08Analiz'de çeviri dosyalarının asenkron yüklenmesinden doğan bir yarış durumunu bulup düzelttim.": "In 08Analiz I found and fixed a race condition caused by the asynchronous loading of translation files.", "Yapabildiklerim": "What I can do", "Web geliştirme": "Web development", "HTML, CSS ve JavaScript ile hızlı, duyarlı siteler ve yönetim panelleri. GitHub Pages'te yayına alırım.": "Fast, responsive sites and admin panels with HTML, CSS and JavaScript. I publish them on GitHub Pages.", "Sistem araçları": "System tools", "Paket yakalama gibi düşük seviyeli işleri yapan istemciler ve yardımcı araçlar.": "Clients and helper tools that do low-level work such as packet capture.", "Masaüstü uygulamaları": "Desktop applications", "Windows kurulum paketiyle dağıtılan, günlük işi kolaylaştıran uygulamalar.": "Applications distributed as Windows installers that make everyday work easier.", "API ve veritabanı": "APIs and databases", "Veri alan API'ler ve PostgreSQL ile güvenilir depolama.": "APIs that ingest data, with reliable storage in PostgreSQL.", "Hata ayıklama": "Debugging", "Zamanlama, asenkron yükleme ve yarış durumu gibi inatçı hataları kök nedenine kadar izlerim.": "I trace stubborn bugs such as timing, asynchronous loading and race conditions down to the root cause.", "JavaScript'ten TypeScript'e": "From JavaScript to TypeScript", "Mevcut JavaScript projelerini adım adım TypeScript'e taşırım.": "I migrate existing JavaScript projects to TypeScript step by step.", "Çalışmalarım": "My work", "Proje filtresi": "Project filter", "Tümü": "All", "Uygulama": "App", "İndirilebilir": "Downloadable", "Proje ara…": "Search projects…", "Proje ara": "Search projects", "Projeler yükleniyor…": "Loading projects…", "Son güncellemeler": "Latest updates", "Bana ulaşın": "Contact me", "Telefon": "Phone", "Doğrudan mesaj gönderebilirsin.": "You can message me directly.", "Adınız": "Your name", "Konu": "Subject", "Mesajınız": "Your message", "Mesaj gönder": "Send message", "Başa dön": "Back to top", "Proje önizlemesi": "Project preview", "Kapat": "Close", "Bağlantıyı kopyala": "Copy link", "Depoyu aç": "Open repo", "Siteyi aç": "Open site", "Yükle": "Install", "Sürümler": "Releases", "İndir": "Download", "Depo": "Repository", "Yükleyiciler": "Installers", "Diller": "Languages", "Yeni": "New", "GitHub profilinde ara": "Find on GitHub profile", "GitHub profilini aç": "Open GitHub profile", "GitHub profili": "GitHub profile", "Açıklama henüz eklenmedi.": "No description yet.", "Bu filtreye uyan proje yok.": "No project matches this filter.", "Bu proje için yayınlanmış bir site yok.": "No site has been published for this project.", "Bilgisayar": "Desktop", "Henüz yayınlanmış bir sürüm yok.": "No release has been published yet.", "Sürüm yayınlanmış ama indirilebilir dosya eklenmemiş.": "A release exists but no downloadable file was attached.", "Kurulum notu": "Installation note", "Telefona QR": "QR for phone", "Sitenin diğer sayfaları": "Other pages of the site", "Son 12 hafta": "Last 12 weeks", "Dil bilgisi yok.": "No language data.", "Kopyalandı ✓": "Copied ✓", "Gönderiliyor…": "Sending…", "Mesajın gönderildi, teşekkürler!": "Your message has been sent, thank you!", "Yetenekler şu an yüklenemedi.": "Skills could not be loaded right now.", "Henüz listelenecek bir dil bulunamadı.": "No languages found yet.", "Ad, e-posta ve mesaj alanlarını doldur.": "Please fill in name, email and message.", "Paket": "Package", "Windows 'bilinmeyen yayıncı' uyarısı verirse: Ek bilgi → Yine de çalıştır.": "If Windows shows an 'unknown publisher' warning: More info → Run anyway.", "Mac açmazsa: dosyaya sağ tıkla → Aç.": "If your Mac won't open it: right-click the file → Open.", "AppImage için önce şunu çalıştır: chmod +x dosyaadi.AppImage": "For an AppImage, first run: chmod +x filename.AppImage", "Android, bilinmeyen kaynaklardan kuruluma izin ister; ayarlardan açman gerekir.": "Android asks for permission to install from unknown sources; enable it in settings.", "Arşivi (.rar/.zip) bir klasöre çıkarıp içindeki programı çalıştır.": "Extract the archive (.rar/.zip) to a folder and run the program inside.", "Site erişilebilir": "Site is reachable", "Siteye ulaşılamıyor": "Site is unreachable", "Form servisine ulaşılamadı; e-posta uygulaman açılıyor.": "Could not reach the form service; opening your email app."};
+  var EN = {"Ara":"Search","Hızlı arama":"Quick search","Proje veya bölüm ara…":"Search projects or sections…","↑ ↓ ile seç · Enter ile aç · Esc ile kapat":"↑ ↓ to select · Enter to open · Esc to close","Sonuç yok":"No results","İndirme geçmişi":"Download history","Sorun bildir":"Report an issue","Uygulamayı yükle":"Install app","Siteler kontrol ediliyor…":"Checking sites…","Numarayı göster": "Show number", "E-postayı göster": "Show email", "Gizlilik": "Privacy", "Sürüm geçmişi": "Release history", "En çok indirilen": "Most downloaded", "Gizlilik ve veri kullanımı": "Privacy and data use", "Bu site çerez kullanmaz ve ziyaretçiyi izlemez. Tarayıcında yalnızca dil tercihin ve proje bilgilerinin geçici bir kopyası saklanır.": "This site uses no cookies and does not track visitors. Your browser only stores your language choice and a temporary copy of project information.", "İletişim formunu doldurursan adın, e-postan ve mesajın FormSubmit servisi üzerinden bana e-posta olarak iletilir; yalnızca sana yanıt vermek için kullanılır.": "If you fill in the contact form, your name, email and message are sent to me by email through the FormSubmit service and are used only to reply to you.", "Proje bilgileri GitHub'dan alınır; bu sırada IP adresin GitHub tarafından görülür. \"Telefona QR\" düğmesine basarsan bağlantı, QR görseli üretmesi için api.qrserver.com'a gönderilir. Proje önizlemeleri ilgili proje sitelerini yükler.": "Project information is fetched from GitHub, so GitHub can see your IP address. If you press \"QR for phone\", the link is sent to api.qrserver.com to generate the QR image. Project previews load the respective project sites.", "Ziyaret sayacı etkinleştirilirse GoatCounter kullanılır; bu servis çerez kullanmaz ve kişisel veri toplamaz.": "If the visit counter is enabled, GoatCounter is used; it uses no cookies and collects no personal data.", "Verilerinin silinmesini istersen iletişim bölümünden bana yaz.": "If you want your data deleted, write to me from the contact section.","Verileri yenile":"Refresh data","Sürümü olan proje":"Projects with releases","Toplam indirme":"Total downloads","Kişi kartını indir":"Save contact card","Menü": "Menu", "Ana menü": "Main menu", "Ana sayfa": "Home", "Hakkımda": "About", "Özgeçmiş": "Resume", "Hizmetler": "Services", "Portfolyo": "Portfolio", "İletişim": "Contact", "Merhaba!": "Hello!", "Ben": "I'm", "Projeleri gör": "View projects", "İletişime geç": "Get in touch", "WhatsApp'tan yaz": "Message on WhatsApp", "E-posta": "Email", "Son güncellenen projeler": "Recently updated projects", "Savaşta": "In battle", "Çözüldü": "Solved", "Beni biraz daha yakından tanı": "Get to know me a little better", "Mustafa UYGUR profil fotoğrafı": "Mustafa UYGUR profile photo", "Fareni üzerine getir": "Hover over me", "Artvin Devlet Hastanesi Temizlik Personeliyim": "I'm Cleaning Staff at Artvin State Hospital", "Artvin Devlet Hastanesi'nde temizlik personeli olarak çalışıyorum.": "I work as cleaning staff at Artvin State Hospital.", "Mesai dışında kendi teknik projelerimi geliştiriyorum: web siteleri, sistem araçları ve uygulamalar. Bir fikri kullanılabilir bir araca dönüştürmeyi seviyorum.": "Outside work hours I build my own technical projects: websites, system tools and applications. I enjoy turning an idea into a tool people can actually use.", "Çalışma:": "Work:", "Artvin Devlet Hastanesi": "Artvin State Hospital", "Alanlar:": "Areas:", "Web, sistem, uygulama": "Web, systems, apps", "Telefon:": "Phone:", "Bana ulaş": "Reach me", "Herkese açık depo": "Public repositories", "Öne çıkan proje": "Featured projects", "Çalışma alanı": "Fields of work", "Yetenekler": "Skills", "Oranlar, GitHub'daki tüm projelerimde yazdığım kod miktarına göre otomatik hesaplanır. Hiç yazmadığım diller 0% görünür; kullandıkça payı artar ve sıralamada yukarı çıkar.": "Percentages are calculated automatically from the amount of code I have written across all my GitHub projects. Languages I have never written show 0%; as I use them their share grows and they move up the list.", "Yetenekler yükleniyor…": "Loading skills…", "İlgi alanları": "Interests", "Yazılım geliştirme": "Software development", "Oyun araçları": "Game tools", "Sistem ve ağ": "Systems and networks", "Problem çözme": "Problem solving", "Çalışmalarım ve yaklaşımım": "My work and approach", "Deneyim": "Experience", "Temizlik Personeli": "Cleaning Staff", "Artvin Devlet Hastanesi'nde temizlik personeli olarak görev yapıyorum.": "I serve as cleaning staff at Artvin State Hospital.", "Bağımsız Geliştirici": "Independent Developer", "Kendi projeleri": "Own projects", "Fikirden yayına kadar tüm süreci tek başıma yürütüyorum: tasarım, geliştirme, test ve GitHub üzerinden yayın.": "I run the whole process on my own, from idea to release: design, development, testing and publishing on GitHub.", "Geliştirici": "Developer", "Paket yakalama istemcisi, ingest API'si ve PostgreSQL ile topluluk kaynaklı pazar verisi.": "Packet-capture client, ingest API and PostgreSQL for community-sourced market data.", "Puantaj ve nöbet sistemi; Windows kurulum paketi ve GitHub Pages paneli.": "Timesheet and duty roster system; Windows installer and GitHub Pages panel.", "Çalışma biçimi": "How I work", "Önce çalışan hâli": "Working version first", "Yaklaşım": "Approach", "Küçük ve çalışan bir sürümü önce yayına alır, sonra geliştiririm.": "I release a small working version first, then improve it.", "Ücretsiz altyapı": "Free infrastructure", "Barındırmayı mümkün olduğunca ücretsiz kaynaklarla, GitHub üzerinde çözerim.": "I host as much as possible on free resources, on GitHub.", "Hata avcılığı": "Bug hunting", "08Analiz'de çeviri dosyalarının asenkron yüklenmesinden doğan bir yarış durumunu bulup düzelttim.": "In 08Analiz I found and fixed a race condition caused by the asynchronous loading of translation files.", "Yapabildiklerim": "What I can do", "Web geliştirme": "Web development", "HTML, CSS ve JavaScript ile hızlı, duyarlı siteler ve yönetim panelleri. GitHub Pages'te yayına alırım.": "Fast, responsive sites and admin panels with HTML, CSS and JavaScript. I publish them on GitHub Pages.", "Sistem araçları": "System tools", "Paket yakalama gibi düşük seviyeli işleri yapan istemciler ve yardımcı araçlar.": "Clients and helper tools that do low-level work such as packet capture.", "Masaüstü uygulamaları": "Desktop applications", "Windows kurulum paketiyle dağıtılan, günlük işi kolaylaştıran uygulamalar.": "Applications distributed as Windows installers that make everyday work easier.", "API ve veritabanı": "APIs and databases", "Veri alan API'ler ve PostgreSQL ile güvenilir depolama.": "APIs that ingest data, with reliable storage in PostgreSQL.", "Hata ayıklama": "Debugging", "Zamanlama, asenkron yükleme ve yarış durumu gibi inatçı hataları kök nedenine kadar izlerim.": "I trace stubborn bugs such as timing, asynchronous loading and race conditions down to the root cause.", "JavaScript'ten TypeScript'e": "From JavaScript to TypeScript", "Mevcut JavaScript projelerini adım adım TypeScript'e taşırım.": "I migrate existing JavaScript projects to TypeScript step by step.", "Çalışmalarım": "My work", "Proje filtresi": "Project filter", "Tümü": "All", "Uygulama": "App", "İndirilebilir": "Downloadable", "Proje ara…": "Search projects…", "Proje ara": "Search projects", "Projeler yükleniyor…": "Loading projects…", "Son güncellemeler": "Latest updates", "Bana ulaşın": "Contact me", "Telefon": "Phone", "Doğrudan mesaj gönderebilirsin.": "You can message me directly.", "Adınız": "Your name", "Konu": "Subject", "Mesajınız": "Your message", "Mesaj gönder": "Send message", "Başa dön": "Back to top", "Proje önizlemesi": "Project preview", "Kapat": "Close", "Bağlantıyı kopyala": "Copy link", "Depoyu aç": "Open repo", "Siteyi aç": "Open site", "Yükle": "Install", "Sürümler": "Releases", "İndir": "Download", "Depo": "Repository", "Yükleyiciler": "Installers", "Diller": "Languages", "Yeni": "New", "GitHub profilinde ara": "Find on GitHub profile", "GitHub profilini aç": "Open GitHub profile", "GitHub profili": "GitHub profile", "Açıklama henüz eklenmedi.": "No description yet.", "Bu filtreye uyan proje yok.": "No project matches this filter.", "Bu proje için yayınlanmış bir site yok.": "No site has been published for this project.", "Bilgisayar": "Desktop", "Henüz yayınlanmış bir sürüm yok.": "No release has been published yet.", "Sürüm yayınlanmış ama indirilebilir dosya eklenmemiş.": "A release exists but no downloadable file was attached.", "Kurulum notu": "Installation note", "Telefona QR": "QR for phone", "Sitenin diğer sayfaları": "Other pages of the site", "Son 12 hafta": "Last 12 weeks", "Dil bilgisi yok.": "No language data.", "Kopyalandı ✓": "Copied ✓", "Gönderiliyor…": "Sending…", "Mesajın gönderildi, teşekkürler!": "Your message has been sent, thank you!", "Yetenekler şu an yüklenemedi.": "Skills could not be loaded right now.", "Henüz listelenecek bir dil bulunamadı.": "No languages found yet.", "Ad, e-posta ve mesaj alanlarını doldur.": "Please fill in name, email and message.", "Paket": "Package", "Windows 'bilinmeyen yayıncı' uyarısı verirse: Ek bilgi → Yine de çalıştır.": "If Windows shows an 'unknown publisher' warning: More info → Run anyway.", "Mac açmazsa: dosyaya sağ tıkla → Aç.": "If your Mac won't open it: right-click the file → Open.", "AppImage için önce şunu çalıştır: chmod +x dosyaadi.AppImage": "For an AppImage, first run: chmod +x filename.AppImage", "Android, bilinmeyen kaynaklardan kuruluma izin ister; ayarlardan açman gerekir.": "Android asks for permission to install from unknown sources; enable it in settings.", "Arşivi (.rar/.zip) bir klasöre çıkarıp içindeki programı çalıştır.": "Extract the archive (.rar/.zip) to a folder and run the program inside.", "Site erişilebilir": "Site is reachable", "Siteye ulaşılamıyor": "Site is unreachable", "Form servisine ulaşılamadı; e-posta uygulaman açılıyor.": "Could not reach the form service; opening your email app."};
   var EN_RX = [
+    [/^Son 30 günde \+(\d+) indirme · toplam (\d+)$/, 'Last 30 days: +$1 downloads · total $2'],
+    [/^Toplam (\d+) indirme · grafik birkaç günlük veri biriktikçe oluşacak\.$/, 'Total $1 downloads · the chart appears once a few days of data accumulate.'],
     [/Tüm proje siteleri erişilebilir /, 'All project sites are reachable '],
     [/ site erişilebilir · ulaşılamayan: /, ' sites reachable · unreachable: '],
     [/ yayınlandı · /, ' released · '],

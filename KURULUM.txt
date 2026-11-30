@@ -99,3 +99,12 @@ Yükledikten sonra Actions > "Proje verilerini güncelle" > Run workflow ile bir
 PLAN (kademe kademe)
 - Aşama 2: indirme geçmişi grafiği + Ctrl+K hızlı arama
 - Aşama 3...: çok dilli site (dalgalar hâlinde, sağdan sola yazılan diller dahil)
+
+AŞAMA 2 (bu sürüm): indirme geçmişi grafiği + Ctrl+K hızlı arama
+Üzerine yazılacak dosyalar: index.html, scripts/build-data.mjs, .github/workflows/update-data.yml
+(zipin tamamını yüklemek zararsızdır; data.json zipte YOK, dokunma.)
+Yükledikten sonra Actions > "Proje verilerini güncelle" > Run workflow ile bir kez çalıştır.
+- stats.json ilk çalıştırmada oluşur. Grafik, projelerinde en az bir indirme olunca görünür;
+  çizgi birkaç günlük veri biriktikçe şekillenir (veri indirme sayısı değiştikçe günde bir kez kaydedilir).
+- Hızlı arama: klavyede Ctrl+K (Mac'te Cmd+K) ya da "/" tuşu; başlıktaki "Ara" düğmesi de açar.
+  Yukarı/aşağı ok ile seç, Enter ile aç, Esc ile kapat.
