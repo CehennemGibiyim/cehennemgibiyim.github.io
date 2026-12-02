@@ -108,3 +108,11 @@ Yükledikten sonra Actions > "Proje verilerini güncelle" > Run workflow ile bir
   çizgi birkaç günlük veri biriktikçe şekillenir (veri indirme sayısı değiştikçe günde bir kez kaydedilir).
 - Hızlı arama: klavyede Ctrl+K (Mac'te Cmd+K) ya da "/" tuşu; başlıktaki "Ara" düğmesi de açar.
   Yukarı/aşağı ok ile seç, Enter ile aç, Esc ile kapat.
+
+AŞAMA 3a (bu sürüm): çok dilli site altyapısı + Rusça + Azerice
+Üzerine yazılacak dosya: index.html (başka dosya değişmedi; zipin tamamını yüklemek zararsızdır, data.json zipte YOK).
+- Sağ üstteki dil seçiciden Türkçe / English / Русский / Azərbaycanca seçilir; seçim tarayıcıda hatırlanır.
+- Çevrilenler: menü, bölüm başlıkları, düğmeler, önizleme, gizlilik notu, tarih ve sayı ifadeleri.
+- Çevrilmeyenler: proje adları ve projelerinin kendi açıklamaları (GitHub'da yazdığın dilde kalır).
+- Çeviriler benim yazdığım metinlerdir; resmî kullanım için ana dili konuşan birine okutmanı öneririm.
+- Sıradaki dalga (3b): Arapça ve Farsça (sağdan sola yazım düzeni ayrıca denenecek).
