@@ -116,3 +116,11 @@ AŞAMA 3a (bu sürüm): çok dilli site altyapısı + Rusça + Azerice
 - Çevrilmeyenler: proje adları ve projelerinin kendi açıklamaları (GitHub'da yazdığın dilde kalır).
 - Çeviriler benim yazdığım metinlerdir; resmî kullanım için ana dili konuşan birine okutmanı öneririm.
 - Sıradaki dalga (3b): Arapça ve Farsça (sağdan sola yazım düzeni ayrıca denenecek).
+
+AŞAMA 3b (bu sürüm): Arapça + Farsça (sağdan sola düzen)
+Üzerine yazılacak dosya: index.html (başka dosya değişmedi; zipin tamamını yüklemek zararsızdır, data.json zipte YOK).
+- Dil seçicide artık: Türkçe, English, Русский, Azərbaycanca, العربية, فارسی.
+- Arapça ve Farsça seçilince sayfa sağdan sola döner: menü, bölümler, önizleme ve düğmeler aynalanır.
+  Rakamlar Latin rakamıdır (0-9); tarihlerde Miladi ay adları kullanılır.
+- Arap harfli diller için "Noto Sans Arabic" yazı tipi Google Fonts'tan yüklenir.
+- Çeviriler benim yazdığım metinlerdir; resmî kullanım için ana dili konuşan birine okutmanı öneririm.

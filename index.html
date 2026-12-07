@@ -403,6 +403,21 @@
   .cmdk li.sel, .cmdk li:hover { background: rgba(255,90,54,.16); }
   .cmdk li .s { color: var(--mute); font-size: 13px; }
   .cmdk .hint { color: var(--mute); font-size: 12px; padding: 8px 14px 12px; margin: 0; }
+  /* Sağdan sola (Arapça, Farsça) */
+  html[dir="rtl"] * { letter-spacing: 0 !important; }
+  html[dir="rtl"] body, html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3, html[dir="rtl"] h4, html[dir="rtl"] .logo { font-family: "Noto Sans Arabic", "IBM Plex Sans", system-ui, sans-serif; }
+  [dir="rtl"] .role .typed { border-right: 0; padding-right: 0; border-left: 2px solid var(--ember); padding-left: 4px; }
+  [dir="rtl"] .m-state, [dir="rtl"] .new, [dir="rtl"] .dot { margin-left: 0; margin-right: 8px; }
+  [dir="rtl"] .rss { margin-left: 0; margin-right: 10px; }
+  [dir="rtl"] .hp > i, [dir="rtl"] .row .fill { inset: 0 0 0 auto; }
+  [dir="rtl"] .row .rk, [dir="rtl"] .details li b { margin-right: 0; margin-left: 6px; }
+  [dir="rtl"] .tl { padding-left: 0; padding-right: 26px; border-left: 0; border-right: 2px solid var(--line); }
+  [dir="rtl"] .tl article::before { left: auto; right: -34px; }
+  [dir="rtl"] .tip { left: auto; right: 0; }
+  [dir="rtl"] .pv-x { right: auto; left: 14px; }
+  [dir="rtl"] .qbox { margin-left: 0; margin-right: auto; }
+  [dir="rtl"] .langbtn { margin-left: 10px; margin-right: auto; }
+  [dir="rtl"] #langSel { margin-left: 10px; margin-right: 0; }
 </style>
 </head>
 <body>
@@ -412,7 +427,7 @@
   <div class="wrap bar">
     <a class="logo" href="#home">Mustafa <b class="glow-text">UYGUR</b></a>
     <button class="langbtn" id="cmdBtn" type="button" aria-label="Ara">Ara</button>
-    <select class="langbtn" id="langSel" aria-label="Language"><option value="tr">Türkçe</option><option value="en">English</option><option value="ru">Русский</option><option value="az">Azərbaycanca</option></select>
+    <select class="langbtn" id="langSel" aria-label="Language"><option value="tr">Türkçe</option><option value="en">English</option><option value="ru">Русский</option><option value="az">Azərbaycanca</option><option value="ar">العربية</option><option value="fa">فارسی</option></select>
     <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menü</button>
     <nav id="menu" aria-label="Ana menü">
       <ul>
@@ -640,10 +655,17 @@
 <script>
 (function () {
   var USER = 'CehennemGibiyim';
-  var LANGS = { tr: { loc: 'tr-TR' }, en: { loc: 'en-US' }, ru: { loc: 'ru-RU' }, az: { loc: 'az-AZ' } };
+  var LANGS = { tr: { loc: 'tr-TR' }, en: { loc: 'en-US' }, ru: { loc: 'ru-RU' }, az: { loc: 'az-AZ' }, ar: { loc: 'ar-u-nu-latn', rtl: true }, fa: { loc: 'fa-u-nu-latn-ca-gregory', rtl: true } };
   var LANG = 'tr';
   try { var savedLang = localStorage.getItem('lang'); if (savedLang && LANGS[savedLang]) LANG = savedLang; } catch (e) {}
   var LOC = LANGS[LANG].loc;
+  document.documentElement.lang = LANG;
+  if (LANGS[LANG].rtl) {   // sağdan sola diller: yön ve Arap harfli yazı tipi
+    document.documentElement.dir = 'rtl';
+    var fontLink = document.createElement('link');
+    fontLink.rel = 'stylesheet'; fontLink.href = 'https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;700&display=swap';
+    document.head.appendChild(fontLink);
+  }
   var EMAIL = 'CehennemGibiyim@gmail.com';
   // Ziyaret sayacı (isteğe bağlı): goatcounter.com'da ücretsiz hesap açıp kodunu yaz, örn. 'mustafa'. Boşsa hiçbir şey yüklenmez.
   var GOATCOUNTER = '';
@@ -690,7 +712,7 @@
 
   /* Yazan başlık */
   var typed = document.getElementById('typed');
-  var WORDS = { en: ['Cleaning Staff', 'Independent Developer', 'Web & App Developer'], ru: ['Сотрудник службы уборки', 'Независимый разработчик', 'Разработчик сайтов и приложений'], az: ['Təmizlik işçisi', 'Müstəqil developer', 'Veb və tətbiq developeri'] };
+  var WORDS = { en: ['Cleaning Staff', 'Independent Developer', 'Web & App Developer'], ru: ['Сотрудник службы уборки', 'Независимый разработчик', 'Разработчик сайтов и приложений'], az: ['Təmizlik işçisi', 'Müstəqil developer', 'Veb və tətbiq developeri'], ar: ['موظف نظافة', 'مطوّر مستقل', 'مطوّر مواقع وتطبيقات'], fa: ['کارمند نظافت', 'توسعه‌دهندهٔ مستقل', 'توسعه‌دهندهٔ وب و برنامه'] };
     var words = WORDS[LANG] || ['Temizlik Personeli', 'Bağımsız Geliştirici', 'Web ve Uygulama Geliştirici'];
   if (reduce) { typed.textContent = words[0]; }
   else {
@@ -1184,8 +1206,13 @@
   function link(cls, href, text) { var a = el('a', cls, text); a.href = href; a.target = '_blank'; a.rel = 'noopener'; return a; }
   function mb(b) { return (b / 1048576).toFixed(1).replace('.', ',') + ' MB'; }
   function longDate(d) {
-    // Azerice ay adları bazı tarayıcılarda eksik olduğundan elle yazılır
-    if (LANG === 'az') return d.getDate() + ' ' + ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avqust', 'sentyabr', 'oktyabr', 'noyabr', 'dekabr'][d.getMonth()] + ' ' + d.getFullYear();
+    // Bazı tarayıcılarda bu dillerin ay adları eksik olduğundan elle yazılır
+    var M = {
+      az: ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avqust', 'sentyabr', 'oktyabr', 'noyabr', 'dekabr'],
+      ar: ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'],
+      fa: ['ژانویه', 'فوریه', 'مارس', 'آوریل', 'مه', 'ژوئن', 'ژوئیه', 'اوت', 'سپتامبر', 'اکتبر', 'نوامبر', 'دسامبر']
+    };
+    if (M[LANG]) return d.getDate() + ' ' + M[LANG][d.getMonth()] + ' ' + d.getFullYear();
     return d.toLocaleDateString(LOC, { day: 'numeric', month: 'long', year: 'numeric' });
   }
 
@@ -2104,7 +2131,7 @@
   if (/iphone|ipad|ipod/i.test(navigator.userAgent) && !standalone) pwaBtn.hidden = false;
   pwaBtn.addEventListener('click', function () {
     if (deferredInstall) { deferredInstall.prompt(); deferredInstall = null; pwaBtn.hidden = true; }
-    else alert(({ en: 'Safari: tap the Share icon, then "Add to Home Screen".', ru: 'Safari: нажмите «Поделиться», затем «На экран „Домой“».', az: 'Safari: Paylaş simgesinə toxunun, sonra «Ana Ekrana Əlavə et» seçin.' })[LANG] || 'Safari: Paylaş simgesine dokun, ardından "Ana Ekrana Ekle".');
+    else alert(({ en: 'Safari: tap the Share icon, then "Add to Home Screen".', ru: 'Safari: нажмите «Поделиться», затем «На экран „Домой“».', az: 'Safari: Paylaş simgesinə toxunun, sonra «Ana Ekrana Əlavə et» seçin.', ar: 'Safari: اضغط على أيقونة المشاركة ثم «إضافة إلى الشاشة الرئيسية».', fa: 'Safari: روی نماد اشتراک‌گذاری بزنید و «افزودن به صفحهٔ اصلی» را انتخاب کنید.' })[LANG] || 'Safari: Paylaş simgesine dokun, ardından "Ana Ekrana Ekle".');
   });
   var rssLink = document.getElementById('rssLink');
   fetch('feed.xml', { method: 'HEAD', cache: 'no-store' }).then(function (r) { if (r.ok) rssLink.hidden = false; }, function () {});
@@ -2118,6 +2145,7 @@
       var a = document.createElement('a');
       if (btn.dataset.reveal === 'phone') { a.href = 'tel:+' + PHONE; a.textContent = '+90 (535) 831-74-54'; }
       else { a.href = 'mailto:' + EMAIL; a.textContent = EMAIL; }
+      a.dir = 'ltr';
       btn.replaceWith(a);
     });
   });
@@ -2221,12 +2249,69 @@
   ] };
   var KIND = { en: 'App', ru: 'Приложение', az: 'Tətbiq' };
   var TITLES = { en: 'Mustafa UYGUR | Artvin State Hospital', ru: 'Mustafa UYGUR | Государственная больница Артвина', az: 'Mustafa UYGUR | Artvin Dövlət Xəstəxanası' };
+  DICT.ar = {"Menü": "القائمة", "Ana menü": "القائمة الرئيسية", "Ana sayfa": "الرئيسية", "Hakkımda": "نبذة عني", "Özgeçmiş": "السيرة الذاتية", "Hizmetler": "الخدمات", "Portfolyo": "معرض الأعمال", "İletişim": "تواصل", "Merhaba!": "مرحباً!", "Ben": "أنا", "Projeleri gör": "عرض المشاريع", "İletişime geç": "تواصل معي", "WhatsApp'tan yaz": "راسلني على واتساب", "E-posta": "البريد الإلكتروني", "Son güncellenen projeler": "المشاريع المحدّثة مؤخراً", "Savaşta": "في المعركة", "Çözüldü": "تم الحل", "Beni biraz daha yakından tanı": "تعرّف عليّ عن قرب", "Mustafa UYGUR profil fotoğrafı": "الصورة الشخصية لـ Mustafa UYGUR", "Fareni üzerine getir": "مرّر المؤشر فوقي", "Artvin Devlet Hastanesi Temizlik Personeliyim": "أعمل في النظافة بمستشفى أرتفين الحكومي", "Artvin Devlet Hastanesi'nde temizlik personeli olarak çalışıyorum.": "أعمل موظف نظافة في مستشفى أرتفين الحكومي.", "Mesai dışında kendi teknik projelerimi geliştiriyorum: web siteleri, sistem araçları ve uygulamalar. Bir fikri kullanılabilir bir araca dönüştürmeyi seviyorum.": "خارج ساعات العمل أطوّر مشاريعي التقنية الخاصة: مواقع ويب وأدوات نظام وتطبيقات. أحب تحويل الفكرة إلى أداة قابلة للاستخدام.", "Çalışma:": "العمل:", "Artvin Devlet Hastanesi": "مستشفى أرتفين الحكومي", "Alanlar:": "المجالات:", "Web, sistem, uygulama": "الويب والأنظمة والتطبيقات", "Telefon:": "الهاتف:", "Bana ulaş": "تواصل معي", "Herkese açık depo": "مستودعات عامة", "Öne çıkan proje": "مشاريع مميزة", "Çalışma alanı": "مجالات العمل", "Yetenekler": "المهارات", "Oranlar, GitHub'daki tüm projelerimde yazdığım kod miktarına göre otomatik hesaplanır. Hiç yazmadığım diller 0% görünür; kullandıkça payı artar ve sıralamada yukarı çıkar.": "تُحسب النسب تلقائياً من حجم الشيفرة التي كتبتها في جميع مشاريعي على GitHub. اللغات التي لم أكتب بها بعد تظهر 0%؛ وكلما استخدمتها ازدادت حصتها وصعدت في الترتيب.", "Yetenekler yükleniyor…": "جارٍ تحميل المهارات…", "İlgi alanları": "الاهتمامات", "Yazılım geliştirme": "تطوير البرمجيات", "Oyun araçları": "أدوات الألعاب", "Sistem ve ağ": "الأنظمة والشبكات", "Problem çözme": "حل المشكلات", "Çalışmalarım ve yaklaşımım": "أعمالي ومنهجي", "Deneyim": "الخبرة", "Temizlik Personeli": "موظف نظافة", "Artvin Devlet Hastanesi'nde temizlik personeli olarak görev yapıyorum.": "أعمل موظف نظافة في مستشفى أرتفين الحكومي.", "Bağımsız Geliştirici": "مطوّر مستقل", "Kendi projeleri": "مشاريع خاصة", "Fikirden yayına kadar tüm süreci tek başıma yürütüyorum: tasarım, geliştirme, test ve GitHub üzerinden yayın.": "أدير العملية كاملة بمفردي من الفكرة حتى النشر: التصميم والتطوير والاختبار والنشر على GitHub.", "Geliştirici": "مطوّر", "Çalışma biçimi": "طريقة عملي", "Önce çalışan hâli": "النسخة العاملة أولاً", "Yaklaşım": "المنهج", "Küçük ve çalışan bir sürümü önce yayına alır, sonra geliştiririm.": "أُصدر أولاً نسخة صغيرة تعمل، ثم أطوّرها.", "Ücretsiz altyapı": "بنية تحتية مجانية", "Barındırmayı mümkün olduğunca ücretsiz kaynaklarla, GitHub üzerinde çözerim.": "أحرص على الاستضافة بموارد مجانية قدر الإمكان على GitHub.", "Hata avcılığı": "صيد الأخطاء", "08Analiz'de çeviri dosyalarının asenkron yüklenmesinden doğan bir yarış durumunu bulup düzelttim.": "في مشروع 08Analiz وجدتُ وأصلحتُ حالة تسابق ناتجة عن التحميل غير المتزامن لملفات الترجمة.", "Yapabildiklerim": "ما أستطيع فعله", "Web geliştirme": "تطوير الويب", "HTML, CSS ve JavaScript ile hızlı, duyarlı siteler ve yönetim panelleri. GitHub Pages'te yayına alırım.": "مواقع سريعة ومتجاوبة ولوحات إدارة باستخدام HTML وCSS وJavaScript، أنشرها على GitHub Pages.", "Sistem araçları": "أدوات النظام", "Paket yakalama gibi düşük seviyeli işleri yapan istemciler ve yardımcı araçlar.": "عملاء وأدوات مساعدة لمهام منخفضة المستوى مثل التقاط الحزم.", "Masaüstü uygulamaları": "تطبيقات سطح المكتب", "Windows kurulum paketiyle dağıtılan, günlük işi kolaylaştıran uygulamalar.": "تطبيقات تُوزَّع بحزمة تثبيت لنظام Windows وتسهّل العمل اليومي.", "API ve veritabanı": "واجهات API وقواعد البيانات", "Veri alan API'ler ve PostgreSQL ile güvenilir depolama.": "واجهات API لاستقبال البيانات مع تخزين موثوق في PostgreSQL.", "Hata ayıklama": "تصحيح الأخطاء", "Zamanlama, asenkron yükleme ve yarış durumu gibi inatçı hataları kök nedenine kadar izlerim.": "أتتبّع الأخطاء العنيدة مثل التوقيت والتحميل غير المتزامن وحالات التسابق حتى سببها الجذري.", "JavaScript'ten TypeScript'e": "من JavaScript إلى TypeScript", "Mevcut JavaScript projelerini adım adım TypeScript'e taşırım.": "أنقل مشاريع JavaScript القائمة إلى TypeScript خطوة بخطوة.", "Çalışmalarım": "أعمالي", "Proje filtresi": "تصفية المشاريع", "Tümü": "الكل", "Uygulama": "تطبيقات", "İndirilebilir": "قابل للتنزيل", "Proje ara…": "ابحث عن مشروع…", "Proje ara": "ابحث عن مشروع", "Projeler yükleniyor…": "جارٍ تحميل المشاريع…", "Son güncellemeler": "آخر التحديثات", "Bana ulaşın": "تواصلوا معي", "Telefon": "الهاتف", "Doğrudan mesaj gönderebilirsin.": "يمكنك مراسلتي مباشرة.", "Adınız": "اسمك", "Konu": "الموضوع", "Mesajınız": "رسالتك", "Mesaj gönder": "إرسال الرسالة", "Başa dön": "العودة للأعلى", "Proje önizlemesi": "معاينة المشروع", "Kapat": "إغلاق", "Bağlantıyı kopyala": "نسخ الرابط", "Depoyu aç": "فتح المستودع", "Siteyi aç": "فتح الموقع", "Yükle": "تثبيت", "Sürümler": "الإصدارات", "İndir": "تنزيل", "Depo": "المستودع", "Yükleyiciler": "ملفات التثبيت", "Diller": "اللغات", "Yeni": "جديد", "GitHub profilinde ara": "ابحث في ملف GitHub الشخصي", "GitHub profilini aç": "فتح ملف GitHub الشخصي", "GitHub profili": "ملف GitHub الشخصي", "Açıklama henüz eklenmedi.": "لم يُضف وصف بعد.", "Bu filtreye uyan proje yok.": "لا توجد مشاريع تطابق هذا المرشّح.", "Bu proje için yayınlanmış bir site yok.": "لا يوجد موقع منشور لهذا المشروع.", "Bilgisayar": "حاسوب", "Henüz yayınlanmış bir sürüm yok.": "لا يوجد إصدار منشور بعد.", "Sürüm yayınlanmış ama indirilebilir dosya eklenmemiş.": "الإصدار منشور لكن لم تُرفق ملفات قابلة للتنزيل.", "Kurulum notu": "ملاحظة التثبيت", "Telefona QR": "رمز QR للهاتف", "Sitenin diğer sayfaları": "صفحات أخرى من الموقع", "Son 12 hafta": "آخر 12 أسبوعاً", "Dil bilgisi yok.": "لا توجد معلومات عن اللغات.", "Kopyalandı ✓": "تم النسخ ✓", "Gönderiliyor…": "جارٍ الإرسال…", "Mesajın gönderildi, teşekkürler!": "تم إرسال رسالتك، شكراً!", "Yetenekler şu an yüklenemedi.": "تعذّر تحميل المهارات الآن.", "Henüz listelenecek bir dil bulunamadı.": "لم يُعثر على لغات لعرضها بعد.", "Ad, e-posta ve mesaj alanlarını doldur.": "يرجى تعبئة حقول الاسم والبريد والرسالة.", "Paket": "حزمة", "Windows 'bilinmeyen yayıncı' uyarısı verirse: Ek bilgi → Yine de çalıştır.": "إذا ظهر تحذير «ناشر غير معروف» في Windows: مزيد من المعلومات ← تشغيل على أي حال.", "Mac açmazsa: dosyaya sağ tıkla → Aç.": "إذا لم يفتح Mac الملف: انقر بزر الماوس الأيمن ← فتح.", "AppImage için önce şunu çalıştır: chmod +x dosyaadi.AppImage": "لملفات AppImage نفّذ أولاً: chmod +x filename.AppImage", "Android, bilinmeyen kaynaklardan kuruluma izin ister; ayarlardan açman gerekir.": "يطلب Android إذناً للتثبيت من مصادر غير معروفة؛ فعّله من الإعدادات.", "Arşivi (.rar/.zip) bir klasöre çıkarıp içindeki programı çalıştır.": "استخرج الأرشيف (.rar/.zip) إلى مجلد ثم شغّل البرنامج بداخله.", "Site erişilebilir": "الموقع متاح", "Siteye ulaşılamıyor": "تعذّر الوصول إلى الموقع", "Form servisine ulaşılamadı; e-posta uygulaman açılıyor.": "تعذّر الوصول إلى خدمة النموذج؛ يتم فتح تطبيق البريد.", "Verileri yenile": "تحديث البيانات", "Sürümü olan proje": "مشاريع لها إصدارات", "Toplam indirme": "إجمالي التنزيلات", "Kişi kartını indir": "تنزيل بطاقة الاتصال", "Numarayı göster": "إظهار الرقم", "E-postayı göster": "إظهار البريد", "Gizlilik": "الخصوصية", "Sürüm geçmişi": "سجل الإصدارات", "En çok indirilen": "الأكثر تنزيلاً", "Gizlilik ve veri kullanımı": "الخصوصية واستخدام البيانات", "Bu site çerez kullanmaz ve ziyaretçiyi izlemez. Tarayıcında yalnızca dil tercihin ve proje bilgilerinin geçici bir kopyası saklanır.": "لا يستخدم هذا الموقع ملفات تعريف الارتباط ولا يتتبّع الزوار. يحتفظ متصفحك فقط باختيار اللغة ونسخة مؤقتة من معلومات المشاريع.", "İletişim formunu doldurursan adın, e-postan ve mesajın FormSubmit servisi üzerinden bana e-posta olarak iletilir; yalnızca sana yanıt vermek için kullanılır.": "إذا ملأت نموذج التواصل فسيُرسل اسمك وبريدك ورسالتك إليّ بالبريد الإلكتروني عبر خدمة FormSubmit، ولا تُستخدم إلا للرد عليك.", "Proje bilgileri GitHub'dan alınır; bu sırada IP adresin GitHub tarafından görülür. \"Telefona QR\" düğmesine basarsan bağlantı, QR görseli üretmesi için api.qrserver.com'a gönderilir. Proje önizlemeleri ilgili proje sitelerini yükler.": "تُجلب معلومات المشاريع من GitHub، ولذلك يرى GitHub عنوان IP الخاص بك. إذا ضغطت على «رمز QR للهاتف» يُرسل الرابط إلى api.qrserver.com لإنشاء صورة QR. تحمّل معاينات المشاريع مواقع المشاريع المعنية.", "Ziyaret sayacı etkinleştirilirse GoatCounter kullanılır; bu servis çerez kullanmaz ve kişisel veri toplamaz.": "إذا فُعّل عدّاد الزيارات فسيُستخدم GoatCounter؛ وهذه الخدمة لا تستخدم ملفات تعريف الارتباط ولا تجمع بيانات شخصية.", "Verilerinin silinmesini istersen iletişim bölümünden bana yaz.": "إذا أردت حذف بياناتك فراسلني من قسم التواصل.", "Sorun bildir": "الإبلاغ عن مشكلة", "Uygulamayı yükle": "تثبيت التطبيق", "Siteler kontrol ediliyor…": "جارٍ فحص المواقع…", "Ara": "بحث", "Hızlı arama": "بحث سريع", "Proje veya bölüm ara…": "ابحث عن مشروع أو قسم…", "↑ ↓ ile seç · Enter ile aç · Esc ile kapat": "↑ ↓ للاختيار · Enter للفتح · Esc للإغلاق", "Sonuç yok": "لا نتائج", "İndirme geçmişi": "سجل التنزيلات", "Language": "اللغة"};
+  DICT.fa = {"Menü": "منو", "Ana menü": "منوی اصلی", "Ana sayfa": "خانه", "Hakkımda": "درباره من", "Özgeçmiş": "رزومه", "Hizmetler": "خدمات", "Portfolyo": "نمونه‌کارها", "İletişim": "تماس", "Merhaba!": "سلام!", "Ben": "من", "Projeleri gör": "مشاهدهٔ پروژه‌ها", "İletişime geç": "تماس با من", "WhatsApp'tan yaz": "پیام در واتس‌اپ", "E-posta": "ایمیل", "Son güncellenen projeler": "پروژه‌های به‌روزشدهٔ اخیر", "Savaşta": "در نبرد", "Çözüldü": "حل شد", "Beni biraz daha yakından tanı": "کمی بیشتر با من آشنا شوید", "Mustafa UYGUR profil fotoğrafı": "عکس پروفایل Mustafa UYGUR", "Fareni üzerine getir": "نشانگر را روی من ببرید", "Artvin Devlet Hastanesi Temizlik Personeliyim": "کارمند نظافت بیمارستان دولتی آرتوین هستم", "Artvin Devlet Hastanesi'nde temizlik personeli olarak çalışıyorum.": "در بیمارستان دولتی آرتوین به‌عنوان کارمند نظافت کار می‌کنم.", "Mesai dışında kendi teknik projelerimi geliştiriyorum: web siteleri, sistem araçları ve uygulamalar. Bir fikri kullanılabilir bir araca dönüştürmeyi seviyorum.": "خارج از ساعت کاری پروژه‌های فنی خودم را توسعه می‌دهم: وب‌سایت، ابزارهای سیستمی و برنامه‌ها. دوست دارم یک ایده را به ابزاری قابل‌استفاده تبدیل کنم.", "Çalışma:": "کار:", "Artvin Devlet Hastanesi": "بیمارستان دولتی آرتوین", "Alanlar:": "حوزه‌ها:", "Web, sistem, uygulama": "وب، سیستم، برنامه", "Telefon:": "تلفن:", "Bana ulaş": "با من تماس بگیرید", "Herkese açık depo": "مخازن عمومی", "Öne çıkan proje": "پروژه‌های برجسته", "Çalışma alanı": "حوزه‌های کاری", "Yetenekler": "مهارت‌ها", "Oranlar, GitHub'daki tüm projelerimde yazdığım kod miktarına göre otomatik hesaplanır. Hiç yazmadığım diller 0% görünür; kullandıkça payı artar ve sıralamada yukarı çıkar.": "درصدها به‌طور خودکار از حجم کدی که در همهٔ پروژه‌هایم در GitHub نوشته‌ام محاسبه می‌شود. زبان‌هایی که هنوز با آن‌ها کد ننوشته‌ام 0% نشان داده می‌شوند؛ هرچه بیشتر استفاده کنم سهمشان بیشتر می‌شود و در فهرست بالاتر می‌روند.", "Yetenekler yükleniyor…": "در حال بارگذاری مهارت‌ها…", "İlgi alanları": "علایق", "Yazılım geliştirme": "توسعهٔ نرم‌افزار", "Oyun araçları": "ابزارهای بازی", "Sistem ve ağ": "سیستم و شبکه", "Problem çözme": "حل مسئله", "Çalışmalarım ve yaklaşımım": "کارها و رویکرد من", "Deneyim": "تجربه", "Temizlik Personeli": "کارمند نظافت", "Artvin Devlet Hastanesi'nde temizlik personeli olarak görev yapıyorum.": "در بیمارستان دولتی آرتوین به‌عنوان کارمند نظافت خدمت می‌کنم.", "Bağımsız Geliştirici": "توسعه‌دهندهٔ مستقل", "Kendi projeleri": "پروژه‌های شخصی", "Fikirden yayına kadar tüm süreci tek başıma yürütüyorum: tasarım, geliştirme, test ve GitHub üzerinden yayın.": "کل مسیر را از ایده تا انتشار خودم انجام می‌دهم: طراحی، توسعه، آزمایش و انتشار در GitHub.", "Geliştirici": "توسعه‌دهنده", "Çalışma biçimi": "شیوهٔ کار من", "Önce çalışan hâli": "ابتدا نسخهٔ کارا", "Yaklaşım": "رویکرد", "Küçük ve çalışan bir sürümü önce yayına alır, sonra geliştiririm.": "ابتدا یک نسخهٔ کوچک و کارا منتشر می‌کنم، سپس آن را بهبود می‌دهم.", "Ücretsiz altyapı": "زیرساخت رایگان", "Barındırmayı mümkün olduğunca ücretsiz kaynaklarla, GitHub üzerinde çözerim.": "میزبانی را تا حد امکان با منابع رایگان در GitHub انجام می‌دهم.", "Hata avcılığı": "شکار باگ", "08Analiz'de çeviri dosyalarının asenkron yüklenmesinden doğan bir yarış durumunu bulup düzelttim.": "در 08Analiz یک شرایط رقابتی ناشی از بارگذاری ناهمگام فایل‌های ترجمه را پیدا و رفع کردم.", "Yapabildiklerim": "کارهایی که از من برمی‌آید", "Web geliştirme": "توسعهٔ وب", "HTML, CSS ve JavaScript ile hızlı, duyarlı siteler ve yönetim panelleri. GitHub Pages'te yayına alırım.": "وب‌سایت‌ها و پنل‌های مدیریت سریع و واکنش‌گرا با HTML، CSS و JavaScript؛ انتشار روی GitHub Pages.", "Sistem araçları": "ابزارهای سیستمی", "Paket yakalama gibi düşük seviyeli işleri yapan istemciler ve yardımcı araçlar.": "کلاینت‌ها و ابزارهای کمکی برای کارهای سطح پایین مانند ضبط بسته‌های شبکه.", "Masaüstü uygulamaları": "برنامه‌های دسکتاپ", "Windows kurulum paketiyle dağıtılan, günlük işi kolaylaştıran uygulamalar.": "برنامه‌هایی با نصب‌کنندهٔ ویندوز که کارهای روزمره را آسان می‌کنند.", "API ve veritabanı": "API و پایگاه داده", "Veri alan API'ler ve PostgreSQL ile güvenilir depolama.": "APIهایی برای دریافت داده با ذخیره‌سازی مطمئن در PostgreSQL.", "Hata ayıklama": "اشکال‌زدایی", "Zamanlama, asenkron yükleme ve yarış durumu gibi inatçı hataları kök nedenine kadar izlerim.": "باگ‌های سمج مانند زمان‌بندی، بارگذاری ناهمگام و شرایط رقابتی را تا ریشه دنبال می‌کنم.", "JavaScript'ten TypeScript'e": "از JavaScript به TypeScript", "Mevcut JavaScript projelerini adım adım TypeScript'e taşırım.": "پروژه‌های JavaScript موجود را گام‌به‌گام به TypeScript منتقل می‌کنم.", "Çalışmalarım": "کارهای من", "Proje filtresi": "فیلتر پروژه‌ها", "Tümü": "همه", "Uygulama": "برنامه", "İndirilebilir": "قابل دانلود", "Proje ara…": "جست‌وجوی پروژه…", "Proje ara": "جست‌وجوی پروژه", "Projeler yükleniyor…": "در حال بارگذاری پروژه‌ها…", "Son güncellemeler": "آخرین به‌روزرسانی‌ها", "Bana ulaşın": "با من در تماس باشید", "Telefon": "تلفن", "Doğrudan mesaj gönderebilirsin.": "می‌توانید مستقیم پیام بدهید.", "Adınız": "نام شما", "Konu": "موضوع", "Mesajınız": "پیام شما", "Mesaj gönder": "ارسال پیام", "Başa dön": "بازگشت به بالا", "Proje önizlemesi": "پیش‌نمایش پروژه", "Kapat": "بستن", "Bağlantıyı kopyala": "کپی پیوند", "Depoyu aç": "باز کردن مخزن", "Siteyi aç": "باز کردن سایت", "Yükle": "نصب", "Sürümler": "نسخه‌ها", "İndir": "دانلود", "Depo": "مخزن", "Yükleyiciler": "نصب‌کننده‌ها", "Diller": "زبان‌ها", "Yeni": "جدید", "GitHub profilinde ara": "جست‌وجو در پروفایل GitHub", "GitHub profilini aç": "باز کردن پروفایل GitHub", "GitHub profili": "پروفایل GitHub", "Açıklama henüz eklenmedi.": "هنوز توضیحی افزوده نشده است.", "Bu filtreye uyan proje yok.": "پروژه‌ای با این فیلتر مطابقت ندارد.", "Bu proje için yayınlanmış bir site yok.": "برای این پروژه سایتی منتشر نشده است.", "Bilgisayar": "رایانه", "Henüz yayınlanmış bir sürüm yok.": "هنوز نسخه‌ای منتشر نشده است.", "Sürüm yayınlanmış ama indirilebilir dosya eklenmemiş.": "نسخه منتشر شده اما فایل قابل دانلودی پیوست نشده است.", "Kurulum notu": "نکتهٔ نصب", "Telefona QR": "QR برای گوشی", "Sitenin diğer sayfaları": "صفحه‌های دیگر سایت", "Son 12 hafta": "12 هفتهٔ اخیر", "Dil bilgisi yok.": "اطلاعات زبان موجود نیست.", "Kopyalandı ✓": "کپی شد ✓", "Gönderiliyor…": "در حال ارسال…", "Mesajın gönderildi, teşekkürler!": "پیام شما ارسال شد، سپاس!", "Yetenekler şu an yüklenemedi.": "اکنون امکان بارگذاری مهارت‌ها نیست.", "Henüz listelenecek bir dil bulunamadı.": "هنوز زبانی برای نمایش یافت نشد.", "Ad, e-posta ve mesaj alanlarını doldur.": "لطفاً نام، ایمیل و پیام را پر کنید.", "Paket": "بسته", "Windows 'bilinmeyen yayıncı' uyarısı verirse: Ek bilgi → Yine de çalıştır.": "اگر ویندوز هشدار «ناشر ناشناس» داد: اطلاعات بیشتر ← به‌هرحال اجرا کن.", "Mac açmazsa: dosyaya sağ tıkla → Aç.": "اگر مک فایل را باز نکرد: راست‌کلیک ← باز کردن.", "AppImage için önce şunu çalıştır: chmod +x dosyaadi.AppImage": "برای AppImage ابتدا این را اجرا کنید: chmod +x filename.AppImage", "Android, bilinmeyen kaynaklardan kuruluma izin ister; ayarlardan açman gerekir.": "اندروید برای نصب از منابع ناشناس اجازه می‌خواهد؛ آن را از تنظیمات فعال کنید.", "Arşivi (.rar/.zip) bir klasöre çıkarıp içindeki programı çalıştır.": "آرشیو (.rar/.zip) را در یک پوشه استخراج کنید و برنامهٔ داخل آن را اجرا کنید.", "Site erişilebilir": "سایت در دسترس است", "Siteye ulaşılamıyor": "دسترسی به سایت ممکن نیست", "Form servisine ulaşılamadı; e-posta uygulaman açılıyor.": "دسترسی به سرویس فرم ممکن نبود؛ برنامهٔ ایمیل شما باز می‌شود.", "Verileri yenile": "به‌روزرسانی داده‌ها", "Sürümü olan proje": "پروژه‌های دارای نسخه", "Toplam indirme": "مجموع دانلودها", "Kişi kartını indir": "دانلود کارت تماس", "Numarayı göster": "نمایش شماره", "E-postayı göster": "نمایش ایمیل", "Gizlilik": "حریم خصوصی", "Sürüm geçmişi": "تاریخچهٔ نسخه‌ها", "En çok indirilen": "پردانلودترین", "Gizlilik ve veri kullanımı": "حریم خصوصی و استفاده از داده‌ها", "Bu site çerez kullanmaz ve ziyaretçiyi izlemez. Tarayıcında yalnızca dil tercihin ve proje bilgilerinin geçici bir kopyası saklanır.": "این سایت از کوکی استفاده نمی‌کند و بازدیدکنندگان را ردیابی نمی‌کند. مرورگر شما فقط انتخاب زبان و یک نسخهٔ موقت از اطلاعات پروژه‌ها را نگه می‌دارد.", "İletişim formunu doldurursan adın, e-postan ve mesajın FormSubmit servisi üzerinden bana e-posta olarak iletilir; yalnızca sana yanıt vermek için kullanılır.": "اگر فرم تماس را پر کنید، نام، ایمیل و پیام شما از طریق سرویس FormSubmit به‌صورت ایمیل برای من ارسال می‌شود و فقط برای پاسخ به شما استفاده می‌شود.", "Proje bilgileri GitHub'dan alınır; bu sırada IP adresin GitHub tarafından görülür. \"Telefona QR\" düğmesine basarsan bağlantı, QR görseli üretmesi için api.qrserver.com'a gönderilir. Proje önizlemeleri ilgili proje sitelerini yükler.": "اطلاعات پروژه‌ها از GitHub گرفته می‌شود و به همین دلیل GitHub نشانی IP شما را می‌بیند. اگر روی «QR برای گوشی» بزنید، پیوند برای ساخت تصویر QR به api.qrserver.com فرستاده می‌شود. پیش‌نمایش پروژه‌ها سایت‌های همان پروژه‌ها را بارگذاری می‌کنند.", "Ziyaret sayacı etkinleştirilirse GoatCounter kullanılır; bu servis çerez kullanmaz ve kişisel veri toplamaz.": "اگر شمارندهٔ بازدید فعال شود از GoatCounter استفاده می‌شود؛ این سرویس کوکی استفاده نمی‌کند و داده‌های شخصی جمع نمی‌کند.", "Verilerinin silinmesini istersen iletişim bölümünden bana yaz.": "اگر می‌خواهید داده‌هایتان حذف شود، از بخش تماس به من پیام بدهید.", "Sorun bildir": "گزارش مشکل", "Uygulamayı yükle": "نصب برنامه", "Siteler kontrol ediliyor…": "در حال بررسی سایت‌ها…", "Ara": "جست‌وجو", "Hızlı arama": "جست‌وجوی سریع", "Proje veya bölüm ara…": "جست‌وجوی پروژه یا بخش…", "↑ ↓ ile seç · Enter ile aç · Esc ile kapat": "↑ ↓ برای انتخاب · Enter برای باز کردن · Esc برای بستن", "Sonuç yok": "نتیجه‌ای نیست", "İndirme geçmişi": "تاریخچهٔ دانلودها", "Language": "زبان"};
+  var RXS_AR = [
+    [/^Son 30 günde \+(\d+) indirme · toplam (\d+)$/, 'التنزيلات خلال 30 يوماً: +$1 · الإجمالي $2'],
+    [/^Toplam (\d+) indirme · grafik birkaç günlük veri biriktikçe oluşacak\.$/, 'الإجمالي $1 تنزيل · سيظهر الرسم عند تجمّع بيانات عدة أيام.'],
+    [/Tüm proje siteleri erişilebilir /, 'جميع مواقع المشاريع متاحة '],
+    [/ site erişilebilir · ulaşılamayan: /, ' موقعاً متاحاً · غير متاح: '],
+    [/ yayınlandı · /, ' صدر · '],
+    [/^Veriler: /, 'البيانات: '],
+    [/^Geliştirici · /, 'مطوّر · '],
+    [/(\d+) saat önce/g, 'قبل $1 ساعة'],
+    [/(\d+) gün önce/g, 'قبل $1 يوم'],
+    [/(\d+) ay önce/g, 'قبل $1 شهر'],
+    [/(\d+) yıl önce/g, 'قبل $1 سنة'],
+    [/\baz önce\b/g, 'الآن'],
+    [/^Son güncelleme: /, 'آخر تحديث: '],
+    [/ · (\d+) indirme/g, ' · $1 تنزيل'],
+    [/\(ön sürüm\)/g, '(إصدار تجريبي)'],
+    [/\(depoda\)/g, '(في المستودع)'],
+    [/ sürümü yayınlandı$/, ' — صدر الإصدار'],
+    [/ güncellendi$/, ' — تم التحديث'],
+    [/^Yükle · (.+)$/, 'تثبيت · $1'],
+    [/^SHA256 (.+)… \(kopyala\)$/, 'SHA256 $1… (نسخ)'],
+    [/^SHA256 kopyalandı ✓$/, 'تم نسخ SHA256 ✓'],
+    [/^Projeler şu an yüklenemedi\. Tüm projeler için (.+) adresine bakabilirsin\.$/, 'تعذّر تحميل المشاريع الآن. جميع المشاريع في $1.'],
+    [/^Bağlantı:/, 'الرابط:']
+  ], RXS_FA = [
+    [/^Son 30 günde \+(\d+) indirme · toplam (\d+)$/, 'دانلودهای 30 روز اخیر: +$1 · مجموع $2'],
+    [/^Toplam (\d+) indirme · grafik birkaç günlük veri biriktikçe oluşacak\.$/, 'مجموع $1 دانلود · نمودار پس از جمع‌شدن داده‌های چند روز ظاهر می‌شود.'],
+    [/Tüm proje siteleri erişilebilir /, 'همهٔ سایت‌های پروژه‌ها در دسترس‌اند '],
+    [/ site erişilebilir · ulaşılamayan: /, ' سایت در دسترس · غیرقابل‌دسترس: '],
+    [/ yayınlandı · /, ' منتشر شد · '],
+    [/^Veriler: /, 'داده‌ها: '],
+    [/^Geliştirici · /, 'توسعه‌دهنده · '],
+    [/(\d+) saat önce/g, '$1 ساعت پیش'],
+    [/(\d+) gün önce/g, '$1 روز پیش'],
+    [/(\d+) ay önce/g, '$1 ماه پیش'],
+    [/(\d+) yıl önce/g, '$1 سال پیش'],
+    [/\baz önce\b/g, 'همین حالا'],
+    [/^Son güncelleme: /, 'آخرین به‌روزرسانی: '],
+    [/ · (\d+) indirme/g, ' · $1 دانلود'],
+    [/\(ön sürüm\)/g, '(نسخهٔ آزمایشی)'],
+    [/\(depoda\)/g, '(در مخزن)'],
+    [/ sürümü yayınlandı$/, ' — نسخه منتشر شد'],
+    [/ güncellendi$/, ' — به‌روز شد'],
+    [/^Yükle · (.+)$/, 'نصب · $1'],
+    [/^SHA256 (.+)… \(kopyala\)$/, 'SHA256 $1… (کپی)'],
+    [/^SHA256 kopyalandı ✓$/, 'SHA256 کپی شد ✓'],
+    [/^Projeler şu an yüklenemedi\. Tüm projeler için (.+) adresine bakabilirsin\.$/, 'اکنون بارگذاری پروژه‌ها ممکن نیست. همهٔ پروژه‌ها: $1.'],
+    [/^Bağlantı:/, 'پیوند:']
+  ];
+  RXS.ar = RXS_AR; RXS.fa = RXS_FA;
+  KIND.ar = 'تطبيق'; KIND.fa = 'برنامه';
+  TITLES.ar = 'Mustafa UYGUR | مستشفى أرتفين الحكومي'; TITLES.fa = 'Mustafa UYGUR | بیمارستان دولتی آرتوین';
+  DICT.ru['Site'] = 'Сайт'; DICT.az['Site'] = 'Sayt'; DICT.ar['Site'] = 'الموقع'; DICT.fa['Site'] = 'سایت';
+  DICT.ru['Web'] = 'Веб'; DICT.az['Web'] = 'Veb'; DICT.ar['Web'] = 'ويب'; DICT.fa['Web'] = 'وب';
+  var WEBK = { ru: 'Веб', az: 'Veb', ar: 'ويب', fa: 'وب' };
   function tx(k) {
     var d = DICT[LANG] || {};
     if (d[k] !== undefined) return d[k];
     var o = k;
     (RXS[LANG] || []).forEach(function (r) { o = o.replace(r[0], r[1]); });
-    if (KIND[LANG] && /^(Uygulama|Web)( · |$)/.test(o)) o = o.replace(/\bUygulama\b/g, KIND[LANG]);
+    if (KIND[LANG] && /^(Uygulama|Web)( · |$)/.test(o)) o = o.replace(/\bUygulama\b/g, KIND[LANG]).replace(/\bWeb\b/g, WEBK[LANG] || 'Web');
     return o;
   }
   function trNode(n) {
