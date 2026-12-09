@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T05:31:20.307Z",
+ "generated": "2026-12-09T19:26:26.292Z",
  "user": "CehennemGibiyim",
  "hide": [],
  "descriptions": {},
@@ -22,7 +22,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-18T18:48:43Z",
-   "pushed_at": "2026-12-09T05:30:39Z",
+   "pushed_at": "2026-12-09T19:26:09Z",
    "homepage": "",
    "site": "https://cehennemgibiyim.github.io/ArenaSag/",
    "icon": "",
@@ -91,20 +91,7 @@
     "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/yayinlar.png",
     "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/sandik.png"
    ],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    40,
-    4,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "HisseBildirimSistemi",
@@ -120,83 +107,11 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-06T04:26:08Z",
-   "pushed_at": "2026-12-09T05:29:55Z",
+   "pushed_at": "2026-12-09T19:24:55Z",
    "homepage": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
    "site": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
    "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/HisseBildirimSistemi@main/app/icon.svg",
    "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    19,
-    4,
-    11,
-    0,
-    9,
-    0
-   ]
-  },
-  {
-   "name": "TikTok",
-   "url": "https://github.com/CehennemGibiyim/TikTok",
-   "description": "cehennemgibiyim.github.io/TikTok",
-   "readme": "Sunucu, Docker, API anahtarı gerekmez: her şey GitHub Pages üzerinde statik çalışır, veri tarayıcıda (IndexedDB / localStorage) durur.",
-   "language": "JavaScript",
-   "langs": {
-    "JavaScript": 890706,
-    "HTML": 116764,
-    "CSS": 35744,
-    "Python": 22621,
-    "Dockerfile": 659
-   },
-   "topics": [],
-   "stars": 1,
-   "created_at": "2026-02-14T20:53:52Z",
-   "pushed_at": "2026-12-09T05:29:39Z",
-   "homepage": "https://cehennemgibiyim.github.io/TikTok",
-   "site": "https://cehennemgibiyim.github.io/TikTok",
-   "icon": "",
-   "release": {
-    "tag": "v1.4.19",
-    "name": "1.4.19",
-    "url": "https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.4.19",
-    "pre": false,
-    "date": "2026-11-15T03:30:31Z",
-    "notes": "Panel v1.4.19\nDeğişiklikler\n- Windows uygulaması tam paneli açar; Fırsatlar aynı pencerede açılır.\n- Windows tarayıcısı GitHub ile aynı ayarlara geçti: 12 kalıcı oda, 2 saatlik oturum, dakikada 4 bağlantı ve 25/saat bütçe.\n- Canlı dinleme kalıcı bağlantıya geçti; sandık, zarf ve portal eski treasureBoxData alanları ve 0 jetonla da kaydediliyor.\n- Kimliksiz manuel hedefler ve kapalı odalar canlı…",
-    "downloadsTotal": 22,
-    "assets": [
-     {
-      "name": "TikTok-Sandik-Radari-1.4.19-x64.exe",
-      "url": "https://github.com/CehennemGibiyim/TikTok/releases/download/v1.4.19/TikTok-Sandik-Radari-1.4.19-x64.exe",
-      "size": 121985933,
-      "downloads": 3,
-      "os": "windows",
-      "sha256": "4857c81d855dae2382368b0a9f7df424037dd2864ee2c614864c7f21c2f18db6"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v1.4.19",
-      "date": "2026-11-15T03:30:31Z",
-      "url": "https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.4.19",
-      "pre": false,
-      "notes": "Panel v1.4.19\nDeğişiklikler\n- Windows uygulaması tam paneli açar; Fırsatlar aynı pencerede açılır.\n- Windows tarayıcısı GitHub ile aynı ayarlara geçti: 12 kalıcı oda, 2 saatlik oturum, dakikada 4 bağlantı ve 25/saat bütçe.\n- Canlı dinleme kalıcı bağlantıya geçti; sandık, zarf ve portal eski treasureBoxData alanları ve 0 jetonla da kaydediliyor.\n- Kimliksiz manuel hedefler ve kapalı odalar canlı…"
-     },
-     {
-      "tag": "v1.1.0",
-      "date": "2026-11-12T12:54:00Z",
-      "url": "https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.1.0",
-      "pre": false,
-      "notes": "Panel v1.1.0\nDeğişiklikler\n- Ayarlar'da Panel sürümü kartı: sürüm, yedek biçimi ve sürüm geçmişi listesi.\n- Yedek dosyasına appVersion eklendi; içe aktarma mesajı panel sürümünü gösteriyor.\n- README'de sürüm geçmişi, yayın sonrası kontroller ve tek komutluk sürüm betiği (scripts/release.mjs).\nWindows kurulum: TikTok-Sandik-Radari-1.1.0-x64.exe dosyasını indirip çalıştır; kurulu sürüm kendini ot…"
-     }
-    ]
-   },
    "files": [],
    "shots": [],
    "activity": []
@@ -219,7 +134,7 @@
    "topics": [],
    "stars": 5,
    "created_at": "2026-03-21T00:10:55Z",
-   "pushed_at": "2026-12-09T05:28:09Z",
+   "pushed_at": "2026-12-09T19:20:14Z",
    "homepage": "https://cehennemgibiyim.github.io/AoT-PNASF/",
    "site": "https://cehennemgibiyim.github.io/AoT-PNASF/",
    "icon": "https://raw.githubusercontent.com/CehennemGibiyim/AoT-PNASF/main/desktop/electron/build/icon.png",
@@ -297,117 +212,60 @@
    "activity": []
   },
   {
-   "name": "Personel26",
-   "url": "https://github.com/CehennemGibiyim/Personel26",
-   "description": "",
-   "readme": "Sağlık kuruluşları için personel, nöbet (vardiya), puantaj, izin ve raporlama süreçlerini tek panelden yöneten web uygulaması.",
-   "language": "TypeScript",
+   "name": "TikTok",
+   "url": "https://github.com/CehennemGibiyim/TikTok",
+   "description": "cehennemgibiyim.github.io/TikTok",
+   "readme": "Sunucu, Docker, API anahtarı gerekmez: her şey GitHub Pages üzerinde statik çalışır, veri tarayıcıda (IndexedDB / localStorage) durur.",
+   "language": "JavaScript",
    "langs": {
-    "TypeScript": 866096,
-    "JavaScript": 283915,
-    "CSS": 99789,
-    "HTML": 67768,
-    "PowerShell": 54821,
-    "Inno Setup": 3509,
-    "Shell": 2986,
-    "PLpgSQL": 1194,
-    "Batchfile": 543
+    "JavaScript": 890706,
+    "HTML": 116764,
+    "CSS": 35744,
+    "Python": 22621,
+    "Dockerfile": 659
    },
    "topics": [],
-   "stars": 2,
-   "created_at": "2026-10-07T06:22:04Z",
-   "pushed_at": "2026-12-09T04:48:47Z",
-   "homepage": "https://cehennemgibiyim.github.io/Personel26",
-   "site": "https://cehennemgibiyim.github.io/Personel26",
-   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/Personel26@main/src/app/icon.svg",
+   "stars": 1,
+   "created_at": "2026-02-14T20:53:52Z",
+   "pushed_at": "2026-12-09T17:11:04Z",
+   "homepage": "https://cehennemgibiyim.github.io/TikTok",
+   "site": "https://cehennemgibiyim.github.io/TikTok",
+   "icon": "",
    "release": {
-    "tag": "v1.7.0",
-    "name": "Personel26 1.7.0",
-    "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.7.0",
+    "tag": "v1.4.19",
+    "name": "1.4.19",
+    "url": "https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.4.19",
     "pre": false,
-    "date": "2026-12-03T12:30:42Z",
-    "notes": "Personel26 1.7.0 — Gömülü Node.js çalışma zamanı Node 24'e yükseltildi\nTür: feature\n- Windows taşınabilir paket ve kurulum dosyası artık Node.js 24.23.0 çalışma zamanını içerir.\n- Uygulama içi güncelleme node/ ve pgsql/ klasörlerine dokunmaz; mevcut kurulumların çalışma zamanı ve verileri korunur.\nGüncelleme\n- Otomatik: Uygulamada Ayarlar → Hakkında → Güncellemeleri denetle\n- Kurulum dosyası: P…",
-    "downloadsTotal": 56,
+    "date": "2026-11-15T03:30:31Z",
+    "notes": "Panel v1.4.19\nDeğişiklikler\n- Windows uygulaması tam paneli açar; Fırsatlar aynı pencerede açılır.\n- Windows tarayıcısı GitHub ile aynı ayarlara geçti: 12 kalıcı oda, 2 saatlik oturum, dakikada 4 bağlantı ve 25/saat bütçe.\n- Canlı dinleme kalıcı bağlantıya geçti; sandık, zarf ve portal eski treasureBoxData alanları ve 0 jetonla da kaydediliyor.\n- Kimliksiz manuel hedefler ve kapalı odalar canlı…",
+    "downloadsTotal": 22,
     "assets": [
      {
-      "name": "Personel26-Kurulum.exe",
-      "url": "https://github.com/CehennemGibiyim/Personel26/releases/download/v1.7.0/Personel26-Kurulum.exe",
-      "size": 168380391,
+      "name": "TikTok-Sandik-Radari-1.4.19-x64.exe",
+      "url": "https://github.com/CehennemGibiyim/TikTok/releases/download/v1.4.19/TikTok-Sandik-Radari-1.4.19-x64.exe",
+      "size": 121985933,
       "downloads": 3,
       "os": "windows",
-      "sha256": "152add3574c2547b50e4c2f776b8ed7abdd76c5a7c8976f76cc8615b74b2f94d"
-     },
-     {
-      "name": "Personel26-Portable.zip",
-      "url": "https://github.com/CehennemGibiyim/Personel26/releases/download/v1.7.0/Personel26-Portable.zip",
-      "size": 251886444,
-      "downloads": 1,
-      "os": "other",
-      "sha256": "1bff9cb9feac09734c369fe360803327dc454330599776fcb611b4dbe163b89a"
+      "sha256": "4857c81d855dae2382368b0a9f7df424037dd2864ee2c614864c7f21c2f18db6"
      }
     ],
     "history": [
      {
-      "tag": "v1.7.0",
-      "date": "2026-12-03T12:30:42Z",
-      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.7.0",
+      "tag": "v1.4.19",
+      "date": "2026-11-15T03:30:31Z",
+      "url": "https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.4.19",
       "pre": false,
-      "notes": "Personel26 1.7.0 — Gömülü Node.js çalışma zamanı Node 24'e yükseltildi\nTür: feature\n- Windows taşınabilir paket ve kurulum dosyası artık Node.js 24.23.0 çalışma zamanını içerir.\n- Uygulama içi güncelleme node/ ve pgsql/ klasörlerine dokunmaz; mevcut kurulumların çalışma zamanı ve verileri korunur.\nGüncelleme\n- Otomatik: Uygulamada Ayarlar → Hakkında → Güncellemeleri denetle\n- Kurulum dosyası: P…"
+      "notes": "Panel v1.4.19\nDeğişiklikler\n- Windows uygulaması tam paneli açar; Fırsatlar aynı pencerede açılır.\n- Windows tarayıcısı GitHub ile aynı ayarlara geçti: 12 kalıcı oda, 2 saatlik oturum, dakikada 4 bağlantı ve 25/saat bütçe.\n- Canlı dinleme kalıcı bağlantıya geçti; sandık, zarf ve portal eski treasureBoxData alanları ve 0 jetonla da kaydediliyor.\n- Kimliksiz manuel hedefler ve kapalı odalar canlı…"
      },
      {
-      "tag": "v1.6.3",
-      "date": "2026-12-03T06:23:50Z",
-      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.6.3",
+      "tag": "v1.1.0",
+      "date": "2026-11-12T12:54:00Z",
+      "url": "https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.1.0",
       "pre": false,
-      "notes": "Personel26 1.6.3 — Eski yedek klasörü bilgisi ve depo düzeni düzeltmeleri\nTür: fix\n- Yedek klasörü değiştirildiğinde kart artık sarı bir uyarıyla önceki klasörü ve içindeki yedek sayısını gösterir; sayfa yenilense de bilgi kaybolmaz, çünkü önceki klasör data/backup-folder.json içinde saklanır.\n- Klasör değişiminde dosya taşınmaz veya kopyalanmaz; eski klasördeki yedekler yerinde kalır ve yeni y…"
-     },
-     {
-      "tag": "v1.6.2",
-      "date": "2026-11-27T07:06:40Z",
-      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.6.2",
-      "pre": false,
-      "notes": "Personel26 1.6.2 — Yedek klasörünü Ayarlar'dan seçin: farklı disk veya ağ klasörü\nTür: feature\n- Ayarlar → Yedekleme & Veritabanı bölümünden SQL yedeklerinin yazılacağı klasör değiştirilebilir; örneğin D: sürücüsünde ayrı bir yedek klasörü seçilebilir.\n- Klasör, masaüstü uygulamasındaki Gözat penceresiyle seçilebilir veya tam yolu elle yazılabilir; seçilen klasör yoksa oluşturulur ve yazma izni…"
-     },
-     {
-      "tag": "v1.6.1",
-      "date": "2026-11-08T08:07:18Z",
-      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.6.1",
-      "pre": false,
-      "notes": "Personel26 1.6.1 — Antivirüs engeline takılmayan yedekleme: doğrudan pgdump, PowerShell yok\nTür: fix\n- Otomatik ve elle SQL yedekleri artık PowerShell betiği yerine doğrudan pgdump ile alınır; antivirüslerin engellediği powershell.exe -ExecutionPolicy Bypass zinciri kaldırıldı.\n- Kapanış yedeği ve Personel26.exe --backup komutu da aynı doğrudan yedeği kullanır; paneldeki geri yükleme öncesi güv…"
-     },
-     {
-      "tag": "v1.6.0",
-      "date": "2026-11-08T06:33:38Z",
-      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.6.0",
-      "pre": false,
-      "notes": "Personel26 1.6.0 — StockManager ile aynı Electron kabuğu, Alt+Enter tam ekran ve değişiklik anında yedek\nTür: feature\n- Personel26 artık StockManager ile aynı Electron masaüstü kabuğunda çalışır; tarayıcı, WebView2 veya adres çubuğu kullanılmaz.\n- Alt+Enter ve F11 tam ekranı açar/kapatır; Esc tam ekrandan çıkarır. Paneldeki tam ekran düğmesi de korunur.\n- Pencere kapatıldığında sunucu güvenli b…"
+      "notes": "Panel v1.1.0\nDeğişiklikler\n- Ayarlar'da Panel sürümü kartı: sürüm, yedek biçimi ve sürüm geçmişi listesi.\n- Yedek dosyasına appVersion eklendi; içe aktarma mesajı panel sürümünü gösteriyor.\n- README'de sürüm geçmişi, yayın sonrası kontroller ve tek komutluk sürüm betiği (scripts/release.mjs).\nWindows kurulum: TikTok-Sandik-Radari-1.1.0-x64.exe dosyasını indirip çalıştır; kurulu sürüm kendini ot…"
      }
     ]
    },
-   "files": [],
-   "shots": [],
-   "activity": []
-  },
-  {
-   "name": "TikTokV1",
-   "url": "https://github.com/CehennemGibiyim/TikTokV1",
-   "description": "",
-   "readme": "TikTok LIVE'da düşen sandık / zarf / portal kutularını yakalar, filtreler ve geri sayımla listeler. Üç parça:",
-   "language": "JavaScript",
-   "langs": {
-    "JavaScript": 22324,
-    "CSS": 1796,
-    "HTML": 1237,
-    "Batchfile": 278
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-16T23:05:38Z",
-   "pushed_at": "2026-12-09T03:16:44Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/TikTokV1/",
-   "icon": "",
-   "release": null,
    "files": [],
    "shots": [],
    "activity": []
@@ -419,12 +277,12 @@
    "readme": "ATIKVIEWER; DICOM görüntüleme, kesit kesit yapay zekâ destekli inceleme ve yapısal radyoloji raporu üretimini tek ekranda toplayan, Next.js (App Router) + PostgreSQL…",
    "language": "TypeScript",
    "langs": {
-    "TypeScript": 7070400,
+    "TypeScript": 7518383,
     "Python": 166179,
-    "JavaScript": 117564,
+    "JavaScript": 136051,
     "PowerShell": 45725,
     "Shell": 43514,
-    "CSS": 13654,
+    "CSS": 14676,
     "Dockerfile": 3457,
     "Inno Setup": 2774,
     "HTML": 1377,
@@ -433,7 +291,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-23T00:22:22Z",
-   "pushed_at": "2026-12-09T03:12:10Z",
+   "pushed_at": "2026-12-09T17:05:48Z",
    "homepage": "https://cehennemgibiyim.github.io/ArenaViewer/",
    "site": "https://cehennemgibiyim.github.io/ArenaViewer/",
    "icon": "https://raw.githubusercontent.com/CehennemGibiyim/ArenaViewer/main/public/icons/icon-192.png",
@@ -459,7 +317,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-18T19:13:49Z",
-   "pushed_at": "2026-12-09T02:28:04Z",
+   "pushed_at": "2026-12-09T15:24:32Z",
    "homepage": "",
    "site": "https://cehennemgibiyim.github.io/ArenaSol/",
    "icon": "data:image/svg+xml,<svg xmlns=",
@@ -532,6 +390,122 @@
    "activity": []
   },
   {
+   "name": "TikTokV1",
+   "url": "https://github.com/CehennemGibiyim/TikTokV1",
+   "description": "",
+   "readme": "TikTok LIVE'da düşen sandık / zarf / portal kutularını yakalar, filtreler ve geri sayımla listeler. Üç parça:",
+   "language": "JavaScript",
+   "langs": {
+    "JavaScript": 22324,
+    "CSS": 1796,
+    "HTML": 1237,
+    "Batchfile": 278
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-16T23:05:38Z",
+   "pushed_at": "2026-12-09T14:47:30Z",
+   "homepage": "",
+   "site": "https://cehennemgibiyim.github.io/TikTokV1/",
+   "icon": "",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": []
+  },
+  {
+   "name": "Personel26",
+   "url": "https://github.com/CehennemGibiyim/Personel26",
+   "description": "",
+   "readme": "Sağlık kuruluşları için personel, nöbet (vardiya), puantaj, izin ve raporlama süreçlerini tek panelden yöneten web uygulaması.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 869132,
+    "JavaScript": 289307,
+    "CSS": 100739,
+    "HTML": 67768,
+    "PowerShell": 54821,
+    "Inno Setup": 3509,
+    "Shell": 2986,
+    "PLpgSQL": 1194,
+    "Batchfile": 543
+   },
+   "topics": [],
+   "stars": 2,
+   "created_at": "2026-10-07T06:22:04Z",
+   "pushed_at": "2026-12-09T06:14:34Z",
+   "homepage": "https://cehennemgibiyim.github.io/Personel26",
+   "site": "https://cehennemgibiyim.github.io/Personel26",
+   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/Personel26@main/src/app/icon.svg",
+   "release": {
+    "tag": "v1.8.0",
+    "name": "Personel26 1.8.0",
+    "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.0",
+    "pre": false,
+    "date": "2026-12-09T05:49:48Z",
+    "notes": "Personel26 1.8.0 — Ozel personel gruplari, erisilebilir pencereler ve guvenli onaylar\nTür: feature\n- Ozel nobet gruplari olusturulabilir, yeniden adlandirilabilir ve silinebilir; silinen grup 5 dakika icinde Geri al ile geri gelir.\n- Gruplar arasinda toplu personel tasima ve grup birlestirme eklendi; kaynak grubun nobet sutunlari korunur.\n- Yerlesik nobet gruplari da duzenlenebilir; koyu temada…",
+    "downloadsTotal": 66,
+    "assets": [
+     {
+      "name": "Personel26-Kurulum.exe",
+      "url": "https://github.com/CehennemGibiyim/Personel26/releases/download/v1.8.0/Personel26-Kurulum.exe",
+      "size": 168415639,
+      "downloads": 3,
+      "os": "windows",
+      "sha256": "24d8a997de0bca9406181d17ce8b04e580e5b26040e57eeefa1439c400432d99"
+     },
+     {
+      "name": "Personel26-Portable.zip",
+      "url": "https://github.com/CehennemGibiyim/Personel26/releases/download/v1.8.0/Personel26-Portable.zip",
+      "size": 251925384,
+      "downloads": 2,
+      "os": "other",
+      "sha256": "bb88a4521013fc7f6cc8c562a3ec0490a85872bd3a7027b8f7527ed86aa9e1be"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v1.8.0",
+      "date": "2026-12-09T05:49:48Z",
+      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.0",
+      "pre": false,
+      "notes": "Personel26 1.8.0 — Ozel personel gruplari, erisilebilir pencereler ve guvenli onaylar\nTür: feature\n- Ozel nobet gruplari olusturulabilir, yeniden adlandirilabilir ve silinebilir; silinen grup 5 dakika icinde Geri al ile geri gelir.\n- Gruplar arasinda toplu personel tasima ve grup birlestirme eklendi; kaynak grubun nobet sutunlari korunur.\n- Yerlesik nobet gruplari da duzenlenebilir; koyu temada…"
+     },
+     {
+      "tag": "v1.7.0",
+      "date": "2026-12-03T12:30:42Z",
+      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.7.0",
+      "pre": false,
+      "notes": "Personel26 1.7.0 — Gömülü Node.js çalışma zamanı Node 24'e yükseltildi\nTür: feature\n- Windows taşınabilir paket ve kurulum dosyası artık Node.js 24.23.0 çalışma zamanını içerir.\n- Uygulama içi güncelleme node/ ve pgsql/ klasörlerine dokunmaz; mevcut kurulumların çalışma zamanı ve verileri korunur.\nGüncelleme\n- Otomatik: Uygulamada Ayarlar → Hakkında → Güncellemeleri denetle\n- Kurulum dosyası: P…"
+     },
+     {
+      "tag": "v1.6.3",
+      "date": "2026-12-03T06:23:50Z",
+      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.6.3",
+      "pre": false,
+      "notes": "Personel26 1.6.3 — Eski yedek klasörü bilgisi ve depo düzeni düzeltmeleri\nTür: fix\n- Yedek klasörü değiştirildiğinde kart artık sarı bir uyarıyla önceki klasörü ve içindeki yedek sayısını gösterir; sayfa yenilense de bilgi kaybolmaz, çünkü önceki klasör data/backup-folder.json içinde saklanır.\n- Klasör değişiminde dosya taşınmaz veya kopyalanmaz; eski klasördeki yedekler yerinde kalır ve yeni y…"
+     },
+     {
+      "tag": "v1.6.2",
+      "date": "2026-11-27T07:06:40Z",
+      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.6.2",
+      "pre": false,
+      "notes": "Personel26 1.6.2 — Yedek klasörünü Ayarlar'dan seçin: farklı disk veya ağ klasörü\nTür: feature\n- Ayarlar → Yedekleme & Veritabanı bölümünden SQL yedeklerinin yazılacağı klasör değiştirilebilir; örneğin D: sürücüsünde ayrı bir yedek klasörü seçilebilir.\n- Klasör, masaüstü uygulamasındaki Gözat penceresiyle seçilebilir veya tam yolu elle yazılabilir; seçilen klasör yoksa oluşturulur ve yazma izni…"
+     },
+     {
+      "tag": "v1.6.1",
+      "date": "2026-11-08T08:07:18Z",
+      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.6.1",
+      "pre": false,
+      "notes": "Personel26 1.6.1 — Antivirüs engeline takılmayan yedekleme: doğrudan pgdump, PowerShell yok\nTür: fix\n- Otomatik ve elle SQL yedekleri artık PowerShell betiği yerine doğrudan pgdump ile alınır; antivirüslerin engellediği powershell.exe -ExecutionPolicy Bypass zinciri kaldırıldı.\n- Kapanış yedeği ve Personel26.exe --backup komutu da aynı doğrudan yedeği kullanır; paneldeki geri yükleme öncesi güv…"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [],
+   "activity": []
+  },
+  {
    "name": "DeepLearning",
    "url": "https://github.com/CehennemGibiyim/DeepLearning",
    "description": "CehennemGibiyim/DeepLearning",
@@ -552,20 +526,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    17,
-    5
-   ]
+   "activity": []
   },
   {
    "name": "AtikViewer",
@@ -629,20 +590,7 @@
    },
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    5,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "StockManager",
@@ -709,20 +657,7 @@
    "shots": [
     "https://raw.githubusercontent.com/CehennemGibiyim/StockManager/main/assets/help/dashboard.png"
    ],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    14,
-    0,
-    0,
-    10,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "AtikViewer0",
@@ -750,20 +685,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    19,
-    0,
-    16,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "SecurityPoint",
@@ -843,20 +765,7 @@
    },
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    10,
-    4,
-    0,
-    0,
-    6,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "sms",
@@ -909,20 +818,7 @@
    },
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    15,
-    3,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "test2",
@@ -946,20 +842,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "HastanePYD",
@@ -982,20 +865,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    24,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "PersonelPuantajSistemi",
@@ -1018,20 +888,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "08Analiz",
@@ -1073,20 +930,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "AtikAnaliz",
@@ -1113,20 +957,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "test1",
@@ -1150,20 +981,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "TEST",
@@ -1184,20 +1002,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "PatientSelection",
@@ -1220,20 +1025,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "AtikRemoteManager",
@@ -1252,20 +1044,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "taksi-bremerhaven",
@@ -1286,20 +1065,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   }
  ]
 }
