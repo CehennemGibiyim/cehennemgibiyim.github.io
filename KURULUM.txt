@@ -124,3 +124,24 @@ AŞAMA 3b (bu sürüm): Arapça + Farsça (sağdan sola düzen)
   Rakamlar Latin rakamıdır (0-9); tarihlerde Miladi ay adları kullanılır.
 - Arap harfli diller için "Noto Sans Arabic" yazı tipi Google Fonts'tan yüklenir.
 - Çeviriler benim yazdığım metinlerdir; resmî kullanım için ana dili konuşan birine okutmanı öneririm.
+
+AŞAMA 4 (bu sürüm): proje başına çok dilli açıklama
+Üzerine yazılacak dosyalar: index.html, scripts/build-data.mjs
+DİKKAT: Bu zipte config.json YOK (senin "hide" listeni silmemek için). Mevcut config.json dosyana dokunma;
+config.ornek.json yalnızca örnektir, adı değişmeden yüklenirse hiçbir şeyi etkilemez.
+Nasıl kullanılır: depodaki config.json dosyasını açıp "descriptions" bölümü ekle. Örnek:
+{
+  "hide": ["test1", "test2"],
+  "descriptions": {
+    "TikTok": {
+      "tr": "Canlı yayınları dinleyen proje.",
+      "en": "A project that listens to live streams.",
+      "ru": "Проект, который слушает прямые трансляции."
+    }
+  }
+}
+- Proje adı GitHub'daki depo adıyla aynı olmalı (büyük/küçük harf fark etmez).
+- Dillerin hepsini yazman gerekmez. Seçilen dilde açıklama yoksa sırayla İngilizce, sonra Türkçe, sonra GitHub'daki
+  açıklama gösterilir. Dil kodları: tr, en, ru, az, ar, fa.
+- Personel26, AoT-PNASF, 08Analiz ve Albion projesinin 6 dildeki açıklamaları sayfanın içinde hazır gelir.
+- config.json'ı kaydettikten sonra Actions > "Proje verilerini güncelle" > Run workflow ile bir kez çalıştır.

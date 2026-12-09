@@ -213,8 +213,8 @@ if (old) {
     .map((x) => `🚀 ${x.name} ${x.release.tag} yayınlandı\n${x.release.url}`);
   if (notes.length) writeFileSync('new-releases.txt', notes.join('\n\n'));
 }
-if (old && JSON.stringify(old.repos) === JSON.stringify(repos) && JSON.stringify(old.hide || []) === JSON.stringify(cfg.hide || []) && existsSync('feed.xml') && existsSync('profile-readme.md') && existsSync('stats.json')) { console.log('Değişiklik yok.'); process.exit(0); }
-writeFileSync('data.json', JSON.stringify({ generated: new Date().toISOString(), user: USER, hide: cfg.hide || [], repos }, null, 1));
+if (old && JSON.stringify(old.repos) === JSON.stringify(repos) && JSON.stringify(old.hide || []) === JSON.stringify(cfg.hide || []) && JSON.stringify(old.descriptions || {}) === JSON.stringify(cfg.descriptions || {}) && existsSync('feed.xml') && existsSync('profile-readme.md') && existsSync('stats.json')) { console.log('Değişiklik yok.'); process.exit(0); }
+writeFileSync('data.json', JSON.stringify({ generated: new Date().toISOString(), user: USER, hide: cfg.hide || [], descriptions: cfg.descriptions || {}, repos }, null, 1));
 writeFileSync('profile-readme.md', profileReadme(repos));
 writeFileSync('feed.xml', atomFeed(repos));
 

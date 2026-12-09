@@ -1,0 +1,17 @@
+{
+  "hide": [
+    "test1",
+    "test2",
+    "TEST"
+  ],
+  "descriptions": {
+    "ProjeAdi": {
+      "tr": "Projenin Türkçe açıklaması.",
+      "en": "English description of the project.",
+      "ru": "Описание проекта на русском.",
+      "az": "Layihənin Azərbaycan dilində təsviri.",
+      "ar": "وصف المشروع بالعربية.",
+      "fa": "توضیح پروژه به فارسی."
+    }
+  }
+}

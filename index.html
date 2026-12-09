@@ -1196,11 +1196,18 @@
   var WEB_LANGS = ['HTML', 'CSS', 'SCSS', 'JavaScript', 'TypeScript', 'Vue', 'PHP'];
   var ALBION_DESC = "Albion Online için topluluk kaynaklı pazar verisi: paket yakalama istemcisi, ingest API'si ve PostgreSQL. Barındırma ücretsiz kaynaklarla.";
   var KNOWN = {
-    'aot-pnasf': { types: ['web'], desc: "GitHub Pages üzerinde yayında; kod tabanı JavaScript'ten TypeScript'e taşınıyor." },
-    'personel26': { types: ['app', 'web'], desc: "Puantaj ve nöbet sistemi. Windows kurulum paketiyle kurulur, panel GitHub Pages'ten açılır." },
-    '08analiz': { types: ['web'], desc: "Çok dilli arayüzde asenkron çeviri yüklemesinden doğan yarış durumunun bulunup düzeltildiği proje." }
+    'aot-pnasf': { types: ['web'], desc: "GitHub Pages üzerinde yayında; kod tabanı JavaScript'ten TypeScript'e taşınıyor.", i18n: {"en": "Live on GitHub Pages; the codebase is being migrated from JavaScript to TypeScript.", "ru": "Опубликован на GitHub Pages; код постепенно переводится с JavaScript на TypeScript.", "az": "GitHub Pages-də yayımlanıb; kod bazası JavaScript-dən TypeScript-ə keçirilir.", "ar": "منشور على GitHub Pages؛ ويجري نقل الشيفرة من JavaScript إلى TypeScript.", "fa": "روی GitHub Pages منتشر شده است؛ کدها در حال انتقال از JavaScript به TypeScript هستند."} },
+    'personel26': { types: ['app', 'web'], desc: "Puantaj ve nöbet sistemi. Windows kurulum paketiyle kurulur, panel GitHub Pages'ten açılır.", i18n: {"en": "Timesheet and duty roster system. Installs with a Windows installer; the panel opens from GitHub Pages.", "ru": "Система табелей и графиков дежурств. Устанавливается установщиком для Windows, панель открывается на GitHub Pages.", "az": "Davamiyyət və növbə sistemi. Windows quraşdırma paketi ilə qurulur, panel GitHub Pages-dən açılır.", "ar": "نظام حضور وجداول مناوبات. يُثبَّت بحزمة تثبيت لنظام Windows وتُفتح لوحته من GitHub Pages.", "fa": "سیستم حضور و غیاب و نوبت‌کاری. با نصب‌کنندهٔ ویندوز نصب می‌شود و پنل آن از GitHub Pages باز می‌شود."} },
+    '08analiz': { types: ['web'], desc: "Çok dilli arayüzde asenkron çeviri yüklemesinden doğan yarış durumunun bulunup düzeltildiği proje.", i18n: {"en": "A project where a race condition caused by asynchronous translation loading in a multilingual interface was found and fixed.", "ru": "Проект, в котором найдено и исправлено состояние гонки из-за асинхронной загрузки переводов в многоязычном интерфейсе.", "az": "Çoxdilli interfeysdə tərcümələrin asinxron yüklənməsindən yaranan yarış vəziyyətinin tapılıb düzəldildiyi layihə.", "ar": "مشروع جرى فيه اكتشاف وإصلاح حالة تسابق ناتجة عن التحميل غير المتزامن للترجمات في واجهة متعددة اللغات.", "fa": "پروژه‌ای که در آن یک شرایط رقابتی ناشی از بارگذاری ناهمگام ترجمه‌ها در رابط چندزبانه پیدا و رفع شد."} }
   };
-  var ALBION_ITEM = { name: 'Albion Market Client', url: 'https://github.com/' + USER, site: '', desc: ALBION_DESC, types: ['app'], lang: '', d: null, profile: true };
+  var ALBION_I18N = {"en": "Community-sourced market data for Albion Online: a packet-capture client, an ingest API and PostgreSQL. Hosted on free resources.", "ru": "Рыночные данные Albion Online от сообщества: клиент перехвата пакетов, API приёма данных и PostgreSQL. Хостинг на бесплатных ресурсах.", "az": "Albion Online üçün icma tərəfindən toplanan bazar məlumatları: paket tutma müştərisi, qəbul API-si və PostgreSQL. Pulsuz resurslarda yerləşdirilib.", "ar": "بيانات سوق Albion Online من المجتمع: عميل لالتقاط الحزم وواجهة API لاستقبال البيانات وPostgreSQL. مستضاف على موارد مجانية.", "fa": "داده‌های بازار Albion Online از جامعهٔ بازیکنان: کلاینت ضبط بسته، API دریافت داده و PostgreSQL. میزبانی روی منابع رایگان."};
+  var descMap = {};   // config.json "descriptions": proje adı → { dil kodu: açıklama }
+  // Açıklama seçimi: seçili dil → İngilizce → Türkçe
+  function pickLang(m) {
+    if (!m) return '';
+    return m[LANG] || (LANG !== 'tr' ? m.en : '') || m.tr || '';
+  }
+  var ALBION_ITEM = { name: 'Albion Market Client', url: 'https://github.com/' + USER, site: '', desc: pickLang(ALBION_I18N) || ALBION_DESC, types: ['app'], lang: '', d: null, profile: true };
 
   function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; }
   function link(cls, href, text) { var a = el('a', cls, text); a.href = href; a.target = '_blank'; a.rel = 'noopener'; return a; }
@@ -1332,7 +1339,7 @@
     var key = r.name.toLowerCase(), k = KNOWN[key], site = siteOf(r), x = extras[r.name] || {};
     return {
       name: r.name, url: r.html_url, site: site,
-      desc: (k && k.desc) || r.description || x.readme || (key.indexOf('albion') > -1 ? ALBION_DESC : ''),
+      desc: pickLang(descMap[key]) || (k && (pickLang(k.i18n) || k.desc)) || r.description || x.readme || (key.indexOf('albion') > -1 ? (pickLang(ALBION_I18N) || ALBION_DESC) : ''),
       types: k ? k.types : typesOf(r, site),
       lang: r.language || '',
       d: new Date(r.pushed_at || r.updated_at),
@@ -1342,7 +1349,7 @@
   }
   function knownItem(name) {
     var k = KNOWN[name.toLowerCase()];
-    return { name: name, url: 'https://github.com/' + USER + '/' + name, site: SITE_BASE + name + '/', desc: k.desc, types: k.types, lang: '', d: null };
+    return { name: name, url: 'https://github.com/' + USER + '/' + name, site: SITE_BASE + name + '/', desc: pickLang(k.i18n) || k.desc, types: k.types, lang: '', d: null };
   }
 
   // Projenin kendi simgesi; yoksa (ya da yüklenemezse) adın baş harfleri
@@ -1933,6 +1940,9 @@
     dataTime = new Date(d.generated || 0).getTime() || 0;
     hideSet = {};
     (d.hide || []).forEach(function (n) { hideSet[String(n).toLowerCase()] = 1; });
+    descMap = {};
+    var dd = d.descriptions || {};
+    Object.keys(dd).forEach(function (n) { descMap[n.toLowerCase()] = dd[n]; });
     (d.repos || []).forEach(function (b) {
       extras[b.name] = { readme: b.readme || '', icon: b.icon || '', files: b.files || [], shots: b.shots || [], activity: b.activity || [] };
       var lc = langCache[b.name], rc = relCache[b.name], bp = new Date(b.pushed_at).getTime();
