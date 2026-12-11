@@ -4,54 +4,74 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-11T01:54:49.000Z</updated>
+  <updated>2026-12-11T17:53:40.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-11T01:54:49Z</id>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-11T17:53:40Z</id>
+    <title>ArenaSag güncellendi</title>
+    <updated>2026-12-11T17:53:40.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
+    <summary>TikTok LIVE ajansları için sürekli çalışan radar, canlı yayın ağı ve Windows bildirim uygulaması.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-11T17:53:40Z</id>
     <title>AoT-PNASF güncellendi</title>
-    <updated>2026-12-11T01:54:49.000Z</updated>
+    <updated>2026-12-11T17:53:40.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
     <summary>Albion Online Tools · Powered Nexus &amp; AI Smart Feed</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-11T00:31:36Z</id>
-    <title>TikTok güncellendi</title>
-    <updated>2026-12-11T00:31:36.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTok"/>
-    <summary>cehennemgibiyim.github.io/TikTok</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-10T23:55:20Z</id>
-    <title>HisseBildirimSistemi güncellendi</title>
-    <updated>2026-12-10T23:55:20.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
-    <summary>Hisse Bildirim Sistemi</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-10T23:18:20Z</id>
-    <title>TikTokV1 güncellendi</title>
-    <updated>2026-12-10T23:18:20.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
-    <summary>TikTok LIVE'da düşen sandık / zarf / portal kutularını yakalar, filtreler ve geri sayımla listeler. Üç parça:</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-10T22:20:25Z</id>
+    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-11T17:46:04Z</id>
     <title>ArenaViewer güncellendi</title>
-    <updated>2026-12-10T22:20:25.000Z</updated>
+    <updated>2026-12-11T17:46:04.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
     <summary>WebLink</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-10T22:02:05Z</id>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-11T16:50:22Z</id>
+    <title>TikTok güncellendi</title>
+    <updated>2026-12-11T16:50:22.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTok"/>
+    <summary>cehennemgibiyim.github.io/TikTok</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-11T16:16:28Z</id>
+    <title>HisseBildirimSistemi güncellendi</title>
+    <updated>2026-12-11T16:16:28.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
+    <summary>Hisse Bildirim Sistemi</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-11T13:56:13Z</id>
+    <title>TikTokV1 güncellendi</title>
+    <updated>2026-12-11T13:56:13.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
+    <summary>TikTok LIVE'da düşen sandık / zarf / portal kutularını yakalar, filtreler ve geri sayımla listeler. Üç parça:</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-11T11:33:14Z</id>
     <title>ArenaSol güncellendi</title>
-    <updated>2026-12-10T22:02:05.000Z</updated>
+    <updated>2026-12-11T11:33:14.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
     <summary>TikTok LIVE ajansları için uçtan uca işletim paneli: canlı stüdyo, sandık radarı, otomatik keşif, overlay kütüphanesi ve Windows kurulum paketi.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/Personel26#guncelleme-2026-12-10T21:58:13Z</id>
+    <id>https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.6</id>
+    <title>Personel26 v1.8.6 yayınlandı</title>
+    <updated>2026-12-11T10:52:43.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.6"/>
+    <summary>Personel26 1.8.6 — Açılış ekranı ikonu ve kısayol ikonlarının zorla yenilenmesi
+Tür: fix
+- Açılış (yükleniyor) penceresinde artık P26 yazısı yerine yeni program ikonu görünür.
+- Güncellemeden sonra masaüstü, Başlat menüsü ve görev çubuğundaki kısayol ikonları zorla yenilenir; eski ikon önbellekte kalmaz.
+- Personel26 Kaldır kısayolu da yeni ikonu taşır.
+Güncelleme
+- Otomatik: Uygulamada Ayarlar…</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/Personel26#guncelleme-2026-12-11T10:47:15Z</id>
     <title>Personel26 güncellendi</title>
-    <updated>2026-12-10T21:58:13.000Z</updated>
+    <updated>2026-12-11T10:47:15.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/Personel26"/>
     <summary>Sağlık kuruluşları için personel, nöbet (vardiya), puantaj, izin ve raporlama süreçlerini tek panelden yöneten web uygulaması.</summary>
   </entry>
@@ -61,24 +81,6 @@
     <updated>2026-12-10T15:45:08.000Z</updated>
     <link href="https://CehennemGibiyim.github.io/DeepLearning"/>
     <summary>CehennemGibiyim/DeepLearning</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-10T08:31:55Z</id>
-    <title>ArenaSag güncellendi</title>
-    <updated>2026-12-10T08:31:55.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
-    <summary>TikTok LIVE ajansları için sürekli çalışan radar, canlı yayın ağı ve Windows bildirim uygulaması.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.3</id>
-    <title>Personel26 v1.8.3 yayınlandı</title>
-    <updated>2026-12-10T01:53:57.000Z</updated>
-    <link href="https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.3"/>
-    <summary>Personel26 1.8.3 — Eski sürümler için elle kurulum uyarısı
-Tür: fix
-- 1.8.0 ve 1.8.1 kullanıcıları: bu sürümler kendi kendine güncellenemediği için kurulum dosyasını bir kez elle çalıştırmanız gerekir. Sonraki sürümler otomatik kurulur.
-- Panel, kurulu sürüm 1.8.2'den eskiyse altta kısa bir uyarı gösterir ve kurulum dosyasına bağlantı verir.
-- Otomatik güncelleme düzeltmeleri bu sürümde de vard…</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10</id>
