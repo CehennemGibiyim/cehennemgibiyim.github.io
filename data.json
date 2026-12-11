@@ -1,121 +1,9 @@
 {
- "generated": "2026-12-10T08:32:38.353Z",
+ "generated": "2026-12-11T01:59:30.529Z",
  "user": "CehennemGibiyim",
  "hide": [],
  "descriptions": {},
  "repos": [
-  {
-   "name": "HisseBildirimSistemi",
-   "url": "https://github.com/CehennemGibiyim/HisseBildirimSistemi",
-   "description": "Hisse Bildirim Sistemi",
-   "readme": "Nasdaq hisselerini tarar, %10–%50 arası hareket eşiğini aşanları sinyal olarak listeler ve haber manşetlerini duygu analizinden geçirir.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 80924,
-    "CSS": 43264,
-    "JavaScript": 13121
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-06T04:26:08Z",
-   "pushed_at": "2026-12-10T08:32:24Z",
-   "homepage": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
-   "site": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
-   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/HisseBildirimSistemi@main/app/icon.svg",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": []
-  },
-  {
-   "name": "ArenaSag",
-   "url": "https://github.com/CehennemGibiyim/ArenaSag",
-   "description": "",
-   "readme": "TikTok LIVE ajansları için sürekli çalışan radar, canlı yayın ağı ve Windows bildirim uygulaması.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 708261,
-    "JavaScript": 300632,
-    "HTML": 102175,
-    "CSS": 32014,
-    "PowerShell": 7885,
-    "NSIS": 4027,
-    "Batchfile": 1668
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-18T18:48:43Z",
-   "pushed_at": "2026-12-10T08:31:55Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/ArenaSag/",
-   "icon": "",
-   "release": {
-    "tag": "v1.4.0",
-    "name": "Arena Radar v1.4.0",
-    "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
-    "pre": false,
-    "date": "2026-11-18T22:31:38Z",
-    "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…",
-    "downloadsTotal": 6,
-    "assets": [
-     {
-      "name": "Arena-Live-OS-windows.zip",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/Arena-Live-OS-windows.zip",
-      "size": 4222473,
-      "downloads": 0,
-      "os": "windows",
-      "sha256": "53d8a6c921b4ff639d0ace677dea60325a2a6c7fd680ecc456d299ce6e6d13fc"
-     },
-     {
-      "name": "ArenaRadar-Setup-1.4.0.exe",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup-1.4.0.exe",
-      "size": 24415325,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
-     },
-     {
-      "name": "ArenaRadar-Setup.exe",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup.exe",
-      "size": 24415325,
-      "downloads": 0,
-      "os": "windows",
-      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
-     },
-     {
-      "name": "ArenaRadar-windows.zip",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-windows.zip",
-      "size": 36393139,
-      "downloads": 0,
-      "os": "windows",
-      "sha256": "983e91c817a5697cbe6157ad4e9446d67e26f7c50e99712a1ef51390debab196"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v1.4.0",
-      "date": "2026-11-18T22:31:38Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
-      "pre": false,
-      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…"
-     },
-     {
-      "tag": "v1.3.0",
-      "date": "2026-11-18T21:45:16Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.3.0",
-      "pre": false,
-      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [
-    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/panel.png",
-    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/yayinlar.png",
-    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/sandik.png"
-   ],
-   "activity": []
-  },
   {
    "name": "AoT-PNASF",
    "url": "https://github.com/CehennemGibiyim/AoT-PNASF",
@@ -134,7 +22,7 @@
    "topics": [],
    "stars": 5,
    "created_at": "2026-03-21T00:10:55Z",
-   "pushed_at": "2026-12-10T08:27:29Z",
+   "pushed_at": "2026-12-11T01:54:49Z",
    "homepage": "https://cehennemgibiyim.github.io/AoT-PNASF/",
    "site": "https://cehennemgibiyim.github.io/AoT-PNASF/",
    "icon": "https://raw.githubusercontent.com/CehennemGibiyim/AoT-PNASF/main/desktop/electron/build/icon.png",
@@ -227,7 +115,7 @@
    "topics": [],
    "stars": 1,
    "created_at": "2026-02-14T20:53:52Z",
-   "pushed_at": "2026-12-10T07:05:15Z",
+   "pushed_at": "2026-12-11T00:31:36Z",
    "homepage": "https://cehennemgibiyim.github.io/TikTok",
    "site": "https://cehennemgibiyim.github.io/TikTok",
    "icon": "",
@@ -271,6 +159,42 @@
    "activity": []
   },
   {
+   "name": "HisseBildirimSistemi",
+   "url": "https://github.com/CehennemGibiyim/HisseBildirimSistemi",
+   "description": "Hisse Bildirim Sistemi",
+   "readme": "Nasdaq hisselerini tarar, %10–%50 arası hareket eşiğini aşanları sinyal olarak listeler ve haber manşetlerini duygu analizinden geçirir.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 80924,
+    "CSS": 43264,
+    "JavaScript": 13121
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-06T04:26:08Z",
+   "pushed_at": "2026-12-10T23:55:20Z",
+   "homepage": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
+   "site": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
+   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/HisseBildirimSistemi@main/app/icon.svg",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    19,
+    4,
+    11,
+    0,
+    9,
+    0
+   ]
+  },
+  {
    "name": "TikTokV1",
    "url": "https://github.com/CehennemGibiyim/TikTokV1",
    "description": "",
@@ -285,10 +209,40 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-16T23:05:38Z",
-   "pushed_at": "2026-12-10T06:39:42Z",
+   "pushed_at": "2026-12-10T23:18:20Z",
    "homepage": "",
    "site": "https://cehennemgibiyim.github.io/TikTokV1/",
    "icon": "",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": []
+  },
+  {
+   "name": "ArenaViewer",
+   "url": "https://github.com/CehennemGibiyim/ArenaViewer",
+   "description": "WebLink",
+   "readme": "ATIKVIEWER; DICOM görüntüleme, kesit kesit yapay zekâ destekli inceleme ve yapısal radyoloji raporu üretimini tek ekranda toplayan, Next.js (App Router) + PostgreSQL…",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 8225266,
+    "JavaScript": 175013,
+    "Python": 166179,
+    "PowerShell": 45725,
+    "Shell": 43514,
+    "CSS": 15750,
+    "Dockerfile": 4996,
+    "Inno Setup": 2774,
+    "HTML": 1377,
+    "Batchfile": 1059
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-23T00:22:22Z",
+   "pushed_at": "2026-12-10T22:20:25Z",
+   "homepage": "https://cehennemgibiyim.github.io/ArenaViewer/",
+   "site": "https://cehennemgibiyim.github.io/ArenaViewer/",
+   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/ArenaViewer/main/public/icons/icon-192.png",
    "release": null,
    "files": [],
    "shots": [],
@@ -311,7 +265,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-18T19:13:49Z",
-   "pushed_at": "2026-12-10T05:54:38Z",
+   "pushed_at": "2026-12-10T22:02:05Z",
    "homepage": "",
    "site": "https://cehennemgibiyim.github.io/ArenaSol/",
    "icon": "data:image/svg+xml,<svg xmlns=",
@@ -384,44 +338,14 @@
    "activity": []
   },
   {
-   "name": "ArenaViewer",
-   "url": "https://github.com/CehennemGibiyim/ArenaViewer",
-   "description": "WebLink",
-   "readme": "ATIKVIEWER; DICOM görüntüleme, kesit kesit yapay zekâ destekli inceleme ve yapısal radyoloji raporu üretimini tek ekranda toplayan, Next.js (App Router) + PostgreSQL…",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 7880427,
-    "JavaScript": 166214,
-    "Python": 166179,
-    "PowerShell": 45725,
-    "Shell": 43514,
-    "CSS": 14676,
-    "Dockerfile": 4996,
-    "Inno Setup": 2774,
-    "HTML": 1377,
-    "Batchfile": 1059
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-23T00:22:22Z",
-   "pushed_at": "2026-12-10T02:41:17Z",
-   "homepage": "https://cehennemgibiyim.github.io/ArenaViewer/",
-   "site": "https://cehennemgibiyim.github.io/ArenaViewer/",
-   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/ArenaViewer/main/public/icons/icon-192.png",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": []
-  },
-  {
    "name": "Personel26",
    "url": "https://github.com/CehennemGibiyim/Personel26",
    "description": "",
    "readme": "Sağlık kuruluşları için personel, nöbet (vardiya), puantaj, izin ve raporlama süreçlerini tek panelden yöneten web uygulaması.",
    "language": "TypeScript",
    "langs": {
-    "TypeScript": 878182,
-    "JavaScript": 290925,
+    "TypeScript": 883015,
+    "JavaScript": 297845,
     "CSS": 101880,
     "HTML": 67768,
     "PowerShell": 61564,
@@ -433,7 +357,7 @@
    "topics": [],
    "stars": 2,
    "created_at": "2026-10-07T06:22:04Z",
-   "pushed_at": "2026-12-10T02:06:27Z",
+   "pushed_at": "2026-12-10T21:58:13Z",
    "homepage": "https://cehennemgibiyim.github.io/Personel26",
    "site": "https://cehennemgibiyim.github.io/Personel26",
    "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/Personel26@main/src/app/icon.svg",
@@ -444,13 +368,13 @@
     "pre": false,
     "date": "2026-12-10T01:53:57Z",
     "notes": "Personel26 1.8.3 — Eski sürümler için elle kurulum uyarısı\nTür: fix\n- 1.8.0 ve 1.8.1 kullanıcıları: bu sürümler kendi kendine güncellenemediği için kurulum dosyasını bir kez elle çalıştırmanız gerekir. Sonraki sürümler otomatik kurulur.\n- Panel, kurulu sürüm 1.8.2'den eskiyse altta kısa bir uyarı gösterir ve kurulum dosyasına bağlantı verir.\n- Otomatik güncelleme düzeltmeleri bu sürümde de vard…",
-    "downloadsTotal": 136,
+    "downloadsTotal": 143,
     "assets": [
      {
       "name": "Personel26-Kurulum.exe",
       "url": "https://github.com/CehennemGibiyim/Personel26/releases/download/v1.8.3/Personel26-Kurulum.exe",
       "size": 168473035,
-      "downloads": 4,
+      "downloads": 7,
       "os": "windows",
       "sha256": "12d78c3a637aa4d5662f440d2dd9fe7a2db1a3376684c4121d37d1db0ada7a67"
      },
@@ -512,14 +436,14 @@
    "readme": "Derinlik, farklı derin öğrenme görevlerini tek bir yerel çalışma alanında toplamayı hedefleyen web arayüzü prototipidir.",
    "language": "JavaScript",
    "langs": {
-    "JavaScript": 172296,
-    "Python": 69806,
+    "JavaScript": 184869,
+    "Python": 72874,
     "HTML": 585
    },
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-29T07:52:06Z",
-   "pushed_at": "2026-12-06T22:57:48Z",
+   "pushed_at": "2026-12-10T15:45:08Z",
    "homepage": "CehennemGibiyim.github.io/DeepLearning",
    "site": "https://CehennemGibiyim.github.io/DeepLearning",
    "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/DeepLearning@main/public/icon.svg",
@@ -527,6 +451,108 @@
    "files": [],
    "shots": [],
    "activity": []
+  },
+  {
+   "name": "ArenaSag",
+   "url": "https://github.com/CehennemGibiyim/ArenaSag",
+   "description": "",
+   "readme": "TikTok LIVE ajansları için sürekli çalışan radar, canlı yayın ağı ve Windows bildirim uygulaması.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 708261,
+    "JavaScript": 300632,
+    "HTML": 102175,
+    "CSS": 32014,
+    "PowerShell": 7885,
+    "NSIS": 4027,
+    "Batchfile": 1668
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-18T18:48:43Z",
+   "pushed_at": "2026-12-10T08:31:55Z",
+   "homepage": "",
+   "site": "https://cehennemgibiyim.github.io/ArenaSag/",
+   "icon": "",
+   "release": {
+    "tag": "v1.4.0",
+    "name": "Arena Radar v1.4.0",
+    "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
+    "pre": false,
+    "date": "2026-11-18T22:31:38Z",
+    "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…",
+    "downloadsTotal": 6,
+    "assets": [
+     {
+      "name": "Arena-Live-OS-windows.zip",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/Arena-Live-OS-windows.zip",
+      "size": 4222473,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "53d8a6c921b4ff639d0ace677dea60325a2a6c7fd680ecc456d299ce6e6d13fc"
+     },
+     {
+      "name": "ArenaRadar-Setup-1.4.0.exe",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup-1.4.0.exe",
+      "size": 24415325,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
+     },
+     {
+      "name": "ArenaRadar-Setup.exe",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup.exe",
+      "size": 24415325,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
+     },
+     {
+      "name": "ArenaRadar-windows.zip",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-windows.zip",
+      "size": 36393139,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "983e91c817a5697cbe6157ad4e9446d67e26f7c50e99712a1ef51390debab196"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v1.4.0",
+      "date": "2026-11-18T22:31:38Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
+      "pre": false,
+      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…"
+     },
+     {
+      "tag": "v1.3.0",
+      "date": "2026-11-18T21:45:16Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.3.0",
+      "pre": false,
+      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [
+    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/panel.png",
+    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/yayinlar.png",
+    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/sandik.png"
+   ],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    40,
+    4,
+    0,
+    0
+   ]
   },
   {
    "name": "AtikViewer",
@@ -590,7 +616,20 @@
    },
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0
+   ]
   },
   {
    "name": "StockManager",
@@ -657,7 +696,20 @@
    "shots": [
     "https://raw.githubusercontent.com/CehennemGibiyim/StockManager/main/assets/help/dashboard.png"
    ],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    14,
+    0,
+    0,
+    10,
+    0,
+    0
+   ]
   },
   {
    "name": "AtikViewer0",
@@ -685,7 +737,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    19,
+    0,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "SecurityPoint",
@@ -765,7 +830,20 @@
    },
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    10,
+    4,
+    0,
+    0,
+    6,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "sms",
@@ -818,7 +896,20 @@
    },
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    15,
+    3,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "test2",
@@ -842,7 +933,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "HastanePYD",
@@ -865,7 +969,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    24,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "PersonelPuantajSistemi",
@@ -888,7 +1005,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "08Analiz",
@@ -930,7 +1060,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "AtikAnaliz",
@@ -957,7 +1100,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "test1",
@@ -981,7 +1137,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "TEST",
@@ -1002,7 +1171,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "PatientSelection",
@@ -1025,7 +1207,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "AtikRemoteManager",
@@ -1044,7 +1239,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "taksi-bremerhaven",
@@ -1065,7 +1273,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   }
  ]
 }
