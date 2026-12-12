@@ -145,3 +145,11 @@ Nasıl kullanılır: depodaki config.json dosyasını açıp "descriptions" böl
   açıklama gösterilir. Dil kodları: tr, en, ru, az, ar, fa.
 - Personel26, AoT-PNASF, 08Analiz ve Albion projesinin 6 dildeki açıklamaları sayfanın içinde hazır gelir.
 - config.json'ı kaydettikten sonra Actions > "Proje verilerini güncelle" > Run workflow ile bir kez çalıştır.
+
+AŞAMA 5a (bu sürüm): Kazakça + Özbekçe
+Üzerine yazılacak dosya: index.html (başka dosya değişmedi). Bu zipte config.json YOK; sendeki config.json'a dokunma.
+- Dil seçicide artık sekiz dil var: Türkçe, English, Русский, Azərbaycanca, العربية, فارسی, Қазақша, O‘zbekcha.
+- Özbekçe Latin alfabesiyle yazılmıştır.
+- Personel26, AoT-PNASF, 08Analiz ve Albion açıklamaları bu iki dilde de hazırdır.
+- Çeviriler benim yazdığım metinlerdir; resmî kullanım için ana dili konuşan birine okutmanı öneririm.
+- Sıradaki: Kürtçe (Kurmancî), ardından sağdan sola yazılan Urduca ve İbranice.
