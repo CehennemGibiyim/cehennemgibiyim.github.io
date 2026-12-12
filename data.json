@@ -1,9 +1,164 @@
 {
- "generated": "2026-12-11T17:59:36.695Z",
+ "generated": "2026-12-12T09:25:13.399Z",
  "user": "CehennemGibiyim",
  "hide": [],
  "descriptions": {},
  "repos": [
+  {
+   "name": "ArenaViewer",
+   "url": "https://github.com/CehennemGibiyim/ArenaViewer",
+   "description": "WebLink",
+   "readme": "ATIKVIEWER; DICOM görüntüleme, kesit kesit yapay zekâ destekli inceleme ve yapısal radyoloji raporu üretimini tek ekranda toplayan, Next.js (App Router) + PostgreSQL…",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 8501944,
+    "JavaScript": 177444,
+    "Python": 166179,
+    "PowerShell": 45725,
+    "Shell": 43514,
+    "CSS": 15750,
+    "Dockerfile": 4996,
+    "Inno Setup": 2774,
+    "HTML": 1377,
+    "Batchfile": 1059
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-23T00:22:22Z",
+   "pushed_at": "2026-12-12T09:22:04Z",
+   "homepage": "https://cehennemgibiyim.github.io/ArenaViewer/",
+   "site": "https://cehennemgibiyim.github.io/ArenaViewer/",
+   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/ArenaViewer/main/public/icons/icon-192.png",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": []
+  },
+  {
+   "name": "HisseBildirimSistemi",
+   "url": "https://github.com/CehennemGibiyim/HisseBildirimSistemi",
+   "description": "Hisse Bildirim Sistemi",
+   "readme": "Nasdaq hisselerini tarar, %10–%50 arası hareket eşiğini aşanları sinyal olarak listeler ve haber manşetlerini duygu analizinden geçirir.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 80924,
+    "CSS": 43264,
+    "JavaScript": 13121
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-06T04:26:08Z",
+   "pushed_at": "2026-12-12T09:20:57Z",
+   "homepage": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
+   "site": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
+   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/HisseBildirimSistemi@main/app/icon.svg",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": []
+  },
+  {
+   "name": "AoT-PNASF",
+   "url": "https://github.com/CehennemGibiyim/AoT-PNASF",
+   "description": "Albion Online Tools · Powered Nexus & AI Smart Feed",
+   "readme": "Türkiye'nin #1 AI Destekli Albion Online Platformu",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 939103,
+    "JavaScript": 328622,
+    "CSS": 98214,
+    "HTML": 83031,
+    "Python": 13397,
+    "PowerShell": 2696,
+    "Rust": 659
+   },
+   "topics": [],
+   "stars": 5,
+   "created_at": "2026-03-21T00:10:55Z",
+   "pushed_at": "2026-12-12T09:14:09Z",
+   "homepage": "https://cehennemgibiyim.github.io/AoT-PNASF/",
+   "site": "https://cehennemgibiyim.github.io/AoT-PNASF/",
+   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/AoT-PNASF/main/desktop/electron/build/icon.png",
+   "release": {
+    "tag": "v1.1.2",
+    "name": "AoT PNASF v1.1.2",
+    "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.2",
+    "pre": false,
+    "date": "2026-12-12T09:20:22Z",
+    "notes": "AoT PNASF v1.1.2\nPiyasa verisi, sunucu bağlantısı ve önbellek hataları düzeltildi.\nYenilikler\n- Amerika (Amerika sunucusu) seçildiğinde doğru veri adresi kullanılıyor: west.albion-online-data.com.\nDüzeltmeler\n- Aktif oyuncu sayısı artık uydurulmuyor; kaynak veri yoksa \"—\" ve açıklama gösteriliyor.\n- Altın fiyatı ve fiyat grafiği uydurulmuyor; veri yoksa alanlar boş kalıyor.\n- Servis çalışanı ya…",
+    "downloadsTotal": 44,
+    "assets": [
+     {
+      "name": "AoT-PNASF-1.1.2-x64-portable.exe",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.2/AoT-PNASF-1.1.2-x64-portable.exe",
+      "size": 82666063,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "c02ba818e01789a9ddd0d242b0f9d3a29a6a670cbdfd87dc8fef59b03b781c26"
+     },
+     {
+      "name": "AoT-PNASF-1.1.2-x64-setup.exe",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.2/AoT-PNASF-1.1.2-x64-setup.exe",
+      "size": 82913533,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "a49ef6ad078fb097004b251cffed691cc314f8845b41e965b4e1b7ba995b82d2"
+     },
+     {
+      "name": "AoT-PNASF-Windows-1.1.2.zip",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.2/AoT-PNASF-Windows-1.1.2.zip",
+      "size": 171225913,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "8a517c4f78cf7f79c8a56375533665536995d0a9da5561bcf37deb0c066106c9"
+     },
+     {
+      "name": "AoT-PNASF_1.1.2_x64-setup.exe",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.2/AoT-PNASF_1.1.2_x64-setup.exe",
+      "size": 2666515,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "e687e85e2ae7452711b2606572f815a4193cd00d1b2e5f3e7bfa40667f9c89a1"
+     },
+     {
+      "name": "AoT-PNASF_1.1.2_x64_en-US.msi",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.2/AoT-PNASF_1.1.2_x64_en-US.msi",
+      "size": 3186688,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "f6a9680947e7bd8309da9eeff59f2c069e6f91a9e43eda08381915e98a7e1b27"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v1.1.2",
+      "date": "2026-12-12T09:20:22Z",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.2",
+      "pre": false,
+      "notes": "AoT PNASF v1.1.2\nPiyasa verisi, sunucu bağlantısı ve önbellek hataları düzeltildi.\nYenilikler\n- Amerika (Amerika sunucusu) seçildiğinde doğru veri adresi kullanılıyor: west.albion-online-data.com.\nDüzeltmeler\n- Aktif oyuncu sayısı artık uydurulmuyor; kaynak veri yoksa \"—\" ve açıklama gösteriliyor.\n- Altın fiyatı ve fiyat grafiği uydurulmuyor; veri yoksa alanlar boş kalıyor.\n- Servis çalışanı ya…"
+     },
+     {
+      "tag": "v1.1.1",
+      "date": "2026-11-12T10:15:24Z",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.1",
+      "pre": false,
+      "notes": "AoT PNASF v1.1.1\nMasaüstü paket adları güncelleyiciyle uyumlu hale getirildi.\nDüzeltmeler\n- Tauri paketlerindeki boşluklar dosya adlarında tireye çevriliyor; SHA256SUMS.txt ve zip içeriği yayımdaki adlarla birebir eşleşiyor.\n- Güncelleyici, indiricinin kabul etmeyeceği dosya adlarını artık seçmiyor.\n- Paket toplama sırasında aynı ada sahip iki dosya varsa sessizce üzerine yazmak yerine hata ver…"
+     },
+     {
+      "tag": "v1.1.0",
+      "date": "2026-11-12T09:42:27Z",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.0",
+      "pre": false,
+      "notes": "AoT PNASF v1.1.0\nYardım/Hakkında bölümünden güncelleme denetimi ve sürüm takibi eklendi.\nYenilikler\n- Hakkında bölümüne \"Güncellemeleri denetle\" düğmesi, durum satırı ve sürüm notları alanı eklendi.\n- Web: yayımdaki version.json okunarak yeni sürüm algılanıyor; güncelleme önbelleği temizleyip sayfayı yeniliyor.\n- Masaüstü: GitHub sürümleri okunuyor, kurulum dosyası indirilip SHA-256 özeti doğru…"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [
+    "https://render.albiononline.com/v1/item/T8_2H_CLAYMORE.png"
+   ],
+   "activity": []
+  },
   {
    "name": "ArenaSag",
    "url": "https://github.com/CehennemGibiyim/ArenaSag",
@@ -22,7 +177,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-18T18:48:43Z",
-   "pushed_at": "2026-12-11T17:53:40Z",
+   "pushed_at": "2026-12-12T09:07:38Z",
    "homepage": "",
    "site": "https://cehennemgibiyim.github.io/ArenaSag/",
    "icon": "",
@@ -94,131 +249,6 @@
    "activity": []
   },
   {
-   "name": "AoT-PNASF",
-   "url": "https://github.com/CehennemGibiyim/AoT-PNASF",
-   "description": "Albion Online Tools · Powered Nexus & AI Smart Feed",
-   "readme": "Türkiye'nin #1 AI Destekli Albion Online Platformu",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 939103,
-    "JavaScript": 328622,
-    "CSS": 98214,
-    "HTML": 83031,
-    "Python": 13397,
-    "PowerShell": 2696,
-    "Rust": 659
-   },
-   "topics": [],
-   "stars": 5,
-   "created_at": "2026-03-21T00:10:55Z",
-   "pushed_at": "2026-12-11T17:53:40Z",
-   "homepage": "https://cehennemgibiyim.github.io/AoT-PNASF/",
-   "site": "https://cehennemgibiyim.github.io/AoT-PNASF/",
-   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/AoT-PNASF/main/desktop/electron/build/icon.png",
-   "release": {
-    "tag": "v1.1.1",
-    "name": "AoT PNASF v1.1.1",
-    "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.1",
-    "pre": false,
-    "date": "2026-11-12T10:15:24Z",
-    "notes": "AoT PNASF v1.1.1\nMasaüstü paket adları güncelleyiciyle uyumlu hale getirildi.\nDüzeltmeler\n- Tauri paketlerindeki boşluklar dosya adlarında tireye çevriliyor; SHA256SUMS.txt ve zip içeriği yayımdaki adlarla birebir eşleşiyor.\n- Güncelleyici, indiricinin kabul etmeyeceği dosya adlarını artık seçmiyor.\n- Paket toplama sırasında aynı ada sahip iki dosya varsa sessizce üzerine yazmak yerine hata ver…",
-    "downloadsTotal": 44,
-    "assets": [
-     {
-      "name": "AoT-PNASF-1.1.1-x64-portable.exe",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.1/AoT-PNASF-1.1.1-x64-portable.exe",
-      "size": 82676522,
-      "downloads": 3,
-      "os": "windows",
-      "sha256": "5d5b12323c8bf455244ad97d2ac887ef4a15d617b793d6f7b05a6248f83b4437"
-     },
-     {
-      "name": "AoT-PNASF-1.1.1-x64-setup.exe",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.1/AoT-PNASF-1.1.1-x64-setup.exe",
-      "size": 82923984,
-      "downloads": 4,
-      "os": "windows",
-      "sha256": "2f4fb02a1aa69939876d598e994d44dfb9d9cb0813bea1b4e60466cb6816b670"
-     },
-     {
-      "name": "AoT-PNASF-Windows-1.1.1.zip",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.1/AoT-PNASF-Windows-1.1.1.zip",
-      "size": 171176475,
-      "downloads": 2,
-      "os": "windows",
-      "sha256": "e9705e6cd1f5368dc8c6064743585ff9f51a6fb4e99ddf8bee86face5a1f7f9d"
-     },
-     {
-      "name": "AoT-PNASF_1.1.1_x64-setup.exe",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.1/AoT-PNASF_1.1.1_x64-setup.exe",
-      "size": 2638177,
-      "downloads": 2,
-      "os": "windows",
-      "sha256": "3c83a8a0d2523a6e04369707940b36433410f2e2e7924c04189157d1992c51a3"
-     },
-     {
-      "name": "AoT-PNASF_1.1.1_x64_en-US.msi",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.1/AoT-PNASF_1.1.1_x64_en-US.msi",
-      "size": 3145728,
-      "downloads": 2,
-      "os": "windows",
-      "sha256": "96a125dd835b457dde72f7cc7532181a718ef856032d603a2ca5c2033e108b1c"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v1.1.1",
-      "date": "2026-11-12T10:15:24Z",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.1",
-      "pre": false,
-      "notes": "AoT PNASF v1.1.1\nMasaüstü paket adları güncelleyiciyle uyumlu hale getirildi.\nDüzeltmeler\n- Tauri paketlerindeki boşluklar dosya adlarında tireye çevriliyor; SHA256SUMS.txt ve zip içeriği yayımdaki adlarla birebir eşleşiyor.\n- Güncelleyici, indiricinin kabul etmeyeceği dosya adlarını artık seçmiyor.\n- Paket toplama sırasında aynı ada sahip iki dosya varsa sessizce üzerine yazmak yerine hata ver…"
-     },
-     {
-      "tag": "v1.1.0",
-      "date": "2026-11-12T09:42:27Z",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.0",
-      "pre": false,
-      "notes": "AoT PNASF v1.1.0\nYardım/Hakkında bölümünden güncelleme denetimi ve sürüm takibi eklendi.\nYenilikler\n- Hakkında bölümüne \"Güncellemeleri denetle\" düğmesi, durum satırı ve sürüm notları alanı eklendi.\n- Web: yayımdaki version.json okunarak yeni sürüm algılanıyor; güncelleme önbelleği temizleyip sayfayı yeniliyor.\n- Masaüstü: GitHub sürümleri okunuyor, kurulum dosyası indirilip SHA-256 özeti doğru…"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [
-    "https://render.albiononline.com/v1/item/T8_2H_CLAYMORE.png"
-   ],
-   "activity": []
-  },
-  {
-   "name": "ArenaViewer",
-   "url": "https://github.com/CehennemGibiyim/ArenaViewer",
-   "description": "WebLink",
-   "readme": "ATIKVIEWER; DICOM görüntüleme, kesit kesit yapay zekâ destekli inceleme ve yapısal radyoloji raporu üretimini tek ekranda toplayan, Next.js (App Router) + PostgreSQL…",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 8363142,
-    "JavaScript": 177444,
-    "Python": 166179,
-    "PowerShell": 45725,
-    "Shell": 43514,
-    "CSS": 15750,
-    "Dockerfile": 4996,
-    "Inno Setup": 2774,
-    "HTML": 1377,
-    "Batchfile": 1059
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-23T00:22:22Z",
-   "pushed_at": "2026-12-11T17:46:04Z",
-   "homepage": "https://cehennemgibiyim.github.io/ArenaViewer/",
-   "site": "https://cehennemgibiyim.github.io/ArenaViewer/",
-   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/ArenaViewer/main/public/icons/icon-192.png",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": []
-  },
-  {
    "name": "TikTok",
    "url": "https://github.com/CehennemGibiyim/TikTok",
    "description": "cehennemgibiyim.github.io/TikTok",
@@ -234,7 +264,7 @@
    "topics": [],
    "stars": 1,
    "created_at": "2026-02-14T20:53:52Z",
-   "pushed_at": "2026-12-11T16:50:22Z",
+   "pushed_at": "2026-12-12T08:56:30Z",
    "homepage": "https://cehennemgibiyim.github.io/TikTok",
    "site": "https://cehennemgibiyim.github.io/TikTok",
    "icon": "",
@@ -278,29 +308,6 @@
    "activity": []
   },
   {
-   "name": "HisseBildirimSistemi",
-   "url": "https://github.com/CehennemGibiyim/HisseBildirimSistemi",
-   "description": "Hisse Bildirim Sistemi",
-   "readme": "Nasdaq hisselerini tarar, %10–%50 arası hareket eşiğini aşanları sinyal olarak listeler ve haber manşetlerini duygu analizinden geçirir.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 80924,
-    "CSS": 43264,
-    "JavaScript": 13121
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-06T04:26:08Z",
-   "pushed_at": "2026-12-11T16:16:28Z",
-   "homepage": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
-   "site": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
-   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/HisseBildirimSistemi@main/app/icon.svg",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": []
-  },
-  {
    "name": "TikTokV1",
    "url": "https://github.com/CehennemGibiyim/TikTokV1",
    "description": "",
@@ -315,7 +322,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-16T23:05:38Z",
-   "pushed_at": "2026-12-11T13:56:13Z",
+   "pushed_at": "2026-12-12T05:47:56Z",
    "homepage": "",
    "site": "https://cehennemgibiyim.github.io/TikTokV1/",
    "icon": "",
@@ -341,7 +348,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-18T19:13:49Z",
-   "pushed_at": "2026-12-11T11:33:14Z",
+   "pushed_at": "2026-12-12T04:30:49Z",
    "homepage": "",
    "site": "https://cehennemgibiyim.github.io/ArenaSol/",
    "icon": "data:image/svg+xml,<svg xmlns=",

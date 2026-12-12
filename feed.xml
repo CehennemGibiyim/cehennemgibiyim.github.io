@@ -4,54 +4,68 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-11T17:53:40.000Z</updated>
+  <updated>2026-12-12T09:22:04.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-11T17:53:40Z</id>
-    <title>ArenaSag güncellendi</title>
-    <updated>2026-12-11T17:53:40.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
-    <summary>TikTok LIVE ajansları için sürekli çalışan radar, canlı yayın ağı ve Windows bildirim uygulaması.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-11T17:53:40Z</id>
-    <title>AoT-PNASF güncellendi</title>
-    <updated>2026-12-11T17:53:40.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
-    <summary>Albion Online Tools · Powered Nexus &amp; AI Smart Feed</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-11T17:46:04Z</id>
+    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-12T09:22:04Z</id>
     <title>ArenaViewer güncellendi</title>
-    <updated>2026-12-11T17:46:04.000Z</updated>
+    <updated>2026-12-12T09:22:04.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
     <summary>WebLink</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-11T16:50:22Z</id>
-    <title>TikTok güncellendi</title>
-    <updated>2026-12-11T16:50:22.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTok"/>
-    <summary>cehennemgibiyim.github.io/TikTok</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-11T16:16:28Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-12T09:20:57Z</id>
     <title>HisseBildirimSistemi güncellendi</title>
-    <updated>2026-12-11T16:16:28.000Z</updated>
+    <updated>2026-12-12T09:20:57.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>Hisse Bildirim Sistemi</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-11T13:56:13Z</id>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.2</id>
+    <title>AoT-PNASF v1.1.2 yayınlandı</title>
+    <updated>2026-12-12T09:20:22.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.2"/>
+    <summary>AoT PNASF v1.1.2
+Piyasa verisi, sunucu bağlantısı ve önbellek hataları düzeltildi.
+Yenilikler
+- Amerika (Amerika sunucusu) seçildiğinde doğru veri adresi kullanılıyor: west.albion-online-data.com.
+Düzeltmeler
+- Aktif oyuncu sayısı artık uydurulmuyor; kaynak veri yoksa &quot;—&quot; ve açıklama gösteriliyor.
+- Altın fiyatı ve fiyat grafiği uydurulmuyor; veri yoksa alanlar boş kalıyor.
+- Servis çalışanı ya…</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-12T09:14:09Z</id>
+    <title>AoT-PNASF güncellendi</title>
+    <updated>2026-12-12T09:14:09.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
+    <summary>Albion Online Tools · Powered Nexus &amp; AI Smart Feed</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-12T09:07:38Z</id>
+    <title>ArenaSag güncellendi</title>
+    <updated>2026-12-12T09:07:38.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
+    <summary>TikTok LIVE ajansları için sürekli çalışan radar, canlı yayın ağı ve Windows bildirim uygulaması.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-12T08:56:30Z</id>
+    <title>TikTok güncellendi</title>
+    <updated>2026-12-12T08:56:30.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTok"/>
+    <summary>cehennemgibiyim.github.io/TikTok</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-12T05:47:56Z</id>
     <title>TikTokV1 güncellendi</title>
-    <updated>2026-12-11T13:56:13.000Z</updated>
+    <updated>2026-12-12T05:47:56.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
     <summary>TikTok LIVE'da düşen sandık / zarf / portal kutularını yakalar, filtreler ve geri sayımla listeler. Üç parça:</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-11T11:33:14Z</id>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-12T04:30:49Z</id>
     <title>ArenaSol güncellendi</title>
-    <updated>2026-12-11T11:33:14.000Z</updated>
+    <updated>2026-12-12T04:30:49.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
     <summary>TikTok LIVE ajansları için uçtan uca işletim paneli: canlı stüdyo, sandık radarı, otomatik keşif, overlay kütüphanesi ve Windows kurulum paketi.</summary>
   </entry>
@@ -207,18 +221,6 @@ Installation
     <updated>2026-11-14T22:32:04.000Z</updated>
     <link href="https://github.com/CehennemGibiyim/test2"/>
     <summary></summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.1</id>
-    <title>AoT-PNASF v1.1.1 yayınlandı</title>
-    <updated>2026-11-12T10:15:24.000Z</updated>
-    <link href="https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.1"/>
-    <summary>AoT PNASF v1.1.1
-Masaüstü paket adları güncelleyiciyle uyumlu hale getirildi.
-Düzeltmeler
-- Tauri paketlerindeki boşluklar dosya adlarında tireye çevriliyor; SHA256SUMS.txt ve zip içeriği yayımdaki adlarla birebir eşleşiyor.
-- Güncelleyici, indiricinin kabul etmeyeceği dosya adlarını artık seçmiyor.
-- Paket toplama sırasında aynı ada sahip iki dosya varsa sessizce üzerine yazmak yerine hata ver…</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/HastanePYD#guncelleme-2026-10-02T17:39:58Z</id>
