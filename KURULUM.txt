@@ -153,3 +153,11 @@ AŞAMA 5a (bu sürüm): Kazakça + Özbekçe
 - Personel26, AoT-PNASF, 08Analiz ve Albion açıklamaları bu iki dilde de hazırdır.
 - Çeviriler benim yazdığım metinlerdir; resmî kullanım için ana dili konuşan birine okutmanı öneririm.
 - Sıradaki: Kürtçe (Kurmancî), ardından sağdan sola yazılan Urduca ve İbranice.
+
+AŞAMA 5b (bu sürüm): Kürtçe (Kurmancî)
+Üzerine yazılacak dosya: index.html (başka dosya değişmedi). Bu zipte config.json YOK; sendeki config.json'a dokunma.
+- Dil seçicide artık dokuz dil var; yeni olan "Kurdî" (Kurmancî lehçesi, Latin alfabesi).
+- Personel26, AoT-PNASF, 08Analiz ve Albion açıklamaları Kürtçe de hazırdır.
+- config.json içinde Kürtçe açıklama için dil kodu: ku.
+- Çeviriler benim yazdığım metinlerdir; Kürtçede özellikle ana dili konuşan birine okutmanı öneririm.
+- Sıradaki: Urduca ve İbranice (sağdan sola yazılan diller).
