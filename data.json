@@ -1,69 +1,9 @@
 {
- "generated": "2026-12-17T06:45:25.483Z",
+ "generated": "2026-12-17T13:51:11.026Z",
  "user": "CehennemGibiyim",
  "hide": [],
  "descriptions": {},
  "repos": [
-  {
-   "name": "HisseBildirimSistemi",
-   "url": "https://github.com/CehennemGibiyim/HisseBildirimSistemi",
-   "description": "Hisse Bildirim Sistemi",
-   "readme": "Nasdaq hisselerini tarar, %10–%50 arası hareket eşiğini aşanları sinyal olarak listeler ve haber manşetlerini duygu analizinden geçirir.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 81112,
-    "CSS": 43264,
-    "JavaScript": 13121
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-06T04:26:08Z",
-   "pushed_at": "2026-12-17T06:45:17Z",
-   "homepage": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
-   "site": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
-   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/HisseBildirimSistemi@main/app/icon.svg",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    19,
-    4,
-    11,
-    0,
-    9,
-    2,
-    0
-   ]
-  },
-  {
-   "name": "TikTokV1",
-   "url": "https://github.com/CehennemGibiyim/TikTokV1",
-   "description": "",
-   "readme": "TikTok LIVE'da düşen sandık / zarf / portal kutularını yakalar, filtreler ve geri sayımla listeler. Üç parça:",
-   "language": "JavaScript",
-   "langs": {
-    "JavaScript": 22324,
-    "CSS": 1796,
-    "HTML": 1237,
-    "Batchfile": 278
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-16T23:05:38Z",
-   "pushed_at": "2026-12-17T06:44:15Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/TikTokV1/",
-   "icon": "",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": []
-  },
   {
    "name": "TikTok",
    "url": "https://github.com/CehennemGibiyim/TikTok",
@@ -80,7 +20,7 @@
    "topics": [],
    "stars": 1,
    "created_at": "2026-02-14T20:53:52Z",
-   "pushed_at": "2026-12-17T06:43:20Z",
+   "pushed_at": "2026-12-17T13:49:42Z",
    "homepage": "https://cehennemgibiyim.github.io/TikTok",
    "site": "https://cehennemgibiyim.github.io/TikTok",
    "icon": "",
@@ -119,6 +59,306 @@
      }
     ]
    },
+   "files": [],
+   "shots": [],
+   "activity": []
+  },
+  {
+   "name": "HisseBildirimSistemi",
+   "url": "https://github.com/CehennemGibiyim/HisseBildirimSistemi",
+   "description": "Hisse Bildirim Sistemi",
+   "readme": "Nasdaq hisselerini tarar, %10–%50 arası hareket eşiğini aşanları sinyal olarak listeler ve haber manşetlerini duygu analizinden geçirir.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 81112,
+    "CSS": 43264,
+    "JavaScript": 13121
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-06T04:26:08Z",
+   "pushed_at": "2026-12-17T13:49:38Z",
+   "homepage": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
+   "site": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
+   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/HisseBildirimSistemi@main/app/icon.svg",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": []
+  },
+  {
+   "name": "AoT-PNASF",
+   "url": "https://github.com/CehennemGibiyim/AoT-PNASF",
+   "description": "Albion Online Tools · Powered Nexus & AI Smart Feed",
+   "readme": "Türkiye'nin #1 AI Destekli Albion Online Platformu",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 939103,
+    "JavaScript": 328622,
+    "CSS": 98214,
+    "HTML": 83031,
+    "Python": 13397,
+    "PowerShell": 2696,
+    "Rust": 659
+   },
+   "topics": [],
+   "stars": 5,
+   "created_at": "2026-03-21T00:10:55Z",
+   "pushed_at": "2026-12-17T13:47:26Z",
+   "homepage": "https://cehennemgibiyim.github.io/AoT-PNASF/",
+   "site": "https://cehennemgibiyim.github.io/AoT-PNASF/",
+   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/AoT-PNASF/main/desktop/electron/build/icon.png",
+   "release": {
+    "tag": "v1.1.2",
+    "name": "AoT PNASF v1.1.2",
+    "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.2",
+    "pre": false,
+    "date": "2026-12-12T09:20:22Z",
+    "notes": "AoT PNASF v1.1.2\nPiyasa verisi, sunucu bağlantısı ve önbellek hataları düzeltildi.\nYenilikler\n- Amerika (Amerika sunucusu) seçildiğinde doğru veri adresi kullanılıyor: west.albion-online-data.com.\nDüzeltmeler\n- Aktif oyuncu sayısı artık uydurulmuyor; kaynak veri yoksa \"—\" ve açıklama gösteriliyor.\n- Altın fiyatı ve fiyat grafiği uydurulmuyor; veri yoksa alanlar boş kalıyor.\n- Servis çalışanı ya…",
+    "downloadsTotal": 55,
+    "assets": [
+     {
+      "name": "AoT-PNASF-1.1.2-x64-portable.exe",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.2/AoT-PNASF-1.1.2-x64-portable.exe",
+      "size": 82666063,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "c02ba818e01789a9ddd0d242b0f9d3a29a6a670cbdfd87dc8fef59b03b781c26"
+     },
+     {
+      "name": "AoT-PNASF-1.1.2-x64-setup.exe",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.2/AoT-PNASF-1.1.2-x64-setup.exe",
+      "size": 82913533,
+      "downloads": 3,
+      "os": "windows",
+      "sha256": "a49ef6ad078fb097004b251cffed691cc314f8845b41e965b4e1b7ba995b82d2"
+     },
+     {
+      "name": "AoT-PNASF-Windows-1.1.2.zip",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.2/AoT-PNASF-Windows-1.1.2.zip",
+      "size": 171225913,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "8a517c4f78cf7f79c8a56375533665536995d0a9da5561bcf37deb0c066106c9"
+     },
+     {
+      "name": "AoT-PNASF_1.1.2_x64-setup.exe",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.2/AoT-PNASF_1.1.2_x64-setup.exe",
+      "size": 2666515,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "e687e85e2ae7452711b2606572f815a4193cd00d1b2e5f3e7bfa40667f9c89a1"
+     },
+     {
+      "name": "AoT-PNASF_1.1.2_x64_en-US.msi",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.2/AoT-PNASF_1.1.2_x64_en-US.msi",
+      "size": 3186688,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "f6a9680947e7bd8309da9eeff59f2c069e6f91a9e43eda08381915e98a7e1b27"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v1.1.2",
+      "date": "2026-12-12T09:20:22Z",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.2",
+      "pre": false,
+      "notes": "AoT PNASF v1.1.2\nPiyasa verisi, sunucu bağlantısı ve önbellek hataları düzeltildi.\nYenilikler\n- Amerika (Amerika sunucusu) seçildiğinde doğru veri adresi kullanılıyor: west.albion-online-data.com.\nDüzeltmeler\n- Aktif oyuncu sayısı artık uydurulmuyor; kaynak veri yoksa \"—\" ve açıklama gösteriliyor.\n- Altın fiyatı ve fiyat grafiği uydurulmuyor; veri yoksa alanlar boş kalıyor.\n- Servis çalışanı ya…"
+     },
+     {
+      "tag": "v1.1.1",
+      "date": "2026-11-12T10:15:24Z",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.1",
+      "pre": false,
+      "notes": "AoT PNASF v1.1.1\nMasaüstü paket adları güncelleyiciyle uyumlu hale getirildi.\nDüzeltmeler\n- Tauri paketlerindeki boşluklar dosya adlarında tireye çevriliyor; SHA256SUMS.txt ve zip içeriği yayımdaki adlarla birebir eşleşiyor.\n- Güncelleyici, indiricinin kabul etmeyeceği dosya adlarını artık seçmiyor.\n- Paket toplama sırasında aynı ada sahip iki dosya varsa sessizce üzerine yazmak yerine hata ver…"
+     },
+     {
+      "tag": "v1.1.0",
+      "date": "2026-11-12T09:42:27Z",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.0",
+      "pre": false,
+      "notes": "AoT PNASF v1.1.0\nYardım/Hakkında bölümünden güncelleme denetimi ve sürüm takibi eklendi.\nYenilikler\n- Hakkında bölümüne \"Güncellemeleri denetle\" düğmesi, durum satırı ve sürüm notları alanı eklendi.\n- Web: yayımdaki version.json okunarak yeni sürüm algılanıyor; güncelleme önbelleği temizleyip sayfayı yeniliyor.\n- Masaüstü: GitHub sürümleri okunuyor, kurulum dosyası indirilip SHA-256 özeti doğru…"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [
+    "https://render.albiononline.com/v1/item/T8_2H_CLAYMORE.png"
+   ],
+   "activity": []
+  },
+  {
+   "name": "BabelOS",
+   "url": "https://github.com/CehennemGibiyim/BabelOS",
+   "description": "BabelOS Yapay Zeka Destekli İşletim Sistemi ",
+   "readme": "Sürümleme: sürümler vX.Y.Z git etiketiyle yayınlanır. Etiket push edilince release.yml ISO + .deb + .exe derler, SHA256SUMS üretir ve tek bir GitHub Release'e yükler.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 1253545,
+    "CSS": 46921,
+    "JavaScript": 19225,
+    "HTML": 2341
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-12T23:53:30Z",
+   "pushed_at": "2026-12-17T13:10:12Z",
+   "homepage": "CehennemGibiyim.github.io/BabelOS",
+   "site": "https://CehennemGibiyim.github.io/BabelOS",
+   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/build/icon.png",
+   "release": {
+    "tag": "v0.11.0",
+    "name": "BabelOS v0.11.0",
+    "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0",
+    "pre": false,
+    "date": "2026-12-15T22:45:50Z",
+    "notes": "What's Changed\n BabelOS web yayını ve yerel AI iyileştirmeleri by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/1\n Tarayıcı testleri ve güvenli ISO hazırlığı by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/2\n Sanal disk veri güvenliği ve yedek geri yükleme by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/3\n BabelOS için ayrıntıl…",
+    "downloadsTotal": 2,
+    "assets": [
+     {
+      "name": "babelos-desktop_0.11.0_amd64.deb",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.11.0/babelos-desktop_0.11.0_amd64.deb",
+      "size": 106964544,
+      "downloads": 0,
+      "os": "linux",
+      "sha256": "e17a4a5bc6539110dad2ff4db1fbb31cfd5fd3a63b60289c41a7c7964353cb61"
+     },
+     {
+      "name": "BabelOS.Setup.0.11.0.exe",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.11.0/BabelOS.Setup.0.11.0.exe",
+      "size": 126566442,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "c8b5530c255ffee9c29a90f028b658cb740d2758310ea3bf217522fe53083298"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v0.11.0",
+      "date": "2026-12-15T22:45:50Z",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0",
+      "pre": false,
+      "notes": "What's Changed\n BabelOS web yayını ve yerel AI iyileştirmeleri by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/1\n Tarayıcı testleri ve güvenli ISO hazırlığı by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/2\n Sanal disk veri güvenliği ve yedek geri yükleme by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/3\n BabelOS için ayrıntıl…"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [
+    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/src/assets/apps/babel.webp",
+    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/docs/babelos-desktop.webp"
+   ],
+   "activity": []
+  },
+  {
+   "name": "ArenaSol",
+   "url": "https://github.com/CehennemGibiyim/ArenaSol",
+   "description": "",
+   "readme": "TikTok LIVE ajansları için uçtan uca işletim paneli: canlı stüdyo, sandık radarı, otomatik keşif, overlay kütüphanesi ve Windows kurulum paketi.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 607672,
+    "JavaScript": 60859,
+    "PowerShell": 6688,
+    "CSS": 6480,
+    "Batchfile": 5708,
+    "NSIS": 3985
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-18T19:13:49Z",
+   "pushed_at": "2026-12-17T10:00:52Z",
+   "homepage": "",
+   "site": "https://cehennemgibiyim.github.io/ArenaSol/",
+   "icon": "data:image/svg+xml,<svg xmlns=",
+   "release": {
+    "tag": "windows-v10",
+    "name": "Arena Live OS — Windows v10",
+    "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10",
+    "pre": false,
+    "date": "2026-11-27T19:47:45Z",
+    "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…",
+    "downloadsTotal": 21,
+    "assets": [
+     {
+      "name": "Arena-Live-OS-1.2.0-windows.zip",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/download/windows-v10/Arena-Live-OS-1.2.0-windows.zip",
+      "size": 172417314,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "4981ef86faa41190b74fce2344a80856a9cdd46702e7a2cb6783e12bc7858757"
+     },
+     {
+      "name": "ArenaLiveOS-Setup-1.2.0.exe",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/download/windows-v10/ArenaLiveOS-Setup-1.2.0.exe",
+      "size": 105143778,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "56fe905e42265bbc60c2b398eb4f9b84ee0cd7368eae30a1cf591fb6bbb0e531"
+     }
+    ],
+    "history": [
+     {
+      "tag": "windows-v10",
+      "date": "2026-11-27T19:47:45Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     },
+     {
+      "tag": "windows-v9",
+      "date": "2026-11-22T23:20:59Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v9",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     },
+     {
+      "tag": "windows-v8",
+      "date": "2026-11-19T23:01:18Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v8",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     },
+     {
+      "tag": "windows-v7",
+      "date": "2026-11-19T22:40:54Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v7",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     },
+     {
+      "tag": "windows-v6",
+      "date": "2026-11-19T03:44:10Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v6",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [],
+   "activity": []
+  },
+  {
+   "name": "TikTokV1",
+   "url": "https://github.com/CehennemGibiyim/TikTokV1",
+   "description": "",
+   "readme": "TikTok LIVE'da düşen sandık / zarf / portal kutularını yakalar, filtreler ve geri sayımla listeler. Üç parça:",
+   "language": "JavaScript",
+   "langs": {
+    "JavaScript": 22324,
+    "CSS": 1796,
+    "HTML": 1237,
+    "Batchfile": 278
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-16T23:05:38Z",
+   "pushed_at": "2026-12-17T09:23:55Z",
+   "homepage": "",
+   "site": "https://cehennemgibiyim.github.io/TikTokV1/",
+   "icon": "",
+   "release": null,
    "files": [],
    "shots": [],
    "activity": []
@@ -210,272 +450,6 @@
     "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/yayinlar.png",
     "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/sandik.png"
    ],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    40,
-    4,
-    0,
-    0,
-    0
-   ]
-  },
-  {
-   "name": "AoT-PNASF",
-   "url": "https://github.com/CehennemGibiyim/AoT-PNASF",
-   "description": "Albion Online Tools · Powered Nexus & AI Smart Feed",
-   "readme": "Türkiye'nin #1 AI Destekli Albion Online Platformu",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 939103,
-    "JavaScript": 328622,
-    "CSS": 98214,
-    "HTML": 83031,
-    "Python": 13397,
-    "PowerShell": 2696,
-    "Rust": 659
-   },
-   "topics": [],
-   "stars": 5,
-   "created_at": "2026-03-21T00:10:55Z",
-   "pushed_at": "2026-12-17T06:36:36Z",
-   "homepage": "https://cehennemgibiyim.github.io/AoT-PNASF/",
-   "site": "https://cehennemgibiyim.github.io/AoT-PNASF/",
-   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/AoT-PNASF/main/desktop/electron/build/icon.png",
-   "release": {
-    "tag": "v1.1.2",
-    "name": "AoT PNASF v1.1.2",
-    "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.2",
-    "pre": false,
-    "date": "2026-12-12T09:20:22Z",
-    "notes": "AoT PNASF v1.1.2\nPiyasa verisi, sunucu bağlantısı ve önbellek hataları düzeltildi.\nYenilikler\n- Amerika (Amerika sunucusu) seçildiğinde doğru veri adresi kullanılıyor: west.albion-online-data.com.\nDüzeltmeler\n- Aktif oyuncu sayısı artık uydurulmuyor; kaynak veri yoksa \"—\" ve açıklama gösteriliyor.\n- Altın fiyatı ve fiyat grafiği uydurulmuyor; veri yoksa alanlar boş kalıyor.\n- Servis çalışanı ya…",
-    "downloadsTotal": 55,
-    "assets": [
-     {
-      "name": "AoT-PNASF-1.1.2-x64-portable.exe",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.2/AoT-PNASF-1.1.2-x64-portable.exe",
-      "size": 82666063,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "c02ba818e01789a9ddd0d242b0f9d3a29a6a670cbdfd87dc8fef59b03b781c26"
-     },
-     {
-      "name": "AoT-PNASF-1.1.2-x64-setup.exe",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.2/AoT-PNASF-1.1.2-x64-setup.exe",
-      "size": 82913533,
-      "downloads": 3,
-      "os": "windows",
-      "sha256": "a49ef6ad078fb097004b251cffed691cc314f8845b41e965b4e1b7ba995b82d2"
-     },
-     {
-      "name": "AoT-PNASF-Windows-1.1.2.zip",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.2/AoT-PNASF-Windows-1.1.2.zip",
-      "size": 171225913,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "8a517c4f78cf7f79c8a56375533665536995d0a9da5561bcf37deb0c066106c9"
-     },
-     {
-      "name": "AoT-PNASF_1.1.2_x64-setup.exe",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.2/AoT-PNASF_1.1.2_x64-setup.exe",
-      "size": 2666515,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "e687e85e2ae7452711b2606572f815a4193cd00d1b2e5f3e7bfa40667f9c89a1"
-     },
-     {
-      "name": "AoT-PNASF_1.1.2_x64_en-US.msi",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.2/AoT-PNASF_1.1.2_x64_en-US.msi",
-      "size": 3186688,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "f6a9680947e7bd8309da9eeff59f2c069e6f91a9e43eda08381915e98a7e1b27"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v1.1.2",
-      "date": "2026-12-12T09:20:22Z",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.2",
-      "pre": false,
-      "notes": "AoT PNASF v1.1.2\nPiyasa verisi, sunucu bağlantısı ve önbellek hataları düzeltildi.\nYenilikler\n- Amerika (Amerika sunucusu) seçildiğinde doğru veri adresi kullanılıyor: west.albion-online-data.com.\nDüzeltmeler\n- Aktif oyuncu sayısı artık uydurulmuyor; kaynak veri yoksa \"—\" ve açıklama gösteriliyor.\n- Altın fiyatı ve fiyat grafiği uydurulmuyor; veri yoksa alanlar boş kalıyor.\n- Servis çalışanı ya…"
-     },
-     {
-      "tag": "v1.1.1",
-      "date": "2026-11-12T10:15:24Z",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.1",
-      "pre": false,
-      "notes": "AoT PNASF v1.1.1\nMasaüstü paket adları güncelleyiciyle uyumlu hale getirildi.\nDüzeltmeler\n- Tauri paketlerindeki boşluklar dosya adlarında tireye çevriliyor; SHA256SUMS.txt ve zip içeriği yayımdaki adlarla birebir eşleşiyor.\n- Güncelleyici, indiricinin kabul etmeyeceği dosya adlarını artık seçmiyor.\n- Paket toplama sırasında aynı ada sahip iki dosya varsa sessizce üzerine yazmak yerine hata ver…"
-     },
-     {
-      "tag": "v1.1.0",
-      "date": "2026-11-12T09:42:27Z",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.0",
-      "pre": false,
-      "notes": "AoT PNASF v1.1.0\nYardım/Hakkında bölümünden güncelleme denetimi ve sürüm takibi eklendi.\nYenilikler\n- Hakkında bölümüne \"Güncellemeleri denetle\" düğmesi, durum satırı ve sürüm notları alanı eklendi.\n- Web: yayımdaki version.json okunarak yeni sürüm algılanıyor; güncelleme önbelleği temizleyip sayfayı yeniliyor.\n- Masaüstü: GitHub sürümleri okunuyor, kurulum dosyası indirilip SHA-256 özeti doğru…"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [
-    "https://render.albiononline.com/v1/item/T8_2H_CLAYMORE.png"
-   ],
-   "activity": []
-  },
-  {
-   "name": "BabelOS",
-   "url": "https://github.com/CehennemGibiyim/BabelOS",
-   "description": "BabelOS Yapay Zeka Destekli İşletim Sistemi ",
-   "readme": "Sürümleme: sürümler vX.Y.Z git etiketiyle yayınlanır. Etiket push edilince release.yml ISO + .deb + .exe derler, SHA256SUMS üretir ve tek bir GitHub Release'e yükler.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 1206207,
-    "CSS": 42703,
-    "JavaScript": 19225,
-    "HTML": 2341
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-12T23:53:30Z",
-   "pushed_at": "2026-12-17T05:07:18Z",
-   "homepage": "CehennemGibiyim.github.io/BabelOS",
-   "site": "https://CehennemGibiyim.github.io/BabelOS",
-   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/build/icon.png",
-   "release": {
-    "tag": "v0.11.0",
-    "name": "BabelOS v0.11.0",
-    "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0",
-    "pre": false,
-    "date": "2026-12-15T22:45:50Z",
-    "notes": "What's Changed\n BabelOS web yayını ve yerel AI iyileştirmeleri by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/1\n Tarayıcı testleri ve güvenli ISO hazırlığı by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/2\n Sanal disk veri güvenliği ve yedek geri yükleme by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/3\n BabelOS için ayrıntıl…",
-    "downloadsTotal": 2,
-    "assets": [
-     {
-      "name": "babelos-desktop_0.11.0_amd64.deb",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.11.0/babelos-desktop_0.11.0_amd64.deb",
-      "size": 106964544,
-      "downloads": 0,
-      "os": "linux",
-      "sha256": "e17a4a5bc6539110dad2ff4db1fbb31cfd5fd3a63b60289c41a7c7964353cb61"
-     },
-     {
-      "name": "BabelOS.Setup.0.11.0.exe",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.11.0/BabelOS.Setup.0.11.0.exe",
-      "size": 126566442,
-      "downloads": 0,
-      "os": "windows",
-      "sha256": "c8b5530c255ffee9c29a90f028b658cb740d2758310ea3bf217522fe53083298"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v0.11.0",
-      "date": "2026-12-15T22:45:50Z",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0",
-      "pre": false,
-      "notes": "What's Changed\n BabelOS web yayını ve yerel AI iyileştirmeleri by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/1\n Tarayıcı testleri ve güvenli ISO hazırlığı by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/2\n Sanal disk veri güvenliği ve yedek geri yükleme by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/3\n BabelOS için ayrıntıl…"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [
-    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/src/assets/apps/babel.webp",
-    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/docs/babelos-desktop.webp"
-   ],
-   "activity": []
-  },
-  {
-   "name": "ArenaSol",
-   "url": "https://github.com/CehennemGibiyim/ArenaSol",
-   "description": "",
-   "readme": "TikTok LIVE ajansları için uçtan uca işletim paneli: canlı stüdyo, sandık radarı, otomatik keşif, overlay kütüphanesi ve Windows kurulum paketi.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 607672,
-    "JavaScript": 60859,
-    "PowerShell": 6688,
-    "CSS": 6480,
-    "Batchfile": 5708,
-    "NSIS": 3985
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-18T19:13:49Z",
-   "pushed_at": "2026-12-17T03:13:17Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/ArenaSol/",
-   "icon": "data:image/svg+xml,<svg xmlns=",
-   "release": {
-    "tag": "windows-v10",
-    "name": "Arena Live OS — Windows v10",
-    "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10",
-    "pre": false,
-    "date": "2026-11-27T19:47:45Z",
-    "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…",
-    "downloadsTotal": 21,
-    "assets": [
-     {
-      "name": "Arena-Live-OS-1.2.0-windows.zip",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/download/windows-v10/Arena-Live-OS-1.2.0-windows.zip",
-      "size": 172417314,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "4981ef86faa41190b74fce2344a80856a9cdd46702e7a2cb6783e12bc7858757"
-     },
-     {
-      "name": "ArenaLiveOS-Setup-1.2.0.exe",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/download/windows-v10/ArenaLiveOS-Setup-1.2.0.exe",
-      "size": 105143778,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "56fe905e42265bbc60c2b398eb4f9b84ee0cd7368eae30a1cf591fb6bbb0e531"
-     }
-    ],
-    "history": [
-     {
-      "tag": "windows-v10",
-      "date": "2026-11-27T19:47:45Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     },
-     {
-      "tag": "windows-v9",
-      "date": "2026-11-22T23:20:59Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v9",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     },
-     {
-      "tag": "windows-v8",
-      "date": "2026-11-19T23:01:18Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v8",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     },
-     {
-      "tag": "windows-v7",
-      "date": "2026-11-19T22:40:54Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v7",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     },
-     {
-      "tag": "windows-v6",
-      "date": "2026-11-19T03:44:10Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v6",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [],
    "activity": []
   },
   {
@@ -506,20 +480,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    213,
-    75,
-    124,
-    26
-   ]
+   "activity": []
   },
   {
    "name": "Personel26",
@@ -611,20 +572,7 @@
    },
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    14,
-    0,
-    0,
-    0,
-    7,
-    5,
-    0,
-    2,
-    6,
-    44,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "DeepLearning",
@@ -647,20 +595,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    17,
-    7,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "AtikViewer",
@@ -724,20 +659,7 @@
    },
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    5,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "StockManager",
@@ -804,20 +726,7 @@
    "shots": [
     "https://raw.githubusercontent.com/CehennemGibiyim/StockManager/main/assets/help/dashboard.png"
    ],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    14,
-    0,
-    0,
-    10,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "AtikViewer0",
@@ -845,20 +754,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    19,
-    0,
-    16,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "SecurityPoint",
@@ -938,20 +834,7 @@
    },
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    10,
-    4,
-    0,
-    0,
-    6,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "sms",
@@ -1004,20 +887,7 @@
    },
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    15,
-    3,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "test2",
@@ -1041,20 +911,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "HastanePYD",
@@ -1077,20 +934,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    24,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "PersonelPuantajSistemi",
@@ -1113,20 +957,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "08Analiz",
@@ -1168,20 +999,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "AtikAnaliz",
@@ -1208,20 +1026,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "test1",
@@ -1245,20 +1050,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "TEST",
@@ -1279,20 +1071,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "PatientSelection",
@@ -1315,20 +1094,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "AtikRemoteManager",
@@ -1347,20 +1113,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "taksi-bremerhaven",
@@ -1381,20 +1134,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   }
  ]
 }
