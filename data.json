@@ -1,97 +1,44 @@
 {
- "generated": "2026-12-18T14:19:48.700Z",
+ "generated": "2026-12-18T19:07:17.044Z",
  "user": "CehennemGibiyim",
  "hide": [],
  "descriptions": {},
  "repos": [
   {
-   "name": "ArenaSag",
-   "url": "https://github.com/CehennemGibiyim/ArenaSag",
-   "description": "",
-   "readme": "TikTok LIVE ajansları için sürekli çalışan radar, canlı yayın ağı ve Windows bildirim uygulaması.",
+   "name": "HisseBildirimSistemi",
+   "url": "https://github.com/CehennemGibiyim/HisseBildirimSistemi",
+   "description": "Hisse Bildirim Sistemi",
+   "readme": "Nasdaq hisselerini tarar, %10–%50 arası hareket eşiğini aşanları sinyal olarak listeler ve haber manşetlerini duygu analizinden geçirir.",
    "language": "TypeScript",
    "langs": {
-    "TypeScript": 708261,
-    "JavaScript": 300632,
-    "HTML": 102175,
-    "CSS": 32014,
-    "PowerShell": 7885,
-    "NSIS": 4027,
-    "Batchfile": 1668
+    "TypeScript": 81112,
+    "CSS": 43264,
+    "JavaScript": 13121
    },
    "topics": [],
    "stars": 0,
-   "created_at": "2026-11-18T18:48:43Z",
-   "pushed_at": "2026-12-18T14:17:33Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/ArenaSag/",
-   "icon": "",
-   "release": {
-    "tag": "v1.4.0",
-    "name": "Arena Radar v1.4.0",
-    "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
-    "pre": false,
-    "date": "2026-11-18T22:31:38Z",
-    "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…",
-    "downloadsTotal": 6,
-    "assets": [
-     {
-      "name": "Arena-Live-OS-windows.zip",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/Arena-Live-OS-windows.zip",
-      "size": 4222473,
-      "downloads": 0,
-      "os": "windows",
-      "sha256": "53d8a6c921b4ff639d0ace677dea60325a2a6c7fd680ecc456d299ce6e6d13fc"
-     },
-     {
-      "name": "ArenaRadar-Setup-1.4.0.exe",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup-1.4.0.exe",
-      "size": 24415325,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
-     },
-     {
-      "name": "ArenaRadar-Setup.exe",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup.exe",
-      "size": 24415325,
-      "downloads": 0,
-      "os": "windows",
-      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
-     },
-     {
-      "name": "ArenaRadar-windows.zip",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-windows.zip",
-      "size": 36393139,
-      "downloads": 0,
-      "os": "windows",
-      "sha256": "983e91c817a5697cbe6157ad4e9446d67e26f7c50e99712a1ef51390debab196"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v1.4.0",
-      "date": "2026-11-18T22:31:38Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
-      "pre": false,
-      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…"
-     },
-     {
-      "tag": "v1.3.0",
-      "date": "2026-11-18T21:45:16Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.3.0",
-      "pre": false,
-      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0"
-     }
-    ]
-   },
+   "created_at": "2026-11-06T04:26:08Z",
+   "pushed_at": "2026-12-18T19:05:21Z",
+   "homepage": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
+   "site": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
+   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/HisseBildirimSistemi@main/app/icon.svg",
+   "release": null,
    "files": [],
-   "shots": [
-    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/panel.png",
-    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/yayinlar.png",
-    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/sandik.png"
-   ],
-   "activity": []
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    19,
+    4,
+    11,
+    0,
+    9,
+    2,
+    0
+   ]
   },
   {
    "name": "TikTok",
@@ -109,7 +56,7 @@
    "topics": [],
    "stars": 1,
    "created_at": "2026-02-14T20:53:52Z",
-   "pushed_at": "2026-12-18T14:15:14Z",
+   "pushed_at": "2026-12-18T19:04:10Z",
    "homepage": "https://cehennemgibiyim.github.io/TikTok",
    "site": "https://cehennemgibiyim.github.io/TikTok",
    "icon": "",
@@ -170,7 +117,7 @@
    "topics": [],
    "stars": 5,
    "created_at": "2026-03-21T00:10:55Z",
-   "pushed_at": "2026-12-18T14:13:06Z",
+   "pushed_at": "2026-12-18T19:00:26Z",
    "homepage": "https://cehennemgibiyim.github.io/AoT-PNASF/",
    "site": "https://cehennemgibiyim.github.io/AoT-PNASF/",
    "icon": "https://raw.githubusercontent.com/CehennemGibiyim/AoT-PNASF/main/desktop/electron/build/icon.png",
@@ -255,23 +202,231 @@
    "activity": []
   },
   {
-   "name": "HisseBildirimSistemi",
-   "url": "https://github.com/CehennemGibiyim/HisseBildirimSistemi",
-   "description": "Hisse Bildirim Sistemi",
-   "readme": "Nasdaq hisselerini tarar, %10–%50 arası hareket eşiğini aşanları sinyal olarak listeler ve haber manşetlerini duygu analizinden geçirir.",
+   "name": "ArenaSag",
+   "url": "https://github.com/CehennemGibiyim/ArenaSag",
+   "description": "",
+   "readme": "TikTok LIVE ajansları için sürekli çalışan radar, canlı yayın ağı ve Windows bildirim uygulaması.",
    "language": "TypeScript",
    "langs": {
-    "TypeScript": 81112,
-    "CSS": 43264,
-    "JavaScript": 13121
+    "TypeScript": 708261,
+    "JavaScript": 300632,
+    "HTML": 102175,
+    "CSS": 32014,
+    "PowerShell": 7885,
+    "NSIS": 4027,
+    "Batchfile": 1668
    },
    "topics": [],
    "stars": 0,
-   "created_at": "2026-11-06T04:26:08Z",
-   "pushed_at": "2026-12-18T14:04:07Z",
-   "homepage": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
-   "site": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
-   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/HisseBildirimSistemi@main/app/icon.svg",
+   "created_at": "2026-11-18T18:48:43Z",
+   "pushed_at": "2026-12-18T18:59:02Z",
+   "homepage": "",
+   "site": "https://cehennemgibiyim.github.io/ArenaSag/",
+   "icon": "",
+   "release": {
+    "tag": "v1.4.0",
+    "name": "Arena Radar v1.4.0",
+    "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
+    "pre": false,
+    "date": "2026-11-18T22:31:38Z",
+    "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…",
+    "downloadsTotal": 6,
+    "assets": [
+     {
+      "name": "Arena-Live-OS-windows.zip",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/Arena-Live-OS-windows.zip",
+      "size": 4222473,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "53d8a6c921b4ff639d0ace677dea60325a2a6c7fd680ecc456d299ce6e6d13fc"
+     },
+     {
+      "name": "ArenaRadar-Setup-1.4.0.exe",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup-1.4.0.exe",
+      "size": 24415325,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
+     },
+     {
+      "name": "ArenaRadar-Setup.exe",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup.exe",
+      "size": 24415325,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
+     },
+     {
+      "name": "ArenaRadar-windows.zip",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-windows.zip",
+      "size": 36393139,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "983e91c817a5697cbe6157ad4e9446d67e26f7c50e99712a1ef51390debab196"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v1.4.0",
+      "date": "2026-11-18T22:31:38Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
+      "pre": false,
+      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…"
+     },
+     {
+      "tag": "v1.3.0",
+      "date": "2026-11-18T21:45:16Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.3.0",
+      "pre": false,
+      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [
+    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/panel.png",
+    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/yayinlar.png",
+    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/sandik.png"
+   ],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    40,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "BabelOS",
+   "url": "https://github.com/CehennemGibiyim/BabelOS",
+   "description": "BabelOS Yapay Zeka Destekli İşletim Sistemi ",
+   "readme": "Sürümleme: sürümler vX.Y.Z git etiketiyle yayınlanır. Etiket push edilince release.yml ISO + .deb + .exe derler, SHA256SUMS üretir ve tek bir GitHub Release'e yükler.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 1310422,
+    "CSS": 51280,
+    "JavaScript": 19225,
+    "HTML": 2341
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-12T23:53:30Z",
+   "pushed_at": "2026-12-18T18:54:59Z",
+   "homepage": "CehennemGibiyim.github.io/BabelOS",
+   "site": "https://CehennemGibiyim.github.io/BabelOS",
+   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/build/icon.png",
+   "release": {
+    "tag": "v0.11.0",
+    "name": "BabelOS v0.11.0",
+    "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0",
+    "pre": false,
+    "date": "2026-12-15T22:45:50Z",
+    "notes": "What's Changed\n BabelOS web yayını ve yerel AI iyileştirmeleri by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/1\n Tarayıcı testleri ve güvenli ISO hazırlığı by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/2\n Sanal disk veri güvenliği ve yedek geri yükleme by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/3\n BabelOS için ayrıntıl…",
+    "downloadsTotal": 3,
+    "assets": [
+     {
+      "name": "babelos-desktop_0.11.0_amd64.deb",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.11.0/babelos-desktop_0.11.0_amd64.deb",
+      "size": 106964544,
+      "downloads": 0,
+      "os": "linux",
+      "sha256": "e17a4a5bc6539110dad2ff4db1fbb31cfd5fd3a63b60289c41a7c7964353cb61"
+     },
+     {
+      "name": "BabelOS.Setup.0.11.0.exe",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.11.0/BabelOS.Setup.0.11.0.exe",
+      "size": 126566442,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "c8b5530c255ffee9c29a90f028b658cb740d2758310ea3bf217522fe53083298"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v0.11.0",
+      "date": "2026-12-15T22:45:50Z",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0",
+      "pre": false,
+      "notes": "What's Changed\n BabelOS web yayını ve yerel AI iyileştirmeleri by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/1\n Tarayıcı testleri ve güvenli ISO hazırlığı by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/2\n Sanal disk veri güvenliği ve yedek geri yükleme by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/3\n BabelOS için ayrıntıl…"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [
+    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/src/assets/apps/babel.webp",
+    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/docs/babelos-desktop.webp"
+   ],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    201
+   ]
+  },
+  {
+   "name": "TikTokV1",
+   "url": "https://github.com/CehennemGibiyim/TikTokV1",
+   "description": "",
+   "readme": "TikTok LIVE'da düşen sandık / zarf / portal kutularını yakalar, filtreler ve geri sayımla listeler. Üç parça:",
+   "language": "JavaScript",
+   "langs": {
+    "JavaScript": 22324,
+    "CSS": 1796,
+    "HTML": 1237,
+    "Batchfile": 278
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-16T23:05:38Z",
+   "pushed_at": "2026-12-18T18:41:59Z",
+   "homepage": "",
+   "site": "https://cehennemgibiyim.github.io/TikTokV1/",
+   "icon": "",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": []
+  },
+  {
+   "name": "ArenaViewer",
+   "url": "https://github.com/CehennemGibiyim/ArenaViewer",
+   "description": "WebLink",
+   "readme": "ATIKVIEWER; DICOM görüntüleme, kesit kesit yapay zekâ destekli inceleme ve yapısal radyoloji raporu üretimini tek ekranda toplayan, Next.js (App Router) + PostgreSQL…",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 9206626,
+    "Python": 221822,
+    "JavaScript": 188614,
+    "Shell": 46119,
+    "PowerShell": 45725,
+    "CSS": 15750,
+    "Dockerfile": 4996,
+    "Inno Setup": 2774,
+    "HTML": 1377,
+    "Batchfile": 1059
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-23T00:22:22Z",
+   "pushed_at": "2026-12-18T18:21:23Z",
+   "homepage": "https://cehennemgibiyim.github.io/ArenaViewer/",
+   "site": "https://cehennemgibiyim.github.io/ArenaViewer/",
+   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/ArenaViewer/main/public/icons/icon-192.png",
    "release": null,
    "files": [],
    "shots": [],
@@ -294,7 +449,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-18T19:13:49Z",
-   "pushed_at": "2026-12-18T11:12:51Z",
+   "pushed_at": "2026-12-18T16:50:26Z",
    "homepage": "",
    "site": "https://cehennemgibiyim.github.io/ArenaSol/",
    "icon": "data:image/svg+xml,<svg xmlns=",
@@ -362,122 +517,6 @@
      }
     ]
    },
-   "files": [],
-   "shots": [],
-   "activity": []
-  },
-  {
-   "name": "TikTokV1",
-   "url": "https://github.com/CehennemGibiyim/TikTokV1",
-   "description": "",
-   "readme": "TikTok LIVE'da düşen sandık / zarf / portal kutularını yakalar, filtreler ve geri sayımla listeler. Üç parça:",
-   "language": "JavaScript",
-   "langs": {
-    "JavaScript": 22324,
-    "CSS": 1796,
-    "HTML": 1237,
-    "Batchfile": 278
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-16T23:05:38Z",
-   "pushed_at": "2026-12-18T08:48:04Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/TikTokV1/",
-   "icon": "",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": []
-  },
-  {
-   "name": "BabelOS",
-   "url": "https://github.com/CehennemGibiyim/BabelOS",
-   "description": "BabelOS Yapay Zeka Destekli İşletim Sistemi ",
-   "readme": "Sürümleme: sürümler vX.Y.Z git etiketiyle yayınlanır. Etiket push edilince release.yml ISO + .deb + .exe derler, SHA256SUMS üretir ve tek bir GitHub Release'e yükler.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 1310422,
-    "CSS": 51280,
-    "JavaScript": 19225,
-    "HTML": 2341
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-12T23:53:30Z",
-   "pushed_at": "2026-12-18T05:46:31Z",
-   "homepage": "CehennemGibiyim.github.io/BabelOS",
-   "site": "https://CehennemGibiyim.github.io/BabelOS",
-   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/build/icon.png",
-   "release": {
-    "tag": "v0.11.0",
-    "name": "BabelOS v0.11.0",
-    "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0",
-    "pre": false,
-    "date": "2026-12-15T22:45:50Z",
-    "notes": "What's Changed\n BabelOS web yayını ve yerel AI iyileştirmeleri by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/1\n Tarayıcı testleri ve güvenli ISO hazırlığı by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/2\n Sanal disk veri güvenliği ve yedek geri yükleme by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/3\n BabelOS için ayrıntıl…",
-    "downloadsTotal": 3,
-    "assets": [
-     {
-      "name": "babelos-desktop_0.11.0_amd64.deb",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.11.0/babelos-desktop_0.11.0_amd64.deb",
-      "size": 106964544,
-      "downloads": 0,
-      "os": "linux",
-      "sha256": "e17a4a5bc6539110dad2ff4db1fbb31cfd5fd3a63b60289c41a7c7964353cb61"
-     },
-     {
-      "name": "BabelOS.Setup.0.11.0.exe",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.11.0/BabelOS.Setup.0.11.0.exe",
-      "size": 126566442,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "c8b5530c255ffee9c29a90f028b658cb740d2758310ea3bf217522fe53083298"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v0.11.0",
-      "date": "2026-12-15T22:45:50Z",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0",
-      "pre": false,
-      "notes": "What's Changed\n BabelOS web yayını ve yerel AI iyileştirmeleri by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/1\n Tarayıcı testleri ve güvenli ISO hazırlığı by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/2\n Sanal disk veri güvenliği ve yedek geri yükleme by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/3\n BabelOS için ayrıntıl…"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [
-    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/src/assets/apps/babel.webp",
-    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/docs/babelos-desktop.webp"
-   ],
-   "activity": []
-  },
-  {
-   "name": "ArenaViewer",
-   "url": "https://github.com/CehennemGibiyim/ArenaViewer",
-   "description": "WebLink",
-   "readme": "ATIKVIEWER; DICOM görüntüleme, kesit kesit yapay zekâ destekli inceleme ve yapısal radyoloji raporu üretimini tek ekranda toplayan, Next.js (App Router) + PostgreSQL…",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 9198916,
-    "Python": 221822,
-    "JavaScript": 188614,
-    "PowerShell": 45725,
-    "Shell": 43514,
-    "CSS": 15750,
-    "Dockerfile": 4996,
-    "Inno Setup": 2774,
-    "HTML": 1377,
-    "Batchfile": 1059
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-23T00:22:22Z",
-   "pushed_at": "2026-12-18T05:37:39Z",
-   "homepage": "https://cehennemgibiyim.github.io/ArenaViewer/",
-   "site": "https://cehennemgibiyim.github.io/ArenaViewer/",
-   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/ArenaViewer/main/public/icons/icon-192.png",
-   "release": null,
    "files": [],
    "shots": [],
    "activity": []
@@ -572,7 +611,20 @@
    },
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    14,
+    0,
+    0,
+    0,
+    7,
+    5,
+    0,
+    2,
+    6,
+    44,
+    0
+   ]
   },
   {
    "name": "DeepLearning",
@@ -595,7 +647,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    17,
+    7,
+    0
+   ]
   },
   {
    "name": "AtikViewer",
@@ -659,7 +724,20 @@
    },
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "StockManager",
@@ -726,7 +804,20 @@
    "shots": [
     "https://raw.githubusercontent.com/CehennemGibiyim/StockManager/main/assets/help/dashboard.png"
    ],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    14,
+    0,
+    0,
+    10,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "AtikViewer0",
@@ -754,7 +845,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    19,
+    0,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "SecurityPoint",
@@ -834,7 +938,20 @@
    },
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    10,
+    4,
+    0,
+    0,
+    6,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "sms",
@@ -887,7 +1004,20 @@
    },
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    15,
+    3,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "test2",
@@ -911,7 +1041,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "HastanePYD",
@@ -934,7 +1077,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    24,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "PersonelPuantajSistemi",
@@ -957,7 +1113,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "08Analiz",
@@ -999,7 +1168,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "AtikAnaliz",
@@ -1026,7 +1208,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "test1",
@@ -1050,7 +1245,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "TEST",
@@ -1071,7 +1279,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "PatientSelection",
@@ -1094,7 +1315,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "AtikRemoteManager",
@@ -1113,7 +1347,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   {
    "name": "taksi-bremerhaven",
@@ -1134,7 +1381,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   }
  ]
 }
