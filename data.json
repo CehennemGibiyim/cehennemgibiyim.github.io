@@ -1,9 +1,33 @@
 {
- "generated": "2026-12-19T20:36:28.536Z",
+ "generated": "2026-12-19T23:32:09.703Z",
  "user": "CehennemGibiyim",
  "hide": [],
  "descriptions": {},
  "repos": [
+  {
+   "name": "TikTokV1",
+   "url": "https://github.com/CehennemGibiyim/TikTokV1",
+   "description": "",
+   "readme": "TikTok LIVE'da düşen sandık / zarf / portal kutularını yakalar, filtreler ve geri sayımla listeler. Üç parça:",
+   "language": "JavaScript",
+   "langs": {
+    "JavaScript": 22324,
+    "CSS": 1796,
+    "HTML": 1237,
+    "Batchfile": 278
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-16T23:05:38Z",
+   "pushed_at": "2026-12-19T23:32:06Z",
+   "homepage": "",
+   "site": "https://cehennemgibiyim.github.io/TikTokV1/",
+   "icon": "",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": []
+  },
   {
    "name": "HisseBildirimSistemi",
    "url": "https://github.com/CehennemGibiyim/HisseBildirimSistemi",
@@ -18,7 +42,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-06T04:26:08Z",
-   "pushed_at": "2026-12-19T20:34:43Z",
+   "pushed_at": "2026-12-19T23:31:00Z",
    "homepage": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
    "site": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
    "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/HisseBildirimSistemi@main/app/icon.svg",
@@ -59,7 +83,7 @@
    "topics": [],
    "stars": 5,
    "created_at": "2026-03-21T00:10:55Z",
-   "pushed_at": "2026-12-19T20:33:08Z",
+   "pushed_at": "2026-12-19T23:29:24Z",
    "homepage": "https://cehennemgibiyim.github.io/AoT-PNASF/",
    "site": "https://cehennemgibiyim.github.io/AoT-PNASF/",
    "icon": "https://raw.githubusercontent.com/CehennemGibiyim/AoT-PNASF/main/desktop/electron/build/icon.png",
@@ -144,30 +168,6 @@
    "activity": []
   },
   {
-   "name": "TikTokV1",
-   "url": "https://github.com/CehennemGibiyim/TikTokV1",
-   "description": "",
-   "readme": "TikTok LIVE'da düşen sandık / zarf / portal kutularını yakalar, filtreler ve geri sayımla listeler. Üç parça:",
-   "language": "JavaScript",
-   "langs": {
-    "JavaScript": 22324,
-    "CSS": 1796,
-    "HTML": 1237,
-    "Batchfile": 278
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-16T23:05:38Z",
-   "pushed_at": "2026-12-19T20:32:18Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/TikTokV1/",
-   "icon": "",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": []
-  },
-  {
    "name": "TikTok",
    "url": "https://github.com/CehennemGibiyim/TikTok",
    "description": "cehennemgibiyim.github.io/TikTok",
@@ -183,7 +183,7 @@
    "topics": [],
    "stars": 1,
    "created_at": "2026-02-14T20:53:52Z",
-   "pushed_at": "2026-12-19T19:58:31Z",
+   "pushed_at": "2026-12-19T23:27:27Z",
    "homepage": "https://cehennemgibiyim.github.io/TikTok",
    "site": "https://cehennemgibiyim.github.io/TikTok",
    "icon": "",
@@ -243,7 +243,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-18T19:13:49Z",
-   "pushed_at": "2026-12-19T19:20:43Z",
+   "pushed_at": "2026-12-19T22:25:51Z",
    "homepage": "",
    "site": "https://cehennemgibiyim.github.io/ArenaSol/",
    "icon": "data:image/svg+xml,<svg xmlns=",
@@ -316,6 +316,108 @@
    "activity": []
   },
   {
+   "name": "ArenaSag",
+   "url": "https://github.com/CehennemGibiyim/ArenaSag",
+   "description": "",
+   "readme": "TikTok LIVE ajansları için sürekli çalışan radar, canlı yayın ağı ve Windows bildirim uygulaması.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 708261,
+    "JavaScript": 300632,
+    "HTML": 102175,
+    "CSS": 32014,
+    "PowerShell": 7885,
+    "NSIS": 4027,
+    "Batchfile": 1668
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-18T18:48:43Z",
+   "pushed_at": "2026-12-19T20:46:29Z",
+   "homepage": "",
+   "site": "https://cehennemgibiyim.github.io/ArenaSag/",
+   "icon": "",
+   "release": {
+    "tag": "v1.4.0",
+    "name": "Arena Radar v1.4.0",
+    "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
+    "pre": false,
+    "date": "2026-11-18T22:31:38Z",
+    "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…",
+    "downloadsTotal": 6,
+    "assets": [
+     {
+      "name": "Arena-Live-OS-windows.zip",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/Arena-Live-OS-windows.zip",
+      "size": 4222473,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "53d8a6c921b4ff639d0ace677dea60325a2a6c7fd680ecc456d299ce6e6d13fc"
+     },
+     {
+      "name": "ArenaRadar-Setup-1.4.0.exe",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup-1.4.0.exe",
+      "size": 24415325,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
+     },
+     {
+      "name": "ArenaRadar-Setup.exe",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup.exe",
+      "size": 24415325,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
+     },
+     {
+      "name": "ArenaRadar-windows.zip",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-windows.zip",
+      "size": 36393139,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "983e91c817a5697cbe6157ad4e9446d67e26f7c50e99712a1ef51390debab196"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v1.4.0",
+      "date": "2026-11-18T22:31:38Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
+      "pre": false,
+      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…"
+     },
+     {
+      "tag": "v1.3.0",
+      "date": "2026-11-18T21:45:16Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.3.0",
+      "pre": false,
+      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [
+    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/panel.png",
+    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/yayinlar.png",
+    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/sandik.png"
+   ],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    40,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  {
    "name": "ArenaViewer",
    "url": "https://github.com/CehennemGibiyim/ArenaViewer",
    "description": "WebLink",
@@ -343,7 +445,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    213,
+    75,
+    124,
+    82
+   ]
   },
   {
    "name": "Personel26",
@@ -435,108 +550,19 @@
    },
    "files": [],
    "shots": [],
-   "activity": []
-  },
-  {
-   "name": "ArenaSag",
-   "url": "https://github.com/CehennemGibiyim/ArenaSag",
-   "description": "",
-   "readme": "TikTok LIVE ajansları için sürekli çalışan radar, canlı yayın ağı ve Windows bildirim uygulaması.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 708261,
-    "JavaScript": 300632,
-    "HTML": 102175,
-    "CSS": 32014,
-    "PowerShell": 7885,
-    "NSIS": 4027,
-    "Batchfile": 1668
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-18T18:48:43Z",
-   "pushed_at": "2026-12-19T17:52:17Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/ArenaSag/",
-   "icon": "",
-   "release": {
-    "tag": "v1.4.0",
-    "name": "Arena Radar v1.4.0",
-    "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
-    "pre": false,
-    "date": "2026-11-18T22:31:38Z",
-    "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…",
-    "downloadsTotal": 6,
-    "assets": [
-     {
-      "name": "Arena-Live-OS-windows.zip",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/Arena-Live-OS-windows.zip",
-      "size": 4222473,
-      "downloads": 0,
-      "os": "windows",
-      "sha256": "53d8a6c921b4ff639d0ace677dea60325a2a6c7fd680ecc456d299ce6e6d13fc"
-     },
-     {
-      "name": "ArenaRadar-Setup-1.4.0.exe",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup-1.4.0.exe",
-      "size": 24415325,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
-     },
-     {
-      "name": "ArenaRadar-Setup.exe",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup.exe",
-      "size": 24415325,
-      "downloads": 0,
-      "os": "windows",
-      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
-     },
-     {
-      "name": "ArenaRadar-windows.zip",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-windows.zip",
-      "size": 36393139,
-      "downloads": 0,
-      "os": "windows",
-      "sha256": "983e91c817a5697cbe6157ad4e9446d67e26f7c50e99712a1ef51390debab196"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v1.4.0",
-      "date": "2026-11-18T22:31:38Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
-      "pre": false,
-      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…"
-     },
-     {
-      "tag": "v1.3.0",
-      "date": "2026-11-18T21:45:16Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.3.0",
-      "pre": false,
-      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [
-    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/panel.png",
-    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/yayinlar.png",
-    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/sandik.png"
-   ],
    "activity": [
     0,
+    14,
     0,
     0,
     0,
+    7,
+    5,
     0,
-    0,
-    0,
-    40,
-    4,
-    0,
-    0,
-    0
+    2,
+    6,
+    44,
+    25
    ]
   },
   {
