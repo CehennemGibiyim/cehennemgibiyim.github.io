@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T02:22:03.315Z",
+ "generated": "2026-12-20T08:39:17.911Z",
  "user": "CehennemGibiyim",
  "hide": [],
  "descriptions": {},
@@ -11,34 +11,21 @@
    "readme": "Nasdaq hisselerini tarar, %10–%50 arası hareket eşiğini aşanları sinyal olarak listeler ve haber manşetlerini duygu analizinden geçirir.",
    "language": "TypeScript",
    "langs": {
-    "TypeScript": 81112,
-    "CSS": 43264,
-    "JavaScript": 13121
+    "TypeScript": 99844,
+    "CSS": 45942,
+    "JavaScript": 23844
    },
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-06T04:26:08Z",
-   "pushed_at": "2026-12-20T02:21:00Z",
+   "pushed_at": "2026-12-20T08:37:32Z",
    "homepage": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
    "site": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
    "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/HisseBildirimSistemi@main/app/icon.svg",
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    19,
-    4,
-    11,
-    0,
-    9,
-    2,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "TikTok",
@@ -56,7 +43,7 @@
    "topics": [],
    "stars": 1,
    "created_at": "2026-02-14T20:53:52Z",
-   "pushed_at": "2026-12-20T02:19:02Z",
+   "pushed_at": "2026-12-20T08:34:05Z",
    "homepage": "https://cehennemgibiyim.github.io/TikTok",
    "site": "https://cehennemgibiyim.github.io/TikTok",
    "icon": "",
@@ -100,14 +87,103 @@
    "activity": []
   },
   {
+   "name": "ArenaSag",
+   "url": "https://github.com/CehennemGibiyim/ArenaSag",
+   "description": "",
+   "readme": "TikTok LIVE ajansları için sürekli çalışan radar, canlı yayın ağı ve Windows bildirim uygulaması.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 708261,
+    "JavaScript": 300632,
+    "HTML": 102175,
+    "CSS": 32014,
+    "PowerShell": 7885,
+    "NSIS": 4027,
+    "Batchfile": 1668
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-18T18:48:43Z",
+   "pushed_at": "2026-12-20T08:33:39Z",
+   "homepage": "",
+   "site": "https://cehennemgibiyim.github.io/ArenaSag/",
+   "icon": "",
+   "release": {
+    "tag": "v1.4.0",
+    "name": "Arena Radar v1.4.0",
+    "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
+    "pre": false,
+    "date": "2026-11-18T22:31:38Z",
+    "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…",
+    "downloadsTotal": 6,
+    "assets": [
+     {
+      "name": "Arena-Live-OS-windows.zip",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/Arena-Live-OS-windows.zip",
+      "size": 4222473,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "53d8a6c921b4ff639d0ace677dea60325a2a6c7fd680ecc456d299ce6e6d13fc"
+     },
+     {
+      "name": "ArenaRadar-Setup-1.4.0.exe",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup-1.4.0.exe",
+      "size": 24415325,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
+     },
+     {
+      "name": "ArenaRadar-Setup.exe",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup.exe",
+      "size": 24415325,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
+     },
+     {
+      "name": "ArenaRadar-windows.zip",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-windows.zip",
+      "size": 36393139,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "983e91c817a5697cbe6157ad4e9446d67e26f7c50e99712a1ef51390debab196"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v1.4.0",
+      "date": "2026-11-18T22:31:38Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
+      "pre": false,
+      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…"
+     },
+     {
+      "tag": "v1.3.0",
+      "date": "2026-11-18T21:45:16Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.3.0",
+      "pre": false,
+      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [
+    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/panel.png",
+    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/yayinlar.png",
+    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/sandik.png"
+   ],
+   "activity": []
+  },
+  {
    "name": "AoT-PNASF",
    "url": "https://github.com/CehennemGibiyim/AoT-PNASF",
    "description": "Albion Online Tools · Powered Nexus & AI Smart Feed",
    "readme": "Türkiye'nin #1 AI Destekli Albion Online Platformu",
    "language": "TypeScript",
    "langs": {
-    "TypeScript": 961323,
-    "JavaScript": 359787,
+    "TypeScript": 961321,
+    "JavaScript": 355937,
     "CSS": 98214,
     "HTML": 83328,
     "Python": 13397,
@@ -118,7 +194,7 @@
    "topics": [],
    "stars": 5,
    "created_at": "2026-03-21T00:10:55Z",
-   "pushed_at": "2026-12-20T02:18:56Z",
+   "pushed_at": "2026-12-20T08:29:24Z",
    "homepage": "https://cehennemgibiyim.github.io/AoT-PNASF/",
    "site": "https://cehennemgibiyim.github.io/AoT-PNASF/",
    "icon": "https://raw.githubusercontent.com/CehennemGibiyim/AoT-PNASF/main/desktop/electron/build/icon.png",
@@ -203,6 +279,190 @@
    "activity": []
   },
   {
+   "name": "BabelOS",
+   "url": "https://github.com/CehennemGibiyim/BabelOS",
+   "description": "BabelOS Yapay Zeka Destekli İşletim Sistemi ",
+   "readme": "Sürümleme: sürümler vX.Y.Z git etiketiyle yayınlanır. Etiket push edilince release.yml ISO + .deb + .exe derler, SHA256SUMS üretir ve tek bir GitHub Release'e yükler.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 1397632,
+    "CSS": 52925,
+    "JavaScript": 19225,
+    "HTML": 2341
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-12T23:53:30Z",
+   "pushed_at": "2026-12-20T07:24:02Z",
+   "homepage": "CehennemGibiyim.github.io/BabelOS",
+   "site": "https://CehennemGibiyim.github.io/BabelOS",
+   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/build/icon.png",
+   "release": {
+    "tag": "v0.11.0",
+    "name": "BabelOS v0.11.0",
+    "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0",
+    "pre": false,
+    "date": "2026-12-15T22:45:50Z",
+    "notes": "What's Changed\n BabelOS web yayını ve yerel AI iyileştirmeleri by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/1\n Tarayıcı testleri ve güvenli ISO hazırlığı by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/2\n Sanal disk veri güvenliği ve yedek geri yükleme by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/3\n BabelOS için ayrıntıl…",
+    "downloadsTotal": 3,
+    "assets": [
+     {
+      "name": "babelos-desktop_0.11.0_amd64.deb",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.11.0/babelos-desktop_0.11.0_amd64.deb",
+      "size": 106964544,
+      "downloads": 0,
+      "os": "linux",
+      "sha256": "e17a4a5bc6539110dad2ff4db1fbb31cfd5fd3a63b60289c41a7c7964353cb61"
+     },
+     {
+      "name": "BabelOS.Setup.0.11.0.exe",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.11.0/BabelOS.Setup.0.11.0.exe",
+      "size": 126566442,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "c8b5530c255ffee9c29a90f028b658cb740d2758310ea3bf217522fe53083298"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v0.11.0",
+      "date": "2026-12-15T22:45:50Z",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0",
+      "pre": false,
+      "notes": "What's Changed\n BabelOS web yayını ve yerel AI iyileştirmeleri by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/1\n Tarayıcı testleri ve güvenli ISO hazırlığı by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/2\n Sanal disk veri güvenliği ve yedek geri yükleme by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/3\n BabelOS için ayrıntıl…"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [
+    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/src/assets/apps/babel.webp",
+    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/docs/babelos-desktop.webp"
+   ],
+   "activity": []
+  },
+  {
+   "name": "ArenaViewer",
+   "url": "https://github.com/CehennemGibiyim/ArenaViewer",
+   "description": "WebLink",
+   "readme": "ATIKVIEWER; DICOM görüntüleme, kesit kesit yapay zekâ destekli inceleme ve yapısal radyoloji raporu üretimini tek ekranda toplayan, Next.js (App Router) + PostgreSQL…",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 9214579,
+    "Python": 298480,
+    "JavaScript": 194369,
+    "Shell": 48617,
+    "PowerShell": 45725,
+    "CSS": 15750,
+    "Dockerfile": 4996,
+    "Inno Setup": 2774,
+    "HTML": 1377,
+    "Batchfile": 1059
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-23T00:22:22Z",
+   "pushed_at": "2026-12-20T07:14:29Z",
+   "homepage": "https://cehennemgibiyim.github.io/ArenaViewer/",
+   "site": "https://cehennemgibiyim.github.io/ArenaViewer/",
+   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/ArenaViewer/main/public/icons/icon-192.png",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": []
+  },
+  {
+   "name": "Personel26",
+   "url": "https://github.com/CehennemGibiyim/Personel26",
+   "description": "",
+   "readme": "Sağlık kuruluşları için personel, nöbet (vardiya), puantaj, izin ve raporlama süreçlerini tek panelden yöneten web uygulaması.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 1055765,
+    "JavaScript": 413012,
+    "CSS": 104344,
+    "PowerShell": 74206,
+    "HTML": 67768,
+    "Shell": 8036,
+    "Inno Setup": 3953,
+    "PLpgSQL": 1194,
+    "Batchfile": 543
+   },
+   "topics": [],
+   "stars": 2,
+   "created_at": "2026-10-07T06:22:04Z",
+   "pushed_at": "2026-12-20T07:10:11Z",
+   "homepage": "https://cehennemgibiyim.github.io/Personel26",
+   "site": "https://cehennemgibiyim.github.io/Personel26",
+   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/Personel26/main/src/app/icon.png",
+   "release": {
+    "tag": "v1.8.6",
+    "name": "Personel26 1.8.6",
+    "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.6",
+    "pre": false,
+    "date": "2026-12-11T10:52:43Z",
+    "notes": "Personel26 1.8.6 — Açılış ekranı ikonu ve kısayol ikonlarının zorla yenilenmesi\nTür: fix\n- Açılış (yükleniyor) penceresinde artık P26 yazısı yerine yeni program ikonu görünür.\n- Güncellemeden sonra masaüstü, Başlat menüsü ve görev çubuğundaki kısayol ikonları zorla yenilenir; eski ikon önbellekte kalmaz.\n- Personel26 Kaldır kısayolu da yeni ikonu taşır.\nGüncelleme\n- Otomatik: Uygulamada Ayarlar…",
+    "downloadsTotal": 267,
+    "assets": [
+     {
+      "name": "Personel26-Kurulum.exe",
+      "url": "https://github.com/CehennemGibiyim/Personel26/releases/download/v1.8.6/Personel26-Kurulum.exe",
+      "size": 170349930,
+      "downloads": 3,
+      "os": "windows",
+      "sha256": "bb7970457c9fbab6870d60e7ace394596fc4d01a61c8eba41227661071874a62"
+     },
+     {
+      "name": "Personel26-Portable.zip",
+      "url": "https://github.com/CehennemGibiyim/Personel26/releases/download/v1.8.6/Personel26-Portable.zip",
+      "size": 254632521,
+      "downloads": 2,
+      "os": "other",
+      "sha256": "547196002ccd8464e490e763b54e2f4dbc1f3935e7772002de5be211eae60267"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v1.8.6",
+      "date": "2026-12-11T10:52:43Z",
+      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.6",
+      "pre": false,
+      "notes": "Personel26 1.8.6 — Açılış ekranı ikonu ve kısayol ikonlarının zorla yenilenmesi\nTür: fix\n- Açılış (yükleniyor) penceresinde artık P26 yazısı yerine yeni program ikonu görünür.\n- Güncellemeden sonra masaüstü, Başlat menüsü ve görev çubuğundaki kısayol ikonları zorla yenilenir; eski ikon önbellekte kalmaz.\n- Personel26 Kaldır kısayolu da yeni ikonu taşır.\nGüncelleme\n- Otomatik: Uygulamada Ayarlar…"
+     },
+     {
+      "tag": "v1.8.5",
+      "date": "2026-12-11T10:17:06Z",
+      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.5",
+      "pre": false,
+      "notes": "Personel26 1.8.5 — Yeni program ikonu\nTür: feature\n- Program ikonu yenilendi: puantaj çizelgesi, saat ve nöbet döngüsü simgesini taşıyan yeni ikon masaüstü kısayolunda, Başlat menüsünde, kurulum dosyasında ve panel sekmesinde görünür.\n- İkon yazısız ve zemini şeffaftır; masaüstü ve görev çubuğu boyutlarında (16, 24, 32, 48, 64, 128 ve 256 piksel) net görünecek biçimde üretildi.\n- Kurulum ve gün…"
+     },
+     {
+      "tag": "v1.8.4",
+      "date": "2026-12-11T08:01:24Z",
+      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.4",
+      "pre": false,
+      "notes": "Personel26 1.8.4 — Takılan güncellemede zaman aşımı ve kurulum dosyası önerisi\nTür: fix\n- Güncelleme kapanış sırasında 3 dakikadan uzun sürerse panel artık takılı kalmaz; zaman aşımı uyarısı ve kurulum dosyası bağlantısı gösterilir.\n- Uyarı çıksa da durum izlenmeye devam eder; güncelleme gecikmeli de olsa tamamlanırsa uyarı kalkar ve sayfa kendini yeniler.\n- Güncelleme başarısız olursa hata kut…"
+     },
+     {
+      "tag": "v1.8.3",
+      "date": "2026-12-10T01:53:57Z",
+      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.3",
+      "pre": false,
+      "notes": "Personel26 1.8.3 — Eski sürümler için elle kurulum uyarısı\nTür: fix\n- 1.8.0 ve 1.8.1 kullanıcıları: bu sürümler kendi kendine güncellenemediği için kurulum dosyasını bir kez elle çalıştırmanız gerekir. Sonraki sürümler otomatik kurulur.\n- Panel, kurulu sürüm 1.8.2'den eskiyse altta kısa bir uyarı gösterir ve kurulum dosyasına bağlantı verir.\n- Otomatik güncelleme düzeltmeleri bu sürümde de vard…"
+     },
+     {
+      "tag": "v1.8.2",
+      "date": "2026-12-10T01:03:42Z",
+      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.2",
+      "pre": false,
+      "notes": "Personel26 1.8.2 — Otomatik güncelleme artık gerçekten kuruluyor\nTür: fix\n- Panel açılınca yeni sürüm kendi kendine kuruluyor; güncelleme yardımcı süreci artık uygulama kapanınca durmuyor.\n- Panel açıkken çalışan Personel26.exe dosyası güncelleme sırasında yana alınıyor; dosya kilidi yüzünden geri alınan kurulum sorunu giderildi.\n- Windows testlerine uçtan uca otomatik güncelleme senaryosu ekle…"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [],
+   "activity": []
+  },
+  {
    "name": "ArenaSol",
    "url": "https://github.com/CehennemGibiyim/ArenaSol",
    "description": "",
@@ -219,7 +479,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-18T19:13:49Z",
-   "pushed_at": "2026-12-20T01:20:10Z",
+   "pushed_at": "2026-12-20T06:44:16Z",
    "homepage": "",
    "site": "https://cehennemgibiyim.github.io/ArenaSol/",
    "icon": "data:image/svg+xml,<svg xmlns=",
@@ -292,108 +552,6 @@
    "activity": []
   },
   {
-   "name": "ArenaSag",
-   "url": "https://github.com/CehennemGibiyim/ArenaSag",
-   "description": "",
-   "readme": "TikTok LIVE ajansları için sürekli çalışan radar, canlı yayın ağı ve Windows bildirim uygulaması.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 708261,
-    "JavaScript": 300632,
-    "HTML": 102175,
-    "CSS": 32014,
-    "PowerShell": 7885,
-    "NSIS": 4027,
-    "Batchfile": 1668
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-18T18:48:43Z",
-   "pushed_at": "2026-12-19T23:39:40Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/ArenaSag/",
-   "icon": "",
-   "release": {
-    "tag": "v1.4.0",
-    "name": "Arena Radar v1.4.0",
-    "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
-    "pre": false,
-    "date": "2026-11-18T22:31:38Z",
-    "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…",
-    "downloadsTotal": 6,
-    "assets": [
-     {
-      "name": "Arena-Live-OS-windows.zip",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/Arena-Live-OS-windows.zip",
-      "size": 4222473,
-      "downloads": 0,
-      "os": "windows",
-      "sha256": "53d8a6c921b4ff639d0ace677dea60325a2a6c7fd680ecc456d299ce6e6d13fc"
-     },
-     {
-      "name": "ArenaRadar-Setup-1.4.0.exe",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup-1.4.0.exe",
-      "size": 24415325,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
-     },
-     {
-      "name": "ArenaRadar-Setup.exe",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup.exe",
-      "size": 24415325,
-      "downloads": 0,
-      "os": "windows",
-      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
-     },
-     {
-      "name": "ArenaRadar-windows.zip",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-windows.zip",
-      "size": 36393139,
-      "downloads": 0,
-      "os": "windows",
-      "sha256": "983e91c817a5697cbe6157ad4e9446d67e26f7c50e99712a1ef51390debab196"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v1.4.0",
-      "date": "2026-11-18T22:31:38Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
-      "pre": false,
-      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…"
-     },
-     {
-      "tag": "v1.3.0",
-      "date": "2026-11-18T21:45:16Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.3.0",
-      "pre": false,
-      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [
-    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/panel.png",
-    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/yayinlar.png",
-    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/sandik.png"
-   ],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    40,
-    4,
-    0,
-    0,
-    0
-   ]
-  },
-  {
    "name": "TikTokV1",
    "url": "https://github.com/CehennemGibiyim/TikTokV1",
    "description": "",
@@ -408,250 +566,14 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-16T23:05:38Z",
-   "pushed_at": "2026-12-19T23:32:06Z",
+   "pushed_at": "2026-12-20T04:45:14Z",
    "homepage": "",
    "site": "https://cehennemgibiyim.github.io/TikTokV1/",
    "icon": "",
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    397,
-    478,
-    423,
-    243,
-    502
-   ]
-  },
-  {
-   "name": "ArenaViewer",
-   "url": "https://github.com/CehennemGibiyim/ArenaViewer",
-   "description": "WebLink",
-   "readme": "ATIKVIEWER; DICOM görüntüleme, kesit kesit yapay zekâ destekli inceleme ve yapısal radyoloji raporu üretimini tek ekranda toplayan, Next.js (App Router) + PostgreSQL…",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 9210708,
-    "Python": 298235,
-    "JavaScript": 194369,
-    "Shell": 48617,
-    "PowerShell": 45725,
-    "CSS": 15750,
-    "Dockerfile": 4996,
-    "Inno Setup": 2774,
-    "HTML": 1377,
-    "Batchfile": 1059
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-23T00:22:22Z",
-   "pushed_at": "2026-12-19T18:25:13Z",
-   "homepage": "https://cehennemgibiyim.github.io/ArenaViewer/",
-   "site": "https://cehennemgibiyim.github.io/ArenaViewer/",
-   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/ArenaViewer/main/public/icons/icon-192.png",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    213,
-    75,
-    124,
-    82
-   ]
-  },
-  {
-   "name": "Personel26",
-   "url": "https://github.com/CehennemGibiyim/Personel26",
-   "description": "",
-   "readme": "Sağlık kuruluşları için personel, nöbet (vardiya), puantaj, izin ve raporlama süreçlerini tek panelden yöneten web uygulaması.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 983418,
-    "JavaScript": 367489,
-    "CSS": 103265,
-    "PowerShell": 74206,
-    "HTML": 67768,
-    "Shell": 7614,
-    "Inno Setup": 3953,
-    "PLpgSQL": 1194,
-    "Batchfile": 543
-   },
-   "topics": [],
-   "stars": 2,
-   "created_at": "2026-10-07T06:22:04Z",
-   "pushed_at": "2026-12-19T17:54:23Z",
-   "homepage": "https://cehennemgibiyim.github.io/Personel26",
-   "site": "https://cehennemgibiyim.github.io/Personel26",
-   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/Personel26/main/src/app/icon.png",
-   "release": {
-    "tag": "v1.8.6",
-    "name": "Personel26 1.8.6",
-    "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.6",
-    "pre": false,
-    "date": "2026-12-11T10:52:43Z",
-    "notes": "Personel26 1.8.6 — Açılış ekranı ikonu ve kısayol ikonlarının zorla yenilenmesi\nTür: fix\n- Açılış (yükleniyor) penceresinde artık P26 yazısı yerine yeni program ikonu görünür.\n- Güncellemeden sonra masaüstü, Başlat menüsü ve görev çubuğundaki kısayol ikonları zorla yenilenir; eski ikon önbellekte kalmaz.\n- Personel26 Kaldır kısayolu da yeni ikonu taşır.\nGüncelleme\n- Otomatik: Uygulamada Ayarlar…",
-    "downloadsTotal": 241,
-    "assets": [
-     {
-      "name": "Personel26-Kurulum.exe",
-      "url": "https://github.com/CehennemGibiyim/Personel26/releases/download/v1.8.6/Personel26-Kurulum.exe",
-      "size": 170349930,
-      "downloads": 3,
-      "os": "windows",
-      "sha256": "bb7970457c9fbab6870d60e7ace394596fc4d01a61c8eba41227661071874a62"
-     },
-     {
-      "name": "Personel26-Portable.zip",
-      "url": "https://github.com/CehennemGibiyim/Personel26/releases/download/v1.8.6/Personel26-Portable.zip",
-      "size": 254632521,
-      "downloads": 2,
-      "os": "other",
-      "sha256": "547196002ccd8464e490e763b54e2f4dbc1f3935e7772002de5be211eae60267"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v1.8.6",
-      "date": "2026-12-11T10:52:43Z",
-      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.6",
-      "pre": false,
-      "notes": "Personel26 1.8.6 — Açılış ekranı ikonu ve kısayol ikonlarının zorla yenilenmesi\nTür: fix\n- Açılış (yükleniyor) penceresinde artık P26 yazısı yerine yeni program ikonu görünür.\n- Güncellemeden sonra masaüstü, Başlat menüsü ve görev çubuğundaki kısayol ikonları zorla yenilenir; eski ikon önbellekte kalmaz.\n- Personel26 Kaldır kısayolu da yeni ikonu taşır.\nGüncelleme\n- Otomatik: Uygulamada Ayarlar…"
-     },
-     {
-      "tag": "v1.8.5",
-      "date": "2026-12-11T10:17:06Z",
-      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.5",
-      "pre": false,
-      "notes": "Personel26 1.8.5 — Yeni program ikonu\nTür: feature\n- Program ikonu yenilendi: puantaj çizelgesi, saat ve nöbet döngüsü simgesini taşıyan yeni ikon masaüstü kısayolunda, Başlat menüsünde, kurulum dosyasında ve panel sekmesinde görünür.\n- İkon yazısız ve zemini şeffaftır; masaüstü ve görev çubuğu boyutlarında (16, 24, 32, 48, 64, 128 ve 256 piksel) net görünecek biçimde üretildi.\n- Kurulum ve gün…"
-     },
-     {
-      "tag": "v1.8.4",
-      "date": "2026-12-11T08:01:24Z",
-      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.4",
-      "pre": false,
-      "notes": "Personel26 1.8.4 — Takılan güncellemede zaman aşımı ve kurulum dosyası önerisi\nTür: fix\n- Güncelleme kapanış sırasında 3 dakikadan uzun sürerse panel artık takılı kalmaz; zaman aşımı uyarısı ve kurulum dosyası bağlantısı gösterilir.\n- Uyarı çıksa da durum izlenmeye devam eder; güncelleme gecikmeli de olsa tamamlanırsa uyarı kalkar ve sayfa kendini yeniler.\n- Güncelleme başarısız olursa hata kut…"
-     },
-     {
-      "tag": "v1.8.3",
-      "date": "2026-12-10T01:53:57Z",
-      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.3",
-      "pre": false,
-      "notes": "Personel26 1.8.3 — Eski sürümler için elle kurulum uyarısı\nTür: fix\n- 1.8.0 ve 1.8.1 kullanıcıları: bu sürümler kendi kendine güncellenemediği için kurulum dosyasını bir kez elle çalıştırmanız gerekir. Sonraki sürümler otomatik kurulur.\n- Panel, kurulu sürüm 1.8.2'den eskiyse altta kısa bir uyarı gösterir ve kurulum dosyasına bağlantı verir.\n- Otomatik güncelleme düzeltmeleri bu sürümde de vard…"
-     },
-     {
-      "tag": "v1.8.2",
-      "date": "2026-12-10T01:03:42Z",
-      "url": "https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.2",
-      "pre": false,
-      "notes": "Personel26 1.8.2 — Otomatik güncelleme artık gerçekten kuruluyor\nTür: fix\n- Panel açılınca yeni sürüm kendi kendine kuruluyor; güncelleme yardımcı süreci artık uygulama kapanınca durmuyor.\n- Panel açıkken çalışan Personel26.exe dosyası güncelleme sırasında yana alınıyor; dosya kilidi yüzünden geri alınan kurulum sorunu giderildi.\n- Windows testlerine uçtan uca otomatik güncelleme senaryosu ekle…"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    14,
-    0,
-    0,
-    0,
-    7,
-    5,
-    0,
-    2,
-    6,
-    44,
-    25
-   ]
-  },
-  {
-   "name": "BabelOS",
-   "url": "https://github.com/CehennemGibiyim/BabelOS",
-   "description": "BabelOS Yapay Zeka Destekli İşletim Sistemi ",
-   "readme": "Sürümleme: sürümler vX.Y.Z git etiketiyle yayınlanır. Etiket push edilince release.yml ISO + .deb + .exe derler, SHA256SUMS üretir ve tek bir GitHub Release'e yükler.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 1310422,
-    "CSS": 51280,
-    "JavaScript": 19225,
-    "HTML": 2341
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-12T23:53:30Z",
-   "pushed_at": "2026-12-19T15:14:24Z",
-   "homepage": "CehennemGibiyim.github.io/BabelOS",
-   "site": "https://CehennemGibiyim.github.io/BabelOS",
-   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/build/icon.png",
-   "release": {
-    "tag": "v0.11.0",
-    "name": "BabelOS v0.11.0",
-    "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0",
-    "pre": false,
-    "date": "2026-12-15T22:45:50Z",
-    "notes": "What's Changed\n BabelOS web yayını ve yerel AI iyileştirmeleri by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/1\n Tarayıcı testleri ve güvenli ISO hazırlığı by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/2\n Sanal disk veri güvenliği ve yedek geri yükleme by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/3\n BabelOS için ayrıntıl…",
-    "downloadsTotal": 3,
-    "assets": [
-     {
-      "name": "babelos-desktop_0.11.0_amd64.deb",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.11.0/babelos-desktop_0.11.0_amd64.deb",
-      "size": 106964544,
-      "downloads": 0,
-      "os": "linux",
-      "sha256": "e17a4a5bc6539110dad2ff4db1fbb31cfd5fd3a63b60289c41a7c7964353cb61"
-     },
-     {
-      "name": "BabelOS.Setup.0.11.0.exe",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.11.0/BabelOS.Setup.0.11.0.exe",
-      "size": 126566442,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "c8b5530c255ffee9c29a90f028b658cb740d2758310ea3bf217522fe53083298"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v0.11.0",
-      "date": "2026-12-15T22:45:50Z",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0",
-      "pre": false,
-      "notes": "What's Changed\n BabelOS web yayını ve yerel AI iyileştirmeleri by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/1\n Tarayıcı testleri ve güvenli ISO hazırlığı by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/2\n Sanal disk veri güvenliği ve yedek geri yükleme by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/3\n BabelOS için ayrıntıl…"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [
-    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/src/assets/apps/babel.webp",
-    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/docs/babelos-desktop.webp"
-   ],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    201
-   ]
+   "activity": []
   },
   {
    "name": "DeepLearning",
@@ -674,20 +596,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    17,
-    7,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "AtikViewer",
@@ -751,20 +660,7 @@
    },
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    5,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "StockManager",
@@ -831,20 +727,7 @@
    "shots": [
     "https://raw.githubusercontent.com/CehennemGibiyim/StockManager/main/assets/help/dashboard.png"
    ],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    14,
-    0,
-    0,
-    10,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "AtikViewer0",
@@ -872,20 +755,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    19,
-    0,
-    16,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "SecurityPoint",
@@ -965,20 +835,7 @@
    },
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    10,
-    4,
-    0,
-    0,
-    6,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "sms",
@@ -1031,20 +888,7 @@
    },
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    15,
-    3,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "test2",
@@ -1068,20 +912,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "HastanePYD",
@@ -1104,20 +935,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    24,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "PersonelPuantajSistemi",
@@ -1140,20 +958,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "08Analiz",
@@ -1195,20 +1000,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "AtikAnaliz",
@@ -1235,20 +1027,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "test1",
@@ -1272,20 +1051,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "TEST",
@@ -1306,20 +1072,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "PatientSelection",
@@ -1342,20 +1095,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "AtikRemoteManager",
@@ -1374,20 +1114,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   },
   {
    "name": "taksi-bremerhaven",
@@ -1408,20 +1135,7 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   "activity": []
   }
  ]
 }
