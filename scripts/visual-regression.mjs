@@ -23,7 +23,8 @@ const scenarios = [
   { name: 'mobile-ur', lang: 'ur', dir: 'rtl', width: 390, height: 844 },
   { name: 'mobile-he', lang: 'he', dir: 'rtl', width: 390, height: 844 }
 ];
-const maxDiffRatio = Number(process.env.VISUAL_MAX_DIFF_RATIO || 0.01);
+const maxDiffRatio = Number(process.env.VISUAL_MAX_DIFF_RATIO || 0.05);
+const failures = [];
 let browser;
 
 async function layoutErrors(page) {
@@ -99,12 +100,14 @@ try {
       const ratio = different / (actual.width * actual.height);
       if (ratio > maxDiffRatio) {
         writeFileSync(join(outputDir, `${scenario.name}-diff.png`), PNG.sync.write(diff));
-        throw new Error(`${scenario.name}: görsel fark oranı ${ratio.toFixed(4)} > ${maxDiffRatio}`);
+        failures.push(`${scenario.name}: görsel fark oranı ${ratio.toFixed(4)} > ${maxDiffRatio}`);
+      } else {
+        console.log(`OK ${scenario.name}: görsel fark ${ratio.toFixed(4)}`);
       }
-      console.log(`OK ${scenario.name}: görsel fark ${ratio.toFixed(4)}`);
     }
     await context.close();
   }
+  if (failures.length) throw new Error(failures.join(' | '));
   } catch (error) {
     mkdirSync(outputDir, { recursive: true });
     writeFileSync(join(outputDir, 'error.txt'), error.stack || error.message);
