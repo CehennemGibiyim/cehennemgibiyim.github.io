@@ -262,7 +262,9 @@ scripts/browser-smoke.mjs ve scripts/check-live-site.mjs (yeni),
 - Tarayıcı testi mobil menü, yatay taşma, arama, klavye kısayolu/ok tuşları/odak, dialog ve ESC,
   11 dilde dil/RTL/RSS değişimini; masaüstü, hızlı arama dialogu ve açık mobil menüde 33 axe-core
   kontrolünü çalıştırır. Hızlı arama sonuç listesi klavyeyle odaklanabilir; ok tuşları, Enter ve Escape
-  listede de çalışır. Otomatik axe taraması screen reader ve gerçek cihaz kontrollerinin yerine geçmez.
+  listede de çalışır. Proje önizlemesi, hızlı arama ve gizlilik dialoglarında Tab/Shift+Tab tuzağı ve odak
+  geri dönüşü; mobil menüde Escape ile burger'a dönüş ve bölüm bağlantısında hedef bölüme odak kontrol edilir.
+  Otomatik axe taraması screen reader ve gerçek cihaz kontrollerinin yerine geçmez.
 - Yayınlanan siteyi elle kontrol etmek için:
   node scripts/check-live-site.mjs
   Başka adres için: SITE_URL=https://siteadresi/ node scripts/check-live-site.mjs
