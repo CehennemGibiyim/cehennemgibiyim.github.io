@@ -163,7 +163,7 @@ AŞAMA 5b (bu sürüm): Kürtçe (Kurmancî)
 - Sıradaki: Urduca ve İbranice (sağdan sola yazılan diller).
 
 AŞAMA 6 (bu sürüm): Urduca + İbranice, telefon ve sağdan sola düzeltmeleri
-Değişen dosyalar: index.html, KURULUM.txt, .github/workflows/watchdog.yml
+Değişen dosyalar: index.html, KURULUM.txt, scripts/build-data.mjs, .github/workflows/watchdog.yml
 - Dil seçicide artık on bir dil var; yeniler اردو (Urduca) ve עברית (İbranice), ikisi de sağdan sola.
 - İbranice "Noto Sans Hebrew", Urduca "Noto Nastaliq Urdu" yazı tipiyle gösterilir (Google Fonts'tan yüklenir).
 - Personel26, AoT-PNASF, 08Analiz ve Albion açıklamaları bu iki dilde de hazırdır.
@@ -177,3 +177,5 @@ Değişen dosyalar: index.html, KURULUM.txt, .github/workflows/watchdog.yml
 - Çeviriler benim yazdığım metinlerdir; Urduca ve İbranicede ana dili konuşan birine okutmanı öneririm.
 - Bekçi iş akışı (.github/workflows/watchdog.yml) artık 30 saatlik gecikmede uyarır. Eski 2 saatlik eşik boş yere
   hata e-postası gönderiyordu: GitHub 10 dakikalık zamanlamayı pratikte birkaç saatte bir çalıştırıyor.
+- "Son 12 hafta" etkinlik grafiği artık görünecek (scripts/build-data.mjs). GitHub bu istatistiği ilk istekte boş
+  döndürüyordu; betik artık bekleyip yeniden deniyor, alınamazsa son bilinen değeri koruyor.

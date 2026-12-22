@@ -15,6 +15,20 @@ async function get(path, accept) {
   try { return accept ? await r.text() : await r.json(); } catch { return null; }
 }
 
+// GitHub istatistikleri arka planda hesaplar ve ilk istekte 202 + boş yanıt döner; biraz bekleyip yeniden dener.
+// Alınamazsa null döner (eski değer korunur).
+async function getStats(path) {
+  for (let i = 0; i < 5; i++) {
+    let r;
+    try { r = await fetch(API + path, { headers: H }); } catch { return null; }
+    if (r.status === 202) { await new Promise((ok) => setTimeout(ok, 3000)); continue; }
+    if (r.status === 204) return [];
+    if (!r.ok) return null;
+    try { return await r.json(); } catch { return null; }
+  }
+  return null;
+}
+
 // Dosya adından işletim sistemi (index.html içindekiyle aynı kural)
 function osOf(name) {
   const n = name.toLowerCase();
@@ -131,7 +145,7 @@ async function build(r) {
     releaseOf(r.name),
     get(`/repos/${USER}/${r.name}/readme`, 'application/vnd.github.raw+json'),
     get(`/repos/${USER}/${r.name}/git/trees/${encodeURIComponent(r.default_branch)}?recursive=1`),
-    get(`/repos/${USER}/${r.name}/stats/commit_activity`),
+    getStats(`/repos/${USER}/${r.name}/stats/commit_activity`),
   ]);
   let site = (r.homepage || '').trim();
   if (site && !/^https?:\/\//i.test(site)) site = 'https://' + site;
@@ -152,7 +166,7 @@ async function build(r) {
     language: r.language || '', langs: langs || {}, topics: r.topics || [], stars: r.stargazers_count || 0,
     created_at: r.created_at, pushed_at: r.pushed_at, homepage: r.homepage || '', site, icon, release,
     files: filesOf(tree && tree.tree, r), shots: shotsOf(readme, r),
-    activity: Array.isArray(weeks) ? weeks.slice(-12).map((w) => w.total) : [],
+    activity: Array.isArray(weeks) ? weeks.slice(-12).map((w) => w.total) : null,
   };
 }
 
@@ -205,6 +219,9 @@ repos.sort((a, b) => b.pushed_at.localeCompare(a.pushed_at));
 
 // Hiçbir şey değişmediyse dosyayı yeniden yazma (gereksiz commit olmasın)
 const old = existsSync('data.json') ? JSON.parse(readFileSync('data.json', 'utf8')) : null;
+// İstatistik bu sefer alınamadıysa son bilinen değeri koru
+const prevActivity = Object.fromEntries(((old && old.repos) || []).map((x) => [x.name, x.activity]));
+for (const x of repos) if (!x.activity) x.activity = prevActivity[x.name] || [];
 
 // Yeni sürüm yayınlandıysa bildirim metni hazırla (Actions Telegram'a gönderir)
 if (old) {
