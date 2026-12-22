@@ -161,3 +161,17 @@ AŞAMA 5b (bu sürüm): Kürtçe (Kurmancî)
 - config.json içinde Kürtçe açıklama için dil kodu: ku.
 - Çeviriler benim yazdığım metinlerdir; Kürtçede özellikle ana dili konuşan birine okutmanı öneririm.
 - Sıradaki: Urduca ve İbranice (sağdan sola yazılan diller).
+
+AŞAMA 6 (bu sürüm): Urduca + İbranice, telefon ve sağdan sola düzeltmeleri
+Değişen dosyalar: index.html, KURULUM.txt
+- Dil seçicide artık on bir dil var; yeniler اردو (Urduca) ve עברית (İbranice), ikisi de sağdan sola.
+- İbranice "Noto Sans Hebrew", Urduca "Noto Nastaliq Urdu" yazı tipiyle gösterilir (Google Fonts'tan yüklenir).
+- Personel26, AoT-PNASF, 08Analiz ve Albion açıklamaları bu iki dilde de hazırdır.
+- config.json içinde açıklama için dil kodları: ur, he.
+- Telefonda sayfanın yana kayması düzeltildi. Dar ekranda "Ara" ve "Menü" artık ikon (yazılı hâli ekran dışına taşıyordu).
+- Hızlı arama ve gizlilik pencereleri artık ekranın ortasında açılıyor.
+- Sağdan sola dillerde Türkçe/İngilizce açıklamalar, sürüm etiketleri ve dosya boyutları doğru sırada görünür.
+- Ondalık ayırıcı seçili dile göre yazılır (23,3 MB / 23.3 MB).
+- Daha önce çevrilmeden kalan kısa metinler (görsel açıklamaları, "Sayfa", "Kopyala:" vb.) de çevriliyor.
+- İndirme listesinde aynı dosya iki adla yüklenmişse bir kez gösterilir; sürüm notunda tekrarlanan satırlar sadeleşir.
+- Çeviriler benim yazdığım metinlerdir; Urduca ve İbranicede ana dili konuşan birine okutmanı öneririm.
