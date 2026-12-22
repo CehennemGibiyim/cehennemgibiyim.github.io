@@ -373,6 +373,57 @@
     "ur": "taksi-bremerhaven Bremerhaven ٹیکسی ویب صفحہ کے لیے ایک HTML ریپوزٹری ہے۔",
     "he": "taksi-bremerhaven הוא מאגר HTML לדף אינטרנט על מוניות ב-Bremerhaven."
    }
+  },
+  "sms": {
+   "k": "86912b9a1bfa",
+   "at": "2026-12-22T15:20:01.638Z",
+   "d": {
+    "tr": "sms, Python dosyalarının yanı sıra masaüstü ve web paneli dosyaları içeren bir yazılım deposudur.",
+    "en": "sms is a software repository containing Python, desktop, and web panel files.",
+    "ru": "sms — репозиторий с файлами Python, desktop и web-panel.",
+    "az": "sms Python, desktop və web-panel fayllarından ibarət proqram təminatı deposudur.",
+    "kk": "sms — Python, desktop және web-panel файлдарын қамтитын бағдарламалық репозиторий.",
+    "uz": "sms — Python, desktop va web-panel fayllaridan iborat dasturiy repozitoriysi.",
+    "ku": "sms repoziyarek bernameyî ye ku pelên Python, desktop û web-panel tê de hene.",
+    "ar": "مشروع sms مستودع برمجي يتضمن ملفات Python وdesktop وweb-panel.",
+    "fa": "sms یک مخزن نرم‌افزاری شامل فایل‌های Python، desktop و web-panel است.",
+    "ur": "sms ایک ایسا سافٹ ویئر ریپوزٹری ہے جس میں Python، desktop اور web-panel کی فائلیں موجود ہیں۔",
+    "he": "הפרויקט sms הוא מאגר תוכנה המכיל קבצי Python, desktop ו-web-panel."
+   }
+  },
+  "PatientSelection": {
+   "k": "d0fbf5f4dc43",
+   "at": "2026-12-22T15:20:01.638Z",
+   "d": {
+    "tr": "HBYS Veri Toplama Paneli, hasta ve radyoloji ile laboratuvar verilerini OCR ile toplayan bir hastane bilgi yönetim sistemi panelidir.",
+    "en": "PatientSelection is an HBYS data collection panel for processing patient, radiology, and laboratory data with OCR.",
+    "ru": "PatientSelection — панель сбора данных HBYS для обработки данных пациентов и документов радиологии и лаборатории с помощью OCR.",
+    "az": "PatientSelection, OCR ilə xəstə, rentgenologiya və laboratoriya məlumatlarını emal edən HBYS məlumat toplama panelidir.",
+    "kk": "PatientSelection — OCR арқылы пациент, радиология және зертхана деректерін өңдейтін HBYS деректер жинау панелі.",
+    "uz": "PatientSelection — OCR yordamida bemor, radiologiya va laboratoriya maʼlumotlarini qayta ishlovchi HBYS maʼlumot yigʻish paneli.",
+    "ku": "PatientSelection panêleke berhevkirina daneyan a HBYS ye ku daneyên nexweş, radyolojî û laboratuarê bi OCR pêvajoyê dike.",
+    "ar": "مشروع PatientSelection لوحة لجمع بيانات نظام HBYS ومعالجة بيانات المرضى والتصوير والإشعاع والمختبرات باستخدام OCR.",
+    "fa": "PatientSelection یک پنل جمع‌آوری داده HBYS برای پردازش داده‌های بیماران، رادیولوژی و آزمایشگاه با OCR است.",
+    "ur": "PatientSelection ایک HBYS ڈیٹا جمع کرنے والا پینل ہے جو OCR سے مریض، ریڈیولوجی اور تجربہ گاہ کے ڈیٹا پر عمل کرتا ہے۔",
+    "he": "PatientSelection הוא לוח איסוף נתונים של HBYS המעבד נתוני מטופלים, רדיולוגיה ומעבדות באמצעות OCR."
+   }
+  },
+  "AtikRemoteManager": {
+   "k": "2ee10990cf0d",
+   "at": "2026-12-22T15:20:01.638Z",
+   "d": {
+    "tr": "AtikRemoteManager, görünen tek dosyası README.md olan bir yazılım deposudur.",
+    "en": "AtikRemoteManager is a software repository with README.md as the only visible file.",
+    "ru": "AtikRemoteManager — репозиторий, единственным видимым файлом которого является README.md.",
+    "az": "AtikRemoteManager, yeganə görünən faylı README.md olan proqram təminatı deposudur.",
+    "kk": "AtikRemoteManager — жалғыз көрінетін файлы README.md болатын бағдарламалық репозиторий.",
+    "uz": "AtikRemoteManager — yagona ko'rinadigan fayli README.md bo'lgan dasturiy repozitoriysi.",
+    "ku": "AtikRemoteManager repoziyarek bernameyî ye ku README.md tenê pelê wê yê xuya ye.",
+    "ar": "مشروع AtikRemoteManager مستودع برمجي لا يظهر فيه سوى الملف README.md.",
+    "fa": "AtikRemoteManager یک مخزن نرم‌افزاری است که تنها فایل قابل مشاهده آن README.md است.",
+    "ur": "AtikRemoteManager ایک سافٹ ویئر ریپوزٹری ہے جس میں صرف README.md نامی فائل نظر آتی ہے۔",
+    "he": "AtikRemoteManager הוא מאגר תוכנה שהקובץ היחיד הגלוי בו הוא README.md."
+   }
   }
  }
 }
