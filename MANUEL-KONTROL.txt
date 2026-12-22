@@ -1,0 +1,26 @@
+MANUEL DİL VE ERİŞİLEBİLİRLİK KONTROLÜ
+
+Playwright ve axe-core kontrolleri otomatik bir ilk tarama sağlar; aşağıdaki kontrollerin yerine geçmez.
+Bu liste native dil incelemesi, screen reader ve gerçek cihaz testleri için kullanılır.
+
+1) ÇEVİRİ KALİTESİ
+- Türkçe, English, Русский, Azərbaycanca, Қазақша, O‘zbekcha, Kurdî, العربية, فارسی, اردو ve עברית
+  metinlerini her dilin native speaker'ına okut.
+- TikTok/TikTokV1 için "sandık" terminolojisini; ArenaSag/ArenaSol için teknik terimleri ayrıca kontrol et.
+- RTL dillerinde (ar, fa, ur, he) cümle sırası, rakamlar, tarih, dosya adı ve bağlantı metinlerini incele.
+- Anlam kayması veya eksik çeviri bulursan aciklama-kaynak.json/config.json üzerinde düzelt ve
+  scripts/validate-aciklamalar.mjs ile otomatik kontrolleri yeniden çalıştır.
+
+2) SCREEN READER
+- Windows'ta NVDA veya JAWS, macOS/iOS'ta VoiceOver ile ana sayfa, mobil menü, hızlı arama,
+  proje önizlemesi ve gizlilik dialog'unu gez.
+- Ctrl+K, ok tuşları, Enter, Tab ve ESC ile odak sırasını; dialog açıldığında odağın içeri alınmasını
+  ve kapanınca önceki öğeye dönmesini doğrula.
+- Kaydırmalı proje listesi (#rows) ve dil seçicinin etiketlerinin okunduğundan emin ol.
+
+3) GERÇEK CİHAZ
+- Android Chrome ve iOS Safari'de mobil menü, arama, dialog, yatay taşma ve dil değişimini dene.
+- En az bir RTL dilinde dokunma hedeflerini, metin kırılmasını ve yakınlaştırma davranışını kontrol et.
+- Gerçek cihazda ekran okuyucu kullanılıyorsa yukarıdaki odak ve etiket kontrollerini tekrarla.
+
+KONTROL TARİHİ / KİŞİ / NOT:
