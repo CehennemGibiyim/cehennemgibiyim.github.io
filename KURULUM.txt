@@ -285,3 +285,41 @@ MANUEL-KONTROL.txt (yeni), package.json, KURULUM.txt ve Actions pinleri
 - MANUEL-KONTROL.txt native dil, screen reader ve gerçek telefon kontrollerinin listesini verir.
   Bu insan kontrolleri otomatik test sonucu olarak sayılmaz.
 - actions/checkout v7.0.1 ve actions/setup-node v7.2.0 commit SHA'larıyla güncellendi.
+
+AŞAMA 12 (bu sürüm): XML, PWA/offline, Lighthouse, görsel regression ve güvenlik sertleştirmesi
+Değişen/yeni dosyalar: scripts/xml-utils.mjs, scripts/test-xml.mjs, scripts/validate-xml.mjs,
+scripts/qa-server.mjs, scripts/github-fixture.mjs, scripts/pwa-smoke.mjs,
+scripts/lighthouse-check.mjs, scripts/visual-regression.mjs, lighthouse-budget.json,
+lighthouse-baseline.json, visual-baseline/, release-assets.allowlist.json,
+.github/workflows/site-check.yml, security.yml, release-assets.yml ve update-data.yml,
+package.json/package-lock.json, sw.js ve KURULUM.txt
+
+- RSS ve sitemap artık strict XML parser (saxes) ile escaping/sözdizimi, fast-xml-parser ile yapı,
+  tarih, self bağlantısı, mükerrer entry ID ve mükerrer sitemap URL'si açısından denetlenir.
+  Unit testler: npm run test:xml; gerçek dosyalar: node scripts/validate-xml.mjs.
+  Uptime betiği de aynı parser'ı kullanır; update-data workflow'u kilitli bağımlılıkları kurar.
+- Ayrı PWA/offline testi mevcut browser smoke testinden bağımsızdır (smoke serviceWorkers: 'block' kalır):
+  npx playwright install --with-deps chromium
+  npm run test:pwa
+  Manifest ikonları, Chrome installability hataları, service worker kaydı, cache ve offline reload kontrol edilir;
+  gerçek ana ekrana ekleme MANUEL-KONTROL.txt içinde cihazda ayrıca doğrulanır.
+- Lighthouse mobil ve masaüstü skorları, kategori minimumları, toplam bayt/DOM/LCP bütçeleri ve
+  kayıtlı performans tabanına göre %5 regresyon eşiği kontrol edilir:
+  npm run test:lighthouse
+  Bütçeler lighthouse-budget.json, taban lighthouse-baseline.json dosyasındadır.
+  Tabanı bilinçli değişiklikten sonra inceleyerek güncelle: LIGHTHOUSE_WRITE_BASELINE=1 npm run test:lighthouse
+- Görsel regression yedi senaryoda (Türkçe masaüstü/mobil, Arapça RTL masaüstü/mobil ve fa/ur/he mobil)
+  screenshot karşılaştırır; sabit saat ve deterministic PRNG ile tüm RTL senaryolarında yatay/metin taşmasını da denetler:
+  npm run test:visual
+  Baseline'ları yalnızca onaylanan tasarım değişikliğinden sonra VISUAL_WRITE_BASELINE=1 npm run test:visual
+  ile güncelle; test-results/ altındaki actual/diff görüntüleri Git'e eklenmez.
+- npm run audit artık low dahil tüm severity'leri denetler. PR'larda Dependency Review de low ve üzeri
+  severity ile runtime, development ve unknown kapsamlarını kontrol eder.
+- Canlı release kontrolü haftalık olarak allowlist metadata'sını ve küçük SHA256SUMS.txt manifestlerini
+  denetler; büyük asset'leri her PR'a eklemez. release-assets.allowlist.json içinde download:false
+  depolar yalnızca metadata/hash manifesti kontrol edilir. download:true yalnızca küçük AtikViewer
+  asset'leri için açıktır; maxAssetBytes ve maxTotalBytes indirme öncesi ve akış sırasında uygulanır.
+  Manuel modlar: Actions > Run workflow > repo-bytes (varsayılan ArenaSag), allowlist-metadata veya
+  allowlist-bytes. Upstream depoları ve release notları değiştirilmez.
+- Native dil, screen reader ve gerçek telefon kontrolleri otomatik başarı sayılmaz; MANUEL-KONTROL.txt
+  listesi insan tarafından tamamlanmalıdır. #2 uptime başarısızlığı bildirimi bu çalışmaya eklenmedi.

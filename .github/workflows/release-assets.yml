@@ -1,12 +1,23 @@
 name: Canlı sürüm dosyası hash kontrolü
 
-# Büyük indirmeler nedeniyle her PR'da değil, manuel olarak çalıştırılır.
+# Haftalık job büyük asset'leri indirmez. Manuel repo modu önceki ArenaSag davranışını korur.
 on:
+  schedule:
+    - cron: '23 4 * * 1'
   workflow_dispatch:
     inputs:
-      repo:
-        description: Kontrol edilecek depo adı
+      mode:
+        description: Kontrol modu
         required: true
+        default: repo-bytes
+        type: choice
+        options:
+          - repo-bytes
+          - allowlist-metadata
+          - allowlist-bytes
+      repo:
+        description: repo-bytes modunda kontrol edilecek depo
+        required: false
         default: ArenaSag
         type: string
 
@@ -16,15 +27,23 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_USER: ${{ github.repository_owner }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 22
-      - name: Canlı asset'leri indir ve SHA-256 ile boyutlarını doğrula
+          node-version: '22.19'
+      - name: Manuel depo asset'lerini indir ve SHA-256 ile doğrula
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'repo-bytes'
         run: node scripts/validate-release-assets.mjs --repo "$REPO" --bytes
         env:
-          GH_TOKEN: ${{ github.token }}
-          GH_USER: ${{ github.repository_owner }}
           REPO: ${{ inputs.repo }}
+      - name: Haftalık allowlist canlı metadata ve SHA-256 manifest kontrolü
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'allowlist-metadata')
+        run: node scripts/validate-release-assets.mjs --allowlist release-assets.allowlist.json
+      - name: Allowlist bayt modu (yalnızca download:true depolar)
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'allowlist-bytes'
+        run: node scripts/validate-release-assets.mjs --allowlist release-assets.allowlist.json --bytes

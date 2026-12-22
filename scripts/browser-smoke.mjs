@@ -1,87 +1,22 @@
 // Gerçek Chromium ile deterministik tarayıcı ve erişilebilirlik kontrolleri.
 // CI: npm ci && npx playwright install --with-deps chromium && npm run test:browser
 import assert from 'node:assert/strict';
-import { createServer } from 'node:http';
-import { readFile, stat } from 'node:fs/promises';
-import { extname, resolve, sep } from 'node:path';
+import { readFile } from 'node:fs/promises';
 import { chromium } from 'playwright';
 import AxeBuilderImport from '@axe-core/playwright';
+import { startStaticServer } from './qa-server.mjs';
+import { createGithubFixture, mockPlaywrightGithub } from './github-fixture.mjs';
 
 const AxeBuilder = AxeBuilderImport.default || AxeBuilderImport;
 const root = process.cwd();
 const data = JSON.parse(await readFile('data.json', 'utf8'));
 const languages = ['tr', 'en', 'ru', 'az', 'kk', 'uz', 'ku', 'ar', 'fa', 'ur', 'he'];
 const feedFile = (lang) => lang === 'tr' ? 'feed.xml' : `feed-${lang}.xml`;
-const mime = {
-  '.html': 'text/html; charset=utf-8', '.json': 'application/json; charset=utf-8',
-  '.xml': 'application/xml; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
-  '.css': 'text/css; charset=utf-8', '.png': 'image/png', '.jpg': 'image/jpeg',
-  '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml',
-  '.webmanifest': 'application/manifest+json', '.ico': 'image/x-icon'
-};
-
-const server = createServer(async (req, res) => {
-  try {
-    const url = new URL(req.url, 'http://localhost');
-    let pathname = decodeURIComponent(url.pathname);
-    if (pathname === '/') pathname = '/index.html';
-    if (pathname.startsWith('/.git') || pathname.startsWith('/node_modules')) throw new Error('forbidden');
-    const file = resolve(root, `.${pathname}`);
-    if (file !== root && !file.startsWith(root + sep)) throw new Error('forbidden');
-    const info = await stat(file);
-    if (!info.isFile()) throw new Error('not a file');
-    const body = await readFile(file);
-    res.writeHead(200, { 'Content-Type': mime[extname(file)] || 'application/octet-stream', 'Cache-Control': 'no-store' });
-    res.end(req.method === 'HEAD' ? undefined : body);
-  } catch {
-    res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
-    res.end('Not found');
-  }
-});
-await new Promise((resolveListen, reject) => {
-  server.once('error', reject);
-  server.listen(0, '0.0.0.0', resolveListen);
-});
-const base = `http://127.0.0.1:${server.address().port}/`;
-const baseOrigin = new URL(base).origin;
-const repos = data.repos.map((repo) => ({
-  name: repo.name, html_url: repo.url, description: repo.description || '', language: repo.language || '',
-  fork: false, archived: false, pushed_at: repo.pushed_at, updated_at: repo.pushed_at,
-  has_pages: !!repo.site, homepage: repo.site || '', stargazers_count: repo.stars || 0,
-  topics: repo.topics || [], created_at: repo.created_at
-}));
-const byName = new Map(data.repos.map((repo) => [repo.name, repo]));
+const site = await startStaticServer(root);
+const base = site.base;
+const baseOrigin = site.origin;
+const fixture = createGithubFixture(data);
 const expectedProjects = data.repos.length;
-const json = (value) => ({ status: 200, contentType: 'application/json', headers: { 'Access-Control-Allow-Origin': '*' }, body: JSON.stringify(value) });
-
-function releaseFixture(repo) {
-  if (!repo.release) return [];
-  const release = repo.release;
-  return [{
-    tag_name: release.tag, name: release.name, html_url: release.url, prerelease: release.pre,
-    published_at: release.date, body: release.notes || '', draft: false,
-    assets: (release.assets || []).map((asset) => ({
-      name: asset.name, browser_download_url: asset.url, size: asset.size,
-      download_count: asset.downloads || 0, digest: asset.sha256 ? `sha256:${asset.sha256}` : ''
-    }))
-  }];
-}
-
-async function mockApi(route) {
-  const url = new URL(route.request().url());
-  const path = url.pathname;
-  if (/^\/users\/[^/]+\/repos$/.test(path)) return route.fulfill(json(repos));
-  if (/^\/users\/[^/]+\/events\/public$/.test(path)) return route.fulfill(json([]));
-  const match = path.match(/^\/repos\/[^/]+\/([^/]+)\/(languages|releases)$/);
-  if (match) {
-    const repo = byName.get(decodeURIComponent(match[1]));
-    if (!repo) return route.fulfill({ status: 404, contentType: 'application/json', body: '{}' });
-    if (match[2] === 'languages') return route.fulfill(json(repo.langs || {}));
-    return route.fulfill(json(releaseFixture(repo)));
-  }
-  return route.fulfill(json([]));
-}
-
 async function preparePage(context, lang = 'tr') {
   const page = await context.newPage();
   await page.addInitScript((selected) => {
@@ -90,11 +25,8 @@ async function preparePage(context, lang = 'tr') {
     } catch { /* storage kapalı olabilir */ }
   }, lang);
   await page.route('**/*', async (route) => {
-    const url = new URL(route.request().url());
-    if (url.origin === baseOrigin) return route.continue();
-    if (url.hostname === 'api.github.com') return mockApi(route);
     // Font, site önizlemesi ve üçüncü taraf istekleri test ağını etkilemesin.
-    return route.abort();
+    await mockPlaywrightGithub(route, fixture, baseOrigin);
   });
   return page;
 }
@@ -207,8 +139,9 @@ try {
 
   assert.deepEqual(pageErrors, [], `sayfa JavaScript hataları: ${pageErrors.join(' | ')}`);
   await context.close();
+
   console.log('Tarayıcı smoke testi OK.');
 } finally {
   if (browser) await browser.close();
-  await new Promise((resolveClose) => server.close(resolveClose));
+  await site.close();
 }

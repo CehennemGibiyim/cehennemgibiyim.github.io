@@ -2,6 +2,7 @@
 // Yerel test için: SITE_URL=http://127.0.0.1:8080/ node scripts/check-live-site.mjs
 // Actions'ta CHECK_RETRIES=3 ve CHECK_RETRY_DELAY_MS=15000 ile Pages yayını sırasında retry yapılır.
 import { setTimeout as sleep } from 'node:timers/promises';
+import { validateFeedXml, validateSitemapXml } from './xml-utils.mjs';
 
 const languages = ['tr', 'en', 'ru', 'az', 'kk', 'uz', 'ku', 'ar', 'fa', 'ur', 'he'];
 const feedFile = (lang) => lang === 'tr' ? 'feed.xml' : `feed-${lang}.xml`;
@@ -45,16 +46,10 @@ async function runChecks() {
       if (hidden.has(repo.name.toLowerCase())) throw new Error(`gizli depo yayınlanmış: ${repo.name}`);
     }
   });
-  await check('sitemap.xml', (xml) => {
-    if (!xml.includes('<urlset') || !xml.includes('<lastmod>')) throw new Error('sitemap yapısı eksik');
-  });
+  await check('sitemap.xml', validateSitemapXml);
   for (const lang of languages) {
     const file = feedFile(lang);
-    await check(file, (xml) => {
-      if (!xml.includes('<feed') || !xml.includes(`xml:lang="${lang}"`)) throw new Error(`${file}: Atom/dil işaretleri eksik`);
-      const self = xml.match(/<link\b[^>]*\brel="self"[^>]*>/);
-      if (!self || !self[0].includes(file)) throw new Error(`${file}: self bağlantısı bulunamadı`);
-    });
+    await check(file, (xml) => validateFeedXml(xml, lang, file));
   }
 }
 

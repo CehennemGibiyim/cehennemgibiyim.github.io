@@ -1,0 +1,14 @@
+{
+  "maxTotalBytes": 16777216,
+  "repos": {
+    "BabelOS": { "maxAssetBytes": 134217728, "download": false },
+    "TikTok": { "maxAssetBytes": 134217728, "download": false },
+    "AoT-PNASF": { "maxAssetBytes": 134217728, "download": false },
+    "ArenaSol": { "maxAssetBytes": 134217728, "download": false },
+    "AtikViewer": { "maxAssetBytes": 16777216, "download": true },
+    "Personel26": { "maxAssetBytes": 134217728, "download": false },
+    "StockManager": { "maxAssetBytes": 134217728, "download": false },
+    "SecurityPoint": { "maxAssetBytes": 134217728, "download": false },
+    "sms": { "maxAssetBytes": 134217728, "download": false }
+  }
+}
