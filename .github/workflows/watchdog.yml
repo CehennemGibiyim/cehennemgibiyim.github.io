@@ -1,9 +1,9 @@
 name: Veri güncelleme nöbetçisi
 
-# "Proje verilerini güncelle" son 30 saattir başarıyla çalışmadıysa bu iş akışı hata verir
+# "Proje verilerini güncelle" uzun süredir başarıyla çalışmadıysa bu iş akışı hata verir
 # (GitHub sana e-posta gönderir) ve Telegram ayarlıysa mesaj atar.
-# Not: GitHub zamanlanmış işleri saatlerce geciktirebiliyor (10 dakikalık cron pratikte
-# birkaç saatte bir çalışıyor); eşik bu yüzden geniş tutuldu, yoksa boş yere uyarı gelir.
+# Eşik: 10 dakikalık zamanlayıcı ayarlıysa 3 saat; değilse 30 saat (GitHub zamanlanmış işleri
+# saatlerce geciktirebildiği için dar eşik boş yere uyarı üretiyor).
 on:
   schedule:
     - cron: '17 * * * *'
@@ -28,7 +28,11 @@ jobs:
           if [ -n "$last" ]; then then=$(date -d "$last" +%s); fi
           age=$(( (now - then) / 60 ))
           echo "Son başarılı güncelleme: ${age} dakika önce"
-          if [ "$age" -gt 1800 ]; then
+          esik=1800
+          if sure=$(gh api "repos/${{ github.repository }}/environments/zamanlayici" --jq '[.protection_rules[]? | select(.type == "wait_timer") | .wait_timer] | add // 0' 2>/dev/null); then
+            case "$sure" in ''|*[!0-9]*|[0-4]) ;; *) esik=180 ;; esac
+          fi
+          if [ "$age" -gt "$esik" ]; then
             msg="⚠️ Portfolyo verisi ${age} dakikadır güncellenmedi. Actions sekmesine bak."
             echo "$msg"
             if [ -n "$TG_TOKEN" ] && [ -n "$TG_CHAT" ]; then

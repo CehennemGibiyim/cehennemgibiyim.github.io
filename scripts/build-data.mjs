@@ -1,6 +1,7 @@
 // GitHub'daki herkese açık projelerinden data.json üretir (GitHub Actions içinde çalışır).
 // Sayfa bu dosyayı okuduğu için ziyaretçilerin tarayıcısı GitHub'ın istek sınırına takılmaz.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { aciklamalariYaz, metin } from './aciklama.mjs';
 
 const USER = process.env.GH_USER || 'CehennemGibiyim';
 const TOKEN = process.env.GITHUB_TOKEN || '';
@@ -139,6 +140,7 @@ async function releaseOf(name) {
     history: sorted.slice(0, 5).map((x) => ({ tag: x.tag_name || x.name || '', date: x.published_at || '', url: x.html_url, pre: !!x.prerelease, notes: cleanNotes(x.body) })) };
 }
 
+const kaynak = new Map();   // otomatik açıklama için README metni ve kök dosya adları (data.json'a yazılmaz)
 async function build(r) {
   const [langs, release, readme, tree, weeks] = await Promise.all([
     get(`/repos/${USER}/${r.name}/languages`),
@@ -161,6 +163,8 @@ async function build(r) {
       : `https://raw.githubusercontent.com/${USER}/${r.name}/${r.default_branch}/${enc}`;
   } else if (site) icon = await siteIcon(site);
 
+  kaynak.set(r.name, { readme: metin(readme), files: ((tree && tree.tree) || []).filter((f) => !f.path.includes('/')).map((f) => f.path).slice(0, 40) });
+
   return {
     name: r.name, url: r.html_url, description: r.description || '', readme: readmeSummary(readme),
     language: r.language || '', langs: langs || {}, topics: r.topics || [], stars: r.stargazers_count || 0,
@@ -181,7 +185,7 @@ function profileReadme(list) {
     const d = new Date(r.pushed_at).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
     const rel = r.release ? `[${r.release.tag}](${r.release.url})` : '—';
     const web = r.site ? ` · [Site](${r.site})` : '';
-    return `| [${r.name}](${r.url})${web} | ${esc(r.description || r.readme).slice(0, 90)} | ${rel} | ${d} |`;
+    return `| [${r.name}](${r.url})${web} | ${esc(r.description || (r.i18n && r.i18n.tr) || r.readme).slice(0, 90)} | ${rel} | ${d} |`;
   });
   return `# Merhaba, ben Mustafa 👋\n\nWeb, sistem araçları ve uygulama projeleri geliştiriyorum.\n\n🌐 **Portfolyo:** ${site}\n\n## Projelerim (son güncellemeye göre)\n\n| Proje | Açıklama | Son sürüm | Güncelleme |\n| --- | --- | --- | --- |\n${rows.join('\n')}\n\n_Bu sayfa ${site} deposundaki bir betikle otomatik güncellenir._\n`;
 }
@@ -193,9 +197,9 @@ function atomFeed(list) {
   const entries = [];
   for (const r of list) {
     if (r.release && r.release.date) {
-      entries.push({ id: r.release.url, title: `${r.name} ${r.release.tag} yayınlandı`, date: r.release.date, link: r.release.url, sum: r.release.notes || r.description || r.readme });
+      entries.push({ id: r.release.url, title: `${r.name} ${r.release.tag} yayınlandı`, date: r.release.date, link: r.release.url, sum: r.release.notes || r.description || (r.i18n && r.i18n.tr) || r.readme });
     }
-    entries.push({ id: `${r.url}#guncelleme-${r.pushed_at}`, title: `${r.name} güncellendi`, date: r.pushed_at, link: r.site || r.url, sum: r.description || r.readme });
+    entries.push({ id: `${r.url}#guncelleme-${r.pushed_at}`, title: `${r.name} güncellendi`, date: r.pushed_at, link: r.site || r.url, sum: r.description || (r.i18n && r.i18n.tr) || r.readme });
   }
   entries.sort((a, b) => new Date(b.date) - new Date(a.date));
   const items = entries.slice(0, 30).map((e) => `  <entry>\n    <id>${x(e.id)}</id>\n    <title>${x(e.title)}</title>\n    <updated>${new Date(e.date).toISOString()}</updated>\n    <link href="${x(e.link)}"/>\n    <summary>${x(e.sum)}</summary>\n  </entry>`);
@@ -222,6 +226,16 @@ const old = existsSync('data.json') ? JSON.parse(readFileSync('data.json', 'utf8
 // İstatistik bu sefer alınamadıysa son bilinen değeri koru
 const prevActivity = Object.fromEntries(((old && old.repos) || []).map((x) => [x.name, x.activity]));
 for (const x of repos) if (!x.activity) x.activity = prevActivity[x.name] || [];
+
+// Çok dilli açıklamalar: yeni/değişen projeler için Copilot yazar (yalnızca Actions'ta, ACIKLAMA=1 iken)
+let onbellek = { repos: {} };
+try { if (existsSync('aciklamalar.json')) onbellek = JSON.parse(readFileSync('aciklamalar.json', 'utf8')); } catch { console.error('aciklamalar.json okunamadı; yeniden oluşturulacak.'); }
+const onceki = JSON.stringify(onbellek);
+if (process.env.ACIKLAMA === '1') {
+  await aciklamalariYaz(repos.map((x) => ({ name: x.name, description: x.description, ozet: x.readme, language: x.language, topics: x.topics, ...kaynak.get(x.name) })), onbellek);
+}
+if (JSON.stringify(onbellek) !== onceki) writeFileSync('aciklamalar.json', JSON.stringify(onbellek, null, 1) + '\n');
+for (const x of repos) { const d = onbellek.repos && onbellek.repos[x.name] && onbellek.repos[x.name].d; if (d) x.i18n = d; }
 
 // Yeni sürüm yayınlandıysa bildirim metni hazırla (Actions Telegram'a gönderir)
 if (old) {

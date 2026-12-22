@@ -1269,6 +1269,8 @@
   }
   var ALBION_ITEM = { name: 'Albion Market Client', url: 'https://github.com/' + USER, site: '', desc: pickLang(ALBION_I18N) || ALBION_DESC, types: ['app'], lang: '', d: null, profile: true };
 
+  // İçinde Arap/İbrani harfi olan metin, Latin bir adla başlasa da sağdan sola gösterilir
+  function dirOf(t) { return /[\u0590-\u08FF]/.test(t || '') ? 'rtl' : 'auto'; }
   function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; }
   function link(cls, href, text) { var a = el('a', cls, text); a.href = href; a.target = '_blank'; a.rel = 'noopener'; return a; }
   function mb(b) { return iso(num(b / 1048576, 1) + ' MB'); }
@@ -1414,7 +1416,7 @@
     var key = r.name.toLowerCase(), k = KNOWN[key], site = siteOf(r), x = extras[r.name] || {};
     return {
       name: r.name, url: r.html_url, site: site,
-      desc: pickLang(descMap[key]) || (k && (pickLang(k.i18n) || k.desc)) || r.description || x.readme || (key.indexOf('albion') > -1 ? (pickLang(ALBION_I18N) || ALBION_DESC) : ''),
+      desc: pickLang(descMap[key]) || (k && (pickLang(k.i18n) || k.desc)) || pickLang(x.i18n) || r.description || x.readme || (key.indexOf('albion') > -1 ? (pickLang(ALBION_I18N) || ALBION_DESC) : ''),
       types: k ? k.types : typesOf(r, site),
       lang: r.language || '',
       d: new Date(r.pushed_at || r.updated_at),
@@ -1467,7 +1469,7 @@
       var pw = el('span', 'picowrap'), tip = el('span', 'tip');
       pw.appendChild(badge(it));
       tip.appendChild(el('b', '', it.name));
-      var td = el('span', 'udata', it.desc || 'Açıklama henüz eklenmedi.'); td.dir = 'auto';
+      var td = el('span', 'udata', it.desc || 'Açıklama henüz eklenmedi.'); td.dir = dirOf(it.desc);
       tip.appendChild(td);
       pw.appendChild(tip);
 
@@ -1482,7 +1484,7 @@
       head.appendChild(pw); head.appendChild(ht);
       info.appendChild(head);
 
-      var dp = el('p', 'udata', it.desc || 'Açıklama henüz eklenmedi.'); dp.dir = 'auto';
+      var dp = el('p', 'udata', it.desc || 'Açıklama henüz eklenmedi.'); dp.dir = dirOf(it.desc);
       if (it.desc) dp.title = it.desc;
       info.appendChild(dp);
       if (it.d) info.appendChild(el('div', 'date', 'Son güncelleme: ' + longDate(it.d) + ' (' + ago(it.d) + ')' + (it.rel && it.rel.downloadsTotal ? ' · ' + it.rel.downloadsTotal + ' indirme' : '')));
@@ -1670,7 +1672,7 @@
 
   function fillPreview(it) {
     document.getElementById('pvTitle').textContent = it.name;
-    document.getElementById('pvDesc').textContent = it.desc || '';
+    var pvd = document.getElementById('pvDesc'); pvd.textContent = it.desc || ''; pvd.dir = dirOf(it.desc);
     pvChip.innerHTML = ''; pvChip.appendChild(badge(it));
 
     var p = panel('pvRepo', 'Depo');
@@ -1953,7 +1955,7 @@
       var a = T(tl, 'article', 'auto');
       T(a, 'h4', '', it.name);
       T(a, 'div', 'who', 'Geliştirici · ' + longDate(it.d));
-      T(a, 'p', 'udata', it.desc || 'Açıklama henüz eklenmedi.').dir = 'auto';
+      T(a, 'p', 'udata', it.desc || 'Açıklama henüz eklenmedi.').dir = dirOf(it.desc);
     });
   }
   function renderFeed(items) {
@@ -2021,7 +2023,7 @@
     var dd = d.descriptions || {};
     Object.keys(dd).forEach(function (n) { descMap[n.toLowerCase()] = dd[n]; });
     (d.repos || []).forEach(function (b) {
-      extras[b.name] = { readme: b.readme || '', icon: b.icon || '', files: b.files || [], shots: b.shots || [], activity: b.activity || [] };
+      extras[b.name] = { readme: b.readme || '', icon: b.icon || '', files: b.files || [], shots: b.shots || [], activity: b.activity || [], i18n: b.i18n || null };
       var lc = langCache[b.name], rc = relCache[b.name], bp = new Date(b.pushed_at).getTime();
       if (!lc || new Date(lc.p).getTime() <= bp) langCache[b.name] = { p: b.pushed_at, l: b.langs || {} };
       if (!rc || new Date(rc.p).getTime() < bp || (rc.p === b.pushed_at && dataTime > rc.t)) relCache[b.name] = { p: b.pushed_at, t: dataTime || Date.now(), r: b.release || null };
@@ -2075,7 +2077,9 @@
     lastLoad = Date.now();
     Promise.all([loadBase(), fetchApiRepos(), fetchReleaseEvents()]).then(function (res) {
       var d = res[0], repos = res[1];
-      if (d) { seedFromBase(d); setStamp(d); }
+      if (d) seedFromBase(d);
+      if (repos) setStamp({ generated: new Date().toISOString() });   // depo listesi şu an canlı alındı
+      else if (d) setStamp(d);
       res[2].forEach(function (e) { var c = relCache[e.n]; if (c && c.t < e.t) c.t = 0; });
       if (!repos && d) repos = d.repos.map(toRepoLike);
       if (!repos) {
