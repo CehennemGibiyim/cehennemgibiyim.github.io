@@ -88,7 +88,7 @@ jobs:
           git commit -m "data.json güncellendi"
           for deneme in 1 2 3; do
             if git push; then exit 0; fi
-            git pull --rebase -X theirs origin "$GITHUB_REF_NAME" || git rebase --abort
+            git pull --rebase -X theirs origin "$GITHUB_REF_NAME" || git rebase --abort || true
             sleep 5
           done
           exit 1
