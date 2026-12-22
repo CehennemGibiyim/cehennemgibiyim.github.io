@@ -8,6 +8,7 @@ const kaynak = readJson('aciklama-kaynak.json');
 const aciklamalar = readJson('aciklamalar.json');
 const config = readJson('config.json');
 const data = existsSync('data.json') ? readJson('data.json') : null;
+const glossary = existsSync('aciklama-glossary.json') ? readJson('aciklama-glossary.json') : { rules: [] };
 const errors = [];
 const kayitlar = aciklamalar.repos || {};
 const diller = ['tr', 'en', 'ru', 'az', 'kk', 'uz', 'ku', 'ar', 'fa', 'ur', 'he'];
@@ -29,6 +30,35 @@ for (const [name, metin] of Object.entries(kaynak)) {
 for (const [name, kayit] of Object.entries(kayitlar)) {
   if (kaynak[name]) continue;
   if (kayit.d && !dogrula(kayit.d)) errors.push(`${name}: metadata tabanlı çeviri geçersiz`);
+}
+
+// Projeye özel terminoloji kuralları; genel dil kuralları meşru tıbbi/teknik kullanımları engellemez.
+for (const rule of glossary.rules || []) {
+  const repos = Array.isArray(rule.repos) ? rule.repos : [];
+  if (!repos.length) {
+    errors.push('aciklama-glossary.json: en az bir repo içeren kural gerekli');
+    continue;
+  }
+  for (const name of repos) {
+    const record = kayitlar[name];
+    if (!record || !record.d) {
+      errors.push(`${name}: glossary kuralı için çeviri kaydı eksik`);
+      continue;
+    }
+    for (const [lang, terms] of Object.entries(rule.languages || {})) {
+      const text = String(record.d[lang] || '').toLowerCase();
+      if (!text) {
+        errors.push(`${name}/${lang}: glossary kuralı için metin eksik`);
+        continue;
+      }
+      for (const required of terms.required || []) {
+        if (!text.includes(required.toLowerCase())) errors.push(`${name}/${lang}: glossary terimi eksik: ${required}`);
+      }
+      for (const forbidden of terms.forbidden || []) {
+        if (text.includes(forbidden.toLowerCase())) errors.push(`${name}/${lang}: yasaklanan terminoloji: ${forbidden}`);
+      }
+    }
+  }
 }
 
 if (data) {
@@ -105,6 +135,28 @@ if (data) {
     const known = html.match(/var KNOWN = \{([\s\S]*?)\n  \};/);
     if (known) for (const match of known[1].matchAll(/^\s*'([^']+)':\s*\{/gm)) sabit.add(match[1].toLowerCase());
     for (const name of sabit) if (!isimler.has(name)) errors.push(`index.html: listede olmayan sabit proje "${name}"`);
+  }
+}
+
+// RSS keşfi JavaScript'e bağlı kalmasın: HTML'deki her dil ve x-default bağlantısını denetle.
+if (existsSync('index.html')) {
+  const html = readFileSync('index.html', 'utf8');
+  const attr = (tag, name) => {
+    const match = tag.match(new RegExp(`\\b${name}\\s*=\\s*["']([^"']+)["']`, 'i'));
+    return match && match[1];
+  };
+  const byLang = new Map();
+  for (const match of html.matchAll(/<link\b[^>]*>/gi)) {
+    const tag = match[0];
+    if (attr(tag, 'rel') !== 'alternate' || attr(tag, 'type') !== 'application/atom+xml') continue;
+    const lang = attr(tag, 'hreflang');
+    if (!lang) continue;
+    if (byLang.has(lang)) errors.push(`index.html: ${lang} için mükerrer RSS alternate bağlantısı`);
+    byLang.set(lang, attr(tag, 'href'));
+  }
+  for (const lang of [...diller, 'x-default']) {
+    const expected = lang === 'x-default' ? 'feed.xml' : feedFile(lang);
+    if (byLang.get(lang) !== expected) errors.push(`index.html: ${lang} RSS alternate bağlantısı ${expected} olmalı`);
   }
 }
 

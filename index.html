@@ -8,7 +8,18 @@
 <meta name="theme-color" content="#07070a">
 <link rel="canonical" href="https://cehennemgibiyim.github.io/">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="alternate" type="application/atom+xml" title="Mustafa UYGUR | Güncellemeler" href="feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Mustafa UYGUR | Güncellemeler" href="feed.xml" hreflang="tr">
+<link rel="alternate" type="application/atom+xml" title="Mustafa UYGUR | Updates" href="feed-en.xml" hreflang="en">
+<link rel="alternate" type="application/atom+xml" title="Mustafa UYGUR | Обновления" href="feed-ru.xml" hreflang="ru">
+<link rel="alternate" type="application/atom+xml" title="Mustafa UYGUR | Yeniləmələr" href="feed-az.xml" hreflang="az">
+<link rel="alternate" type="application/atom+xml" title="Mustafa UYGUR | Жаңартулар" href="feed-kk.xml" hreflang="kk">
+<link rel="alternate" type="application/atom+xml" title="Mustafa UYGUR | Yangilanishlar" href="feed-uz.xml" hreflang="uz">
+<link rel="alternate" type="application/atom+xml" title="Mustafa UYGUR | Nûkirin" href="feed-ku.xml" hreflang="ku">
+<link rel="alternate" type="application/atom+xml" title="Mustafa UYGUR | التحديثات" href="feed-ar.xml" hreflang="ar">
+<link rel="alternate" type="application/atom+xml" title="Mustafa UYGUR | به‌روزرسانی‌ها" href="feed-fa.xml" hreflang="fa">
+<link rel="alternate" type="application/atom+xml" title="Mustafa UYGUR | اپ ڈیٹس" href="feed-ur.xml" hreflang="ur">
+<link rel="alternate" type="application/atom+xml" title="Mustafa UYGUR | עדכונים" href="feed-he.xml" hreflang="he">
+<link rel="alternate" type="application/atom+xml" title="Mustafa UYGUR | Güncellemeler" href="feed.xml" hreflang="x-default">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mustafa UYGUR">
 <meta property="og:locale" content="tr_TR">
@@ -509,7 +520,7 @@
           </div>
           <div class="hp"><i id="hp"></i></div>
         </div>
-        <div class="m-rows" id="rows"></div>
+        <div class="m-rows" id="rows" tabindex="0" role="region" aria-label="Son güncellenen projeler listesi"></div>
       </div>
     </div>
   </section>
@@ -2218,6 +2229,7 @@
   var rssLink = document.getElementById('rssLink');
   var rssFile = LANG === 'tr' ? 'feed.xml' : 'feed-' + LANG + '.xml';
   rssLink.href = rssFile;
+  rssLink.setAttribute('hreflang', LANG);
   fetch(rssFile, { method: 'HEAD', cache: 'no-store' }).then(function (r) { if (r.ok) rssLink.hidden = false; }, function () {});
 
   /* ---------- İletişim bilgileri: botlara karşı tıklayınca açılır ---------- */
@@ -2587,7 +2599,7 @@
   }
   var langSel = document.getElementById('langSel');
   langSel.value = LANG;
-  var feedLink = document.querySelector('link[rel="alternate"][type="application/atom+xml"]');
+  var feedLink = document.querySelector('link[rel="alternate"][type="application/atom+xml"][hreflang="' + LANG + '"]');
   if (feedLink) {
     feedLink.href = rssFile;
     feedLink.title = 'Mustafa UYGUR | ' + (FEED_TITLES[LANG] || FEED_TITLES.tr);

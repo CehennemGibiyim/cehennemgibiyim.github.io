@@ -1,6 +1,6 @@
 name: Site smoke testi
 
-# Harici API veya gizli bilgi gerektirmez; PR ve main'e aktarım öncesi yerel dosyaları denetler.
+# Harici API veya gizli bilgi gerektirmez; yerel fixture ile tarayıcı ve statik kontrolleri çalıştırır.
 on:
   push:
     branches: [main]
@@ -13,14 +13,24 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-node@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
         with:
           node-version: 22
+          cache: npm
+      - name: Kilitli bağımlılıkları kur
+        run: npm ci
+      - name: Bağımlılık güvenlik denetimi
+        run: npm run audit
       - name: Yerel bağlantılar ve JavaScript
         run: node scripts/validate-site.mjs
-      - name: Açıklama, RSS ve sitemap tutarlılığı
+      - name: Açıklama, glossary, RSS ve sitemap tutarlılığı
         run: node scripts/validate-aciklamalar.mjs
       - name: Sürüm hash metadata'sı
         run: node scripts/validate-release-assets.mjs
+      - name: Chromium kurulumu
+        run: npx playwright install --with-deps chromium
+      - name: Tarayıcı, mobil ve erişilebilirlik testleri
+        run: npm run test:browser
