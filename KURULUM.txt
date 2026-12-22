@@ -313,8 +313,10 @@ package.json/package-lock.json, sw.js ve KURULUM.txt
   npm run test:visual
   Baseline'ları yalnızca onaylanan tasarım değişikliğinden sonra VISUAL_WRITE_BASELINE=1 npm run test:visual
   ile güncelle; test-results/ altındaki actual/diff görüntüleri Git'e eklenmez. Varsayılan görsel fark eşiği %1'dir;
-  Playwright ve playwright-core 1.65.0 (Chromium 158) ile CI/lokal tarayıcı hattı eşleştirilir. CI hatasında
-  failing senaryo annotation'a, actual/diff görüntüleri ise QA artifact'ına yazılır.
+  Playwright ve playwright-core 1.65.0 (Chromium 158) ile CI/lokal tarayıcı hattı eşleştirilir. Görsel test,
+  sistem fontlarından bağımsız kalmak için @fontsource IBM Plex Sans, Bricolage Grotesque, Noto Sans Arabic,
+  Noto Sans Hebrew ve Noto Nastaliq Urdu dosyalarını data URI ile gömer; üretim sitesinin font istekleri değişmez.
+  CI hatasında failing senaryo annotation'a, actual/diff görüntüleri ise QA artifact'ına yazılır.
 - npm run audit artık low dahil tüm severity'leri denetler. PR'larda Dependency Review de low ve üzeri
   severity ile runtime, development ve unknown kapsamlarını kontrol eder. Dependency Review için repository
   Settings > Advanced Security > Dependency Graph etkin olmalıdır; API 403/404 ise graph ayarı veya token izni

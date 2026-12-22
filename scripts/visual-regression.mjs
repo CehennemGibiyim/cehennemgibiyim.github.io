@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { existsSync, mkdirSync, readFileSync, writeFileSync, copyFileSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
-import { join } from 'node:path';
+import { join, resolve } from 'node:path';
 import { chromium } from 'playwright';
 import pixelmatch from 'pixelmatch';
 import { PNG } from 'pngjs';
@@ -26,6 +26,31 @@ const scenarios = [
 const maxDiffRatio = Number(process.env.VISUAL_MAX_DIFF_RATIO || 0.01);
 const failures = [];
 let browser;
+
+// Sistem fontları CI ve yerel makinede farklıdır; test fontlarını data URI ile göm:
+const fontGroups = [
+  ['@fontsource/ibm-plex-sans', ['latin', 'latin-ext'], [400, 500]],
+  ['@fontsource/bricolage-grotesque', ['latin', 'latin-ext'], [500, 700, 800]],
+  ['@fontsource/noto-sans-arabic', ['arabic', 'latin'], [400, 500, 700, 800]],
+  ['@fontsource/noto-sans-hebrew', ['hebrew', 'latin'], [400, 500, 700, 800]],
+  ['@fontsource/noto-nastaliq-urdu', ['arabic', 'latin'], [400, 500, 700]]
+];
+
+async function inlineFontCss(pkg, subset, weight) {
+  const cssPath = resolve('node_modules', pkg, `${subset}-${weight}.css`);
+  let css = await readFile(cssPath, 'utf8');
+  for (const match of css.matchAll(/url\((['"]?)(\.\/files\/[^)'"]+)\1\)/g)) {
+    const fontPath = resolve('node_modules', pkg, match[2]);
+    const body = await readFile(fontPath);
+    const mime = fontPath.endsWith('.woff2') ? 'font/woff2' : 'font/woff';
+    css = css.replace(match[0], () => `url(data:${mime};base64,${body.toString('base64')})`);
+  }
+  return css;
+}
+
+const visualFontCss = (await Promise.all(fontGroups.flatMap(([pkg, subsets, weights]) =>
+  subsets.flatMap((subset) => weights.map((weight) => inlineFontCss(pkg, subset, weight)))
+))).join('\n');
 
 async function layoutErrors(page) {
   return page.evaluate(() => {
@@ -77,6 +102,7 @@ try {
     await page.route('**/*', (route) => mockPlaywrightGithub(route, fixture, site.origin));
     await page.goto(site.base, { waitUntil: 'domcontentloaded' });
     await page.waitForFunction((expected) => document.querySelectorAll('#works .work').length === expected, data.repos.length, { timeout: 20000 });
+    await page.addStyleTag({ content: visualFontCss });
     await page.evaluate(() => document.fonts.ready);
     await page.addStyleTag({ content: '*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent!important}' });
     assert.equal(await page.evaluate(() => document.documentElement.dir || 'ltr'), scenario.dir, `${scenario.name}: yön`);
