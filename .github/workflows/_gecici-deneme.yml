@@ -1,25 +1,51 @@
-name: Gecici deneme (silinecek)
+name: gecici-deneme
 on:
   push:
-    branches: ['arena/67bb5fcc-cehennemgibiyim-github-io']
+    branches: [arena/67bb5fcc-cehennemgibiyim-github-io]
     paths: ['.github/workflows/_gecici-deneme.yml']
+
 permissions:
-  contents: read
+  contents: write
+  actions: read
   copilot-requests: write
+
 jobs:
   dene:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
-      - name: Copilot CLI
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: uret
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          GH_USER: ${{ github.repository_owner }}
+          ACIKLAMA: '1'
+          COPILOT_CMD: /tmp/copw.sh
         run: |
-          note() { printf '%s' "$2" | sed -z 's/%/%25/g;s/\r//g;s/\n/%0A/g' | head -c 3500 | { printf '::notice title=%s::' "$1"; cat; echo; }; }
-          npm install -g @github/copilot > /tmp/npm.log 2>&1 || { note npm "$(tail -5 /tmp/npm.log)"; exit 0; }
-          note surum "$(copilot --version 2>&1 | head -3)"
-          out=$(timeout 180 copilot -s --no-ask-user -p 'Translate this Turkish sentence into Hebrew and Urdu. Reply with only a JSON object with keys "he" and "ur". Sentence: "TikTok LIVE ajansları için sürekli çalışan radar, canlı yayın ağı ve Windows bildirim uygulaması."' 2>&1); note "copilot cikis=$?" "$out"
-      - name: Anahtarsiz ceviri servisleri (yedek secenek)
+          printf '%s\n' '#!/usr/bin/env bash' 'a=(); for x in "$@"; do [[ "$x" == "-s" ]] || a+=("$x"); done' 'npx -y @github/copilot@1 "${a[@]}" 2> >(tee -a /tmp/stats.log >&2)' > /tmp/copw.sh
+          chmod +x /tmp/copw.sh
+          start=$(date +%s)
+          node scripts/build-data.mjs > /tmp/uret.log 2>&1 || true
+          echo "sure=$(( $(date +%s) - start ))" >> /tmp/uret.log
+          cat /tmp/uret.log
+      - name: rapor
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          g=$(curl -s -m 20 'https://translate.googleapis.com/translate_a/single?client=gtx&sl=tr&tl=he&dt=t&q=Stok%20takip%20uygulamas%C4%B1' | head -c 300); echo "::notice title=gtx::$g"
-          m=$(curl -s -m 20 'https://api.mymemory.translated.net/get?q=Stok%20takip%20uygulamas%C4%B1&langpair=tr|he' | head -c 300); echo "::notice title=mymemory::$m"
+          enc() { sed ':a;N;$!ba;s/%/%25/g;s/\r//g;s/\n/%0A/g'; }
+          echo "::notice title=uret::$(grep -v '^::' /tmp/uret.log | tail -c 3000 | enc)"
+          echo "::notice title=stats::$(tail -c 1500 /tmp/stats.log 2>/dev/null | enc)"
+          echo "::notice title=env::$(gh api repos/$GITHUB_REPOSITORY/environments/zamanlayici 2>&1 | head -c 400 | enc)"
+          node -e 'const a=require("./aciklamalar.json"); console.log("::notice title=sayi::"+Object.values(a.repos).filter(v=>v.d).length+" / "+require("./data.json").repos.length)'
+      - name: kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add aciklamalar.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Otomatik çok dilli açıklamalar (ilk üretim)"
+          git push
