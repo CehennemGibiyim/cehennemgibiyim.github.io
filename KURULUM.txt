@@ -268,3 +268,20 @@ scripts/browser-smoke.mjs ve scripts/check-live-site.mjs (yeni),
   İsteğe bağlı vars.SITE_URL repository variable ile başka adres seçilebilir; elle de başlatılabilir.
 - site-check.yml kilitli npm bağımlılıklarını, audit, statik kontrolleri ve Chromium/axe testlerini çalıştırır.
 - GitHub Actions kullanımı commit SHA'sına sabitlendi; Dependabot Actions ve npm güncellemelerini haftalık önerir.
+
+AŞAMA 11 (bu sürüm): uptime retry, gerçek API ve canlı sürüm doğrulaması
+Değişen/yeni dosyalar: scripts/check-live-site.mjs, scripts/check-github-api.mjs (yeni),
+.github/workflows/uptime.yml,
+.github/workflows/github-api-smoke.yml ve .github/workflows/release-assets.yml (yeni),
+MANUEL-KONTROL.txt (yeni), package.json, KURULUM.txt ve Actions pinleri
+
+- Uptime kontrolü Actions'ta üç deneme yapar; gecikmeler 15 sn ve 30 sn olarak artırılır.
+  Yerel kullanım için CHECK_RETRIES ve CHECK_RETRY_DELAY_MS değiştirilebilir.
+- "Gerçek GitHub API smoke testi" her gece read-only çalışır. Depo listesi, languages ve sürüm metadata'sını
+  data.json ile karşılaştırır; rate-limit ve geçici ağ hatalarında retry uygular. Elle de başlatılabilir:
+  npm run test:api
+- "Canlı sürüm dosyası hash kontrolü" büyük indirmeleri PR'lara eklemez; Actions > Run workflow ile
+  istenen depoyu (varsayılan ArenaSag) gerçek asset'leriyle SHA-256 ve boyut açısından denetler.
+- MANUEL-KONTROL.txt native dil, screen reader ve gerçek telefon kontrollerinin listesini verir.
+  Bu insan kontrolleri otomatik test sonucu olarak sayılmaz.
+- actions/checkout v7.0.1 ve actions/setup-node v7.2.0 commit SHA'larıyla güncellendi.

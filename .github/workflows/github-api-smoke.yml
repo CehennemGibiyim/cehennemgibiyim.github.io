@@ -1,0 +1,27 @@
+name: Gerçek GitHub API smoke testi
+
+# Read-only nightly kontrol: data.json ile canlı depo/sürüm metadata'sını karşılaştırır.
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - name: Gerçek GitHub API kontrolleri
+        run: node scripts/check-github-api.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_USER: ${{ github.repository_owner }}
+          API_RETRIES: '4'
+          API_RETRY_DELAY_MS: '1000'
