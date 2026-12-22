@@ -4,14 +4,21 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-fa.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-22T20:09:02.000Z</updated>
+  <updated>2026-12-22T20:21:02.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-22T20:09:02Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-22T20:21:02Z</id>
     <title>HisseBildirimSistemi به‌روزرسانی شد</title>
-    <updated>2026-12-22T20:09:02.000Z</updated>
+    <updated>2026-12-22T20:21:02.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>پنل وب استاتیک ترکی با تم تیره «ترمینال معاملاتی» که همه بورس‌های آمریکا (NASDAQ، NYSE، AMEX، OTC، CBOE) را اسکن می‌کند، سهام‌هایی را که از آستانه حرکت ۱۰ تا ۵۰ درصد می‌گذرند به‌عنوان سیگنال فهرست می‌کند و تیترهای خبری را از تحلیل احساسات می‌گذراند. معماری بدون سرور: GitHub Actions هر ۲ دقیقه اسکن می‌کند و market.json را در شاخه data می‌نویسد که پنل آن را می‌خواند.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-22T20:13:39Z</id>
+    <title>ArenaViewer به‌روزرسانی شد</title>
+    <updated>2026-12-22T20:13:39.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
+    <summary>ایستگاه کاری رادیولوژی برای تحقیق و نمایش (نه برای استفاده بالینی): مشاهده DICOM، MPR/MIP، پروتکل‌های آویزان، 3D STL، قطعه‌بندی، RECIST، هوش مصنوعی محلی MONAI برای ندول‌های ریوی، امتیاز کلسیم، پرفیوژن سکته، PET SUV، فیوژن، مقایسه با تصاویر قبلی، گزارش و تأیید، دیکته، هشدارهای بحرانی، PACS (DICOMweb/DIMSE)، CD بیمار، ناشناس‌سازی، اشتراک‌گذاری، کوهورت‌ها، داوری همتا، دوز و FHIR با حسابرسی KVKK. روی Docker، Windows، Linux و macOS اجرا می‌شود.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-22T20:00:13Z</id>
@@ -61,13 +68,6 @@
     <updated>2026-12-22T17:24:53.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/AtikViewer/"/>
     <summary>برنامه مشاهده تصاویر رادیولوژی: DICOM، ECG/SR/PDF، MPR، تشخیص نامزدهای خونریزی و ندول در CT، هوش مصنوعی رادیوگرافی قفسه سینه، گزارش، PACS، سفارش‌های HIS و گزارش حسابرسی. خواهر AtikViewer0 است؛ نسخه جدیدتر هوش مصنوعی رادیوگرافی قفسه سینه و اعلان به‌روزرسانی را اضافه می‌کند.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-22T15:10:16Z</id>
-    <title>ArenaViewer به‌روزرسانی شد</title>
-    <updated>2026-12-22T15:10:16.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
-    <summary>ایستگاه کاری رادیولوژی برای تحقیق و نمایش (نه برای استفاده بالینی): مشاهده DICOM، MPR/MIP، پروتکل‌های آویزان، 3D STL، قطعه‌بندی، RECIST، هوش مصنوعی محلی MONAI برای ندول‌های ریوی، امتیاز کلسیم، پرفیوژن سکته، PET SUV، فیوژن، مقایسه با تصاویر قبلی، گزارش و تأیید، دیکته، هشدارهای بحرانی، PACS (DICOMweb/DIMSE)، CD بیمار، ناشناس‌سازی، اشتراک‌گذاری، کوهورت‌ها، داوری همتا، دوز و FHIR با حسابرسی KVKK. روی Docker، Windows، Linux و macOS اجرا می‌شود.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0</id>

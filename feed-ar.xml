@@ -4,14 +4,21 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-ar.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-22T20:09:02.000Z</updated>
+  <updated>2026-12-22T20:21:02.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-22T20:09:02Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-22T20:21:02Z</id>
     <title>HisseBildirimSistemi حُدّث</title>
-    <updated>2026-12-22T20:09:02.000Z</updated>
+    <updated>2026-12-22T20:21:02.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>لوحة ويب ثابتة تركية داكنة السمة على طراز 'محطة التداول' تمسح جميع البورصات الأمريكية (NASDAQ وNYSE وAMEX وOTC وCBOE)، وتدرج الأسهم التي تتجاوز عتبة حركة 10–50% كإشارات، وتمرر عناوين الأخبار عبر تحليل المشاعر. بنية بلا خادم: يمسح GitHub Actions كل دقيقتين ويكتب market.json في فرع data الذي تقرأه اللوحة.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-22T20:13:39Z</id>
+    <title>ArenaViewer حُدّث</title>
+    <updated>2026-12-22T20:13:39.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
+    <summary>محطة عمل أشعة لأغراض البحث والعرض (ليست للاستخدام السريري): عرض DICOM، MPR/MIP، بروتوكولات التعليق، 3D STL، التجزئة، RECIST، ذكاء MONAI المحلي لعقيدات الرئة، درجة الكالسيوم، تروية السكتة، PET SUV، الدمج، المقارنة مع الصور السابقة، التقارير والاعتماد، الإملاء، التنبيهات الحرجة، PACS (DICOMweb/DIMSE)، قرص المريض، إزالة الهوية، المشاركة، الأفواج، مراجعة الأقران، الجرعة وFHIR مع تدقيق KVKK. يعمل على Docker وWindows وLinux وmacOS.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-22T20:00:13Z</id>
@@ -61,13 +68,6 @@
     <updated>2026-12-22T17:24:53.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/AtikViewer/"/>
     <summary>تطبيق عرض صور الأشعة: DICOM، تخطيط القلب/SR/PDF، MPR، اكتشاف مرشحي النزيف والعقيدات في CT، ذكاء أشعة الصدر، التقارير، PACS، طلبات HIS وسجل التدقيق. شقيق AtikViewer0؛ الإصدار الأحدث يضيف ذكاء أشعة الصدر وإشعار التحديث.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-22T15:10:16Z</id>
-    <title>ArenaViewer حُدّث</title>
-    <updated>2026-12-22T15:10:16.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
-    <summary>محطة عمل أشعة لأغراض البحث والعرض (ليست للاستخدام السريري): عرض DICOM، MPR/MIP، بروتوكولات التعليق، 3D STL، التجزئة، RECIST، ذكاء MONAI المحلي لعقيدات الرئة، درجة الكالسيوم، تروية السكتة، PET SUV، الدمج، المقارنة مع الصور السابقة، التقارير والاعتماد، الإملاء، التنبيهات الحرجة، PACS (DICOMweb/DIMSE)، قرص المريض، إزالة الهوية، المشاركة، الأفواج، مراجعة الأقران، الجرعة وFHIR مع تدقيق KVKK. يعمل على Docker وWindows وLinux وmacOS.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0</id>

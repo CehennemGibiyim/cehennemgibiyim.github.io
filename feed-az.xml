@@ -4,14 +4,21 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-az.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-22T20:09:02.000Z</updated>
+  <updated>2026-12-22T20:21:02.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-22T20:09:02Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-22T20:21:02Z</id>
     <title>HisseBildirimSistemi yeniləndi</title>
-    <updated>2026-12-22T20:09:02.000Z</updated>
+    <updated>2026-12-22T20:21:02.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>Bütün ABŞ birjalarını (NASDAQ, NYSE, AMEX, OTC, CBOE) skan edib 10–50% hərəkət həddini keçən səhmləri siqnal kimi sadalayan və xəbər manşetlərini əhval-ruhiyyə təhlilindən keçirən türk, tünd 'treydinq terminalı' temalı statik veb panel. Serverless arxitektura: GitHub Actions hər 2 dəqiqədən bir skan edib data qoluna market.json yazır, panel bu faylı oxuyur.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-22T20:13:39Z</id>
+    <title>ArenaViewer yeniləndi</title>
+    <updated>2026-12-22T20:13:39.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
+    <summary>Tədqiqat və nümayiş məqsədli radiologiya iş stansiyası (klinik istifadə üçün deyil): DICOM görüntüləmə, MPR/MIP, asma protokolları, 3D STL, seqmentasiya, RECIST, yerli MONAI ağciyər düyünü süni intellekti, kalsium skoru, insult perfuziyası, PET SUV, füzyon, əvvəlki görüntülərlə müqayisə, hesabat və təsdiq, səsli yazdırma, kritik xəbərdarlıqlar, PACS (DICOMweb/DIMSE), xəstə CD-si, şəxsiyyətsizləşdirmə, paylaşma, kohortlar, həmkar baxışı, doza və FHIR ilə KVKK auditi. Docker, Windows, Linux və macOS-da işləyir.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-22T20:00:13Z</id>
@@ -61,13 +68,6 @@
     <updated>2026-12-22T17:24:53.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/AtikViewer/"/>
     <summary>Radiologiya görüntüləmə tətbiqi: DICOM, EKG/SR/PDF, MPR, CT qanaxma və düyün namizədi aşkarlanması, döş qəfəsi rentgeni süni intellekti, hesabat, PACS, HIS sifarişləri və audit jurnalı. AtikViewer0-ın qardaş sürümüdür; daha yeni sürümdə döş qəfəsi rentgeni süni intellekti və yeniləmə bildirişi var.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-22T15:10:16Z</id>
-    <title>ArenaViewer yeniləndi</title>
-    <updated>2026-12-22T15:10:16.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
-    <summary>Tədqiqat və nümayiş məqsədli radiologiya iş stansiyası (klinik istifadə üçün deyil): DICOM görüntüləmə, MPR/MIP, asma protokolları, 3D STL, seqmentasiya, RECIST, yerli MONAI ağciyər düyünü süni intellekti, kalsium skoru, insult perfuziyası, PET SUV, füzyon, əvvəlki görüntülərlə müqayisə, hesabat və təsdiq, səsli yazdırma, kritik xəbərdarlıqlar, PACS (DICOMweb/DIMSE), xəstə CD-si, şəxsiyyətsizləşdirmə, paylaşma, kohortlar, həmkar baxışı, doza və FHIR ilə KVKK auditi. Docker, Windows, Linux və macOS-da işləyir.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0</id>
