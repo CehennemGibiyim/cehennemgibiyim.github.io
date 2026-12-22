@@ -839,7 +839,7 @@
     }
     render();
   }
-  setMeterProjects([{ n: 'Albion Market Client' }, { n: 'AoT-PNASF' }, { n: 'Personel26' }, { n: '08Analiz' }]);
+  setMeterProjects([{ n: 'AoT-PNASF' }, { n: 'Personel26' }, { n: '08Analiz' }]);
   if (!reduce) setInterval(step, 500);
 
   /* Sinir ağı: fareye tepki verir */
@@ -1235,30 +1235,23 @@
   var OS_ORDER = ['windows', 'macos', 'linux', 'android', 'other'];
   var APP_LANGS = ['C#', 'C++', 'C', 'Java', 'Kotlin', 'Swift', 'Go', 'Rust', 'Python', 'PowerShell', 'Batchfile', 'Inno Setup', 'Dart', 'Lua', 'Visual Basic .NET', 'Shell', 'AutoHotkey'];
   var WEB_LANGS = ['HTML', 'CSS', 'SCSS', 'JavaScript', 'TypeScript', 'Vue', 'PHP'];
-  var ALBION_DESC = "Albion Online için topluluk kaynaklı pazar verisi: paket yakalama istemcisi, ingest API'si ve PostgreSQL. Barındırma ücretsiz kaynaklarla.";
   var KNOWN = {
     'aot-pnasf': { types: ['web'], desc: "GitHub Pages üzerinde yayında; kod tabanı JavaScript'ten TypeScript'e taşınıyor.", i18n: {"en": "Live on GitHub Pages; the codebase is being migrated from JavaScript to TypeScript.", "ru": "Опубликован на GitHub Pages; код постепенно переводится с JavaScript на TypeScript.", "az": "GitHub Pages-də yayımlanıb; kod bazası JavaScript-dən TypeScript-ə keçirilir.", "ar": "منشور على GitHub Pages؛ ويجري نقل الشيفرة من JavaScript إلى TypeScript.", "fa": "روی GitHub Pages منتشر شده است؛ کدها در حال انتقال از JavaScript به TypeScript هستند."} },
     'personel26': { types: ['app', 'web'], desc: "Puantaj ve nöbet sistemi. Windows kurulum paketiyle kurulur, panel GitHub Pages'ten açılır.", i18n: {"en": "Timesheet and duty roster system. Installs with a Windows installer; the panel opens from GitHub Pages.", "ru": "Система табелей и графиков дежурств. Устанавливается установщиком для Windows, панель открывается на GitHub Pages.", "az": "Davamiyyət və növbə sistemi. Windows quraşdırma paketi ilə qurulur, panel GitHub Pages-dən açılır.", "ar": "نظام حضور وجداول مناوبات. يُثبَّت بحزمة تثبيت لنظام Windows وتُفتح لوحته من GitHub Pages.", "fa": "سیستم حضور و غیاب و نوبت‌کاری. با نصب‌کنندهٔ ویندوز نصب می‌شود و پنل آن از GitHub Pages باز می‌شود."} },
     '08analiz': { types: ['web'], desc: "Çok dilli arayüzde asenkron çeviri yüklemesinden doğan yarış durumunun bulunup düzeltildiği proje.", i18n: {"en": "A project where a race condition caused by asynchronous translation loading in a multilingual interface was found and fixed.", "ru": "Проект, в котором найдено и исправлено состояние гонки из-за асинхронной загрузки переводов в многоязычном интерфейсе.", "az": "Çoxdilli interfeysdə tərcümələrin asinxron yüklənməsindən yaranan yarış vəziyyətinin tapılıb düzəldildiyi layihə.", "ar": "مشروع جرى فيه اكتشاف وإصلاح حالة تسابق ناتجة عن التحميل غير المتزامن للترجمات في واجهة متعددة اللغات.", "fa": "پروژه‌ای که در آن یک شرایط رقابتی ناشی از بارگذاری ناهمگام ترجمه‌ها در رابط چندزبانه پیدا و رفع شد."} }
   };
-  var ALBION_I18N = {"en": "Community-sourced market data for Albion Online: a packet-capture client, an ingest API and PostgreSQL. Hosted on free resources.", "ru": "Рыночные данные Albion Online от сообщества: клиент перехвата пакетов, API приёма данных и PostgreSQL. Хостинг на бесплатных ресурсах.", "az": "Albion Online üçün icma tərəfindən toplanan bazar məlumatları: paket tutma müştərisi, qəbul API-si və PostgreSQL. Pulsuz resurslarda yerləşdirilib.", "ar": "بيانات سوق Albion Online من المجتمع: عميل لالتقاط الحزم وواجهة API لاستقبال البيانات وPostgreSQL. مستضاف على موارد مجانية.", "fa": "داده‌های بازار Albion Online از جامعهٔ بازیکنان: کلاینت ضبط بسته، API دریافت داده و PostgreSQL. میزبانی روی منابع رایگان."};
-  ALBION_I18N.kk = "Albion Online үшін қауымдастық жинаған нарық деректері: пакеттерді ұстау клиенті, деректерді қабылдау API-і және PostgreSQL. Тегін ресурстарда орналастырылған.";
-  ALBION_I18N.uz = "Albion Online uchun hamjamiyat yig‘gan bozor ma’lumotlari: paketlarni ushlash mijozi, qabul qilish API’si va PostgreSQL. Bepul resurslarda joylashtirilgan.";
   KNOWN['aot-pnasf'].i18n.kk = "GitHub Pages-те жарияланған; код базасы JavaScript-тен TypeScript-ке көшірілуде.";
   KNOWN['aot-pnasf'].i18n.uz = "GitHub Pages’da e’lon qilingan; kod bazasi JavaScript’dan TypeScript’ga o‘tkazilmoqda.";
   KNOWN['personel26'].i18n.kk = "Табель және кезекшілік жүйесі. Windows орнатушысымен орнатылады, панелі GitHub Pages-те ашылады.";
   KNOWN['personel26'].i18n.uz = "Davomat va navbatchilik tizimi. Windows o‘rnatuvchisi bilan o‘rnatiladi, paneli GitHub Pages’dan ochiladi.";
   KNOWN['08analiz'].i18n.kk = "Көптілді интерфейстегі аудармалардың асинхронды жүктелуінен туындаған жарыс жағдайы табылып, түзетілген жоба.";
   KNOWN['08analiz'].i18n.uz = "Ko‘p tilli interfeysda tarjimalarning asinxron yuklanishidan kelib chiqqan poyga holati topilib, tuzatilgan loyiha.";
-  ALBION_I18N.ku = "Daneyên bazarê yên Albion Online ên ji civakê: xerîdarê girtina pakêtan, API ya wergirtina daneyan û PostgreSQL. Li ser çavkaniyên belaş tê mêvandarkirin.";
   KNOWN['aot-pnasf'].i18n.ku = "Li GitHub Pages tê weşandin; koda wê ji JavaScript ber bi TypeScript ve tê guhertin.";
   KNOWN['personel26'].i18n.ku = "Pergala nobet û dem-tomarkirinê. Bi sazkerê Windows tê sazkirin, panela wê ji GitHub Pages vedibe.";
   KNOWN['08analiz'].i18n.ku = "Projeyek ku tê de rewşa pêşbaziyê ya ji barkirina asenkron a wergeran di navrûyeke pirzimanî de hat dîtin û rast kirin.";
-  ALBION_I18N.ur = "کمیونٹی کا جمع کردہ Albion Online مارکیٹ ڈیٹا: پیکٹ کیپچر کلائنٹ، ڈیٹا وصولی API اور PostgreSQL۔ مفت وسائل پر ہوسٹ کیا گیا۔";
   KNOWN['aot-pnasf'].i18n.ur = "GitHub Pages پر دستیاب؛ کوڈ بیس کو JavaScript سے TypeScript پر منتقل کیا جا رہا ہے۔";
   KNOWN['personel26'].i18n.ur = "حاضری اور ڈیوٹی روسٹر کا نظام۔ Windows انسٹالر سے نصب ہوتا ہے اور پینل GitHub Pages سے کھلتا ہے۔";
   KNOWN['08analiz'].i18n.ur = "ایک پروجیکٹ جس میں کثیر لسانی انٹرفیس میں ترجموں کی async لوڈنگ سے پیدا ہونے والی ریس کنڈیشن تلاش کر کے ٹھیک کی گئی۔";
-  ALBION_I18N.he = "נתוני שוק של Albion Online שהקהילה אוספת: לקוח ללכידת חבילות, API לקליטת נתונים ו-PostgreSQL. מאוחסן על משאבים חינמיים.";
   KNOWN['aot-pnasf'].i18n.he = "באוויר ב-GitHub Pages; בסיס הקוד עובר בהדרגה מ-JavaScript ל-TypeScript.";
   KNOWN['personel26'].i18n.he = "מערכת נוכחות ותורנויות. מותקנת באמצעות חבילת התקנה ל-Windows, והפאנל נפתח מ-GitHub Pages.";
   KNOWN['08analiz'].i18n.he = "פרויקט שבו אותר ותוקן מצב מרוץ (race condition) שנגרם מטעינה אסינכרונית של תרגומים בממשק רב-לשוני.";
@@ -1268,7 +1261,6 @@
     if (!m) return '';
     return m[LANG] || (LANG !== 'tr' ? m.en : '') || m.tr || '';
   }
-  var ALBION_ITEM = { name: 'Albion Market Client', url: 'https://github.com/' + USER, site: '', desc: pickLang(ALBION_I18N) || ALBION_DESC, types: ['app'], lang: '', d: null, profile: true };
 
   // İçinde Arap/İbrani harfi olan metin, Latin bir adla başlasa da sağdan sola gösterilir
   function dirOf(t) { return /[\u0590-\u08FF]/.test(t || '') ? 'rtl' : 'auto'; }
@@ -1417,7 +1409,7 @@
     var key = r.name.toLowerCase(), k = KNOWN[key], site = siteOf(r), x = extras[r.name] || {};
     return {
       name: r.name, url: r.html_url, site: site,
-      desc: pickLang(descMap[key]) || pickLang(x.i18n) || (k && (pickLang(k.i18n) || k.desc)) || r.description || x.readme || (key.indexOf('albion') > -1 ? (pickLang(ALBION_I18N) || ALBION_DESC) : ''),
+      desc: pickLang(descMap[key]) || pickLang(x.i18n) || (k && (pickLang(k.i18n) || k.desc)) || r.description || x.readme,
       types: k ? k.types : typesOf(r, site),
       lang: r.language || '',
       d: new Date(r.pushed_at || r.updated_at),
@@ -1517,7 +1509,7 @@
   });
 
   // GitHub gelene kadar bilinen projeleri göster
-  renderWorks([ALBION_ITEM, knownItem('AoT-PNASF'), knownItem('Personel26'), knownItem('08Analiz')]);
+  renderWorks([knownItem('AoT-PNASF'), knownItem('Personel26'), knownItem('08Analiz')]);
   status.hidden = true;
 
   // Yetenekler: tüm projelerdeki dil dağılımından otomatik hesaplanır
@@ -1979,8 +1971,6 @@
   function showProjects(repos) {
     var own = repos.filter(isOwn);
     var items = own.map(toItem).sort(function (a, b) { return b.d - a.d; });
-    var hasAlbion = items.some(function (it) { return it.name.toLowerCase().indexOf('albion') > -1; });
-    if (!hasAlbion) items.push(ALBION_ITEM);
     topDlName = '';
     var topN = 0;
     items.forEach(function (it) { var n = (it.rel && it.rel.downloadsTotal) || 0; if (n > topN) { topN = n; topDlName = it.name; } });
