@@ -4,63 +4,84 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-uz.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-22T11:58:12.000Z</updated>
+  <updated>2026-12-22T19:09:26.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-22T11:58:12Z</id>
-    <title>TikTok yangilandi</title>
-    <updated>2026-12-22T11:58:12.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTok"/>
-    <summary>TikTok LIVE mualliflari uchun sandiq va daromad kuzatuvi paneli «Sandık Radarı PRO» (GitHub Pages; /firsat/ va /live/ sahifalari): radar, daromad kalkulyatori (tangalar → chegirmalar → sof TL), hisoblar, agentliklar, sandiq/konvert/portal kuzatuvi (ortga hisob, QR, ommaviy qo'shish, zaxira nusxa), Actions skaneri (tiktok-live-connector), ntfy bildirishnomalari, lokal Docker stegi, telefondan kiritish va Electron ilovasi.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-22T11:57:36Z</id>
-    <title>HisseBildirimSistemi yangilandi</title>
-    <updated>2026-12-22T11:57:36.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
-    <summary>Barcha AQSh birjalarini (NASDAQ, NYSE, AMEX, OTC, CBOE) skanerlab, 10–50% harakat chegarasidan o'tgan aksiyalarni signal sifatida ro'yxatlaydigan va yangilik sarlavhalarini kayfiyat tahlilidan o'tkazadigan turk, to'q «treyding terminal» mavzuli statik veb panel. Serverless arxitektura: GitHub Actions har 2 daqiqada skanerlab, data tarmog'iga market.json yozadi, panel bu faylni o'qiydi.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-22T11:57:24Z</id>
-    <title>TikTokV1 yangilandi</title>
-    <updated>2026-12-22T11:57:24.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
-    <summary>Soddalashtirilgan sandiq radari: skaner, statik panel, Windows lokal serveri, kishi boshiga tanga nisbati va har 4 soatda Actions skaneri.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-22T11:56:37Z</id>
-    <title>ArenaSag yangilandi</title>
-    <updated>2026-12-22T11:56:37.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
-    <summary>TikTok LIVE agentlik radari «Arena Live OS»: har 10 daqiqada Actions skaneri GitHub Pages'ga (jonli efirlar, sandiq radari, OBS overlay) yozadi; avtomatik yangilanadigan Windows bildirishnomasi. To'liq panel: jonli studiya, hisob/agentlik/daromad CSV, chat bot va ogohlantirishlar, sun'iy intellekt murabbiyi (ixtiyoriy OpenAI) va lokal agent.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-22T11:51:45Z</id>
-    <title>AoT-PNASF yangilandi</title>
-    <updated>2026-12-22T11:51:45.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
-    <summary>Albion Online o'yini uchun turk asboblar to'plami va sun'iy intellekt oqimi: real vaqt bozor narxlari (AODP; EU/US/Asia, 11 manzil), narxlar tarixi grafiklari, flip va arbitraj, ishlab chiqarish/qayta ishlash/ferma foyda kalkulyatorlari, build kutubxonasi va konstruktori, o'yinchi va gildiya profillari, kill feed, jang arxivi, PvP oqimi, zona xaritasi, 9 tilli qo'llab-quvvatlash, 8 tema va Gemini sun'iy intellekt qo'llanmasi. GitHub Pages va ish stoli (Electron/Tauri) versiyalari mavjud.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-22T09:58:28Z</id>
-    <title>ArenaSol yangilandi</title>
-    <updated>2026-12-22T09:58:28.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
-    <summary>TikTok LIVE agentlik radari «Arena Live OS»: jonli studiya, radar, sandiq radari (16 tab, QR), 123 mintaqa skaneri (kalit kerak), efirni ochib xabar beradigan agent (tanga yig'maydi), overlay kutubxonasi, Windows o'rnatuvchisi va yordam.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-22T08:57:04Z</id>
+    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-22T19:09:26Z</id>
     <title>BabelOS yangilandi</title>
-    <updated>2026-12-22T08:57:04.000Z</updated>
+    <updated>2026-12-22T19:09:26.000Z</updated>
     <link href="https://CehennemGibiyim.github.io/BabelOS"/>
     <summary>Brauzerda ishlaydigan, ko'p tilli (70+) va ochiq kodli sun'iy intellekt ish stoli muhiti: oyna menejeri, jarayon jadvali, doimiy virtual disk (babel-vfs), sandbox, 40 dan ortiq buyruqli terminal, bitta jumla bilan ilova yaratadigan Ilova Fabrikasi, .bapp ilova paketlari, .bext brauzer kengaytmalari, imzolangan kengaytma do'koni (.bcatalog), tarmoq xizmatlari va xavfsizlik devori (nftables), do'kon proksisi, oqimli chatli Babel Intelligence (Ollama, Puter, Groq, Nucleus) va test markazi. Veb demo, ISO, Windows .exe va Linux .deb paketlari hamda Wayland (Hyprland) kiosk qobig'i o'z ichiga oladi.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-22T06:37:30Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-22T19:09:02Z</id>
+    <title>HisseBildirimSistemi yangilandi</title>
+    <updated>2026-12-22T19:09:02.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
+    <summary>Barcha AQSh birjalarini (NASDAQ, NYSE, AMEX, OTC, CBOE) skanerlab, 10–50% harakat chegarasidan o'tgan aksiyalarni signal sifatida ro'yxatlaydigan va yangilik sarlavhalarini kayfiyat tahlilidan o'tkazadigan turk, to'q «treyding terminal» mavzuli statik veb panel. Serverless arxitektura: GitHub Actions har 2 daqiqada skanerlab, data tarmog'iga market.json yozadi, panel bu faylni o'qiydi.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-22T19:07:42Z</id>
+    <title>TikTok yangilandi</title>
+    <updated>2026-12-22T19:07:42.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTok"/>
+    <summary>TikTok LIVE mualliflari uchun sandiq va daromad kuzatuvi paneli «Sandık Radarı PRO» (GitHub Pages; /firsat/ va /live/ sahifalari): radar, daromad kalkulyatori (tangalar → chegirmalar → sof TL), hisoblar, agentliklar, sandiq/konvert/portal kuzatuvi (ortga hisob, QR, ommaviy qo'shish, zaxira nusxa), Actions skaneri (tiktok-live-connector), ntfy bildirishnomalari, lokal Docker stegi, telefondan kiritish va Electron ilovasi.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-22T18:43:08Z</id>
+    <title>AoT-PNASF yangilandi</title>
+    <updated>2026-12-22T18:43:08.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
+    <summary>Albion Online o'yini uchun turk asboblar to'plami va sun'iy intellekt oqimi: real vaqt bozor narxlari (AODP; EU/US/Asia, 11 manzil), narxlar tarixi grafiklari, flip va arbitraj, ishlab chiqarish/qayta ishlash/ferma foyda kalkulyatorlari, build kutubxonasi va konstruktori, o'yinchi va gildiya profillari, kill feed, jang arxivi, PvP oqimi, zona xaritasi, 9 tilli qo'llab-quvvatlash, 8 tema va Gemini sun'iy intellekt qo'llanmasi. GitHub Pages va ish stoli (Electron/Tauri) versiyalari mavjud.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-22T18:31:05Z</id>
+    <title>ArenaSag yangilandi</title>
+    <updated>2026-12-22T18:31:05.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
+    <summary>TikTok LIVE agentlik radari «Arena Live OS»: har 10 daqiqada Actions skaneri GitHub Pages'ga (jonli efirlar, sandiq radari, OBS overlay) yozadi; avtomatik yangilanadigan Windows bildirishnomasi. To'liq panel: jonli studiya, hisob/agentlik/daromad CSV, chat bot va ogohlantirishlar, sun'iy intellekt murabbiyi (ixtiyoriy OpenAI) va lokal agent.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-22T17:30:41Z</id>
+    <title>ArenaSol yangilandi</title>
+    <updated>2026-12-22T17:30:41.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
+    <summary>TikTok LIVE agentlik radari «Arena Live OS»: jonli studiya, radar, sandiq radari (16 tab, QR), 123 mintaqa skaneri (kalit kerak), efirni ochib xabar beradigan agent (tanga yig'maydi), overlay kutubxonasi, Windows o'rnatuvchisi va yordam.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AtikViewer#guncelleme-2026-12-22T17:24:53Z</id>
+    <title>AtikViewer yangilandi</title>
+    <updated>2026-12-22T17:24:53.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AtikViewer/"/>
+    <summary>Radiologiya tasvirlarini ko'rish ilovasi: DICOM, EKG/SR/PDF, MPR, KT qon ketishi va tugun nomzodlarini aniqlash, ko'krak rentgeni sun'iy intellekti, hisobot, PACS, HIS buyurtmalari va audit jurnali. AtikViewer0 ning qardosh versiyasi; yangi versiyada ko'krak rentgeni sun'iy intellekti va yangilanish eslatmasi mavjud.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-22T15:10:16Z</id>
     <title>ArenaViewer yangilandi</title>
-    <updated>2026-12-22T06:37:30.000Z</updated>
+    <updated>2026-12-22T15:10:16.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
     <summary>Tadqiqot va namoyish uchun radiologiya ish stansiyasi (klinik foydalanish uchun emas): DICOM ko'rish, MPR/MIP, osish protokollari, 3D STL, segmentatsiya, RECIST, lokal MONAI o'pka tuguni sun'iy intellekti, kalsiy indeksi, insult perfuziyasi, PET SUV, fyuziya, oldingi tasvirlar bilan taqqoslash, hisobot va tasdiqlash, diktant, kritik ogohlantirishlar, PACS (DICOMweb/DIMSE), bemor CD-si, shaxsiylashtirishni olib tashlash, ulashish, kohortalar, hamkasblar ekspertizasi, doza va FHIR, KVKK auditi. Docker, Windows, Linux va macOS'da ishlaydi.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-22T15:07:11Z</id>
+    <title>TikTokV1 yangilandi</title>
+    <updated>2026-12-22T15:07:11.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
+    <summary>Soddalashtirilgan sandiq radari: skaner, statik panel, Windows lokal serveri, kishi boshiga tanga nisbati va har 4 soatda Actions skaneri.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0</id>
+    <title>BabelOS v0.12.0 chop etildi</title>
+    <updated>2026-12-22T14:45:13.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0"/>
+    <summary>Brauzerda ishlaydigan, ko'p tilli (70+) va ochiq kodli sun'iy intellekt ish stoli muhiti: oyna menejeri, jarayon jadvali, doimiy virtual disk (babel-vfs), sandbox, 40 dan ortiq buyruqli terminal, bitta jumla bilan ilova yaratadigan Ilova Fabrikasi, .bapp ilova paketlari, .bext brauzer kengaytmalari, imzolangan kengaytma do'koni (.bcatalog), tarmoq xizmatlari va xavfsizlik devori (nftables), do'kon proksisi, oqimli chatli Babel Intelligence (Ollama, Puter, Groq, Nucleus) va test markazi. Veb demo, ISO, Windows .exe va Linux .deb paketlari hamda Wayland (Hyprland) kiosk qobig'i o'z ichiga oladi.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AtikViewer0#guncelleme-2026-12-22T13:54:30Z</id>
+    <title>AtikViewer0 yangilandi</title>
+    <updated>2026-12-22T13:54:30.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AtikViewer0/"/>
+    <summary>Radiologiya tasvirlarini ko'rish ilovasi: DICOM, EKG/SR/PDF, MPR, KT qon ketishi va tugun nomzodlarini aniqlash, hisobot, PACS, HIS buyurtmalari va audit jurnali. AtikViewer ning eski qardosh versiyasi.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/Personel26#guncelleme-2026-12-21T18:18:09Z</id>
@@ -75,13 +96,6 @@
     <updated>2026-12-20T18:16:48.000Z</updated>
     <link href="https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.3"/>
     <summary>Albion Online o'yini uchun turk asboblar to'plami va sun'iy intellekt oqimi: real vaqt bozor narxlari (AODP; EU/US/Asia, 11 manzil), narxlar tarixi grafiklari, flip va arbitraj, ishlab chiqarish/qayta ishlash/ferma foyda kalkulyatorlari, build kutubxonasi va konstruktori, o'yinchi va gildiya profillari, kill feed, jang arxivi, PvP oqimi, zona xaritasi, 9 tilli qo'llab-quvvatlash, 8 tema va Gemini sun'iy intellekt qo'llanmasi. GitHub Pages va ish stoli (Electron/Tauri) versiyalari mavjud.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0</id>
-    <title>BabelOS v0.11.0 chop etildi</title>
-    <updated>2026-12-15T22:45:50.000Z</updated>
-    <link href="https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0"/>
-    <summary>Brauzerda ishlaydigan, ko'p tilli (70+) va ochiq kodli sun'iy intellekt ish stoli muhiti: oyna menejeri, jarayon jadvali, doimiy virtual disk (babel-vfs), sandbox, 40 dan ortiq buyruqli terminal, bitta jumla bilan ilova yaratadigan Ilova Fabrikasi, .bapp ilova paketlari, .bext brauzer kengaytmalari, imzolangan kengaytma do'koni (.bcatalog), tarmoq xizmatlari va xavfsizlik devori (nftables), do'kon proksisi, oqimli chatli Babel Intelligence (Ollama, Puter, Groq, Nucleus) va test markazi. Veb demo, ISO, Windows .exe va Linux .deb paketlari hamda Wayland (Hyprland) kiosk qobig'i o'z ichiga oladi.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.6</id>
@@ -103,13 +117,6 @@
     <updated>2026-11-27T19:47:45.000Z</updated>
     <link href="https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10"/>
     <summary>TikTok LIVE agentlik radari «Arena Live OS»: jonli studiya, radar, sandiq radari (16 tab, QR), 123 mintaqa skaneri (kalit kerak), efirni ochib xabar beradigan agent (tanga yig'maydi), overlay kutubxonasi, Windows o'rnatuvchisi va yordam.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AtikViewer#guncelleme-2026-11-24T19:13:23Z</id>
-    <title>AtikViewer yangilandi</title>
-    <updated>2026-11-24T19:13:23.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AtikViewer/"/>
-    <summary>Radiologiya tasvirlarini ko'rish ilovasi: DICOM, EKG/SR/PDF, MPR, KT qon ketishi va tugun nomzodlarini aniqlash, ko'krak rentgeni sun'iy intellekti, hisobot, PACS, HIS buyurtmalari va audit jurnali. AtikViewer0 ning qardosh versiyasi; yangi versiyada ko'krak rentgeni sun'iy intellekti va yangilanish eslatmasi mavjud.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/AtikViewer/releases/tag/v0.1.0</id>
@@ -138,13 +145,6 @@
     <updated>2026-11-18T22:31:38.000Z</updated>
     <link href="https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0"/>
     <summary>TikTok LIVE agentlik radari «Arena Live OS»: har 10 daqiqada Actions skaneri GitHub Pages'ga (jonli efirlar, sandiq radari, OBS overlay) yozadi; avtomatik yangilanadigan Windows bildirishnomasi. To'liq panel: jonli studiya, hisob/agentlik/daromad CSV, chat bot va ogohlantirishlar, sun'iy intellekt murabbiyi (ixtiyoriy OpenAI) va lokal agent.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AtikViewer0#guncelleme-2026-11-17T13:55:40Z</id>
-    <title>AtikViewer0 yangilandi</title>
-    <updated>2026-11-17T13:55:40.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AtikViewer0/"/>
-    <summary>Radiologiya tasvirlarini ko'rish ilovasi: DICOM, EKG/SR/PDF, MPR, KT qon ketishi va tugun nomzodlarini aniqlash, hisobot, PACS, HIS buyurtmalari va audit jurnali. AtikViewer ning eski qardosh versiyasi.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/SecurityPoint/releases/tag/v1.3.0</id>

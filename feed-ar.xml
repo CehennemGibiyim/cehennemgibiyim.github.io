@@ -4,63 +4,84 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-ar.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-22T11:58:12.000Z</updated>
+  <updated>2026-12-22T19:09:26.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-22T11:58:12Z</id>
-    <title>TikTok حُدّث</title>
-    <updated>2026-12-22T11:58:12.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTok"/>
-    <summary>لوحة تتبع الصناديق والإيرادات 'Sandık Radarı PRO' لناشري TikTok LIVE (GitHub Pages؛ صفحتا /firsat/ و/live/ الفرعيتان): رادار، حاسبة إيرادات (عملات → خصومات → صافي ليرة)، حسابات، وكالات، تتبع الصناديق/الأظرف/البوابات (عد تنازلي، QR، إضافة جماعية، نسخ احتياطي)، ماسح Actions (tiktok-live-connector)، إشعارات ntfy، حزمة Docker محلية، إدخال من الهاتف وتطبيق Electron.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-22T11:57:36Z</id>
-    <title>HisseBildirimSistemi حُدّث</title>
-    <updated>2026-12-22T11:57:36.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
-    <summary>لوحة ويب ثابتة تركية داكنة السمة على طراز 'محطة التداول' تمسح جميع البورصات الأمريكية (NASDAQ وNYSE وAMEX وOTC وCBOE)، وتدرج الأسهم التي تتجاوز عتبة حركة 10–50% كإشارات، وتمرر عناوين الأخبار عبر تحليل المشاعر. بنية بلا خادم: يمسح GitHub Actions كل دقيقتين ويكتب market.json في فرع data الذي تقرأه اللوحة.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-22T11:57:24Z</id>
-    <title>TikTokV1 حُدّث</title>
-    <updated>2026-12-22T11:57:24.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
-    <summary>رادار صناديق أبسط: ماسح، لوحة ثابتة، خادم محلي لـ Windows، نسبة العملات لكل شخص ومسح Actions كل 4 ساعات.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-22T11:56:37Z</id>
-    <title>ArenaSag حُدّث</title>
-    <updated>2026-12-22T11:56:37.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
-    <summary>رادار وكالات TikTok LIVE 'Arena Live OS': مسح Actions كل 10 دقائق يكتب إلى GitHub Pages (البثوث، رادار الصناديق، OBS overlay)؛ منبّه Windows بتحديث تلقائي. لوحة كاملة: استوديو مباشر، CSV للحسابات/الوكالات/الإيرادات، بوت محادثة وتنبيهات، مدرب ذكاء اصطناعي (OpenAI اختياري) ووكيل محلي.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-22T11:51:45Z</id>
-    <title>AoT-PNASF حُدّث</title>
-    <updated>2026-12-22T11:51:45.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
-    <summary>مجموعة أدوات تركية وخلاصة ذكاء اصطناعي للعبة Albion Online: أسعار سوق فورية (AODP؛ EU/US/Asia، 11 موقعًا)، رسوم تاريخ الأسعار، المضاربة والمراجحة، حاسبات ربح التصنيع/التكرير/المزرعة، مكتبة البناء وصانعه، ملفات اللاعبين والنقابات، خلاصة القتلى، أرشيف المعارك، خلاصة PvP، خرائط المناطق، دعم 9 لغات، 8 سمات ودليل ذكاء اصطناعي Gemini. توجد إصدارات GitHub Pages وسطح المكتب (Electron/Tauri).</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-22T09:58:28Z</id>
-    <title>ArenaSol حُدّث</title>
-    <updated>2026-12-22T09:58:28.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
-    <summary>رادار وكالات TikTok LIVE 'Arena Live OS': استوديو مباشر، رادار، رادار صناديق (16 علامة تبويب، QR)، مسح 123 منطقة (يتطلب مفتاحًا)، وكيل يفتح البث وينبّه (لا يجمع العملات أبدًا)، مكتبة overlays، منصّب Windows ومساعدة.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-22T08:57:04Z</id>
+    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-22T19:09:26Z</id>
     <title>BabelOS حُدّث</title>
-    <updated>2026-12-22T08:57:04.000Z</updated>
+    <updated>2026-12-22T19:09:26.000Z</updated>
     <link href="https://CehennemGibiyim.github.io/BabelOS"/>
     <summary>بيئة سطح مكتب ذكاء اصطناعي متعددة اللغات (70+) ومفتوحة المصدر تعمل في المتصفح: مدير نوافذ، جدول عمليات، قرص افتراضي دائم (babel-vfs)، صندوق رمل، طرفية بأكثر من 40 أمرًا، مصنع تطبيقات يبني تطبيقًا من جملة واحدة، حزم تطبيقات .bapp، إضافات متصفح .bext، متجر إضافات موقّع (.bcatalog)، خدمات شبكة وجدار ناري (nftables)، بروكسي متجر، Babel Intelligence بدردشة متدفقة (Ollama وPuter وGroq وNucleus) ومركز اختبار. يشمل عرضًا تجريبيًا للويب وISO وحزم Windows .exe وLinux .deb وقشرة كشك Wayland (Hyprland).</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-22T06:37:30Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-22T19:09:02Z</id>
+    <title>HisseBildirimSistemi حُدّث</title>
+    <updated>2026-12-22T19:09:02.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
+    <summary>لوحة ويب ثابتة تركية داكنة السمة على طراز 'محطة التداول' تمسح جميع البورصات الأمريكية (NASDAQ وNYSE وAMEX وOTC وCBOE)، وتدرج الأسهم التي تتجاوز عتبة حركة 10–50% كإشارات، وتمرر عناوين الأخبار عبر تحليل المشاعر. بنية بلا خادم: يمسح GitHub Actions كل دقيقتين ويكتب market.json في فرع data الذي تقرأه اللوحة.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-22T19:07:42Z</id>
+    <title>TikTok حُدّث</title>
+    <updated>2026-12-22T19:07:42.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTok"/>
+    <summary>لوحة تتبع الصناديق والإيرادات 'Sandık Radarı PRO' لناشري TikTok LIVE (GitHub Pages؛ صفحتا /firsat/ و/live/ الفرعيتان): رادار، حاسبة إيرادات (عملات → خصومات → صافي ليرة)، حسابات، وكالات، تتبع الصناديق/الأظرف/البوابات (عد تنازلي، QR، إضافة جماعية، نسخ احتياطي)، ماسح Actions (tiktok-live-connector)، إشعارات ntfy، حزمة Docker محلية، إدخال من الهاتف وتطبيق Electron.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-22T18:43:08Z</id>
+    <title>AoT-PNASF حُدّث</title>
+    <updated>2026-12-22T18:43:08.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
+    <summary>مجموعة أدوات تركية وخلاصة ذكاء اصطناعي للعبة Albion Online: أسعار سوق فورية (AODP؛ EU/US/Asia، 11 موقعًا)، رسوم تاريخ الأسعار، المضاربة والمراجحة، حاسبات ربح التصنيع/التكرير/المزرعة، مكتبة البناء وصانعه، ملفات اللاعبين والنقابات، خلاصة القتلى، أرشيف المعارك، خلاصة PvP، خرائط المناطق، دعم 9 لغات، 8 سمات ودليل ذكاء اصطناعي Gemini. توجد إصدارات GitHub Pages وسطح المكتب (Electron/Tauri).</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-22T18:31:05Z</id>
+    <title>ArenaSag حُدّث</title>
+    <updated>2026-12-22T18:31:05.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
+    <summary>رادار وكالات TikTok LIVE 'Arena Live OS': مسح Actions كل 10 دقائق يكتب إلى GitHub Pages (البثوث، رادار الصناديق، OBS overlay)؛ منبّه Windows بتحديث تلقائي. لوحة كاملة: استوديو مباشر، CSV للحسابات/الوكالات/الإيرادات، بوت محادثة وتنبيهات، مدرب ذكاء اصطناعي (OpenAI اختياري) ووكيل محلي.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-22T17:30:41Z</id>
+    <title>ArenaSol حُدّث</title>
+    <updated>2026-12-22T17:30:41.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
+    <summary>رادار وكالات TikTok LIVE 'Arena Live OS': استوديو مباشر، رادار، رادار صناديق (16 علامة تبويب، QR)، مسح 123 منطقة (يتطلب مفتاحًا)، وكيل يفتح البث وينبّه (لا يجمع العملات أبدًا)، مكتبة overlays، منصّب Windows ومساعدة.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AtikViewer#guncelleme-2026-12-22T17:24:53Z</id>
+    <title>AtikViewer حُدّث</title>
+    <updated>2026-12-22T17:24:53.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AtikViewer/"/>
+    <summary>تطبيق عرض صور الأشعة: DICOM، تخطيط القلب/SR/PDF، MPR، اكتشاف مرشحي النزيف والعقيدات في CT، ذكاء أشعة الصدر، التقارير، PACS، طلبات HIS وسجل التدقيق. شقيق AtikViewer0؛ الإصدار الأحدث يضيف ذكاء أشعة الصدر وإشعار التحديث.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-22T15:10:16Z</id>
     <title>ArenaViewer حُدّث</title>
-    <updated>2026-12-22T06:37:30.000Z</updated>
+    <updated>2026-12-22T15:10:16.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
     <summary>محطة عمل أشعة لأغراض البحث والعرض (ليست للاستخدام السريري): عرض DICOM، MPR/MIP، بروتوكولات التعليق، 3D STL، التجزئة، RECIST، ذكاء MONAI المحلي لعقيدات الرئة، درجة الكالسيوم، تروية السكتة، PET SUV، الدمج، المقارنة مع الصور السابقة، التقارير والاعتماد، الإملاء، التنبيهات الحرجة، PACS (DICOMweb/DIMSE)، قرص المريض، إزالة الهوية، المشاركة، الأفواج، مراجعة الأقران، الجرعة وFHIR مع تدقيق KVKK. يعمل على Docker وWindows وLinux وmacOS.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-22T15:07:11Z</id>
+    <title>TikTokV1 حُدّث</title>
+    <updated>2026-12-22T15:07:11.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
+    <summary>رادار صناديق أبسط: ماسح، لوحة ثابتة، خادم محلي لـ Windows، نسبة العملات لكل شخص ومسح Actions كل 4 ساعات.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0</id>
+    <title>BabelOS v0.12.0 نُشر</title>
+    <updated>2026-12-22T14:45:13.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0"/>
+    <summary>بيئة سطح مكتب ذكاء اصطناعي متعددة اللغات (70+) ومفتوحة المصدر تعمل في المتصفح: مدير نوافذ، جدول عمليات، قرص افتراضي دائم (babel-vfs)، صندوق رمل، طرفية بأكثر من 40 أمرًا، مصنع تطبيقات يبني تطبيقًا من جملة واحدة، حزم تطبيقات .bapp، إضافات متصفح .bext، متجر إضافات موقّع (.bcatalog)، خدمات شبكة وجدار ناري (nftables)، بروكسي متجر، Babel Intelligence بدردشة متدفقة (Ollama وPuter وGroq وNucleus) ومركز اختبار. يشمل عرضًا تجريبيًا للويب وISO وحزم Windows .exe وLinux .deb وقشرة كشك Wayland (Hyprland).</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AtikViewer0#guncelleme-2026-12-22T13:54:30Z</id>
+    <title>AtikViewer0 حُدّث</title>
+    <updated>2026-12-22T13:54:30.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AtikViewer0/"/>
+    <summary>تطبيق عرض صور الأشعة: DICOM، تخطيط القلب/SR/PDF، MPR، اكتشاف مرشحي النزيف والعقيدات في CT، التقارير، PACS، طلبات HIS وسجل التدقيق. الشقيق الأقدم لـ AtikViewer.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/Personel26#guncelleme-2026-12-21T18:18:09Z</id>
@@ -75,13 +96,6 @@
     <updated>2026-12-20T18:16:48.000Z</updated>
     <link href="https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.3"/>
     <summary>مجموعة أدوات تركية وخلاصة ذكاء اصطناعي للعبة Albion Online: أسعار سوق فورية (AODP؛ EU/US/Asia، 11 موقعًا)، رسوم تاريخ الأسعار، المضاربة والمراجحة، حاسبات ربح التصنيع/التكرير/المزرعة، مكتبة البناء وصانعه، ملفات اللاعبين والنقابات، خلاصة القتلى، أرشيف المعارك، خلاصة PvP، خرائط المناطق، دعم 9 لغات، 8 سمات ودليل ذكاء اصطناعي Gemini. توجد إصدارات GitHub Pages وسطح المكتب (Electron/Tauri).</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0</id>
-    <title>BabelOS v0.11.0 نُشر</title>
-    <updated>2026-12-15T22:45:50.000Z</updated>
-    <link href="https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0"/>
-    <summary>بيئة سطح مكتب ذكاء اصطناعي متعددة اللغات (70+) ومفتوحة المصدر تعمل في المتصفح: مدير نوافذ، جدول عمليات، قرص افتراضي دائم (babel-vfs)، صندوق رمل، طرفية بأكثر من 40 أمرًا، مصنع تطبيقات يبني تطبيقًا من جملة واحدة، حزم تطبيقات .bapp، إضافات متصفح .bext، متجر إضافات موقّع (.bcatalog)، خدمات شبكة وجدار ناري (nftables)، بروكسي متجر، Babel Intelligence بدردشة متدفقة (Ollama وPuter وGroq وNucleus) ومركز اختبار. يشمل عرضًا تجريبيًا للويب وISO وحزم Windows .exe وLinux .deb وقشرة كشك Wayland (Hyprland).</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.6</id>
@@ -103,13 +117,6 @@
     <updated>2026-11-27T19:47:45.000Z</updated>
     <link href="https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10"/>
     <summary>رادار وكالات TikTok LIVE 'Arena Live OS': استوديو مباشر، رادار، رادار صناديق (16 علامة تبويب، QR)، مسح 123 منطقة (يتطلب مفتاحًا)، وكيل يفتح البث وينبّه (لا يجمع العملات أبدًا)، مكتبة overlays، منصّب Windows ومساعدة.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AtikViewer#guncelleme-2026-11-24T19:13:23Z</id>
-    <title>AtikViewer حُدّث</title>
-    <updated>2026-11-24T19:13:23.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AtikViewer/"/>
-    <summary>تطبيق عرض صور الأشعة: DICOM، تخطيط القلب/SR/PDF، MPR، اكتشاف مرشحي النزيف والعقيدات في CT، ذكاء أشعة الصدر، التقارير، PACS، طلبات HIS وسجل التدقيق. شقيق AtikViewer0؛ الإصدار الأحدث يضيف ذكاء أشعة الصدر وإشعار التحديث.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/AtikViewer/releases/tag/v0.1.0</id>
@@ -138,13 +145,6 @@
     <updated>2026-11-18T22:31:38.000Z</updated>
     <link href="https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0"/>
     <summary>رادار وكالات TikTok LIVE 'Arena Live OS': مسح Actions كل 10 دقائق يكتب إلى GitHub Pages (البثوث، رادار الصناديق، OBS overlay)؛ منبّه Windows بتحديث تلقائي. لوحة كاملة: استوديو مباشر، CSV للحسابات/الوكالات/الإيرادات، بوت محادثة وتنبيهات، مدرب ذكاء اصطناعي (OpenAI اختياري) ووكيل محلي.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AtikViewer0#guncelleme-2026-11-17T13:55:40Z</id>
-    <title>AtikViewer0 حُدّث</title>
-    <updated>2026-11-17T13:55:40.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AtikViewer0/"/>
-    <summary>تطبيق عرض صور الأشعة: DICOM، تخطيط القلب/SR/PDF، MPR، اكتشاف مرشحي النزيف والعقيدات في CT، التقارير، PACS، طلبات HIS وسجل التدقيق. الشقيق الأقدم لـ AtikViewer.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/SecurityPoint/releases/tag/v1.3.0</id>

@@ -4,63 +4,84 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-ur.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-22T11:58:12.000Z</updated>
+  <updated>2026-12-22T19:09:26.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-22T11:58:12Z</id>
-    <title>TikTok اپ ڈیٹ ہوا</title>
-    <updated>2026-12-22T11:58:12.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTok"/>
-    <summary>TikTok LIVE تخلیق کاروں کے لیے صندوق اور آمدنی ٹریکنگ پینل 'Sandık Radarı PRO' (GitHub Pages؛ /firsat/ اور /live/ ذیلی صفحات): ریڈار، آمدنی کیلکولیٹر (سکے → کٹوتیاں → خالص TL)، اکاؤنٹس، ایجنسیاں، صندوق/لفافہ/پورٹل ٹریکنگ (الٹی گنتی، QR، بلک شامل، بیک اپ)، Actions اسکینر (tiktok-live-connector)، ntfy اطلاعات، مقامی Docker اسٹیک، فون سے ان پٹ اور Electron ایپ۔</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-22T11:57:36Z</id>
-    <title>HisseBildirimSistemi اپ ڈیٹ ہوا</title>
-    <updated>2026-12-22T11:57:36.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
-    <summary>تمام امریکی ایکسچینجز (NASDAQ، NYSE، AMEX، OTC، CBOE) کو اسکین کر کے 10–50% حرکت کی حد سے تجاوز کرنے والے اسٹاکس کو سگنلز کے طور پر درج کرنے والا اور خبروں کی سرخیوں کو سینٹیمنٹ تجزیے سے گزارنے والا ترک، گہرا 'ٹریڈنگ ٹرمینل' تھیم والا اسٹیٹک ویب پینل۔ سرور لیس آرکیٹیکچر: GitHub Actions ہر 2 منٹ میں اسکین کرتا ہے اور data برانچ میں market.json لکھتا ہے جسے پینل پڑھتا ہے۔</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-22T11:57:24Z</id>
-    <title>TikTokV1 اپ ڈیٹ ہوا</title>
-    <updated>2026-12-22T11:57:24.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
-    <summary>آسان صندوق ریڈار: اسکینر، اسٹیٹک پینل، Windows مقامی سرور، فی شخص سکے کا تناسب اور ہر 4 گھنٹے میں Actions اسکین۔</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-22T11:56:37Z</id>
-    <title>ArenaSag اپ ڈیٹ ہوا</title>
-    <updated>2026-12-22T11:56:37.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
-    <summary>TikTok LIVE ایجنسی ریڈار 'Arena Live OS': ہر 10 منٹ میں Actions اسکین GitHub Pages پر لکھتا ہے (اسٹریمز، صندوق ریڈار، OBS overlay)؛ خودکار اپ ڈیٹ کے ساتھ Windows نوٹیفائر۔ مکمل پینل: لائیو اسٹوڈیو، اکاؤنٹس/ایجنسیاں/آمدنی CSV، چیٹ بوٹ اور الرٹس، AI کوچ (اختیاری OpenAI) اور مقامی ایجنٹ۔</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-22T11:51:45Z</id>
-    <title>AoT-PNASF اپ ڈیٹ ہوا</title>
-    <updated>2026-12-22T11:51:45.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
-    <summary>Albion Online گیم کے لیے ترک ٹول سیٹ اور AI فیڈ: ریئل ٹائم مارکیٹ قیمتیں (AODP؛ EU/US/Asia، 11 مقامات)، قیمت کی تاریخ کے چارٹس، فلپ اور آربیٹریج، کرافٹنگ/ریفائننگ/فارمنگ منافع کیلکولیٹرز، بلڈ لائبریری اور میکر، کھلاڑی اور گلڈ پروفائلز، کل فیڈ، جنگی آرکائیو، PvP فیڈ، زون میپس، 9 زبانوں کی سپورٹ، 8 تھیمز اور Gemini AI گائیڈ۔ GitHub Pages اور ڈیسک ٹاپ (Electron/Tauri) ورژنز موجود ہیں۔</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-22T09:58:28Z</id>
-    <title>ArenaSol اپ ڈیٹ ہوا</title>
-    <updated>2026-12-22T09:58:28.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
-    <summary>TikTok LIVE ایجنسی ریڈار 'Arena Live OS': لائیو اسٹوڈیو، ریڈار، صندوق ریڈار (16 ٹیبز، QR)، 123 علاقوں کا اسکین (کلید چاہیے)، اسٹریم کھولنے اور اطلاع دینے والا ایجنٹ (سکے کبھی نہیں جمع کرتا)، overlay لائبریری، Windows انسٹالر اور مدد۔</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-22T08:57:04Z</id>
+    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-22T19:09:26Z</id>
     <title>BabelOS اپ ڈیٹ ہوا</title>
-    <updated>2026-12-22T08:57:04.000Z</updated>
+    <updated>2026-12-22T19:09:26.000Z</updated>
     <link href="https://CehennemGibiyim.github.io/BabelOS"/>
     <summary>براؤزر میں چلنے والا، کثیر لسانی (70+) اور اوپن سورس AI ڈیسک ٹاپ ماحول: ونڈو مینیجر، پروسیس ٹیبل، مستقل ورچوئل ڈسک (babel-vfs)، سینڈ باکس، 40 سے زیادہ کمانڈز والا ٹرمینل، ایک جملے سے ایپ بنانے والی ایپ فیکٹری، .bapp ایپ پیکیجز، .bext براؤزر ایکسٹینشنز، دستخط شدہ ایکسٹینشن اسٹور (.bcatalog)، نیٹ ورک سروسز اور فائر وال (nftables)، اسٹور پروکسی، اسٹریمنگ چیٹ کے ساتھ Babel Intelligence (Ollama، Puter، Groq، Nucleus) اور ٹیسٹ سینٹر۔ ویب ڈیمو، ISO، Windows .exe اور Linux .deb پیکیجز اور Wayland (Hyprland) کیوسک شیل شامل ہے۔</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-22T06:37:30Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-22T19:09:02Z</id>
+    <title>HisseBildirimSistemi اپ ڈیٹ ہوا</title>
+    <updated>2026-12-22T19:09:02.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
+    <summary>تمام امریکی ایکسچینجز (NASDAQ، NYSE، AMEX، OTC، CBOE) کو اسکین کر کے 10–50% حرکت کی حد سے تجاوز کرنے والے اسٹاکس کو سگنلز کے طور پر درج کرنے والا اور خبروں کی سرخیوں کو سینٹیمنٹ تجزیے سے گزارنے والا ترک، گہرا 'ٹریڈنگ ٹرمینل' تھیم والا اسٹیٹک ویب پینل۔ سرور لیس آرکیٹیکچر: GitHub Actions ہر 2 منٹ میں اسکین کرتا ہے اور data برانچ میں market.json لکھتا ہے جسے پینل پڑھتا ہے۔</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-22T19:07:42Z</id>
+    <title>TikTok اپ ڈیٹ ہوا</title>
+    <updated>2026-12-22T19:07:42.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTok"/>
+    <summary>TikTok LIVE تخلیق کاروں کے لیے صندوق اور آمدنی ٹریکنگ پینل 'Sandık Radarı PRO' (GitHub Pages؛ /firsat/ اور /live/ ذیلی صفحات): ریڈار، آمدنی کیلکولیٹر (سکے → کٹوتیاں → خالص TL)، اکاؤنٹس، ایجنسیاں، صندوق/لفافہ/پورٹل ٹریکنگ (الٹی گنتی، QR، بلک شامل، بیک اپ)، Actions اسکینر (tiktok-live-connector)، ntfy اطلاعات، مقامی Docker اسٹیک، فون سے ان پٹ اور Electron ایپ۔</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-22T18:43:08Z</id>
+    <title>AoT-PNASF اپ ڈیٹ ہوا</title>
+    <updated>2026-12-22T18:43:08.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
+    <summary>Albion Online گیم کے لیے ترک ٹول سیٹ اور AI فیڈ: ریئل ٹائم مارکیٹ قیمتیں (AODP؛ EU/US/Asia، 11 مقامات)، قیمت کی تاریخ کے چارٹس، فلپ اور آربیٹریج، کرافٹنگ/ریفائننگ/فارمنگ منافع کیلکولیٹرز، بلڈ لائبریری اور میکر، کھلاڑی اور گلڈ پروفائلز، کل فیڈ، جنگی آرکائیو، PvP فیڈ، زون میپس، 9 زبانوں کی سپورٹ، 8 تھیمز اور Gemini AI گائیڈ۔ GitHub Pages اور ڈیسک ٹاپ (Electron/Tauri) ورژنز موجود ہیں۔</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-22T18:31:05Z</id>
+    <title>ArenaSag اپ ڈیٹ ہوا</title>
+    <updated>2026-12-22T18:31:05.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
+    <summary>TikTok LIVE ایجنسی ریڈار 'Arena Live OS': ہر 10 منٹ میں Actions اسکین GitHub Pages پر لکھتا ہے (اسٹریمز، صندوق ریڈار، OBS overlay)؛ خودکار اپ ڈیٹ کے ساتھ Windows نوٹیفائر۔ مکمل پینل: لائیو اسٹوڈیو، اکاؤنٹس/ایجنسیاں/آمدنی CSV، چیٹ بوٹ اور الرٹس، AI کوچ (اختیاری OpenAI) اور مقامی ایجنٹ۔</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-22T17:30:41Z</id>
+    <title>ArenaSol اپ ڈیٹ ہوا</title>
+    <updated>2026-12-22T17:30:41.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
+    <summary>TikTok LIVE ایجنسی ریڈار 'Arena Live OS': لائیو اسٹوڈیو، ریڈار، صندوق ریڈار (16 ٹیبز، QR)، 123 علاقوں کا اسکین (کلید چاہیے)، اسٹریم کھولنے اور اطلاع دینے والا ایجنٹ (سکے کبھی نہیں جمع کرتا)، overlay لائبریری، Windows انسٹالر اور مدد۔</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AtikViewer#guncelleme-2026-12-22T17:24:53Z</id>
+    <title>AtikViewer اپ ڈیٹ ہوا</title>
+    <updated>2026-12-22T17:24:53.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AtikViewer/"/>
+    <summary>ریڈیولوجی امیجنگ ایپ: DICOM، ECG/SR/PDF، MPR، CT خون بہاؤ اور نوڈول امیدواروں کی شناخت، سینے کے ایکس رے AI، رپورٹنگ، PACS، HIS آرڈرز اور آڈٹ لاگ۔ AtikViewer0 کا بھائی ورژن؛ نئے ورژن میں سینے کے ایکس رے AI اور اپ ڈیٹ نوٹس شامل ہے۔</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-22T15:10:16Z</id>
     <title>ArenaViewer اپ ڈیٹ ہوا</title>
-    <updated>2026-12-22T06:37:30.000Z</updated>
+    <updated>2026-12-22T15:10:16.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
     <summary>تحقیق اور مظاہرے کے لیے ریڈیولوجی ورک اسٹیشن (کلینیکل استعمال کے لیے نہیں): DICOM دیکھنا، MPR/MIP، ہینگنگ پروٹوکولز، 3D STL، سیگمنٹیشن، RECIST، لوکل MONAI پھیپھڑوں کے نوڈول AI، کیلشیم اسکور، اسٹروک پرفیوژن، PET SUV، فیوژن، پچھلی تصاویر سے موازنہ، رپورٹنگ اور منظوری، ڈکٹیشن، اہم الرٹس، PACS (DICOMweb/DIMSE)، مریض CD، ڈی آئیڈنٹیفیکیشن، شیئرنگ، کوہورٹس، پیر ریویو، خوراک اور FHIR، KVKK آڈٹ کے ساتھ۔ Docker، Windows، Linux اور macOS پر چلتا ہے۔</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-22T15:07:11Z</id>
+    <title>TikTokV1 اپ ڈیٹ ہوا</title>
+    <updated>2026-12-22T15:07:11.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
+    <summary>آسان صندوق ریڈار: اسکینر، اسٹیٹک پینل، Windows مقامی سرور، فی شخص سکے کا تناسب اور ہر 4 گھنٹے میں Actions اسکین۔</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0</id>
+    <title>BabelOS v0.12.0 شائع ہوا</title>
+    <updated>2026-12-22T14:45:13.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0"/>
+    <summary>براؤزر میں چلنے والا، کثیر لسانی (70+) اور اوپن سورس AI ڈیسک ٹاپ ماحول: ونڈو مینیجر، پروسیس ٹیبل، مستقل ورچوئل ڈسک (babel-vfs)، سینڈ باکس، 40 سے زیادہ کمانڈز والا ٹرمینل، ایک جملے سے ایپ بنانے والی ایپ فیکٹری، .bapp ایپ پیکیجز، .bext براؤزر ایکسٹینشنز، دستخط شدہ ایکسٹینشن اسٹور (.bcatalog)، نیٹ ورک سروسز اور فائر وال (nftables)، اسٹور پروکسی، اسٹریمنگ چیٹ کے ساتھ Babel Intelligence (Ollama، Puter، Groq، Nucleus) اور ٹیسٹ سینٹر۔ ویب ڈیمو، ISO، Windows .exe اور Linux .deb پیکیجز اور Wayland (Hyprland) کیوسک شیل شامل ہے۔</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AtikViewer0#guncelleme-2026-12-22T13:54:30Z</id>
+    <title>AtikViewer0 اپ ڈیٹ ہوا</title>
+    <updated>2026-12-22T13:54:30.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AtikViewer0/"/>
+    <summary>ریڈیولوجی امیجنگ ایپ: DICOM، ECG/SR/PDF، MPR، CT خون بہاؤ اور نوڈول امیدواروں کی شناخت، رپورٹنگ، PACS، HIS آرڈرز اور آڈٹ لاگ۔ AtikViewer کا پرانا بھائی ورژن۔</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/Personel26#guncelleme-2026-12-21T18:18:09Z</id>
@@ -75,13 +96,6 @@
     <updated>2026-12-20T18:16:48.000Z</updated>
     <link href="https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.3"/>
     <summary>Albion Online گیم کے لیے ترک ٹول سیٹ اور AI فیڈ: ریئل ٹائم مارکیٹ قیمتیں (AODP؛ EU/US/Asia، 11 مقامات)، قیمت کی تاریخ کے چارٹس، فلپ اور آربیٹریج، کرافٹنگ/ریفائننگ/فارمنگ منافع کیلکولیٹرز، بلڈ لائبریری اور میکر، کھلاڑی اور گلڈ پروفائلز، کل فیڈ، جنگی آرکائیو، PvP فیڈ، زون میپس، 9 زبانوں کی سپورٹ، 8 تھیمز اور Gemini AI گائیڈ۔ GitHub Pages اور ڈیسک ٹاپ (Electron/Tauri) ورژنز موجود ہیں۔</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0</id>
-    <title>BabelOS v0.11.0 شائع ہوا</title>
-    <updated>2026-12-15T22:45:50.000Z</updated>
-    <link href="https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0"/>
-    <summary>براؤزر میں چلنے والا، کثیر لسانی (70+) اور اوپن سورس AI ڈیسک ٹاپ ماحول: ونڈو مینیجر، پروسیس ٹیبل، مستقل ورچوئل ڈسک (babel-vfs)، سینڈ باکس، 40 سے زیادہ کمانڈز والا ٹرمینل، ایک جملے سے ایپ بنانے والی ایپ فیکٹری، .bapp ایپ پیکیجز، .bext براؤزر ایکسٹینشنز، دستخط شدہ ایکسٹینشن اسٹور (.bcatalog)، نیٹ ورک سروسز اور فائر وال (nftables)، اسٹور پروکسی، اسٹریمنگ چیٹ کے ساتھ Babel Intelligence (Ollama، Puter، Groq، Nucleus) اور ٹیسٹ سینٹر۔ ویب ڈیمو، ISO، Windows .exe اور Linux .deb پیکیجز اور Wayland (Hyprland) کیوسک شیل شامل ہے۔</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.6</id>
@@ -103,13 +117,6 @@
     <updated>2026-11-27T19:47:45.000Z</updated>
     <link href="https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10"/>
     <summary>TikTok LIVE ایجنسی ریڈار 'Arena Live OS': لائیو اسٹوڈیو، ریڈار، صندوق ریڈار (16 ٹیبز، QR)، 123 علاقوں کا اسکین (کلید چاہیے)، اسٹریم کھولنے اور اطلاع دینے والا ایجنٹ (سکے کبھی نہیں جمع کرتا)، overlay لائبریری، Windows انسٹالر اور مدد۔</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AtikViewer#guncelleme-2026-11-24T19:13:23Z</id>
-    <title>AtikViewer اپ ڈیٹ ہوا</title>
-    <updated>2026-11-24T19:13:23.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AtikViewer/"/>
-    <summary>ریڈیولوجی امیجنگ ایپ: DICOM، ECG/SR/PDF، MPR، CT خون بہاؤ اور نوڈول امیدواروں کی شناخت، سینے کے ایکس رے AI، رپورٹنگ، PACS، HIS آرڈرز اور آڈٹ لاگ۔ AtikViewer0 کا بھائی ورژن؛ نئے ورژن میں سینے کے ایکس رے AI اور اپ ڈیٹ نوٹس شامل ہے۔</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/AtikViewer/releases/tag/v0.1.0</id>
@@ -138,13 +145,6 @@
     <updated>2026-11-18T22:31:38.000Z</updated>
     <link href="https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0"/>
     <summary>TikTok LIVE ایجنسی ریڈار 'Arena Live OS': ہر 10 منٹ میں Actions اسکین GitHub Pages پر لکھتا ہے (اسٹریمز، صندوق ریڈار، OBS overlay)؛ خودکار اپ ڈیٹ کے ساتھ Windows نوٹیفائر۔ مکمل پینل: لائیو اسٹوڈیو، اکاؤنٹس/ایجنسیاں/آمدنی CSV، چیٹ بوٹ اور الرٹس، AI کوچ (اختیاری OpenAI) اور مقامی ایجنٹ۔</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AtikViewer0#guncelleme-2026-11-17T13:55:40Z</id>
-    <title>AtikViewer0 اپ ڈیٹ ہوا</title>
-    <updated>2026-11-17T13:55:40.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AtikViewer0/"/>
-    <summary>ریڈیولوجی امیجنگ ایپ: DICOM، ECG/SR/PDF، MPR، CT خون بہاؤ اور نوڈول امیدواروں کی شناخت، رپورٹنگ، PACS، HIS آرڈرز اور آڈٹ لاگ۔ AtikViewer کا پرانا بھائی ورژن۔</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/SecurityPoint/releases/tag/v1.3.0</id>

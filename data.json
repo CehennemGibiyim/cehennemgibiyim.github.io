@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T19:57:43.236Z",
+ "generated": "2026-12-22T20:07:41.655Z",
  "user": "CehennemGibiyim",
  "hide": [
   "test",
@@ -9,6 +9,130 @@
  ],
  "descriptions": {},
  "repos": [
+  {
+   "name": "BabelOS",
+   "url": "https://github.com/CehennemGibiyim/BabelOS",
+   "description": "BabelOS Yapay Zeka Destekli İşletim Sistemi ",
+   "readme": "Sürümleme: sürümler vX.Y.Z git etiketiyle yayınlanır. Etiket push edilince release.yml ISO + .deb + .exe derler, SHA256SUMS üretir ve tek bir GitHub Release'e yükler.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 1595075,
+    "CSS": 53677,
+    "JavaScript": 41240,
+    "HTML": 2341
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-12T23:53:30Z",
+   "pushed_at": "2026-12-22T19:09:26Z",
+   "homepage": "CehennemGibiyim.github.io/BabelOS",
+   "site": "https://CehennemGibiyim.github.io/BabelOS",
+   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/build/icon.png",
+   "release": {
+    "tag": "v0.12.0",
+    "name": "BabelOS v0.12.0",
+    "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0",
+    "pre": false,
+    "date": "2026-12-22T14:45:13Z",
+    "notes": "What's Changed\n feat: gerçek BabelOS ikonu her yüzeyde — favicon, PWA (telefon kısayolu), OG, Windows/Linux by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/59\n feat(iso): install-smoke — babel-install UEFI uçtan uca + EFI boot entry fix + bootmodes UEFI by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/60\n perf(iso): ollama-cuda'yı çıkar (ölü ağırlık)…",
+    "downloadsTotal": 1,
+    "assets": [
+     {
+      "name": "babelos-desktop_0.12.0_amd64.deb",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.12.0/babelos-desktop_0.12.0_amd64.deb",
+      "size": 107898124,
+      "downloads": 0,
+      "os": "linux",
+      "sha256": "3b75eb8a2791e7acc1ebda7e6a968978530b3bde2b064da5a1d721b3f8a2f36d"
+     },
+     {
+      "name": "BabelOS.Setup.0.12.0.exe",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.12.0/BabelOS.Setup.0.12.0.exe",
+      "size": 127634646,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "eecd4800844a9260ea4a895ed09f0034af49e88cda3c055ca0db5fb3557a4b83"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v0.12.0",
+      "date": "2026-12-22T14:45:13Z",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0",
+      "pre": false,
+      "notes": "What's Changed\n feat: gerçek BabelOS ikonu her yüzeyde — favicon, PWA (telefon kısayolu), OG, Windows/Linux by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/59\n feat(iso): install-smoke — babel-install UEFI uçtan uca + EFI boot entry fix + bootmodes UEFI by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/60\n perf(iso): ollama-cuda'yı çıkar (ölü ağırlık)…"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [
+    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/src/assets/apps/babel.webp",
+    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/docs/babelos-desktop.webp"
+   ],
+   "activity": [],
+   "i18n": {
+    "tr": "Tarayıcıda çalışan, çok dilli (70+) ve açık kaynaklı yapay zekâ masaüstü ortamı: pencere yöneticisi, süreç tablosu, kalıcı sanal disk (babel-vfs), sandbox, 40'tan fazla komutlu terminal, tek cümleyle uygulama üreten Uygulama Fabrikası, .bapp uygulama paketleri, .bext tarayıcı eklentileri, imzalı eklenti mağazası (.bcatalog), ağ servisleri ve güvenlik duvarı (nftables), mağaza proxy'si, akışlı sohbetli Babel Zeka (Ollama, Puter, Groq, Nucleus) ve test merkezi. Web demosu, ISO, Windows .exe ve Linux .deb paketleri ile Wayland (Hyprland) kiosk kabuğu içerir.",
+    "en": "A multilingual (70+) open-source AI desktop environment that runs in the browser: window manager, process table, persistent virtual disk (babel-vfs), sandbox, terminal with 40+ commands, App Factory that builds an app from a single sentence, .bapp app packages, .bext browser extensions, signed extension store (.bcatalog), network services and firewall (nftables), store proxy, streaming-chat Babel Intelligence (Ollama, Puter, Groq, Nucleus) and a test centre. Includes a web demo, ISO, Windows .exe and Linux .deb packages and a Wayland (Hyprland) kiosk shell.",
+    "ru": "Многоязычная (70+) открытая среда ИИ-рабочего стола, работающая в браузере: менеджер окон, таблица процессов, постоянный виртуальный диск (babel-vfs), песочница, терминал с 40+ командами, фабрика приложений, создающая приложение из одного предложения, пакеты приложений .bapp, расширения браузера .bext, подписанный магазин расширений (.bcatalog), сетевые службы и межсетевой экран (nftables), прокси магазина, потоковый чат Babel Intelligence (Ollama, Puter, Groq, Nucleus) и центр тестирования. Включает веб-демо, ISO, пакеты Windows .exe и Linux .deb, а также киоск-оболочку Wayland (Hyprland).",
+    "az": "Brauzerdə işləyən, çoxdilli (70+) və açıq mənbəli süni intellekt masaüstü mühiti: pəncərə meneceri, proses cədvəli, qalıcı virtual disk (babel-vfs), sandbox, 40-dan çox əmrli terminal, tək cümlə ilə tətbiq yaradan Tətbiq Fabriki, .bapp tətbiq paketləri, .bext brauzer əlavələri, imzalı əlavə mağazası (.bcatalog), şəbəkə xidmətləri və firewall (nftables), mağaza proxy-si, axınlı çatlı Babel Zeka (Ollama, Puter, Groq, Nucleus) və test mərkəzi. Veb demo, ISO, Windows .exe və Linux .deb paketləri və Wayland (Hyprland) kiosk qabığı daxildir.",
+    "kk": "Браузерде жұмыс істейтін, көптілді (70+) және ашық бастапқы кодты жасанды интеллект жұмыс үстелі ортасы: терезе менеджері, процесс кестесі, тұрақты виртуалды диск (babel-vfs), құмсалғыш (sandbox), 40-тан астам бұйрықты терминал, бір сөйлеммен қосымша жасайтын Қосымша Фабрикасы, .bapp қосымша пакеттері, .bext браузер кеңейтімдері, қол қойылған кеңейтім дүкені (.bcatalog), желі қызметтері және брандмауэр (nftables), дүкен проксиі, ағынды чаты бар Babel Intelligence (Ollama, Puter, Groq, Nucleus) және тест орталығы. Веб-демо, ISO, Windows .exe және Linux .deb пакеттері және Wayland (Hyprland) киоск қабығы қамтылған.",
+    "uz": "Brauzerda ishlaydigan, ko'p tilli (70+) va ochiq kodli sun'iy intellekt ish stoli muhiti: oyna menejeri, jarayon jadvali, doimiy virtual disk (babel-vfs), sandbox, 40 dan ortiq buyruqli terminal, bitta jumla bilan ilova yaratadigan Ilova Fabrikasi, .bapp ilova paketlari, .bext brauzer kengaytmalari, imzolangan kengaytma do'koni (.bcatalog), tarmoq xizmatlari va xavfsizlik devori (nftables), do'kon proksisi, oqimli chatli Babel Intelligence (Ollama, Puter, Groq, Nucleus) va test markazi. Veb demo, ISO, Windows .exe va Linux .deb paketlari hamda Wayland (Hyprland) kiosk qobig'i o'z ichiga oladi.",
+    "ku": "Jîngeheke masaüstü ya AI ya pirzimanî (70+) û çavkaniya vekirî ku di gerokê de dixebite: rêveberê pencereyê, tabloya pêvajoyê, dîska virtual a mayinde (babel-vfs), sandbox, termînala bi zêdetirî 40 fermana, Fabrîkaya Sepanê ku bi hevokekê sepanekê çêdike, pakêtên sepanê .bapp, pêvekerên gerokê .bext, dikana pêvekeran a îmzekirî (.bcatalog), xizmetên torê û dîwarê ewlehiyê (nftables), proxy ya dikanê, Babel Intelligence ya bi sohbeta herikbar (Ollama, Puter, Groq, Nucleus) û navenda testê. Demo ya web, ISO, pakêtên Windows .exe û Linux .deb û qalikê kiosk a Wayland (Hyprland) dihewîne.",
+    "ar": "بيئة سطح مكتب ذكاء اصطناعي متعددة اللغات (70+) ومفتوحة المصدر تعمل في المتصفح: مدير نوافذ، جدول عمليات، قرص افتراضي دائم (babel-vfs)، صندوق رمل، طرفية بأكثر من 40 أمرًا، مصنع تطبيقات يبني تطبيقًا من جملة واحدة، حزم تطبيقات .bapp، إضافات متصفح .bext، متجر إضافات موقّع (.bcatalog)، خدمات شبكة وجدار ناري (nftables)، بروكسي متجر، Babel Intelligence بدردشة متدفقة (Ollama وPuter وGroq وNucleus) ومركز اختبار. يشمل عرضًا تجريبيًا للويب وISO وحزم Windows .exe وLinux .deb وقشرة كشك Wayland (Hyprland).",
+    "fa": "محیط دسکتاپ هوش مصنوعی چندزبانه (۷۰+) و متن‌باز که در مرورگر اجرا می‌شود: مدیر پنجره، جدول فرایندها، دیسک مجازی دائمی (babel-vfs)، سندباکس، ترمینال با بیش از ۴۰ دستور، کارخانه برنامه که از یک جمله برنامه می‌سازد، بسته‌های برنامه .bapp، افزونه‌های مرورگر .bext، فروشگاه افزونه امضاشده (.bcatalog)، خدمات شبکه و دیوار آتش (nftables)، پروکسی فروشگاه، Babel Intelligence با چت جریانی (Ollama، Puter، Groq، Nucleus) و مرکز آزمایش. شامل دمو وب، ISO، بسته‌های Windows .exe و Linux .deb و پوسته کیوسک Wayland (Hyprland) است.",
+    "ur": "براؤزر میں چلنے والا، کثیر لسانی (70+) اور اوپن سورس AI ڈیسک ٹاپ ماحول: ونڈو مینیجر، پروسیس ٹیبل، مستقل ورچوئل ڈسک (babel-vfs)، سینڈ باکس، 40 سے زیادہ کمانڈز والا ٹرمینل، ایک جملے سے ایپ بنانے والی ایپ فیکٹری، .bapp ایپ پیکیجز، .bext براؤزر ایکسٹینشنز، دستخط شدہ ایکسٹینشن اسٹور (.bcatalog)، نیٹ ورک سروسز اور فائر وال (nftables)، اسٹور پروکسی، اسٹریمنگ چیٹ کے ساتھ Babel Intelligence (Ollama، Puter، Groq، Nucleus) اور ٹیسٹ سینٹر۔ ویب ڈیمو، ISO، Windows .exe اور Linux .deb پیکیجز اور Wayland (Hyprland) کیوسک شیل شامل ہے۔",
+    "he": "סביבת שולחן עבודה של בינה מלאכותית רב-לשונית (70+) בקוד פתוח, הפועלת בדפדפן: מנהל חלונות, טבלת תהליכים, דיסק וירטואלי קבוע (babel-vfs), ארגז חול, טרמינל עם למעלה מ-40 פקודות, מפעל אפליקציות הבונה אפליקציה ממשפט אחד, חבילות אפליקציות .bapp, תוספי דפדפן .bext, חנות תוספים חתומה (.bcatalog), שירותי רשת וחומת אש (nftables), פרוקסי חנות, Babel Intelligence עם צ'אט זורם (Ollama, Puter, Groq, Nucleus) ומרכז בדיקות. כולל הדגמת web, ISO, חבילות Windows .exe ו-Linux .deb ומעטפת קיוסק Wayland (Hyprland)."
+   }
+  },
+  {
+   "name": "HisseBildirimSistemi",
+   "url": "https://github.com/CehennemGibiyim/HisseBildirimSistemi",
+   "description": "Hisse Bildirim Sistemi",
+   "readme": "NASDAQ, NYSE, AMEX, OTC ve CBOE dahil tüm ABD borsalarındaki hisseleri tarar, %10–%50 arası hareket eşiğini aşanları sinyal olarak listeler ve haber manşetlerini duygu…",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 119927,
+    "JavaScript": 79953,
+    "CSS": 47212
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-06T04:26:08Z",
+   "pushed_at": "2026-12-22T19:09:02Z",
+   "homepage": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
+   "site": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
+   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/HisseBildirimSistemi@main/app/icon.svg",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    19,
+    4,
+    11,
+    0,
+    9,
+    2,
+    0,
+    92
+   ],
+   "i18n": {
+    "tr": "Tüm ABD borsalarını (NASDAQ, NYSE, AMEX, OTC, CBOE) tarayıp %10–%50 hareket eşiğini aşan hisseleri sinyal olarak listeleyen ve haber manşetlerini duygu analizinden geçiren Türkçe, koyu 'trading terminal' temalı statik web paneli. Sunucusuz mimari: GitHub Actions 2 dakikada bir tarama yapıp data dalına market.json yazar, panel bu dosyayı okur.",
+    "en": "Turkish, dark 'trading terminal'-themed static web panel that scans all US exchanges (NASDAQ, NYSE, AMEX, OTC, CBOE), lists stocks crossing the 10–50% move threshold as signals and runs news headlines through sentiment analysis. Serverless architecture: GitHub Actions scans every 2 minutes and writes market.json to the data branch, which the panel reads.",
+    "ru": "Турецкая статическая веб-панель в тёмной теме «торгового терминала», сканирующая все биржи США (NASDAQ, NYSE, AMEX, OTC, CBOE), выводящая акции, преодолевшие порог движения 10–50%, как сигналы, и прогоняющая новостные заголовки через анализ настроений. Бессерверная архитектура: GitHub Actions сканирует каждые 2 минуты и записывает market.json в ветку data, которую читает панель.",
+    "az": "Bütün ABŞ birjalarını (NASDAQ, NYSE, AMEX, OTC, CBOE) skan edib 10–50% hərəkət həddini keçən səhmləri siqnal kimi sadalayan və xəbər manşetlərini əhval-ruhiyyə təhlilindən keçirən türk, tünd 'treydinq terminalı' temalı statik veb panel. Serverless arxitektura: GitHub Actions hər 2 dəqiqədən bir skan edib data qoluna market.json yazır, panel bu faylı oxuyur.",
+    "kk": "Барлық АҚШ биржаларын (NASDAQ, NYSE, AMEX, OTC, CBOE) сканерлеп, 10–50% қозғалыс шегінен өткен акцияларды сигнал ретінде тізімдейтін және жаңалық тақырыптарын көңіл-күй талдауынан өткізетін түрік, қою «сауда терминалы» тақырыпты статикалық веб-панель. Серверсіз архитектура: GitHub Actions әр 2 минут сайын сканерлеп, data тармағына market.json жазады, панель осы файлды оқиды.",
+    "uz": "Barcha AQSh birjalarini (NASDAQ, NYSE, AMEX, OTC, CBOE) skanerlab, 10–50% harakat chegarasidan o'tgan aksiyalarni signal sifatida ro'yxatlaydigan va yangilik sarlavhalarini kayfiyat tahlilidan o'tkazadigan turk, to'q «treyding terminal» mavzuli statik veb panel. Serverless arxitektura: GitHub Actions har 2 daqiqada skanerlab, data tarmog'iga market.json yozadi, panel bu faylni o'qiydi.",
+    "ku": "Panela web a statîk a bi tirkî û temaya tarî ya 'termînala bazirganiyê' ku hemû borsayên DYA (NASDAQ, NYSE, AMEX, OTC, CBOE) dişopîne, parveyên astara tevgera %10–%50 derbas dikin wekî sînyal lîste dike û sernavên nûçeyan di analîza hestê re derbas dike. Mîmariya bêserver: GitHub Actions her 2 deqîqan dişopîne û market.json li ser şaxê data dinivîse, panel vê dosyayê dixwîne.",
+    "ar": "لوحة ويب ثابتة تركية داكنة السمة على طراز 'محطة التداول' تمسح جميع البورصات الأمريكية (NASDAQ وNYSE وAMEX وOTC وCBOE)، وتدرج الأسهم التي تتجاوز عتبة حركة 10–50% كإشارات، وتمرر عناوين الأخبار عبر تحليل المشاعر. بنية بلا خادم: يمسح GitHub Actions كل دقيقتين ويكتب market.json في فرع data الذي تقرأه اللوحة.",
+    "fa": "پنل وب استاتیک ترکی با تم تیره «ترمینال معاملاتی» که همه بورس‌های آمریکا (NASDAQ، NYSE، AMEX، OTC، CBOE) را اسکن می‌کند، سهام‌هایی را که از آستانه حرکت ۱۰ تا ۵۰ درصد می‌گذرند به‌عنوان سیگنال فهرست می‌کند و تیترهای خبری را از تحلیل احساسات می‌گذراند. معماری بدون سرور: GitHub Actions هر ۲ دقیقه اسکن می‌کند و market.json را در شاخه data می‌نویسد که پنل آن را می‌خواند.",
+    "ur": "تمام امریکی ایکسچینجز (NASDAQ، NYSE، AMEX، OTC، CBOE) کو اسکین کر کے 10–50% حرکت کی حد سے تجاوز کرنے والے اسٹاکس کو سگنلز کے طور پر درج کرنے والا اور خبروں کی سرخیوں کو سینٹیمنٹ تجزیے سے گزارنے والا ترک، گہرا 'ٹریڈنگ ٹرمینل' تھیم والا اسٹیٹک ویب پینل۔ سرور لیس آرکیٹیکچر: GitHub Actions ہر 2 منٹ میں اسکین کرتا ہے اور data برانچ میں market.json لکھتا ہے جسے پینل پڑھتا ہے۔",
+    "he": "פאנל web סטטי טורקי בערכת נושא כהה של 'טרמינל מסחר', הסורק את כל הבורסות בארה\"ב (NASDAQ, NYSE, AMEX, OTC, CBOE), מציג מניות שחצו את סף התנועה של 10–50% כאותות ומעביר כותרות חדשות בניתוח סנטימנט. ארכיטקטורה ללא שרת: GitHub Actions סורק כל 2 דקות וכותב את market.json לענף data, שהפאנל קורא."
+   }
+  },
   {
    "name": "TikTok",
    "url": "https://github.com/CehennemGibiyim/TikTok",
@@ -25,7 +149,7 @@
    "topics": [],
    "stars": 1,
    "created_at": "2026-02-14T20:53:52Z",
-   "pushed_at": "2026-12-22T11:58:12Z",
+   "pushed_at": "2026-12-22T19:07:42Z",
    "homepage": "https://cehennemgibiyim.github.io/TikTok",
    "site": "https://cehennemgibiyim.github.io/TikTok",
    "icon": "",
@@ -82,173 +206,6 @@
    }
   },
   {
-   "name": "HisseBildirimSistemi",
-   "url": "https://github.com/CehennemGibiyim/HisseBildirimSistemi",
-   "description": "Hisse Bildirim Sistemi",
-   "readme": "Nasdaq hisselerini tarar, %10–%50 arası hareket eşiğini aşanları sinyal olarak listeler ve haber manşetlerini duygu analizinden geçirir.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 105667,
-    "JavaScript": 67810,
-    "CSS": 47212
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-06T04:26:08Z",
-   "pushed_at": "2026-12-22T11:57:36Z",
-   "homepage": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
-   "site": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
-   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/HisseBildirimSistemi@main/app/icon.svg",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [],
-   "i18n": {
-    "tr": "Tüm ABD borsalarını (NASDAQ, NYSE, AMEX, OTC, CBOE) tarayıp %10–%50 hareket eşiğini aşan hisseleri sinyal olarak listeleyen ve haber manşetlerini duygu analizinden geçiren Türkçe, koyu 'trading terminal' temalı statik web paneli. Sunucusuz mimari: GitHub Actions 2 dakikada bir tarama yapıp data dalına market.json yazar, panel bu dosyayı okur.",
-    "en": "Turkish, dark 'trading terminal'-themed static web panel that scans all US exchanges (NASDAQ, NYSE, AMEX, OTC, CBOE), lists stocks crossing the 10–50% move threshold as signals and runs news headlines through sentiment analysis. Serverless architecture: GitHub Actions scans every 2 minutes and writes market.json to the data branch, which the panel reads.",
-    "ru": "Турецкая статическая веб-панель в тёмной теме «торгового терминала», сканирующая все биржи США (NASDAQ, NYSE, AMEX, OTC, CBOE), выводящая акции, преодолевшие порог движения 10–50%, как сигналы, и прогоняющая новостные заголовки через анализ настроений. Бессерверная архитектура: GitHub Actions сканирует каждые 2 минуты и записывает market.json в ветку data, которую читает панель.",
-    "az": "Bütün ABŞ birjalarını (NASDAQ, NYSE, AMEX, OTC, CBOE) skan edib 10–50% hərəkət həddini keçən səhmləri siqnal kimi sadalayan və xəbər manşetlərini əhval-ruhiyyə təhlilindən keçirən türk, tünd 'treydinq terminalı' temalı statik veb panel. Serverless arxitektura: GitHub Actions hər 2 dəqiqədən bir skan edib data qoluna market.json yazır, panel bu faylı oxuyur.",
-    "kk": "Барлық АҚШ биржаларын (NASDAQ, NYSE, AMEX, OTC, CBOE) сканерлеп, 10–50% қозғалыс шегінен өткен акцияларды сигнал ретінде тізімдейтін және жаңалық тақырыптарын көңіл-күй талдауынан өткізетін түрік, қою «сауда терминалы» тақырыпты статикалық веб-панель. Серверсіз архитектура: GitHub Actions әр 2 минут сайын сканерлеп, data тармағына market.json жазады, панель осы файлды оқиды.",
-    "uz": "Barcha AQSh birjalarini (NASDAQ, NYSE, AMEX, OTC, CBOE) skanerlab, 10–50% harakat chegarasidan o'tgan aksiyalarni signal sifatida ro'yxatlaydigan va yangilik sarlavhalarini kayfiyat tahlilidan o'tkazadigan turk, to'q «treyding terminal» mavzuli statik veb panel. Serverless arxitektura: GitHub Actions har 2 daqiqada skanerlab, data tarmog'iga market.json yozadi, panel bu faylni o'qiydi.",
-    "ku": "Panela web a statîk a bi tirkî û temaya tarî ya 'termînala bazirganiyê' ku hemû borsayên DYA (NASDAQ, NYSE, AMEX, OTC, CBOE) dişopîne, parveyên astara tevgera %10–%50 derbas dikin wekî sînyal lîste dike û sernavên nûçeyan di analîza hestê re derbas dike. Mîmariya bêserver: GitHub Actions her 2 deqîqan dişopîne û market.json li ser şaxê data dinivîse, panel vê dosyayê dixwîne.",
-    "ar": "لوحة ويب ثابتة تركية داكنة السمة على طراز 'محطة التداول' تمسح جميع البورصات الأمريكية (NASDAQ وNYSE وAMEX وOTC وCBOE)، وتدرج الأسهم التي تتجاوز عتبة حركة 10–50% كإشارات، وتمرر عناوين الأخبار عبر تحليل المشاعر. بنية بلا خادم: يمسح GitHub Actions كل دقيقتين ويكتب market.json في فرع data الذي تقرأه اللوحة.",
-    "fa": "پنل وب استاتیک ترکی با تم تیره «ترمینال معاملاتی» که همه بورس‌های آمریکا (NASDAQ، NYSE، AMEX، OTC، CBOE) را اسکن می‌کند، سهام‌هایی را که از آستانه حرکت ۱۰ تا ۵۰ درصد می‌گذرند به‌عنوان سیگنال فهرست می‌کند و تیترهای خبری را از تحلیل احساسات می‌گذراند. معماری بدون سرور: GitHub Actions هر ۲ دقیقه اسکن می‌کند و market.json را در شاخه data می‌نویسد که پنل آن را می‌خواند.",
-    "ur": "تمام امریکی ایکسچینجز (NASDAQ، NYSE، AMEX، OTC، CBOE) کو اسکین کر کے 10–50% حرکت کی حد سے تجاوز کرنے والے اسٹاکس کو سگنلز کے طور پر درج کرنے والا اور خبروں کی سرخیوں کو سینٹیمنٹ تجزیے سے گزارنے والا ترک، گہرا 'ٹریڈنگ ٹرمینل' تھیم والا اسٹیٹک ویب پینل۔ سرور لیس آرکیٹیکچر: GitHub Actions ہر 2 منٹ میں اسکین کرتا ہے اور data برانچ میں market.json لکھتا ہے جسے پینل پڑھتا ہے۔",
-    "he": "פאנל web סטטי טורקי בערכת נושא כהה של 'טרמינל מסחר', הסורק את כל הבורסות בארה\"ב (NASDAQ, NYSE, AMEX, OTC, CBOE), מציג מניות שחצו את סף התנועה של 10–50% כאותות ומעביר כותרות חדשות בניתוח סנטימנט. ארכיטקטורה ללא שרת: GitHub Actions סורק כל 2 דקות וכותב את market.json לענף data, שהפאנל קורא."
-   }
-  },
-  {
-   "name": "TikTokV1",
-   "url": "https://github.com/CehennemGibiyim/TikTokV1",
-   "description": "",
-   "readme": "TikTok LIVE'da düşen sandık / zarf / portal kutularını yakalar, filtreler ve geri sayımla listeler. Üç parça:",
-   "language": "JavaScript",
-   "langs": {
-    "JavaScript": 22324,
-    "CSS": 1796,
-    "HTML": 1237,
-    "Batchfile": 278
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-16T23:05:38Z",
-   "pushed_at": "2026-12-22T11:57:24Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/TikTokV1/",
-   "icon": "",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [],
-   "i18n": {
-    "tr": "Daha sade sandık radarı: tarayıcı, statik panel, Windows yerel sunucusu, jeton/kişi oranı ve 4 saatte bir Actions taraması.",
-    "en": "A simpler loot box radar: scanner, static panel, Windows local server, coin-per-person ratio and an Actions scan every 4 hours.",
-    "ru": "Упрощённый радар сундуков: сканер, статическая панель, локальный сервер для Windows, соотношение монет на человека и сканирование Actions каждые 4 часа.",
-    "az": "Daha sadə sandıq radarı: skaner, statik panel, Windows yerli serveri, jeton/şəxs nisbəti və 4 saatda bir Actions skanı.",
-    "kk": "Ықшамдалған сандық радар: сканер, статикалық панель, Windows жергілікті сервері, адам басына монета қатынасы және 4 сағат сайын Actions сканері.",
-    "uz": "Soddalashtirilgan sandiq radari: skaner, statik panel, Windows lokal serveri, kishi boshiga tanga nisbati va har 4 soatda Actions skaneri.",
-    "ku": "Radara sandiqê ya sade: skaner, panela statîk, serverê herêmî yê Windows, rêjeya coin/kes û skaneke Actions her 4 saetan.",
-    "ar": "رادار صناديق أبسط: ماسح، لوحة ثابتة، خادم محلي لـ Windows، نسبة العملات لكل شخص ومسح Actions كل 4 ساعات.",
-    "fa": "رادار صندوق ساده‌تر: اسکنر، پنل ثابت، سرور محلی Windows، نسبت سکه به نفر و اسکن Actions هر ۴ ساعت.",
-    "ur": "آسان صندوق ریڈار: اسکینر، اسٹیٹک پینل، Windows مقامی سرور، فی شخص سکے کا تناسب اور ہر 4 گھنٹے میں Actions اسکین۔",
-    "he": "רדאר תיבות פשוט יותר: סורק, פאנל סטטי, שרת מקומי ל-Windows, יחס מטבעות לאדם וסריקת Actions כל 4 שעות."
-   }
-  },
-  {
-   "name": "ArenaSag",
-   "url": "https://github.com/CehennemGibiyim/ArenaSag",
-   "description": "",
-   "readme": "TikTok LIVE ajansları için sürekli çalışan radar, canlı yayın ağı ve Windows bildirim uygulaması.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 708261,
-    "JavaScript": 300632,
-    "HTML": 102175,
-    "CSS": 32014,
-    "PowerShell": 7885,
-    "NSIS": 4027,
-    "Batchfile": 1668
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-18T18:48:43Z",
-   "pushed_at": "2026-12-22T11:56:37Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/ArenaSag/",
-   "icon": "",
-   "release": {
-    "tag": "v1.4.0",
-    "name": "Arena Radar v1.4.0",
-    "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
-    "pre": false,
-    "date": "2026-11-18T22:31:38Z",
-    "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…",
-    "downloadsTotal": 6,
-    "assets": [
-     {
-      "name": "Arena-Live-OS-windows.zip",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/Arena-Live-OS-windows.zip",
-      "size": 4222473,
-      "downloads": 0,
-      "os": "windows",
-      "sha256": "53d8a6c921b4ff639d0ace677dea60325a2a6c7fd680ecc456d299ce6e6d13fc"
-     },
-     {
-      "name": "ArenaRadar-Setup-1.4.0.exe",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup-1.4.0.exe",
-      "size": 24415325,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
-     },
-     {
-      "name": "ArenaRadar-windows.zip",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-windows.zip",
-      "size": 36393139,
-      "downloads": 0,
-      "os": "windows",
-      "sha256": "983e91c817a5697cbe6157ad4e9446d67e26f7c50e99712a1ef51390debab196"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v1.4.0",
-      "date": "2026-11-18T22:31:38Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
-      "pre": false,
-      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…"
-     },
-     {
-      "tag": "v1.3.0",
-      "date": "2026-11-18T21:45:16Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.3.0",
-      "pre": false,
-      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [
-    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/panel.png",
-    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/yayinlar.png",
-    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/sandik.png"
-   ],
-   "activity": [],
-   "i18n": {
-    "tr": "TikTok LIVE ajans radarı 'Arena Live OS': 10 dakikada bir Actions taraması GitHub Pages'e (yayınlar, sandık radarı, OBS overlay) yazar; otomatik güncellemeli Windows bildirici. Tam panel: canlı stüdyo, hesap/ajans/gelir CSV, sohbet botu ve uyarılar, yapay zekâ koçu (isteğe bağlı OpenAI) ve yerel ajan.",
-    "en": "TikTok LIVE agency radar 'Arena Live OS': an Actions scan every 10 minutes writes to GitHub Pages (streams, loot box radar, OBS overlay); Windows notifier with auto-update. Full panel: live studio, accounts/agencies/income CSV, chat bot and alerts, AI coach (optional OpenAI) and a local agent.",
-    "ru": "Радар агентств TikTok LIVE «Arena Live OS»: сканирование Actions каждые 10 минут записывает данные на GitHub Pages (трансляции, радар сундуков, OBS overlay); уведомления для Windows с автообновлением. Полная панель: живая студия, CSV аккаунтов/агентств/дохода, чат-бот и оповещения, ИИ-тренер (опционально OpenAI) и локальный агент.",
-    "az": "TikTok LIVE agentlik radarı 'Arena Live OS': 10 dəqiqədən bir Actions skanı GitHub Pages-ə (yayımlar, sandıq radarı, OBS overlay) yazır; avtomatik yeniləməli Windows bildiricisi. Tam panel: canlı studiya, hesab/agentlik/gəlir CSV, çat botu və xəbərdarlıqlar, süni intellekt məşqçisi (isteğe bağlı OpenAI) və yerli agent.",
-    "kk": "TikTok LIVE агенттік радар «Arena Live OS»: 10 минут сайын Actions сканері GitHub Pages-ке (трансляциялар, сандық радар, OBS overlay) жазады; автожаңартылатын Windows хабарландыруы. Толық панель: тікелей студия, шот/агенттік/кіріс CSV, чат-бот және ескертулер, жасанды интеллект жаттықтырушысы (міндетті емес OpenAI) және жергілікті агент.",
-    "uz": "TikTok LIVE agentlik radari «Arena Live OS»: har 10 daqiqada Actions skaneri GitHub Pages'ga (jonli efirlar, sandiq radari, OBS overlay) yozadi; avtomatik yangilanadigan Windows bildirishnomasi. To'liq panel: jonli studiya, hisob/agentlik/daromad CSV, chat bot va ogohlantirishlar, sun'iy intellekt murabbiyi (ixtiyoriy OpenAI) va lokal agent.",
-    "ku": "Radara ajansa TikTok LIVE 'Arena Live OS': skaneke Actions her 10 deqîqan li GitHub Pages dinivîse (weşan, radara sandiqê, OBS overlay); agahdarkera Windows bi nûkirina otomatîk. Panela tam: stûdyoya zindî, CSV ya hesab/ajans/dahatê, botê sohbetê û hişyarî, rahênerê AI (OpenAI ya bijartî) û ajanekî herêmî.",
-    "ar": "رادار وكالات TikTok LIVE 'Arena Live OS': مسح Actions كل 10 دقائق يكتب إلى GitHub Pages (البثوث، رادار الصناديق، OBS overlay)؛ منبّه Windows بتحديث تلقائي. لوحة كاملة: استوديو مباشر، CSV للحسابات/الوكالات/الإيرادات، بوت محادثة وتنبيهات، مدرب ذكاء اصطناعي (OpenAI اختياري) ووكيل محلي.",
-    "fa": "رادار آژانس‌های TikTok LIVE «Arena Live OS»: اسکن Actions هر ۱۰ دقیقه در GitHub Pages می‌نویسد (پخش‌ها، رادار صندوق، OBS overlay)؛ اعلان‌گر Windows با به‌روزرسانی خودکار. پنل کامل: استودیوی زنده، CSV حساب‌ها/آژانس‌ها/درآمد، ربات چت و هشدارها، مربی هوش مصنوعی (OpenAI اختیاری) و عامل محلی.",
-    "ur": "TikTok LIVE ایجنسی ریڈار 'Arena Live OS': ہر 10 منٹ میں Actions اسکین GitHub Pages پر لکھتا ہے (اسٹریمز، صندوق ریڈار، OBS overlay)؛ خودکار اپ ڈیٹ کے ساتھ Windows نوٹیفائر۔ مکمل پینل: لائیو اسٹوڈیو، اکاؤنٹس/ایجنسیاں/آمدنی CSV، چیٹ بوٹ اور الرٹس، AI کوچ (اختیاری OpenAI) اور مقامی ایجنٹ۔",
-    "he": "רדאר סוכנויות TikTok LIVE 'Arena Live OS': סריקת Actions כל 10 דקות כותבת ל-GitHub Pages (שידורים, רדאר תיבות, OBS overlay); מתריע Windows עם עדכון אוטומטי. פאנל מלא: אולפן חי, CSV של חשבונות/סוכנויות/הכנסות, בוט צ'אט והתראות, מאמן בינה מלאכותית (OpenAI אופציונלי) וסוכן מקומי."
-   }
-  },
-  {
    "name": "AoT-PNASF",
    "url": "https://github.com/CehennemGibiyim/AoT-PNASF",
    "description": "Albion Online Tools · Powered Nexus & AI Smart Feed",
@@ -282,7 +239,7 @@
    ],
    "stars": 5,
    "created_at": "2026-03-21T00:10:55Z",
-   "pushed_at": "2026-12-22T11:51:45Z",
+   "pushed_at": "2026-12-22T18:43:08Z",
    "homepage": "https://cehennemgibiyim.github.io/AoT-PNASF/",
    "site": "https://cehennemgibiyim.github.io/AoT-PNASF/",
    "icon": "https://raw.githubusercontent.com/CehennemGibiyim/AoT-PNASF/main/desktop/electron/build/icon.png",
@@ -371,7 +328,20 @@
    "shots": [
     "https://render.albiononline.com/v1/item/T8_2H_CLAYMORE.png"
    ],
-   "activity": [],
+   "activity": [
+    51,
+    62,
+    60,
+    61,
+    94,
+    75,
+    65,
+    60,
+    43,
+    49,
+    83,
+    59
+   ],
    "i18n": {
     "tr": "Albion Online oyunu için Türkçe araç seti ve yapay zekâ akışı: gerçek zamanlı pazar fiyatları (AODP; EU/US/Asia, 11 lokasyon), fiyat geçmişi grafikleri, flip ve arbitraj, üretim/rafine/çiftlik kâr hesaplayıcıları, build kütüphanesi ve yapıcı, oyuncu ve lonca profilleri, kill feed, savaş arşivi, PvP akışı, zon haritaları, 9 dil desteği, 8 tema ve Gemini yapay zekâ rehberi. GitHub Pages ve masaüstü (Electron/Tauri) sürümleri vardır.",
     "en": "Turkish toolset and AI feed for Albion Online: real-time market prices (AODP; EU/US/Asia, 11 locations), price-history charts, flip and arbitrage, crafting/refining/farming profit calculators, build library and maker, player and guild profiles, kill feed, battle archive, PvP feed, zone maps, 9-language support, 8 themes and a Gemini AI guide. Has GitHub Pages and desktop (Electron/Tauri) versions.",
@@ -384,6 +354,113 @@
     "fa": "مجموعه ابزار ترکی و فید هوش مصنوعی برای بازی Albion Online: قیمت‌های لحظه‌ای بازار (AODP؛ EU/US/Asia، ۱۱ مکان)، نمودارهای تاریخچه قیمت، فلیپ و آربیتراژ، ماشین‌حساب‌های سود ساخت/پالایش/کشاورزی، کتابخانه و سازنده بیلد، پروفایل بازیکنان و گیلدها، فید کشته‌ها، بایگانی نبردها، فید PvP، نقشه‌های زون، پشتیبانی از ۹ زبان، ۸ تم و راهنمای هوش مصنوعی Gemini. نسخه‌های GitHub Pages و دسکتاپ (Electron/Tauri) دارد.",
     "ur": "Albion Online گیم کے لیے ترک ٹول سیٹ اور AI فیڈ: ریئل ٹائم مارکیٹ قیمتیں (AODP؛ EU/US/Asia، 11 مقامات)، قیمت کی تاریخ کے چارٹس، فلپ اور آربیٹریج، کرافٹنگ/ریفائننگ/فارمنگ منافع کیلکولیٹرز، بلڈ لائبریری اور میکر، کھلاڑی اور گلڈ پروفائلز، کل فیڈ، جنگی آرکائیو، PvP فیڈ، زون میپس، 9 زبانوں کی سپورٹ، 8 تھیمز اور Gemini AI گائیڈ۔ GitHub Pages اور ڈیسک ٹاپ (Electron/Tauri) ورژنز موجود ہیں۔",
     "he": "ערכת כלים טורקית ופיד בינה מלאכותית למשחק Albion Online: מחירי שוק בזמן אמת (AODP; EU/US/Asia, 11 מיקומים), גרפי היסטוריית מחירים, פליפ וארביטראז', מחשבוני רווח ליצירה/זיקוק/חקלאות, ספריית בילדים ובונה, פרופילי שחקנים וגילדות, פיד הריגות, ארכיון קרבות, פיד PvP, מפות אזורים, תמיכה ב-9 שפות, 8 ערכות נושא ומדריך בינה מלאכותית Gemini. קיימות גרסאות GitHub Pages ושולחן עבודה (Electron/Tauri)."
+   }
+  },
+  {
+   "name": "ArenaSag",
+   "url": "https://github.com/CehennemGibiyim/ArenaSag",
+   "description": "",
+   "readme": "TikTok LIVE ajansları için sürekli çalışan radar, canlı yayın ağı ve Windows bildirim uygulaması.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 708261,
+    "JavaScript": 300632,
+    "HTML": 102175,
+    "CSS": 32014,
+    "PowerShell": 7885,
+    "NSIS": 4027,
+    "Batchfile": 1668
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-18T18:48:43Z",
+   "pushed_at": "2026-12-22T18:31:05Z",
+   "homepage": "",
+   "site": "https://cehennemgibiyim.github.io/ArenaSag/",
+   "icon": "",
+   "release": {
+    "tag": "v1.4.0",
+    "name": "Arena Radar v1.4.0",
+    "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
+    "pre": false,
+    "date": "2026-11-18T22:31:38Z",
+    "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…",
+    "downloadsTotal": 6,
+    "assets": [
+     {
+      "name": "Arena-Live-OS-windows.zip",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/Arena-Live-OS-windows.zip",
+      "size": 4222473,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "53d8a6c921b4ff639d0ace677dea60325a2a6c7fd680ecc456d299ce6e6d13fc"
+     },
+     {
+      "name": "ArenaRadar-Setup-1.4.0.exe",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup-1.4.0.exe",
+      "size": 24415325,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
+     },
+     {
+      "name": "ArenaRadar-windows.zip",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-windows.zip",
+      "size": 36393139,
+      "downloads": 0,
+      "os": "windows",
+      "sha256": "983e91c817a5697cbe6157ad4e9446d67e26f7c50e99712a1ef51390debab196"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v1.4.0",
+      "date": "2026-11-18T22:31:38Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
+      "pre": false,
+      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…"
+     },
+     {
+      "tag": "v1.3.0",
+      "date": "2026-11-18T21:45:16Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.3.0",
+      "pre": false,
+      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [
+    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/panel.png",
+    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/yayinlar.png",
+    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/sandik.png"
+   ],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    40,
+    4,
+    0,
+    0,
+    0,
+    0
+   ],
+   "i18n": {
+    "tr": "TikTok LIVE ajans radarı 'Arena Live OS': 10 dakikada bir Actions taraması GitHub Pages'e (yayınlar, sandık radarı, OBS overlay) yazar; otomatik güncellemeli Windows bildirici. Tam panel: canlı stüdyo, hesap/ajans/gelir CSV, sohbet botu ve uyarılar, yapay zekâ koçu (isteğe bağlı OpenAI) ve yerel ajan.",
+    "en": "TikTok LIVE agency radar 'Arena Live OS': an Actions scan every 10 minutes writes to GitHub Pages (streams, loot box radar, OBS overlay); Windows notifier with auto-update. Full panel: live studio, accounts/agencies/income CSV, chat bot and alerts, AI coach (optional OpenAI) and a local agent.",
+    "ru": "Радар агентств TikTok LIVE «Arena Live OS»: сканирование Actions каждые 10 минут записывает данные на GitHub Pages (трансляции, радар сундуков, OBS overlay); уведомления для Windows с автообновлением. Полная панель: живая студия, CSV аккаунтов/агентств/дохода, чат-бот и оповещения, ИИ-тренер (опционально OpenAI) и локальный агент.",
+    "az": "TikTok LIVE agentlik radarı 'Arena Live OS': 10 dəqiqədən bir Actions skanı GitHub Pages-ə (yayımlar, sandıq radarı, OBS overlay) yazır; avtomatik yeniləməli Windows bildiricisi. Tam panel: canlı studiya, hesab/agentlik/gəlir CSV, çat botu və xəbərdarlıqlar, süni intellekt məşqçisi (isteğe bağlı OpenAI) və yerli agent.",
+    "kk": "TikTok LIVE агенттік радар «Arena Live OS»: 10 минут сайын Actions сканері GitHub Pages-ке (трансляциялар, сандық радар, OBS overlay) жазады; автожаңартылатын Windows хабарландыруы. Толық панель: тікелей студия, шот/агенттік/кіріс CSV, чат-бот және ескертулер, жасанды интеллект жаттықтырушысы (міндетті емес OpenAI) және жергілікті агент.",
+    "uz": "TikTok LIVE agentlik radari «Arena Live OS»: har 10 daqiqada Actions skaneri GitHub Pages'ga (jonli efirlar, sandiq radari, OBS overlay) yozadi; avtomatik yangilanadigan Windows bildirishnomasi. To'liq panel: jonli studiya, hisob/agentlik/daromad CSV, chat bot va ogohlantirishlar, sun'iy intellekt murabbiyi (ixtiyoriy OpenAI) va lokal agent.",
+    "ku": "Radara ajansa TikTok LIVE 'Arena Live OS': skaneke Actions her 10 deqîqan li GitHub Pages dinivîse (weşan, radara sandiqê, OBS overlay); agahdarkera Windows bi nûkirina otomatîk. Panela tam: stûdyoya zindî, CSV ya hesab/ajans/dahatê, botê sohbetê û hişyarî, rahênerê AI (OpenAI ya bijartî) û ajanekî herêmî.",
+    "ar": "رادار وكالات TikTok LIVE 'Arena Live OS': مسح Actions كل 10 دقائق يكتب إلى GitHub Pages (البثوث، رادار الصناديق، OBS overlay)؛ منبّه Windows بتحديث تلقائي. لوحة كاملة: استوديو مباشر، CSV للحسابات/الوكالات/الإيرادات، بوت محادثة وتنبيهات، مدرب ذكاء اصطناعي (OpenAI اختياري) ووكيل محلي.",
+    "fa": "رادار آژانس‌های TikTok LIVE «Arena Live OS»: اسکن Actions هر ۱۰ دقیقه در GitHub Pages می‌نویسد (پخش‌ها، رادار صندوق، OBS overlay)؛ اعلان‌گر Windows با به‌روزرسانی خودکار. پنل کامل: استودیوی زنده، CSV حساب‌ها/آژانس‌ها/درآمد، ربات چت و هشدارها، مربی هوش مصنوعی (OpenAI اختیاری) و عامل محلی.",
+    "ur": "TikTok LIVE ایجنسی ریڈار 'Arena Live OS': ہر 10 منٹ میں Actions اسکین GitHub Pages پر لکھتا ہے (اسٹریمز، صندوق ریڈار، OBS overlay)؛ خودکار اپ ڈیٹ کے ساتھ Windows نوٹیفائر۔ مکمل پینل: لائیو اسٹوڈیو، اکاؤنٹس/ایجنسیاں/آمدنی CSV، چیٹ بوٹ اور الرٹس، AI کوچ (اختیاری OpenAI) اور مقامی ایجنٹ۔",
+    "he": "רדאר סוכנויות TikTok LIVE 'Arena Live OS': סריקת Actions כל 10 דקות כותבת ל-GitHub Pages (שידורים, רדאר תיבות, OBS overlay); מתריע Windows עם עדכון אוטומטי. פאנל מלא: אולפן חי, CSV של חשבונות/סוכנויות/הכנסות, בוט צ'אט והתראות, מאמן בינה מלאכותית (OpenAI אופציונלי) וסוכן מקומי."
    }
   },
   {
@@ -403,7 +480,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-18T19:13:49Z",
-   "pushed_at": "2026-12-22T09:58:28Z",
+   "pushed_at": "2026-12-22T17:30:41Z",
    "homepage": "",
    "site": "https://cehennemgibiyim.github.io/ArenaSol/",
    "icon": "data:image/svg+xml,<svg xmlns=",
@@ -473,7 +550,20 @@
    },
    "files": [],
    "shots": [],
-   "activity": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    31,
+    25,
+    14,
+    15,
+    22,
+    12
+   ],
    "i18n": {
     "tr": "TikTok LIVE ajans radarı 'Arena Live OS': canlı stüdyo, radar, sandık radarı (16 sekme, QR), 123 bölge taraması (anahtar gerekir), yayın açıp bildiren ajan (jeton toplamaz), overlay kütüphanesi, Windows kurulumu ve yardım.",
     "en": "TikTok LIVE agency radar 'Arena Live OS': live studio, radar, loot box radar (16 tabs, QR), 123-region scan (needs a key), an agent that opens the stream and notifies (never collects coins), overlay library, Windows installer and help.",
@@ -489,78 +579,93 @@
    }
   },
   {
-   "name": "BabelOS",
-   "url": "https://github.com/CehennemGibiyim/BabelOS",
-   "description": "BabelOS Yapay Zeka Destekli İşletim Sistemi ",
-   "readme": "Sürümleme: sürümler vX.Y.Z git etiketiyle yayınlanır. Etiket push edilince release.yml ISO + .deb + .exe derler, SHA256SUMS üretir ve tek bir GitHub Release'e yükler.",
+   "name": "AtikViewer",
+   "url": "https://github.com/CehennemGibiyim/AtikViewer",
+   "description": "",
+   "readme": "ATIKVIEWER; DICOM görüntüleme, kesit kesit yapay zekâ destekli inceleme ve yapısal radyoloji raporu üretimini tek ekranda toplayan, Next.js (App Router) + PostgreSQL…",
    "language": "TypeScript",
    "langs": {
-    "TypeScript": 1485924,
-    "CSS": 53677,
-    "JavaScript": 36795,
-    "HTML": 2341
+    "TypeScript": 892732,
+    "Python": 122307,
+    "PowerShell": 37237,
+    "JavaScript": 36869,
+    "CSS": 3125,
+    "Inno Setup": 2773,
+    "Dockerfile": 1885,
+    "Shell": 1526,
+    "Batchfile": 1059
    },
    "topics": [],
    "stars": 0,
-   "created_at": "2026-12-12T23:53:30Z",
-   "pushed_at": "2026-12-22T08:57:04Z",
-   "homepage": "CehennemGibiyim.github.io/BabelOS",
-   "site": "https://CehennemGibiyim.github.io/BabelOS",
-   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/build/icon.png",
+   "created_at": "2026-11-23T05:35:07Z",
+   "pushed_at": "2026-12-22T17:24:53Z",
+   "homepage": "",
+   "site": "https://cehennemgibiyim.github.io/AtikViewer/",
+   "icon": "",
    "release": {
-    "tag": "v0.11.0",
-    "name": "BabelOS v0.11.0",
-    "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0",
+    "tag": "v0.1.0",
+    "name": "ATIKVIEWER v0.1.0",
+    "url": "https://github.com/CehennemGibiyim/AtikViewer/releases/tag/v0.1.0",
     "pre": false,
-    "date": "2026-12-15T22:45:50Z",
-    "notes": "What's Changed\n BabelOS web yayını ve yerel AI iyileştirmeleri by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/1\n Tarayıcı testleri ve güvenli ISO hazırlığı by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/2\n Sanal disk veri güvenliği ve yedek geri yükleme by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/3\n BabelOS için ayrıntıl…",
-    "downloadsTotal": 3,
+    "date": "2026-11-23T06:15:11Z",
+    "notes": "Full Changelog: https://github.com/CehennemGibiyim/AtikViewer/commits/v0.1.0",
+    "downloadsTotal": 2,
     "assets": [
      {
-      "name": "babelos-desktop_0.11.0_amd64.deb",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.11.0/babelos-desktop_0.11.0_amd64.deb",
-      "size": 106964544,
-      "downloads": 0,
-      "os": "linux",
-      "sha256": "e17a4a5bc6539110dad2ff4db1fbb31cfd5fd3a63b60289c41a7c7964353cb61"
+      "name": "ATIKVIEWER-0.1.0-portable.zip",
+      "url": "https://github.com/CehennemGibiyim/AtikViewer/releases/download/v0.1.0/ATIKVIEWER-0.1.0-portable.zip",
+      "size": 656066,
+      "downloads": 1,
+      "os": "other",
+      "sha256": "b0b57d0c497a86364a419e9e335ac0339f370d7f6919a24039fbd64bb2cd93f1"
      },
      {
-      "name": "BabelOS.Setup.0.11.0.exe",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.11.0/BabelOS.Setup.0.11.0.exe",
-      "size": 126566442,
+      "name": "ATIKVIEWER-0.1.0-Setup.exe",
+      "url": "https://github.com/CehennemGibiyim/AtikViewer/releases/download/v0.1.0/ATIKVIEWER-0.1.0-Setup.exe",
+      "size": 2539301,
       "downloads": 1,
       "os": "windows",
-      "sha256": "c8b5530c255ffee9c29a90f028b658cb740d2758310ea3bf217522fe53083298"
+      "sha256": "e3a774ae6dde06f0af0fef77f91a2c704cf205216be90cff25468be6baec559e"
      }
     ],
     "history": [
      {
-      "tag": "v0.11.0",
-      "date": "2026-12-15T22:45:50Z",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.11.0",
+      "tag": "v0.1.0",
+      "date": "2026-11-23T06:15:11Z",
+      "url": "https://github.com/CehennemGibiyim/AtikViewer/releases/tag/v0.1.0",
       "pre": false,
-      "notes": "What's Changed\n BabelOS web yayını ve yerel AI iyileştirmeleri by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/1\n Tarayıcı testleri ve güvenli ISO hazırlığı by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/2\n Sanal disk veri güvenliği ve yedek geri yükleme by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/3\n BabelOS için ayrıntıl…"
+      "notes": "Full Changelog: https://github.com/CehennemGibiyim/AtikViewer/commits/v0.1.0"
      }
     ]
    },
    "files": [],
-   "shots": [
-    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/src/assets/apps/babel.webp",
-    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/docs/babelos-desktop.webp"
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0
    ],
-   "activity": [],
    "i18n": {
-    "tr": "Tarayıcıda çalışan, çok dilli (70+) ve açık kaynaklı yapay zekâ masaüstü ortamı: pencere yöneticisi, süreç tablosu, kalıcı sanal disk (babel-vfs), sandbox, 40'tan fazla komutlu terminal, tek cümleyle uygulama üreten Uygulama Fabrikası, .bapp uygulama paketleri, .bext tarayıcı eklentileri, imzalı eklenti mağazası (.bcatalog), ağ servisleri ve güvenlik duvarı (nftables), mağaza proxy'si, akışlı sohbetli Babel Zeka (Ollama, Puter, Groq, Nucleus) ve test merkezi. Web demosu, ISO, Windows .exe ve Linux .deb paketleri ile Wayland (Hyprland) kiosk kabuğu içerir.",
-    "en": "A multilingual (70+) open-source AI desktop environment that runs in the browser: window manager, process table, persistent virtual disk (babel-vfs), sandbox, terminal with 40+ commands, App Factory that builds an app from a single sentence, .bapp app packages, .bext browser extensions, signed extension store (.bcatalog), network services and firewall (nftables), store proxy, streaming-chat Babel Intelligence (Ollama, Puter, Groq, Nucleus) and a test centre. Includes a web demo, ISO, Windows .exe and Linux .deb packages and a Wayland (Hyprland) kiosk shell.",
-    "ru": "Многоязычная (70+) открытая среда ИИ-рабочего стола, работающая в браузере: менеджер окон, таблица процессов, постоянный виртуальный диск (babel-vfs), песочница, терминал с 40+ командами, фабрика приложений, создающая приложение из одного предложения, пакеты приложений .bapp, расширения браузера .bext, подписанный магазин расширений (.bcatalog), сетевые службы и межсетевой экран (nftables), прокси магазина, потоковый чат Babel Intelligence (Ollama, Puter, Groq, Nucleus) и центр тестирования. Включает веб-демо, ISO, пакеты Windows .exe и Linux .deb, а также киоск-оболочку Wayland (Hyprland).",
-    "az": "Brauzerdə işləyən, çoxdilli (70+) və açıq mənbəli süni intellekt masaüstü mühiti: pəncərə meneceri, proses cədvəli, qalıcı virtual disk (babel-vfs), sandbox, 40-dan çox əmrli terminal, tək cümlə ilə tətbiq yaradan Tətbiq Fabriki, .bapp tətbiq paketləri, .bext brauzer əlavələri, imzalı əlavə mağazası (.bcatalog), şəbəkə xidmətləri və firewall (nftables), mağaza proxy-si, axınlı çatlı Babel Zeka (Ollama, Puter, Groq, Nucleus) və test mərkəzi. Veb demo, ISO, Windows .exe və Linux .deb paketləri və Wayland (Hyprland) kiosk qabığı daxildir.",
-    "kk": "Браузерде жұмыс істейтін, көптілді (70+) және ашық бастапқы кодты жасанды интеллект жұмыс үстелі ортасы: терезе менеджері, процесс кестесі, тұрақты виртуалды диск (babel-vfs), құмсалғыш (sandbox), 40-тан астам бұйрықты терминал, бір сөйлеммен қосымша жасайтын Қосымша Фабрикасы, .bapp қосымша пакеттері, .bext браузер кеңейтімдері, қол қойылған кеңейтім дүкені (.bcatalog), желі қызметтері және брандмауэр (nftables), дүкен проксиі, ағынды чаты бар Babel Intelligence (Ollama, Puter, Groq, Nucleus) және тест орталығы. Веб-демо, ISO, Windows .exe және Linux .deb пакеттері және Wayland (Hyprland) киоск қабығы қамтылған.",
-    "uz": "Brauzerda ishlaydigan, ko'p tilli (70+) va ochiq kodli sun'iy intellekt ish stoli muhiti: oyna menejeri, jarayon jadvali, doimiy virtual disk (babel-vfs), sandbox, 40 dan ortiq buyruqli terminal, bitta jumla bilan ilova yaratadigan Ilova Fabrikasi, .bapp ilova paketlari, .bext brauzer kengaytmalari, imzolangan kengaytma do'koni (.bcatalog), tarmoq xizmatlari va xavfsizlik devori (nftables), do'kon proksisi, oqimli chatli Babel Intelligence (Ollama, Puter, Groq, Nucleus) va test markazi. Veb demo, ISO, Windows .exe va Linux .deb paketlari hamda Wayland (Hyprland) kiosk qobig'i o'z ichiga oladi.",
-    "ku": "Jîngeheke masaüstü ya AI ya pirzimanî (70+) û çavkaniya vekirî ku di gerokê de dixebite: rêveberê pencereyê, tabloya pêvajoyê, dîska virtual a mayinde (babel-vfs), sandbox, termînala bi zêdetirî 40 fermana, Fabrîkaya Sepanê ku bi hevokekê sepanekê çêdike, pakêtên sepanê .bapp, pêvekerên gerokê .bext, dikana pêvekeran a îmzekirî (.bcatalog), xizmetên torê û dîwarê ewlehiyê (nftables), proxy ya dikanê, Babel Intelligence ya bi sohbeta herikbar (Ollama, Puter, Groq, Nucleus) û navenda testê. Demo ya web, ISO, pakêtên Windows .exe û Linux .deb û qalikê kiosk a Wayland (Hyprland) dihewîne.",
-    "ar": "بيئة سطح مكتب ذكاء اصطناعي متعددة اللغات (70+) ومفتوحة المصدر تعمل في المتصفح: مدير نوافذ، جدول عمليات، قرص افتراضي دائم (babel-vfs)، صندوق رمل، طرفية بأكثر من 40 أمرًا، مصنع تطبيقات يبني تطبيقًا من جملة واحدة، حزم تطبيقات .bapp، إضافات متصفح .bext، متجر إضافات موقّع (.bcatalog)، خدمات شبكة وجدار ناري (nftables)، بروكسي متجر، Babel Intelligence بدردشة متدفقة (Ollama وPuter وGroq وNucleus) ومركز اختبار. يشمل عرضًا تجريبيًا للويب وISO وحزم Windows .exe وLinux .deb وقشرة كشك Wayland (Hyprland).",
-    "fa": "محیط دسکتاپ هوش مصنوعی چندزبانه (۷۰+) و متن‌باز که در مرورگر اجرا می‌شود: مدیر پنجره، جدول فرایندها، دیسک مجازی دائمی (babel-vfs)، سندباکس، ترمینال با بیش از ۴۰ دستور، کارخانه برنامه که از یک جمله برنامه می‌سازد، بسته‌های برنامه .bapp، افزونه‌های مرورگر .bext، فروشگاه افزونه امضاشده (.bcatalog)، خدمات شبکه و دیوار آتش (nftables)، پروکسی فروشگاه، Babel Intelligence با چت جریانی (Ollama، Puter، Groq، Nucleus) و مرکز آزمایش. شامل دمو وب، ISO، بسته‌های Windows .exe و Linux .deb و پوسته کیوسک Wayland (Hyprland) است.",
-    "ur": "براؤزر میں چلنے والا، کثیر لسانی (70+) اور اوپن سورس AI ڈیسک ٹاپ ماحول: ونڈو مینیجر، پروسیس ٹیبل، مستقل ورچوئل ڈسک (babel-vfs)، سینڈ باکس، 40 سے زیادہ کمانڈز والا ٹرمینل، ایک جملے سے ایپ بنانے والی ایپ فیکٹری، .bapp ایپ پیکیجز، .bext براؤزر ایکسٹینشنز، دستخط شدہ ایکسٹینشن اسٹور (.bcatalog)، نیٹ ورک سروسز اور فائر وال (nftables)، اسٹور پروکسی، اسٹریمنگ چیٹ کے ساتھ Babel Intelligence (Ollama، Puter، Groq، Nucleus) اور ٹیسٹ سینٹر۔ ویب ڈیمو، ISO، Windows .exe اور Linux .deb پیکیجز اور Wayland (Hyprland) کیوسک شیل شامل ہے۔",
-    "he": "סביבת שולחן עבודה של בינה מלאכותית רב-לשונית (70+) בקוד פתוח, הפועלת בדפדפן: מנהל חלונות, טבלת תהליכים, דיסק וירטואלי קבוע (babel-vfs), ארגז חול, טרמינל עם למעלה מ-40 פקודות, מפעל אפליקציות הבונה אפליקציה ממשפט אחד, חבילות אפליקציות .bapp, תוספי דפדפן .bext, חנות תוספים חתומה (.bcatalog), שירותי רשת וחומת אש (nftables), פרוקסי חנות, Babel Intelligence עם צ'אט זורם (Ollama, Puter, Groq, Nucleus) ומרכז בדיקות. כולל הדגמת web, ISO, חבילות Windows .exe ו-Linux .deb ומעטפת קיוסק Wayland (Hyprland)."
+    "tr": "Radyoloji görüntüleme uygulaması: DICOM, EKG/SR/PDF, MPR, CT kanama ve nodül aday tespiti, göğüs röntgeni yapay zekâsı, raporlama, PACS, HIS siparişleri ve denetim kaydı. AtikViewer0'ın kardeş sürümüdür; daha yeni sürümde göğüs röntgeni yapay zekâsı ve güncelleme bildirimi bulunur.",
+    "en": "Radiology imaging application: DICOM, ECG/SR/PDF, MPR, CT haemorrhage and nodule candidate detection, chest X-ray AI, reporting, PACS, HIS orders and audit log. Sibling of AtikViewer0; the newer version adds chest X-ray AI and an update notice.",
+    "ru": "Приложение для просмотра радиологических изображений: DICOM, ЭКГ/SR/PDF, MPR, выявление кандидатов на кровоизлияние и узелки на КТ, ИИ для рентгенографии грудной клетки, отчёты, PACS, заказы HIS и журнал аудита. Парный проект AtikViewer0; в более новой версии добавлены ИИ для рентгенографии грудной клетки и уведомление об обновлении.",
+    "az": "Radiologiya görüntüləmə tətbiqi: DICOM, EKG/SR/PDF, MPR, CT qanaxma və düyün namizədi aşkarlanması, döş qəfəsi rentgeni süni intellekti, hesabat, PACS, HIS sifarişləri və audit jurnalı. AtikViewer0-ın qardaş sürümüdür; daha yeni sürümdə döş qəfəsi rentgeni süni intellekti və yeniləmə bildirişi var.",
+    "kk": "Радиология кескіндерін көру қосымшасы: DICOM, ЭКГ/SR/PDF, MPR, КТ-да қан құйылу және түйін үміткерлерін анықтау, кеуде рентгені жасанды интеллекті, есеп беру, PACS, HIS тапсырыстары және аудит журналы. AtikViewer0-дың бауырлас нұсқасы; жаңа нұсқада кеуде рентгені жасанды интеллекті және жаңарту туралы хабарлама бар.",
+    "uz": "Radiologiya tasvirlarini ko'rish ilovasi: DICOM, EKG/SR/PDF, MPR, KT qon ketishi va tugun nomzodlarini aniqlash, ko'krak rentgeni sun'iy intellekti, hisobot, PACS, HIS buyurtmalari va audit jurnali. AtikViewer0 ning qardosh versiyasi; yangi versiyada ko'krak rentgeni sun'iy intellekti va yangilanish eslatmasi mavjud.",
+    "ku": "Sepana temaşekirina radyolojiyê: DICOM, EKG/SR/PDF, MPR, tespîtkirina berendam û girêkê li ser CT, AI ya röntgenê singê, rapor, PACS, fermanên HIS û tomara denetimê. Xwişkê AtikViewer0 e; di versiyona nûtir de AI ya röntgenê singê û agahdariya nûkirinê heye.",
+    "ar": "تطبيق عرض صور الأشعة: DICOM، تخطيط القلب/SR/PDF، MPR، اكتشاف مرشحي النزيف والعقيدات في CT، ذكاء أشعة الصدر، التقارير، PACS، طلبات HIS وسجل التدقيق. شقيق AtikViewer0؛ الإصدار الأحدث يضيف ذكاء أشعة الصدر وإشعار التحديث.",
+    "fa": "برنامه مشاهده تصاویر رادیولوژی: DICOM، ECG/SR/PDF، MPR، تشخیص نامزدهای خونریزی و ندول در CT، هوش مصنوعی رادیوگرافی قفسه سینه، گزارش، PACS، سفارش‌های HIS و گزارش حسابرسی. خواهر AtikViewer0 است؛ نسخه جدیدتر هوش مصنوعی رادیوگرافی قفسه سینه و اعلان به‌روزرسانی را اضافه می‌کند.",
+    "ur": "ریڈیولوجی امیجنگ ایپ: DICOM، ECG/SR/PDF، MPR، CT خون بہاؤ اور نوڈول امیدواروں کی شناخت، سینے کے ایکس رے AI، رپورٹنگ، PACS، HIS آرڈرز اور آڈٹ لاگ۔ AtikViewer0 کا بھائی ورژن؛ نئے ورژن میں سینے کے ایکس رے AI اور اپ ڈیٹ نوٹس شامل ہے۔",
+    "he": "אפליקציית הדמיה רדיולוגית: DICOM, ECG/SR/PDF, MPR, זיהוי מועמדים לדימום וגושים ב-CT, בינה מלאכותית לצילום חזה, דיווח, PACS, הזמנות HIS ויומן ביקורת. גרסת האחות של AtikViewer0; הגרסה החדשה יותר מוסיפה בינה מלאכותית לצילום חזה והודעת עדכון."
    }
   },
   {
@@ -584,14 +689,27 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-23T00:22:22Z",
-   "pushed_at": "2026-12-22T06:37:30Z",
+   "pushed_at": "2026-12-22T15:10:16Z",
    "homepage": "https://cehennemgibiyim.github.io/ArenaViewer/",
    "site": "https://cehennemgibiyim.github.io/ArenaViewer/",
    "icon": "https://raw.githubusercontent.com/CehennemGibiyim/ArenaViewer/main/public/icons/icon-192.png",
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    213,
+    75,
+    124,
+    82,
+    23
+   ],
    "i18n": {
     "tr": "Araştırma ve gösterim amaçlı radyoloji iş istasyonu (klinik kullanım için değil): DICOM görüntüleme, MPR/MIP, asma protokolleri, 3D STL, segmentasyon, RECIST, yerel MONAI akciğer nodülü yapay zekâsı, kalsiyum skoru, inme perfüzyonu, PET SUV, füzyon, önceki görüntüyle karşılaştırma, raporlama ve onay, sesli yazdırma, kritik uyarılar, PACS (DICOMweb/DIMSE), hasta CD'si, kimliksizleştirme, paylaşım, kohortlar, akran incelemesi, doz ve FHIR ile KVKK denetimi. Docker, Windows, Linux ve macOS'ta çalışır.",
     "en": "Research and demonstration radiology workstation (not for clinical use): DICOM viewing, MPR/MIP, hanging protocols, 3D STL, segmentation, RECIST, local MONAI lung-nodule AI, calcium score, stroke perfusion, PET SUV, fusion, prior comparison, reporting and approval, dictation, critical alerts, PACS (DICOMweb/DIMSE), patient CD, de-identification, sharing, cohorts, peer review, dose and FHIR with KVKK audit. Runs on Docker, Windows, Linux and macOS.",
@@ -604,6 +722,110 @@
     "fa": "ایستگاه کاری رادیولوژی برای تحقیق و نمایش (نه برای استفاده بالینی): مشاهده DICOM، MPR/MIP، پروتکل‌های آویزان، 3D STL، قطعه‌بندی، RECIST، هوش مصنوعی محلی MONAI برای ندول‌های ریوی، امتیاز کلسیم، پرفیوژن سکته، PET SUV، فیوژن، مقایسه با تصاویر قبلی، گزارش و تأیید، دیکته، هشدارهای بحرانی، PACS (DICOMweb/DIMSE)، CD بیمار، ناشناس‌سازی، اشتراک‌گذاری، کوهورت‌ها، داوری همتا، دوز و FHIR با حسابرسی KVKK. روی Docker، Windows، Linux و macOS اجرا می‌شود.",
     "ur": "تحقیق اور مظاہرے کے لیے ریڈیولوجی ورک اسٹیشن (کلینیکل استعمال کے لیے نہیں): DICOM دیکھنا، MPR/MIP، ہینگنگ پروٹوکولز، 3D STL، سیگمنٹیشن، RECIST، لوکل MONAI پھیپھڑوں کے نوڈول AI، کیلشیم اسکور، اسٹروک پرفیوژن، PET SUV، فیوژن، پچھلی تصاویر سے موازنہ، رپورٹنگ اور منظوری، ڈکٹیشن، اہم الرٹس، PACS (DICOMweb/DIMSE)، مریض CD، ڈی آئیڈنٹیفیکیشن، شیئرنگ، کوہورٹس، پیر ریویو، خوراک اور FHIR، KVKK آڈٹ کے ساتھ۔ Docker، Windows، Linux اور macOS پر چلتا ہے۔",
     "he": "תחנת עבודה לרדיולוגיה למחקר והדגמה (לא לשימוש קליני): צפייה ב-DICOM, MPR/MIP, פרוטוקולי תלייה, 3D STL, סגמנטציה, RECIST, בינה מלאכותית מקומית MONAI לגושי ריאה, ציון סידן, פרפוזיה של שבץ, PET SUV, פיוז'ן, השוואה לתמונות קודמות, דיווח ואישור, הכתבה, התראות קריטיות, PACS (DICOMweb/DIMSE), תקליטור מטופל, הסרת זיהוי, שיתוף, קבוצות, ביקורת עמיתים, מינון ו-FHIR עם ביקורת KVKK. פועל ב-Docker, Windows, Linux ו-macOS."
+   }
+  },
+  {
+   "name": "TikTokV1",
+   "url": "https://github.com/CehennemGibiyim/TikTokV1",
+   "description": "",
+   "readme": "TikTok LIVE'da düşen sandık / zarf / portal kutularını yakalar, filtreler ve geri sayımla listeler. Üç parça:",
+   "language": "JavaScript",
+   "langs": {
+    "JavaScript": 22324,
+    "CSS": 1796,
+    "HTML": 1237,
+    "Batchfile": 278
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-16T23:05:38Z",
+   "pushed_at": "2026-12-22T15:07:11Z",
+   "homepage": "",
+   "site": "https://cehennemgibiyim.github.io/TikTokV1/",
+   "icon": "",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    397,
+    478,
+    423,
+    243,
+    502,
+    211
+   ],
+   "i18n": {
+    "tr": "Daha sade sandık radarı: tarayıcı, statik panel, Windows yerel sunucusu, jeton/kişi oranı ve 4 saatte bir Actions taraması.",
+    "en": "A simpler loot box radar: scanner, static panel, Windows local server, coin-per-person ratio and an Actions scan every 4 hours.",
+    "ru": "Упрощённый радар сундуков: сканер, статическая панель, локальный сервер для Windows, соотношение монет на человека и сканирование Actions каждые 4 часа.",
+    "az": "Daha sadə sandıq radarı: skaner, statik panel, Windows yerli serveri, jeton/şəxs nisbəti və 4 saatda bir Actions skanı.",
+    "kk": "Ықшамдалған сандық радар: сканер, статикалық панель, Windows жергілікті сервері, адам басына монета қатынасы және 4 сағат сайын Actions сканері.",
+    "uz": "Soddalashtirilgan sandiq radari: skaner, statik panel, Windows lokal serveri, kishi boshiga tanga nisbati va har 4 soatda Actions skaneri.",
+    "ku": "Radara sandiqê ya sade: skaner, panela statîk, serverê herêmî yê Windows, rêjeya coin/kes û skaneke Actions her 4 saetan.",
+    "ar": "رادار صناديق أبسط: ماسح، لوحة ثابتة، خادم محلي لـ Windows، نسبة العملات لكل شخص ومسح Actions كل 4 ساعات.",
+    "fa": "رادار صندوق ساده‌تر: اسکنر، پنل ثابت، سرور محلی Windows، نسبت سکه به نفر و اسکن Actions هر ۴ ساعت.",
+    "ur": "آسان صندوق ریڈار: اسکینر، اسٹیٹک پینل، Windows مقامی سرور، فی شخص سکے کا تناسب اور ہر 4 گھنٹے میں Actions اسکین۔",
+    "he": "רדאר תיבות פשוט יותר: סורק, פאנל סטטי, שרת מקומי ל-Windows, יחס מטבעות לאדם וסריקת Actions כל 4 שעות."
+   }
+  },
+  {
+   "name": "AtikViewer0",
+   "url": "https://github.com/CehennemGibiyim/AtikViewer0",
+   "description": "",
+   "readme": "ATIKVIEWER; DICOM görüntüleme, kesit kesit yapay zekâ destekli inceleme ve yapısal radyoloji raporu üretimini tek ekranda toplayan, Next.js (App Router) + PostgreSQL…",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 814268,
+    "Python": 122307,
+    "JavaScript": 36869,
+    "PowerShell": 25206,
+    "CSS": 3125,
+    "Dockerfile": 1885,
+    "Shell": 1526,
+    "Batchfile": 1059
+   },
+   "topics": [],
+   "stars": 2,
+   "created_at": "2026-10-11T21:34:05Z",
+   "pushed_at": "2026-12-22T13:54:30Z",
+   "homepage": "https://cehennemgibiyim.github.io/AtikViewer0/",
+   "site": "https://cehennemgibiyim.github.io/AtikViewer0/",
+   "icon": "",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    19,
+    0,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "i18n": {
+    "tr": "Radyoloji görüntüleme uygulaması: DICOM, EKG/SR/PDF, MPR, CT kanama ve nodül aday tespiti, raporlama, PACS, HIS siparişleri ve denetim kaydı. AtikViewer'ın daha eski kardeş sürümüdür.",
+    "en": "Radiology imaging application: DICOM, ECG/SR/PDF, MPR, CT haemorrhage and nodule candidate detection, reporting, PACS, HIS orders and audit log. The older sibling of AtikViewer.",
+    "ru": "Приложение для просмотра радиологических изображений: DICOM, ЭКГ/SR/PDF, MPR, выявление кандидатов на кровоизлияние и узелки на КТ, отчёты, PACS, заказы HIS и журнал аудита. Более ранний парный проект AtikViewer.",
+    "az": "Radiologiya görüntüləmə tətbiqi: DICOM, EKG/SR/PDF, MPR, CT qanaxma və düyün namizədi aşkarlanması, hesabat, PACS, HIS sifarişləri və audit jurnalı. AtikViewer-ın daha köhnə qardaş sürümüdür.",
+    "kk": "Радиология кескіндерін көру қосымшасы: DICOM, ЭКГ/SR/PDF, MPR, КТ-да қан құйылу және түйін үміткерлерін анықтау, есеп беру, PACS, HIS тапсырыстары және аудит журналы. AtikViewer-дың бұрынғы бауырлас нұсқасы.",
+    "uz": "Radiologiya tasvirlarini ko'rish ilovasi: DICOM, EKG/SR/PDF, MPR, KT qon ketishi va tugun nomzodlarini aniqlash, hisobot, PACS, HIS buyurtmalari va audit jurnali. AtikViewer ning eski qardosh versiyasi.",
+    "ku": "Sepana temaşekirina radyolojiyê: DICOM, EKG/SR/PDF, MPR, tespîtkirina berendam û girêkê li ser CT, rapor, PACS, fermanên HIS û tomara denetimê. Xwişkê kevn ê AtikViewer e.",
+    "ar": "تطبيق عرض صور الأشعة: DICOM، تخطيط القلب/SR/PDF، MPR، اكتشاف مرشحي النزيف والعقيدات في CT، التقارير، PACS، طلبات HIS وسجل التدقيق. الشقيق الأقدم لـ AtikViewer.",
+    "fa": "برنامه مشاهده تصاویر رادیولوژی: DICOM، ECG/SR/PDF، MPR، تشخیص نامزدهای خونریزی و ندول در CT، گزارش، PACS، سفارش‌های HIS و گزارش حسابرسی. خواهر قدیمی‌تر AtikViewer است.",
+    "ur": "ریڈیولوجی امیجنگ ایپ: DICOM، ECG/SR/PDF، MPR، CT خون بہاؤ اور نوڈول امیدواروں کی شناخت، رپورٹنگ، PACS، HIS آرڈرز اور آڈٹ لاگ۔ AtikViewer کا پرانا بھائی ورژن۔",
+    "he": "אפליקציית הדמיה רדיולוגית: DICOM, ECG/SR/PDF, MPR, זיהוי מועמדים לדימום וגושים ב-CT, דיווח, PACS, הזמנות HIS ויומן ביקורת. גרסת האחות הישנה יותר של AtikViewer."
    }
   },
   {
@@ -696,7 +918,20 @@
    },
    "files": [],
    "shots": [],
-   "activity": [],
+   "activity": [
+    14,
+    0,
+    0,
+    0,
+    7,
+    5,
+    0,
+    2,
+    6,
+    44,
+    25,
+    29
+   ],
    "i18n": {
     "tr": "Hastane ve kurumlar için nöbet çizelgesi ve puantaj yönetim sistemi. Next.js ve PostgreSQL tabanlıdır; Windows kurulum paketi (Electron) ya da GitHub Pages üzerinde tarayıcıda (PGlite) çalışır. Nöbet çizelgesi, puantaj, bordro (vergi, SGK, BES, fazla mesai), vardiya şablonları, personel yönetimi (Excel içe aktarma, TC maskeleme), 9 izin türü ve 3 aşamalı onay, takas talepleri, adalet analizi (Gini katsayısı), iş hukuku uyarıları (11 saat dinlenme, 45/40 saat hafta, gece limitleri), duyurular, yedekleme ve yardım içerir. Otomatik net saat, hafta sonu ×1,5 ve resmî tatil ×2 çarpanları, dönem kilidi, imzalı Excel/CSV/PDF çıktısı ve şifresiz /personel sorgulama sunar.",
     "en": "Duty roster and timesheet management system for hospitals and institutions. Built on Next.js and PostgreSQL; runs as a Windows installer (Electron) or in the browser on GitHub Pages (PGlite). Includes duty chart, timesheet, payroll (taxes, SGK, BES, overtime), shift templates, personnel management (Excel import, TC masking), 9 leave types with 3-stage approval, swap requests, fairness analysis (Gini coefficient), labour-law warnings (11-hour rest, 45/40-hour week, night limits), announcements, backup and help. Offers automatic net hours, weekend ×1.5 and public-holiday ×2 multipliers, period lock, signed Excel/CSV/PDF output and a passwordless /personel lookup.",
@@ -732,7 +967,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    17,
+    7,
+    0,
+    0
+   ],
    "i18n": {
     "tr": "Farklı derin öğrenme görevlerini tek yerel çalışma alanında toplayan web arayüzü prototipi 'Derinlik': yerel sohbet (akışlı, Ollama), görüntü analizi, canlı medya (webcam), ses işleme (TTS ve Whisper deşifre), eğitim deneyi (CSV içe aktarma, kNN, MLP, k-means, anomali tespiti, zaman serisi), model kütüphanesi ve sonuç geçmişi. Python yerel motoru (v0.6) ile çalışır.",
     "en": "Web-interface prototype 'Derinlik' that gathers different deep-learning tasks in a single local workspace: local chat (streaming, Ollama), image analysis, live media (webcam), audio processing (TTS and Whisper transcription), training experiments (CSV import, kNN, MLP, k-means, anomaly detection, time series), model library and result history. Runs with a Python local engine (v0.6).",
@@ -745,83 +993,6 @@
     "fa": "نمونه اولیه رابط وب «Derinlik» که وظایف مختلف یادگیری عمیق را در یک فضای کاری محلی گرد می‌آورد: چت محلی (جریانی، Ollama)، تحلیل تصویر، رسانه زنده (وب‌کم)، پردازش صدا (TTS و رونویسی Whisper)، آزمایش‌های آموزش (درون‌ریزی CSV، kNN، MLP، k-means، تشخیص ناهنجاری، سری زمانی)، کتابخانه مدل و تاریخچه نتایج. با موتور محلی Python (v0.6) کار می‌کند.",
     "ur": "مختلف ڈیپ لرننگ کاموں کو ایک مقامی ورک اسپیس میں جمع کرنے والا ویب انٹرفیس پروٹوٹائپ 'Derinlik': لوکل چیٹ (اسٹریمنگ، Ollama)، تصویر کا تجزیہ، لائیو میڈیا (ویب کیم)، آڈیو پروسیسنگ (TTS اور Whisper ٹرانسکرپشن)، تربیتی تجربات (CSV درآمد، kNN، MLP، k-means، بے ضابطگی کی شناخت، ٹائم سیریز)، ماڈل لائبریری اور نتائج کی تاریخ۔ Python لوکل انجن (v0.6) کے ساتھ چلتا ہے۔",
     "he": "אב-טיפוס של ממשק web בשם 'Derinlik' המאגד משימות למידה עמוקה שונות במרחב עבודה מקומי אחד: צ'אט מקומי (זורם, Ollama), ניתוח תמונות, מדיה חיה (מצלמת רשת), עיבוד שמע (TTS ותמלול Whisper), ניסויי אימון (ייבוא CSV, kNN, MLP, k-means, זיהוי חריגות, סדרות זמן), ספריית מודלים והיסטוריית תוצאות. פועל עם מנוע מקומי ב-Python (v0.6)."
-   }
-  },
-  {
-   "name": "AtikViewer",
-   "url": "https://github.com/CehennemGibiyim/AtikViewer",
-   "description": "",
-   "readme": "ATIKVIEWER; DICOM görüntüleme, kesit kesit yapay zekâ destekli inceleme ve yapısal radyoloji raporu üretimini tek ekranda toplayan, Next.js (App Router) + PostgreSQL…",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 892732,
-    "Python": 122307,
-    "PowerShell": 37237,
-    "JavaScript": 36869,
-    "CSS": 3125,
-    "Inno Setup": 2773,
-    "Dockerfile": 1885,
-    "Shell": 1526,
-    "Batchfile": 1059
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-23T05:35:07Z",
-   "pushed_at": "2026-11-24T19:13:23Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/AtikViewer/",
-   "icon": "",
-   "release": {
-    "tag": "v0.1.0",
-    "name": "ATIKVIEWER v0.1.0",
-    "url": "https://github.com/CehennemGibiyim/AtikViewer/releases/tag/v0.1.0",
-    "pre": false,
-    "date": "2026-11-23T06:15:11Z",
-    "notes": "Full Changelog: https://github.com/CehennemGibiyim/AtikViewer/commits/v0.1.0",
-    "downloadsTotal": 2,
-    "assets": [
-     {
-      "name": "ATIKVIEWER-0.1.0-portable.zip",
-      "url": "https://github.com/CehennemGibiyim/AtikViewer/releases/download/v0.1.0/ATIKVIEWER-0.1.0-portable.zip",
-      "size": 656066,
-      "downloads": 1,
-      "os": "other",
-      "sha256": "b0b57d0c497a86364a419e9e335ac0339f370d7f6919a24039fbd64bb2cd93f1"
-     },
-     {
-      "name": "ATIKVIEWER-0.1.0-Setup.exe",
-      "url": "https://github.com/CehennemGibiyim/AtikViewer/releases/download/v0.1.0/ATIKVIEWER-0.1.0-Setup.exe",
-      "size": 2539301,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "e3a774ae6dde06f0af0fef77f91a2c704cf205216be90cff25468be6baec559e"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v0.1.0",
-      "date": "2026-11-23T06:15:11Z",
-      "url": "https://github.com/CehennemGibiyim/AtikViewer/releases/tag/v0.1.0",
-      "pre": false,
-      "notes": "Full Changelog: https://github.com/CehennemGibiyim/AtikViewer/commits/v0.1.0"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [],
-   "activity": [],
-   "i18n": {
-    "tr": "Radyoloji görüntüleme uygulaması: DICOM, EKG/SR/PDF, MPR, CT kanama ve nodül aday tespiti, göğüs röntgeni yapay zekâsı, raporlama, PACS, HIS siparişleri ve denetim kaydı. AtikViewer0'ın kardeş sürümüdür; daha yeni sürümde göğüs röntgeni yapay zekâsı ve güncelleme bildirimi bulunur.",
-    "en": "Radiology imaging application: DICOM, ECG/SR/PDF, MPR, CT haemorrhage and nodule candidate detection, chest X-ray AI, reporting, PACS, HIS orders and audit log. Sibling of AtikViewer0; the newer version adds chest X-ray AI and an update notice.",
-    "ru": "Приложение для просмотра радиологических изображений: DICOM, ЭКГ/SR/PDF, MPR, выявление кандидатов на кровоизлияние и узелки на КТ, ИИ для рентгенографии грудной клетки, отчёты, PACS, заказы HIS и журнал аудита. Парный проект AtikViewer0; в более новой версии добавлены ИИ для рентгенографии грудной клетки и уведомление об обновлении.",
-    "az": "Radiologiya görüntüləmə tətbiqi: DICOM, EKG/SR/PDF, MPR, CT qanaxma və düyün namizədi aşkarlanması, döş qəfəsi rentgeni süni intellekti, hesabat, PACS, HIS sifarişləri və audit jurnalı. AtikViewer0-ın qardaş sürümüdür; daha yeni sürümdə döş qəfəsi rentgeni süni intellekti və yeniləmə bildirişi var.",
-    "kk": "Радиология кескіндерін көру қосымшасы: DICOM, ЭКГ/SR/PDF, MPR, КТ-да қан құйылу және түйін үміткерлерін анықтау, кеуде рентгені жасанды интеллекті, есеп беру, PACS, HIS тапсырыстары және аудит журналы. AtikViewer0-дың бауырлас нұсқасы; жаңа нұсқада кеуде рентгені жасанды интеллекті және жаңарту туралы хабарлама бар.",
-    "uz": "Radiologiya tasvirlarini ko'rish ilovasi: DICOM, EKG/SR/PDF, MPR, KT qon ketishi va tugun nomzodlarini aniqlash, ko'krak rentgeni sun'iy intellekti, hisobot, PACS, HIS buyurtmalari va audit jurnali. AtikViewer0 ning qardosh versiyasi; yangi versiyada ko'krak rentgeni sun'iy intellekti va yangilanish eslatmasi mavjud.",
-    "ku": "Sepana temaşekirina radyolojiyê: DICOM, EKG/SR/PDF, MPR, tespîtkirina berendam û girêkê li ser CT, AI ya röntgenê singê, rapor, PACS, fermanên HIS û tomara denetimê. Xwişkê AtikViewer0 e; di versiyona nûtir de AI ya röntgenê singê û agahdariya nûkirinê heye.",
-    "ar": "تطبيق عرض صور الأشعة: DICOM، تخطيط القلب/SR/PDF، MPR، اكتشاف مرشحي النزيف والعقيدات في CT، ذكاء أشعة الصدر، التقارير، PACS، طلبات HIS وسجل التدقيق. شقيق AtikViewer0؛ الإصدار الأحدث يضيف ذكاء أشعة الصدر وإشعار التحديث.",
-    "fa": "برنامه مشاهده تصاویر رادیولوژی: DICOM، ECG/SR/PDF، MPR، تشخیص نامزدهای خونریزی و ندول در CT، هوش مصنوعی رادیوگرافی قفسه سینه، گزارش، PACS، سفارش‌های HIS و گزارش حسابرسی. خواهر AtikViewer0 است؛ نسخه جدیدتر هوش مصنوعی رادیوگرافی قفسه سینه و اعلان به‌روزرسانی را اضافه می‌کند.",
-    "ur": "ریڈیولوجی امیجنگ ایپ: DICOM، ECG/SR/PDF، MPR، CT خون بہاؤ اور نوڈول امیدواروں کی شناخت، سینے کے ایکس رے AI، رپورٹنگ، PACS، HIS آرڈرز اور آڈٹ لاگ۔ AtikViewer0 کا بھائی ورژن؛ نئے ورژن میں سینے کے ایکس رے AI اور اپ ڈیٹ نوٹس شامل ہے۔",
-    "he": "אפליקציית הדמיה רדיולוגית: DICOM, ECG/SR/PDF, MPR, זיהוי מועמדים לדימום וגושים ב-CT, בינה מלאכותית לצילום חזה, דיווח, PACS, הזמנות HIS ויומן ביקורת. גרסת האחות של AtikViewer0; הגרסה החדשה יותר מוסיפה בינה מלאכותית לצילום חזה והודעת עדכון."
    }
   },
   {
@@ -889,7 +1060,20 @@
    "shots": [
     "https://raw.githubusercontent.com/CehennemGibiyim/StockManager/main/assets/help/dashboard.png"
    ],
-   "activity": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    14,
+    0,
+    0,
+    10,
+    0,
+    0,
+    0,
+    0
+   ],
    "i18n": {
     "tr": "Ürün, stok, hareket, alım ve rapor yönetimi için koyu temalı Türkçe operasyon paneli (web ve Windows kurulum paketi): ürün ekleme/düzenleme/silme, stok kodu, kategori, alt limit ve birim fiyat takibi, stok giriş/çıkış hareketleri, alım kayıtları ve tedarikçi özetleri, kritik/tükenen ürün uyarıları, kategori pivot tablosu ve istatistik grafikleri, CSV dışa aktarma, A4 yazdırma, JSON yedekleme, otomatik yedekleme, resimli yardım merkezi ve sesli anlatımlı rehber turu. Veriler yerel kalır; bulut hesabı gerekmez.",
     "en": "Dark-themed Turkish operations panel for product, stock, movement, purchase and report management (web and Windows installer): product add/edit/delete, stock code, category, low-stock limit and unit-price tracking, stock in/out movements, purchase records and supplier summaries, critical/out-of-stock warnings, category pivot table and statistics charts, CSV export, A4 printing, JSON backup, automatic backup, illustrated help centre and a voice-narrated guided tour. Data stays local; no cloud account needed.",
@@ -902,47 +1086,6 @@
     "fa": "پنل عملیات ترکی با تم تیره برای مدیریت محصول، موجودی، حرکت، خرید و گزارش (وب و نصب‌کننده Windows): افزودن/ویرایش/حذف محصول، کد موجودی، دسته‌بندی، حد پایین و ردیابی قیمت واحد، حرکت‌های ورود/خروج موجودی، سوابق خرید و خلاصه تأمین‌کنندگان، هشدارهای محصولات بحرانی/تمام‌شده، جدول محوری دسته‌بندی و نمودارهای آمار، خروجی CSV، چاپ A4، پشتیبان JSON، پشتیبان خودکار، مرکز راهنمای تصویری و تور راهنمای صوتی. داده‌ها محلی می‌مانند؛ حساب ابری لازم نیست.",
     "ur": "پروڈکٹ، اسٹاک، حرکت، خرید اور رپورٹ کے انتظام کے لیے گہرے تھیم والا ترک آپریشنز پینل (ویب اور Windows انسٹالر): پروڈکٹ شامل/ترمیم/حذف، اسٹاک کوڈ، کیٹیگری، کم حد اور یونٹ قیمت کی ٹریکنگ، اسٹاک ان/آؤٹ حرکتیں، خرید کے ریکارڈز اور سپلائر خلاصے، اہم/ختم ہونے والی پروڈکٹس کی تنبیہات، کیٹیگری پائیوٹ ٹیبل اور شماریات چارٹس، CSV ایکسپورٹ، A4 پرنٹنگ، JSON بیک اپ، خودکار بیک اپ، تصویری مدد مرکز اور آواز کے ساتھ گائیڈڈ ٹور۔ ڈیٹا مقامی رہتا ہے؛ کلاؤڈ اکاؤنٹ کی ضرورت نہیں۔",
     "he": "פאנל תפעול טורקי בערכת נושא כהה לניהול מוצרים, מלאי, תנועות, רכישות ודוחות (web ומתקין Windows): הוספה/עריכה/מחיקה של מוצרים, קוד מלאי, קטגוריה, סף מלאי נמוך ומעקב אחר מחיר יחידה, תנועות כניסה/יציאה של מלאי, רשומות רכישה וסיכומי ספקים, התראות על מוצרים קריטיים/אזלים, טבלת ציר קטגוריות וגרפי סטטיסטיקה, ייצוא CSV, הדפסת A4, גיבוי JSON, גיבוי אוטומטי, מרכז עזרה מאויר וסיור מודרך עם קריינות. הנתונים נשארים מקומיים; אין צורך בחשבון ענן."
-   }
-  },
-  {
-   "name": "AtikViewer0",
-   "url": "https://github.com/CehennemGibiyim/AtikViewer0",
-   "description": "",
-   "readme": "ATIKVIEWER; DICOM görüntüleme, kesit kesit yapay zekâ destekli inceleme ve yapısal radyoloji raporu üretimini tek ekranda toplayan, Next.js (App Router) + PostgreSQL…",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 814268,
-    "Python": 122307,
-    "JavaScript": 36869,
-    "PowerShell": 25206,
-    "CSS": 3125,
-    "Dockerfile": 1885,
-    "Shell": 1526,
-    "Batchfile": 1059
-   },
-   "topics": [],
-   "stars": 2,
-   "created_at": "2026-10-11T21:34:05Z",
-   "pushed_at": "2026-11-17T13:55:40Z",
-   "homepage": "https://cehennemgibiyim.github.io/AtikViewer0/",
-   "site": "https://cehennemgibiyim.github.io/AtikViewer0/",
-   "icon": "",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [],
-   "i18n": {
-    "tr": "Radyoloji görüntüleme uygulaması: DICOM, EKG/SR/PDF, MPR, CT kanama ve nodül aday tespiti, raporlama, PACS, HIS siparişleri ve denetim kaydı. AtikViewer'ın daha eski kardeş sürümüdür.",
-    "en": "Radiology imaging application: DICOM, ECG/SR/PDF, MPR, CT haemorrhage and nodule candidate detection, reporting, PACS, HIS orders and audit log. The older sibling of AtikViewer.",
-    "ru": "Приложение для просмотра радиологических изображений: DICOM, ЭКГ/SR/PDF, MPR, выявление кандидатов на кровоизлияние и узелки на КТ, отчёты, PACS, заказы HIS и журнал аудита. Более ранний парный проект AtikViewer.",
-    "az": "Radiologiya görüntüləmə tətbiqi: DICOM, EKG/SR/PDF, MPR, CT qanaxma və düyün namizədi aşkarlanması, hesabat, PACS, HIS sifarişləri və audit jurnalı. AtikViewer-ın daha köhnə qardaş sürümüdür.",
-    "kk": "Радиология кескіндерін көру қосымшасы: DICOM, ЭКГ/SR/PDF, MPR, КТ-да қан құйылу және түйін үміткерлерін анықтау, есеп беру, PACS, HIS тапсырыстары және аудит журналы. AtikViewer-дың бұрынғы бауырлас нұсқасы.",
-    "uz": "Radiologiya tasvirlarini ko'rish ilovasi: DICOM, EKG/SR/PDF, MPR, KT qon ketishi va tugun nomzodlarini aniqlash, hisobot, PACS, HIS buyurtmalari va audit jurnali. AtikViewer ning eski qardosh versiyasi.",
-    "ku": "Sepana temaşekirina radyolojiyê: DICOM, EKG/SR/PDF, MPR, tespîtkirina berendam û girêkê li ser CT, rapor, PACS, fermanên HIS û tomara denetimê. Xwişkê kevn ê AtikViewer e.",
-    "ar": "تطبيق عرض صور الأشعة: DICOM، تخطيط القلب/SR/PDF، MPR، اكتشاف مرشحي النزيف والعقيدات في CT، التقارير، PACS، طلبات HIS وسجل التدقيق. الشقيق الأقدم لـ AtikViewer.",
-    "fa": "برنامه مشاهده تصاویر رادیولوژی: DICOM، ECG/SR/PDF، MPR، تشخیص نامزدهای خونریزی و ندول در CT، گزارش، PACS، سفارش‌های HIS و گزارش حسابرسی. خواهر قدیمی‌تر AtikViewer است.",
-    "ur": "ریڈیولوجی امیجنگ ایپ: DICOM، ECG/SR/PDF، MPR، CT خون بہاؤ اور نوڈول امیدواروں کی شناخت، رپورٹنگ، PACS، HIS آرڈرز اور آڈٹ لاگ۔ AtikViewer کا پرانا بھائی ورژن۔",
-    "he": "אפליקציית הדמיה רדיולוגית: DICOM, ECG/SR/PDF, MPR, זיהוי מועמדים לדימום וגושים ב-CT, דיווח, PACS, הזמנות HIS ויומן ביקורת. גרסת האחות הישנה יותר של AtikViewer."
    }
   },
   {
@@ -1023,7 +1166,20 @@
    },
    "files": [],
    "shots": [],
-   "activity": [],
+   "activity": [
+    0,
+    0,
+    10,
+    4,
+    0,
+    0,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "i18n": {
     "tr": "Yüz tanıma ile kapı erişim kontrolü ve puantaj/bordro sistemi (Windows, Linux, PWA ve GitHub Pages; yüz modeli face-api depoda bulunur). Canlı panel, yüz terminali/kiosk, canlılık kaydı, kapılar ve yetkiler, imza defteri, molalar, vardiyalar, izinler, QR ziyaretçi kartı, anti-passback, doluluk, kara liste ve sahte yüz tespiti, acil durum yoklaması, yemekhane, Logo/Paraşüt/Mikro için CSV, KVKK maskeleme, PIN giriş ve Personel26 modülleriyle personel senkronu içerir.",
     "en": "Face-recognition door access control and timesheet/payroll system (Windows, Linux, PWA and GitHub Pages; face-api models are in the repo). Live panel, face terminal/kiosk, liveness enrolment, doors and permissions, signature book, breaks, shifts, leaves, QR visitor pass, anti-passback, occupancy, blacklist and spoof detection, emergency roll call, cafeteria, CSV for Logo/Paraşüt/Mikro, KVKK masking, PIN login and personnel sync with Personel26 modules.",
@@ -1089,7 +1245,20 @@
    },
    "files": [],
    "shots": [],
-   "activity": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    15,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "i18n": {
     "tr": "83 farklı Türk markasının SMS/OTP gönderim uç noktalarını kullanan toplu SMS gönderim aracı 'Enough V2' (Python CLI, React web paneli ve Electron masaüstü): servis listesi, filtreleme, proxy üzerinden çalıştırma, özel servis ekleme ve sessiz otomatik güncelleme. Enough-Reborn'dan türetilmiştir.",
     "en": "Bulk SMS sending tool 'Enough V2' that uses the SMS/OTP sending endpoints of 83 different Turkish brands (Python CLI, React web panel and Electron desktop): service list, filtering, running through a proxy, adding custom services and silent auto-update. Derived from Enough-Reborn.",
@@ -1125,7 +1294,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "i18n": {
     "tr": "GitHub Pages üzerinde çalışan, hash yönlendirmeli ve çevrimdışı kullanılabilen statik hastane yönetim paneli: 242 sayfa (personel, nöbet, puantaj, hasta akışı, klinik kalite, enfeksiyon, ameliyathane, yoğun bakım, kan bankası, laboratuvar, ilaç güvenliği, KVKK, denetim ve raporlama). Veriler tarayıcıda saklanır; ZIP indirme ve yedekleme araçları içerir.",
     "en": "Static hospital management panel running on GitHub Pages, with hash routing and offline use: 242 pages (personnel, duty, timesheet, patient flow, clinical quality, infection, operating theatre, intensive care, blood bank, laboratory, medication safety, KVKK, audit and reporting). Data is stored in the browser; includes ZIP download and backup tools.",
@@ -1161,7 +1343,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "i18n": {
     "tr": "Nöbet ve puantaj takip uygulaması (Electron masaüstü ve web; Türkçe/İngilizce). Nöbet listeleri (temizlik personeli dahil), otomatik net, gece, fazla mesai ve resmî tatil saatleri, birim ve rol tanımları, fotoğraflı personel rehberi, acil durum kişileri, Excel içe aktarma, izin ve müsaitlik, takas, sertifikalar, performans notları, şablonlar, dönem onay ve kilidi, denetim kaydı, uyarılar, karşılaştırmalar, PDF arşivi, bordro Excel'i ve yedekleme içerir.",
     "en": "Duty and timesheet tracking app (Electron desktop and web; Turkish/English). Duty lists (including cleaning staff), automatic net, night, overtime and public-holiday hours, unit and role definitions, photo personnel directory, emergency contacts, Excel import, leave and availability, swaps, certificates, performance notes, templates, period approval and lock, audit log, warnings, comparisons, PDF archive, payroll Excel and backups.",
@@ -1216,7 +1411,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "i18n": {
     "tr": "Çok borsalı (Binance, Bitget, Bybit, Gate.io, Kraken, KuCoin, OKX) teknik analiz ve sinyal platformu: RSI, MACD, EMA, Bollinger, ATR, ADX, CCI, OBV, Supertrend ve VWAP göstergeleri, 12 zaman dilimi, sinyal panosu, sanal (paper) işlem, backtest, portföy, risk, uyarılar ve CSV/JSON indirme. GitHub Pages üzerinde Supabase giriş/yönetim ve IndexedDB ile çalışır.",
     "en": "Multi-exchange (Binance, Bitget, Bybit, Gate.io, Kraken, KuCoin, OKX) technical analysis and signal platform: RSI, MACD, EMA, Bollinger, ATR, ADX, CCI, OBV, Supertrend and VWAP indicators, 12 timeframes, signal board, paper trading, backtest, portfolio, risk, alerts and CSV/JSON export. Runs on GitHub Pages with Supabase login/admin and IndexedDB.",
@@ -1256,7 +1464,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "i18n": {
     "tr": "Binance vadeli işlemler için kripto sinyal ve otomatik işlem platformu (web, Android ve masaüstü): RSI, MACD, Bollinger, EMA ve KDJ göstergeleri, canlı WebSocket verisi, sinyal üretimi, otopilot (kâr-al/zarar-kes ile pozisyon kapatma), kaldıraç ve risk yönetimi, Telegram/WhatsApp bildirimleri. API anahtarıyla gerçek emir verebilir.",
     "en": "Crypto signal and automated trading platform for Binance futures (web, Android and desktop): RSI, MACD, Bollinger, EMA and KDJ indicators, live WebSocket data, signal generation, autopilot (closing positions at take-profit/stop-loss), leverage and risk management, Telegram/WhatsApp notifications. Can place real orders with an API key.",
@@ -1292,7 +1513,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "i18n": {
     "tr": "Hastane Bilgi Yönetim Sistemi için OCR destekli otomatik veri toplama paneli: PDF/JPG/PNG belge işleme, Tesseract.js ile Türkçe ve İngilizce OCR, PDF.js, laboratuvar (Hb, D-Dimer, INR vb.) ve radyoloji raporu tanıma, hasta adı doğrulama (Levenshtein), Excel aktarma ve DVT istatistikleri. Tamamen istemci tarafında çalışır, sunucu gerektirmez.",
     "en": "OCR-assisted automatic data collection panel for the Hospital Information Management System: PDF/JPG/PNG document processing, Turkish and English OCR with Tesseract.js, PDF.js, laboratory (Hb, D-Dimer, INR, etc.) and radiology report recognition, patient-name verification (Levenshtein), Excel export and DVT statistics. Runs entirely client-side, no server needed.",
@@ -1326,7 +1560,20 @@
    "release": null,
    "files": [],
    "shots": [],
-   "activity": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "i18n": {
     "tr": "Bremerhaven'da taksi hizmeti için Almanca tek sayfalık tanıtım sitesi (Taxi Fatih ÖZTÜRK).",
     "en": "German one-page promotional website for a taxi service in Bremerhaven (Taxi Fatih ÖZTÜRK).",
