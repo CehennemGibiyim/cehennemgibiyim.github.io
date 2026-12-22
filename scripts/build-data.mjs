@@ -1,6 +1,7 @@
 // GitHub'daki herkese açık projelerinden data.json üretir (GitHub Actions içinde çalışır).
 // Sayfa bu dosyayı okuduğu için ziyaretçilerin tarayıcısı GitHub'ın istek sınırına takılmaz.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { aciklamalariYaz, metin } from './aciklama.mjs';
 
 const USER = process.env.GH_USER || 'CehennemGibiyim';
 const TOKEN = process.env.GITHUB_TOKEN || '';
@@ -8,11 +9,33 @@ const API = process.env.GH_API || 'https://api.github.com';
 const H = { 'User-Agent': 'portfolio-data', Accept: 'application/vnd.github+json', ...(TOKEN ? { Authorization: `Bearer ${TOKEN}` } : {}) };
 
 async function get(path, accept) {
-  let r;
-  try { r = await fetch(API + path, { headers: accept ? { ...H, Accept: accept } : H }); } catch { return null; }
-  if (r.status === 403 || r.status === 429) { console.error('GitHub istek sınırına takıldı; data.json değiştirilmedi.'); process.exit(1); }
-  if (!r.ok) return null;
-  try { return accept ? await r.text() : await r.json(); } catch { return null; }
+  for (let deneme = 1; ; deneme++) {
+    let r = null;
+    try { r = await fetch(API + path, { headers: accept ? { ...H, Accept: accept } : H }); } catch { /* ağ hatası */ }
+    if (r && (r.status === 403 || r.status === 429)) { console.error('GitHub istek sınırına takıldı; data.json değiştirilmedi.'); process.exit(1); }
+    // Geçici sunucu hatası "bu bilgi yok" sayılmasın (sürüm/README boş görünür, sonraki turda bildirim tekrar gider)
+    if (!r || r.status >= 500) {
+      if (deneme >= 4) { console.error(`GitHub yanıt vermiyor (${path}); data.json değiştirilmedi.`); process.exit(1); }
+      await new Promise((ok) => setTimeout(ok, deneme * 2000));
+      continue;
+    }
+    if (!r.ok) return null;
+    try { return accept ? await r.text() : await r.json(); } catch { return null; }
+  }
+}
+
+// GitHub istatistikleri arka planda hesaplar ve ilk istekte 202 + boş yanıt döner; biraz bekleyip yeniden dener.
+// Alınamazsa null döner (eski değer korunur).
+async function getStats(path) {
+  for (let i = 0; i < 5; i++) {
+    let r;
+    try { r = await fetch(API + path, { headers: H }); } catch { return null; }
+    if (r.status === 202) { await new Promise((ok) => setTimeout(ok, 3000)); continue; }
+    if (r.status === 204) return [];
+    if (!r.ok) return null;
+    try { return await r.json(); } catch { return null; }
+  }
+  return null;
 }
 
 // Dosya adından işletim sistemi (index.html içindekiyle aynı kural)
@@ -117,21 +140,34 @@ async function releaseOf(name) {
   const sorted = list.slice().sort((x, y) => new Date(y.published_at || y.created_at) - new Date(x.published_at || x.created_at));
   const r = sorted[0];
   if (!r) return null;
-  const assets = (r.assets || [])
-    .map((a) => ({ name: a.name, url: a.browser_download_url, size: a.size, downloads: a.download_count, os: osOf(a.name), sha256: (a.digest || '').replace(/^sha256:/, '') }))
-    .filter((a) => a.os);
+  const assets = [];
+  const assetByHash = new Map();
+  for (const a of (r.assets || []).map((a) => ({ name: a.name, url: a.browser_download_url, size: a.size, downloads: a.download_count, os: osOf(a.name), sha256: (a.digest || '').replace(/^sha256:/, '') }))) {
+    if (!a.os) continue;
+    // GitHub aynı dosyayı farklı adlarla yükleyebiliyor; hash aynıysa yalnızca birini göster.
+    if (a.sha256 && assetByHash.has(a.sha256)) {
+      const i = assetByHash.get(a.sha256);
+      if ((a.downloads || 0) > (assets[i].downloads || 0)) assets[i] = a;
+      continue;
+    }
+    if (a.sha256) assetByHash.set(a.sha256, assets.length);
+    assets.push(a);
+  }
   const downloadsTotal = list.reduce((s, x) => s + (x.assets || []).reduce((t, y) => t + (y.download_count || 0), 0), 0);
   return { tag: r.tag_name || r.name || '', name: r.name || '', url: r.html_url, pre: !!r.prerelease, date: r.published_at || '', notes: cleanNotes(r.body), downloadsTotal, assets,
     history: sorted.slice(0, 5).map((x) => ({ tag: x.tag_name || x.name || '', date: x.published_at || '', url: x.html_url, pre: !!x.prerelease, notes: cleanNotes(x.body) })) };
 }
 
+const kaynak = new Map();   // otomatik açıklama için README metni ve dosya yolları (data.json'a yazılmaz)
+const dosyaYollari = (tree) => (tree || []).filter((f) => f.type === 'blob' && !/(^|\/)(node_modules|vendor|dist|build|__pycache__)\//.test(f.path))
+  .map((f) => f.path).sort((a, b) => a.split('/').length - b.split('/').length || a.localeCompare(b)).slice(0, 40);
 async function build(r) {
   const [langs, release, readme, tree, weeks] = await Promise.all([
     get(`/repos/${USER}/${r.name}/languages`),
     releaseOf(r.name),
     get(`/repos/${USER}/${r.name}/readme`, 'application/vnd.github.raw+json'),
     get(`/repos/${USER}/${r.name}/git/trees/${encodeURIComponent(r.default_branch)}?recursive=1`),
-    get(`/repos/${USER}/${r.name}/stats/commit_activity`),
+    getStats(`/repos/${USER}/${r.name}/stats/commit_activity`),
   ]);
   let site = (r.homepage || '').trim();
   if (site && !/^https?:\/\//i.test(site)) site = 'https://' + site;
@@ -147,12 +183,14 @@ async function build(r) {
       : `https://raw.githubusercontent.com/${USER}/${r.name}/${r.default_branch}/${enc}`;
   } else if (site) icon = await siteIcon(site);
 
+  kaynak.set(r.name, { readme: metin(readme), files: dosyaYollari(tree && tree.tree) });
+
   return {
     name: r.name, url: r.html_url, description: r.description || '', readme: readmeSummary(readme),
     language: r.language || '', langs: langs || {}, topics: r.topics || [], stars: r.stargazers_count || 0,
     created_at: r.created_at, pushed_at: r.pushed_at, homepage: r.homepage || '', site, icon, release,
     files: filesOf(tree && tree.tree, r), shots: shotsOf(readme, r),
-    activity: Array.isArray(weeks) ? weeks.slice(-12).map((w) => w.total) : [],
+    activity: Array.isArray(weeks) ? weeks.slice(-12).map((w) => w.total) : null,
   };
 }
 
@@ -167,26 +205,53 @@ function profileReadme(list) {
     const d = new Date(r.pushed_at).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
     const rel = r.release ? `[${r.release.tag}](${r.release.url})` : '—';
     const web = r.site ? ` · [Site](${r.site})` : '';
-    return `| [${r.name}](${r.url})${web} | ${esc(r.description || r.readme).slice(0, 90)} | ${rel} | ${d} |`;
+    const text = esc((r.i18n && r.i18n.tr) || r.description || r.readme);
+    const summary = text.length > 160 ? text.slice(0, 160).replace(/\s+\S*$/, '') + '…' : text;
+    return `| [${r.name}](${r.url})${web} | ${summary} | ${rel} | ${d} |`;
   });
   return `# Merhaba, ben Mustafa 👋\n\nWeb, sistem araçları ve uygulama projeleri geliştiriyorum.\n\n🌐 **Portfolyo:** ${site}\n\n## Projelerim (son güncellemeye göre)\n\n| Proje | Açıklama | Son sürüm | Güncelleme |\n| --- | --- | --- | --- |\n${rows.join('\n')}\n\n_Bu sayfa ${site} deposundaki bir betikle otomatik güncellenir._\n`;
 }
 
-// Atom (RSS) akışı: yeni sürümler ve güncellemeler
-function atomFeed(list) {
+// Atom (RSS) akışları: her dil için başlık, etkinlik adı ve proje özeti yerelleştirilir.
+const FEED_LANG = {
+  tr: { title: 'Güncellemeler', published: 'yayınlandı', updated: 'güncellendi' },
+  en: { title: 'Updates', published: 'published', updated: 'updated' },
+  ru: { title: 'Обновления', published: 'опубликован', updated: 'обновлён' },
+  az: { title: 'Yeniləmələr', published: 'yayımlandı', updated: 'yeniləndi' },
+  kk: { title: 'Жаңартулар', published: 'жарияланды', updated: 'жаңартылды' },
+  uz: { title: 'Yangilanishlar', published: 'chop etildi', updated: 'yangilandi' },
+  ku: { title: 'Nûkirin', published: 'weşandin', updated: 'nûkirin' },
+  ar: { title: 'التحديثات', published: 'نُشر', updated: 'حُدّث' },
+  fa: { title: 'به‌روزرسانی‌ها', published: 'منتشر شد', updated: 'به‌روزرسانی شد' },
+  ur: { title: 'اپ ڈیٹس', published: 'شائع ہوا', updated: 'اپ ڈیٹ ہوا' },
+  he: { title: 'עדכונים', published: 'פורסם', updated: 'עודכן' }
+};
+function atomFeed(list, lang = 'tr') {
   const site = `https://${USER.toLowerCase()}.github.io/`;
-  const x = (t) => String(t || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const t = FEED_LANG[lang] || FEED_LANG.tr;
+  const file = lang === 'tr' ? 'feed.xml' : `feed-${lang}.xml`;
+  const x = (v) => String(v || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const summary = (r) => (r.i18n && (r.i18n[lang] || r.i18n.en || r.i18n.tr)) || r.description || r.readme;
   const entries = [];
   for (const r of list) {
     if (r.release && r.release.date) {
-      entries.push({ id: r.release.url, title: `${r.name} ${r.release.tag} yayınlandı`, date: r.release.date, link: r.release.url, sum: r.release.notes || r.description || r.readme });
+      // Sürüm notları tekrarlayan otomatik changelog satırları içerebilir; akışta proje özetini kullan.
+      entries.push({ id: r.release.url, title: `${r.name} ${r.release.tag} ${t.published}`, date: r.release.date, link: r.release.url, sum: summary(r) });
     }
-    entries.push({ id: `${r.url}#guncelleme-${r.pushed_at}`, title: `${r.name} güncellendi`, date: r.pushed_at, link: r.site || r.url, sum: r.description || r.readme });
+    entries.push({ id: `${r.url}#guncelleme-${r.pushed_at}`, title: `${r.name} ${t.updated}`, date: r.pushed_at, link: r.site || r.url, sum: summary(r) });
   }
   entries.sort((a, b) => new Date(b.date) - new Date(a.date));
   const items = entries.slice(0, 30).map((e) => `  <entry>\n    <id>${x(e.id)}</id>\n    <title>${x(e.title)}</title>\n    <updated>${new Date(e.date).toISOString()}</updated>\n    <link href="${x(e.link)}"/>\n    <summary>${x(e.sum)}</summary>\n  </entry>`);
   const updated = entries.length ? new Date(entries[0].date).toISOString() : new Date().toISOString();
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n  <title>Mustafa UYGUR | Güncellemeler</title>\n  <id>${site}</id>\n  <link href="${site}feed.xml" rel="self"/>\n  <link href="${site}"/>\n  <updated>${updated}</updated>\n  <author><name>Mustafa UYGUR</name></author>\n${items.join('\n')}\n</feed>\n`;
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="${lang}">\n  <title>Mustafa UYGUR | ${x(t.title)}</title>\n  <id>${site}</id>\n  <link href="${site}${file}" rel="self"/>\n  <link href="${site}"/>\n  <updated>${updated}</updated>\n  <author><name>Mustafa UYGUR</name></author>\n${items.join('\n')}\n</feed>\n`;
+}
+
+// Sitemap'ın lastmod alanı, listelenen projelerin en son güncelleme tarihinden türetilir.
+function sitemapXml(list) {
+  const site = `https://${USER.toLowerCase()}.github.io/`;
+  const latest = list.reduce((value, r) => !value || r.pushed_at > value ? r.pushed_at : value, '');
+  const lastmod = (latest || new Date().toISOString()).slice(0, 10);
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url>\n    <loc>${site}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>daily</changefreq>\n  </url>\n</urlset>\n`;
 }
 
 const all = [];
@@ -205,6 +270,22 @@ repos.sort((a, b) => b.pushed_at.localeCompare(a.pushed_at));
 
 // Hiçbir şey değişmediyse dosyayı yeniden yazma (gereksiz commit olmasın)
 const old = existsSync('data.json') ? JSON.parse(readFileSync('data.json', 'utf8')) : null;
+// İstatistik bu sefer alınamadıysa son bilinen değeri koru
+const prevActivity = Object.fromEntries(((old && old.repos) || []).map((x) => [x.name, x.activity]));
+for (const x of repos) if (!x.activity) x.activity = prevActivity[x.name] || [];
+
+// Çok dilli açıklamalar: kaynak metin aciklama-kaynak.json içindeki ayrıntılı Türkçe açıklamadır;
+// Copilot bu metni diğer 10 dile çevirir (yalnızca Actions'ta, ACIKLAMA=1 iken)
+let kaynakMetin = {};
+try { if (existsSync('aciklama-kaynak.json')) kaynakMetin = JSON.parse(readFileSync('aciklama-kaynak.json', 'utf8')); } catch { console.error('aciklama-kaynak.json okunamadı; açıklamalar çevrilemeyecek.'); }
+let onbellek = { repos: {} };
+try { if (existsSync('aciklamalar.json')) onbellek = JSON.parse(readFileSync('aciklamalar.json', 'utf8')); } catch { console.error('aciklamalar.json okunamadı; yeniden oluşturulacak.'); }
+const onceki = JSON.stringify(onbellek);
+if (process.env.ACIKLAMA === '1') {
+  await aciklamalariYaz(repos.map((x) => ({ name: x.name, kaynak: kaynakMetin[x.name] || '', description: x.description, ozet: x.readme, language: x.language, topics: x.topics, ...kaynak.get(x.name) })), onbellek);
+}
+if (JSON.stringify(onbellek) !== onceki) writeFileSync('aciklamalar.json', JSON.stringify(onbellek, null, 1) + '\n');
+for (const x of repos) { const d = onbellek.repos && onbellek.repos[x.name] && onbellek.repos[x.name].d; if (d) x.i18n = d; }
 
 // Yeni sürüm yayınlandıysa bildirim metni hazırla (Actions Telegram'a gönderir)
 if (old) {
@@ -213,10 +294,15 @@ if (old) {
     .map((x) => `🚀 ${x.name} ${x.release.tag} yayınlandı\n${x.release.url}`);
   if (notes.length) writeFileSync('new-releases.txt', notes.join('\n\n'));
 }
-if (old && JSON.stringify(old.repos) === JSON.stringify(repos) && JSON.stringify(old.hide || []) === JSON.stringify(cfg.hide || []) && JSON.stringify(old.descriptions || {}) === JSON.stringify(cfg.descriptions || {}) && existsSync('feed.xml') && existsSync('profile-readme.md') && existsSync('stats.json')) { console.log('Değişiklik yok.'); process.exit(0); }
+const profile = profileReadme(repos);
+const feedFiles = Object.fromEntries(Object.keys(FEED_LANG).map((lang) => [lang === 'tr' ? 'feed.xml' : `feed-${lang}.xml`, atomFeed(repos, lang)]));
+const sitemap = sitemapXml(repos);
+const sameFile = (file, content) => existsSync(file) && readFileSync(file, 'utf8') === content;
+if (old && JSON.stringify(old.repos) === JSON.stringify(repos) && JSON.stringify(old.hide || []) === JSON.stringify(cfg.hide || []) && JSON.stringify(old.descriptions || {}) === JSON.stringify(cfg.descriptions || {}) && sameFile('profile-readme.md', profile) && Object.entries(feedFiles).every(([file, content]) => sameFile(file, content)) && sameFile('sitemap.xml', sitemap) && existsSync('stats.json')) { console.log('Değişiklik yok.'); process.exit(0); }
 writeFileSync('data.json', JSON.stringify({ generated: new Date().toISOString(), user: USER, hide: cfg.hide || [], descriptions: cfg.descriptions || {}, repos }, null, 1));
-writeFileSync('profile-readme.md', profileReadme(repos));
-writeFileSync('feed.xml', atomFeed(repos));
+writeFileSync('profile-readme.md', profile);
+for (const [file, content] of Object.entries(feedFiles)) writeFileSync(file, content);
+writeFileSync('sitemap.xml', sitemap);
 
 // Günlük indirme geçmişi (son 90 gün): sayfadaki grafik bunu kullanır
 {

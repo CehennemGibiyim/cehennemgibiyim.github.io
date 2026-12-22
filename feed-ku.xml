@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ku">
+  <title>Mustafa UYGUR | Nûkirin</title>
+  <id>https://cehennemgibiyim.github.io/</id>
+  <link href="https://cehennemgibiyim.github.io/feed-ku.xml" rel="self"/>
+  <link href="https://cehennemgibiyim.github.io/"/>
+  <updated>2026-12-22T19:09:26.000Z</updated>
+  <author><name>Mustafa UYGUR</name></author>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-22T19:09:26Z</id>
+    <title>BabelOS nûkirin</title>
+    <updated>2026-12-22T19:09:26.000Z</updated>
+    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
+    <summary>Jîngeheke masaüstü ya AI ya pirzimanî (70+) û çavkaniya vekirî ku di gerokê de dixebite: rêveberê pencereyê, tabloya pêvajoyê, dîska virtual a mayinde (babel-vfs), sandbox, termînala bi zêdetirî 40 fermana, Fabrîkaya Sepanê ku bi hevokekê sepanekê çêdike, pakêtên sepanê .bapp, pêvekerên gerokê .bext, dikana pêvekeran a îmzekirî (.bcatalog), xizmetên torê û dîwarê ewlehiyê (nftables), proxy ya dikanê, Babel Intelligence ya bi sohbeta herikbar (Ollama, Puter, Groq, Nucleus) û navenda testê. Demo ya web, ISO, pakêtên Windows .exe û Linux .deb û qalikê kiosk a Wayland (Hyprland) dihewîne.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-22T19:09:02Z</id>
+    <title>HisseBildirimSistemi nûkirin</title>
+    <updated>2026-12-22T19:09:02.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
+    <summary>Panela web a statîk a bi tirkî û temaya tarî ya 'termînala bazirganiyê' ku hemû borsayên DYA (NASDAQ, NYSE, AMEX, OTC, CBOE) dişopîne, parveyên astara tevgera %10–%50 derbas dikin wekî sînyal lîste dike û sernavên nûçeyan di analîza hestê re derbas dike. Mîmariya bêserver: GitHub Actions her 2 deqîqan dişopîne û market.json li ser şaxê data dinivîse, panel vê dosyayê dixwîne.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-22T19:07:42Z</id>
+    <title>TikTok nûkirin</title>
+    <updated>2026-12-22T19:07:42.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTok"/>
+    <summary>Panela şopandina sandiq û dahatê 'Sandık Radarı PRO' ji bo weşanerên TikTok LIVE (GitHub Pages; rûpelên /firsat/ û /live/): radar, hesabkerê dahatê (coin → birrîn → TL ya saf), hesab, ajans, şopandina sandiq/zarf/portal (hejmarina berevajî, QR, zêdekirina komî, kopiya yedek), skanera Actions (tiktok-live-connector), agahdariyên ntfy, steka Docker a herêmî, têxistina telefonê û sepana Electron.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-22T18:43:08Z</id>
+    <title>AoT-PNASF nûkirin</title>
+    <updated>2026-12-22T18:43:08.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
+    <summary>Komeka amûrên tirkî û herika AI ji bo lîstika Albion Online: bihayên bazarê yên dem-rast (AODP; EU/US/Asia, 11 cih), grafîkên dîroka bihayê, flip û arbitraj, hesabkerên qezenca çêkirin/rafîne/çandiniyê, pirtûkxaneya build û çêker, profîlên lîstikvan û lonca, kill feed, arşîva şer, herika PvP, nexşeyên zonê, piştgiriya 9 zimanan, 8 tema û rêberek AI ya Gemini. Guhertoyên GitHub Pages û masaüstü (Electron/Tauri) hene.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-22T18:31:05Z</id>
+    <title>ArenaSag nûkirin</title>
+    <updated>2026-12-22T18:31:05.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
+    <summary>Radara ajansa TikTok LIVE 'Arena Live OS': skaneke Actions her 10 deqîqan li GitHub Pages dinivîse (weşan, radara sandiqê, OBS overlay); agahdarkera Windows bi nûkirina otomatîk. Panela tam: stûdyoya zindî, CSV ya hesab/ajans/dahatê, botê sohbetê û hişyarî, rahênerê AI (OpenAI ya bijartî) û ajanekî herêmî.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-22T17:30:41Z</id>
+    <title>ArenaSol nûkirin</title>
+    <updated>2026-12-22T17:30:41.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
+    <summary>Radara ajansa TikTok LIVE 'Arena Live OS': stûdyoya zindî, radar, radara sandiqê (16 tab, QR), skana 123 herêmî (kilît lazim e), ajanê weşanê vedike û agahdar dike (coin nagire), pirtûkxaneya overlay, sazkerê Windows û alîkarî.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AtikViewer#guncelleme-2026-12-22T17:24:53Z</id>
+    <title>AtikViewer nûkirin</title>
+    <updated>2026-12-22T17:24:53.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AtikViewer/"/>
+    <summary>Sepana temaşekirina radyolojiyê: DICOM, EKG/SR/PDF, MPR, tespîtkirina berendam û girêkê li ser CT, AI ya röntgenê singê, rapor, PACS, fermanên HIS û tomara denetimê. Xwişkê AtikViewer0 e; di versiyona nûtir de AI ya röntgenê singê û agahdariya nûkirinê heye.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-22T15:10:16Z</id>
+    <title>ArenaViewer nûkirin</title>
+    <updated>2026-12-22T15:10:16.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
+    <summary>Îstasyona karê radyolojiyê ji bo lêkolîn û nîşandanê (ne ji bo bikaranîna klînîkî): temaşekirina DICOM, MPR/MIP, protokolên daliqandinê, 3D STL, segmentasyon, RECIST, AI ya MONAI ya herêmî ji bo girêka pişikê, skora kalsiyûmê, perfüzyona felcê, PET SUV, fûzyon, berawirdkirina bi wêneyên berê, rapor û pejirandin, dîktasyon, hişyariyên krîtîk, PACS (DICOMweb/DIMSE), CD ya nexweş, bêşexsiyetkirin, parvekirin, kohort, nirxandina hevkar, doz û FHIR bi denetimê KVKK. Li ser Docker, Windows, Linux û macOS dixebite.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-22T15:07:11Z</id>
+    <title>TikTokV1 nûkirin</title>
+    <updated>2026-12-22T15:07:11.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
+    <summary>Radara sandiqê ya sade: skaner, panela statîk, serverê herêmî yê Windows, rêjeya coin/kes û skaneke Actions her 4 saetan.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0</id>
+    <title>BabelOS v0.12.0 weşandin</title>
+    <updated>2026-12-22T14:45:13.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0"/>
+    <summary>Jîngeheke masaüstü ya AI ya pirzimanî (70+) û çavkaniya vekirî ku di gerokê de dixebite: rêveberê pencereyê, tabloya pêvajoyê, dîska virtual a mayinde (babel-vfs), sandbox, termînala bi zêdetirî 40 fermana, Fabrîkaya Sepanê ku bi hevokekê sepanekê çêdike, pakêtên sepanê .bapp, pêvekerên gerokê .bext, dikana pêvekeran a îmzekirî (.bcatalog), xizmetên torê û dîwarê ewlehiyê (nftables), proxy ya dikanê, Babel Intelligence ya bi sohbeta herikbar (Ollama, Puter, Groq, Nucleus) û navenda testê. Demo ya web, ISO, pakêtên Windows .exe û Linux .deb û qalikê kiosk a Wayland (Hyprland) dihewîne.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AtikViewer0#guncelleme-2026-12-22T13:54:30Z</id>
+    <title>AtikViewer0 nûkirin</title>
+    <updated>2026-12-22T13:54:30.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AtikViewer0/"/>
+    <summary>Sepana temaşekirina radyolojiyê: DICOM, EKG/SR/PDF, MPR, tespîtkirina berendam û girêkê li ser CT, rapor, PACS, fermanên HIS û tomara denetimê. Xwişkê kevn ê AtikViewer e.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/Personel26#guncelleme-2026-12-21T18:18:09Z</id>
+    <title>Personel26 nûkirin</title>
+    <updated>2026-12-21T18:18:09.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/Personel26"/>
+    <summary>Pergala danana nobet û hesabkirina dema karê ji bo nexweşxane û saziyan re. Li ser Next.js û PostgreSQL hatiye avakirin; wekî sazkerê Windows (Electron) an jî di gerokê de li ser GitHub Pages (PGlite) dixebite. Danaya nobetê, dem-tomarkirinê, mûçe (bac, SGK, BES, karê zêde), şablonên nobetê, rêveberiya personelê (îthalata Excel, maskekirina TC), 9 cureyên destûrê bi pejirandina 3 qonaxî, daxwazên guhertinê, analîza dadperweriyê (koefîsyenta Gini), hişyariyên hiqûqa karî (11 saet bêhnvedan, hefteya 45/40 saet, sînorên şevê), ragihandin, kopiyên yedek û alîkariyê dihewîne. Saetên saf ên otomatîk, katsayiyên dawiya hefteyê ×1,5 û cejnên fermî ×2, kilitkirina demê, derketina Excel/CSV/PDF ya îmzekirî û lêgerîna /personel a bê şîfre pêşkêş dike.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.3</id>
+    <title>AoT-PNASF v1.1.3 weşandin</title>
+    <updated>2026-12-20T18:16:48.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.3"/>
+    <summary>Komeka amûrên tirkî û herika AI ji bo lîstika Albion Online: bihayên bazarê yên dem-rast (AODP; EU/US/Asia, 11 cih), grafîkên dîroka bihayê, flip û arbitraj, hesabkerên qezenca çêkirin/rafîne/çandiniyê, pirtûkxaneya build û çêker, profîlên lîstikvan û lonca, kill feed, arşîva şer, herika PvP, nexşeyên zonê, piştgiriya 9 zimanan, 8 tema û rêberek AI ya Gemini. Guhertoyên GitHub Pages û masaüstü (Electron/Tauri) hene.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.6</id>
+    <title>Personel26 v1.8.6 weşandin</title>
+    <updated>2026-12-11T10:52:43.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.6"/>
+    <summary>Pergala danana nobet û hesabkirina dema karê ji bo nexweşxane û saziyan re. Li ser Next.js û PostgreSQL hatiye avakirin; wekî sazkerê Windows (Electron) an jî di gerokê de li ser GitHub Pages (PGlite) dixebite. Danaya nobetê, dem-tomarkirinê, mûçe (bac, SGK, BES, karê zêde), şablonên nobetê, rêveberiya personelê (îthalata Excel, maskekirina TC), 9 cureyên destûrê bi pejirandina 3 qonaxî, daxwazên guhertinê, analîza dadperweriyê (koefîsyenta Gini), hişyariyên hiqûqa karî (11 saet bêhnvedan, hefteya 45/40 saet, sînorên şevê), ragihandin, kopiyên yedek û alîkariyê dihewîne. Saetên saf ên otomatîk, katsayiyên dawiya hefteyê ×1,5 û cejnên fermî ×2, kilitkirina demê, derketina Excel/CSV/PDF ya îmzekirî û lêgerîna /personel a bê şîfre pêşkêş dike.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/DeepLearning#guncelleme-2026-12-10T15:45:08Z</id>
+    <title>DeepLearning nûkirin</title>
+    <updated>2026-12-10T15:45:08.000Z</updated>
+    <link href="https://CehennemGibiyim.github.io/DeepLearning"/>
+    <summary>Prototîpa navrûya webê 'Derinlik' ku karên fêrbûna kûr a cuda di yek qada karê herêmî de kom dike: sohbeta herêmî (herikbar, Ollama), analîza wêneyê, medyaya zindî (webcam), pêvajoya deng (TTS û transkrîpsiyona Whisper), ceribandina perwerdeyê (îthalata CSV, kNN, MLP, k-means, tespîtkirina anomaliyê, rêza demê), pirtûkxaneya modelê û dîroka encaman. Bi motorê herêmî yê Python (v0.6) dixebite.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10</id>
+    <title>ArenaSol windows-v10 weşandin</title>
+    <updated>2026-11-27T19:47:45.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10"/>
+    <summary>Radara ajansa TikTok LIVE 'Arena Live OS': stûdyoya zindî, radar, radara sandiqê (16 tab, QR), skana 123 herêmî (kilît lazim e), ajanê weşanê vedike û agahdar dike (coin nagire), pirtûkxaneya overlay, sazkerê Windows û alîkarî.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AtikViewer/releases/tag/v0.1.0</id>
+    <title>AtikViewer v0.1.0 weşandin</title>
+    <updated>2026-11-23T06:15:11.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/AtikViewer/releases/tag/v0.1.0"/>
+    <summary>Sepana temaşekirina radyolojiyê: DICOM, EKG/SR/PDF, MPR, tespîtkirina berendam û girêkê li ser CT, AI ya röntgenê singê, rapor, PACS, fermanên HIS û tomara denetimê. Xwişkê AtikViewer0 e; di versiyona nûtir de AI ya röntgenê singê û agahdariya nûkirinê heye.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/StockManager/releases/tag/v1.1.1</id>
+    <title>StockManager v1.1.1 weşandin</title>
+    <updated>2026-11-23T04:57:38.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/StockManager/releases/tag/v1.1.1"/>
+    <summary>Panela operasyonê ya bi tirkî û temaya tarî ji bo rêveberiya hilber, stok, tevger, kirîn û raporê (web û sazkerê Windows): zêdekirin/guherandin/jêbirina hilberê, koda stokê, kategorî, sînorê jêrîn û şopandina bihayê yekîneyê, tevgerên ketin/derketina stokê, qeydên kirînê û kurteyên dabînkeran, hişyariyên hilberên krîtîk/kêm, tabloya pivot a kategoriyê û grafîkên statîstîkê, derketina CSV, çapkirina A4, kopiya yedek a JSON, kopiya yedek a otomatîk, navenda alîkariyê ya bi wêne û tûra rêber a bi vegotina dengî. Dane herêmî dimînin; hesabê ewr lazim nake.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/StockManager#guncelleme-2026-11-23T04:55:41Z</id>
+    <title>StockManager nûkirin</title>
+    <updated>2026-11-23T04:55:41.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/StockManager/"/>
+    <summary>Panela operasyonê ya bi tirkî û temaya tarî ji bo rêveberiya hilber, stok, tevger, kirîn û raporê (web û sazkerê Windows): zêdekirin/guherandin/jêbirina hilberê, koda stokê, kategorî, sînorê jêrîn û şopandina bihayê yekîneyê, tevgerên ketin/derketina stokê, qeydên kirînê û kurteyên dabînkeran, hişyariyên hilberên krîtîk/kêm, tabloya pivot a kategoriyê û grafîkên statîstîkê, derketina CSV, çapkirina A4, kopiya yedek a JSON, kopiya yedek a otomatîk, navenda alîkariyê ya bi wêne û tûra rêber a bi vegotina dengî. Dane herêmî dimînin; hesabê ewr lazim nake.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0</id>
+    <title>ArenaSag v1.4.0 weşandin</title>
+    <updated>2026-11-18T22:31:38.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0"/>
+    <summary>Radara ajansa TikTok LIVE 'Arena Live OS': skaneke Actions her 10 deqîqan li GitHub Pages dinivîse (weşan, radara sandiqê, OBS overlay); agahdarkera Windows bi nûkirina otomatîk. Panela tam: stûdyoya zindî, CSV ya hesab/ajans/dahatê, botê sohbetê û hişyarî, rahênerê AI (OpenAI ya bijartî) û ajanekî herêmî.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/SecurityPoint/releases/tag/v1.3.0</id>
+    <title>SecurityPoint v1.3.0 weşandin</title>
+    <updated>2026-11-16T00:44:14.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/SecurityPoint/releases/tag/v1.3.0"/>
+    <summary>Pergala kontrola derî bi naskirina rûy û dem-tomarkirin/mûçe (Windows, Linux, PWA û GitHub Pages; modelên face-api di repo de ne). Panela zindî, termînal/kiosk a rûy, qeydkirina zindîbûnê, derî û desthilat, deftera îmzeyê, navber, nobet, destûr, karta mêvan a QR, anti-passback, dagirtî, lîsta reş û tespîtkirina rûyê sexte, yoklamaya acil, xwarin, CSV ji bo Logo/Paraşüt/Mikro, maskekirina KVKK, ketina PIN û hevgirtina personelê bi modûlên Personel26.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/SecurityPoint#guncelleme-2026-11-16T00:40:00Z</id>
+    <title>SecurityPoint nûkirin</title>
+    <updated>2026-11-16T00:40:00.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/SecurityPoint/"/>
+    <summary>Pergala kontrola derî bi naskirina rûy û dem-tomarkirin/mûçe (Windows, Linux, PWA û GitHub Pages; modelên face-api di repo de ne). Panela zindî, termînal/kiosk a rûy, qeydkirina zindîbûnê, derî û desthilat, deftera îmzeyê, navber, nobet, destûr, karta mêvan a QR, anti-passback, dagirtî, lîsta reş û tespîtkirina rûyê sexte, yoklamaya acil, xwarin, CSV ji bo Logo/Paraşüt/Mikro, maskekirina KVKK, ketina PIN û hevgirtina personelê bi modûlên Personel26.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.4.19</id>
+    <title>TikTok v1.4.19 weşandin</title>
+    <updated>2026-11-15T03:30:31.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.4.19"/>
+    <summary>Panela şopandina sandiq û dahatê 'Sandık Radarı PRO' ji bo weşanerên TikTok LIVE (GitHub Pages; rûpelên /firsat/ û /live/): radar, hesabkerê dahatê (coin → birrîn → TL ya saf), hesab, ajans, şopandina sandiq/zarf/portal (hejmarina berevajî, QR, zêdekirina komî, kopiya yedek), skanera Actions (tiktok-live-connector), agahdariyên ntfy, steka Docker a herêmî, têxistina telefonê û sepana Electron.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/sms#guncelleme-2026-11-15T00:23:29Z</id>
+    <title>sms nûkirin</title>
+    <updated>2026-11-15T00:23:29.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/sms/"/>
+    <summary>Amûra şandina SMS a komî 'Enough V2' ku xalên dawî yên şandina SMS/OTP yên 83 markayên tirkî yên cuda bi kar tîne (Python CLI, panela web a React û Electron masaüstü): lîsteya xizmetê, parzûnkirin, xebitandin bi proxy, zêdekirina xizmetên taybet û nûkirina otomatîk a bêdeng. Ji Enough-Reborn hatiye girtin.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/sms/releases/tag/v1.0.4</id>
+    <title>sms v1.0.4 weşandin</title>
+    <updated>2026-11-14T23:48:18.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/sms/releases/tag/v1.0.4"/>
+    <summary>Amûra şandina SMS a komî 'Enough V2' ku xalên dawî yên şandina SMS/OTP yên 83 markayên tirkî yên cuda bi kar tîne (Python CLI, panela web a React û Electron masaüstü): lîsteya xizmetê, parzûnkirin, xebitandin bi proxy, zêdekirina xizmetên taybet û nûkirina otomatîk a bêdeng. Ji Enough-Reborn hatiye girtin.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/HastanePYD#guncelleme-2026-10-02T17:39:58Z</id>
+    <title>HastanePYD nûkirin</title>
+    <updated>2026-10-02T17:39:58.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/HastanePYD/"/>
+    <summary>Panela rêveberiya nexweşxaneyê ya statîk ku li ser GitHub Pages dixebite, bi rûtkirina hash û bikaranîna bêserhêl: 242 rûpel (personel, nobet, dem-tomarkirin, herika nexweşan, kalîteya klînîkî, enfeksiyon, odeya emeliyatê, lênêrîna giran, banka xwînê, laboratuvar, ewlehiya derman, KVKK, denetim û rapor). Dane di gerokê de têne hilanîn; amûrên dakêşana ZIP û kopiya yedekê dihewîne.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/PersonelPuantajSistemi#guncelleme-2026-09-20T01:41:03Z</id>
+    <title>PersonelPuantajSistemi nûkirin</title>
+    <updated>2026-09-20T01:41:03.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/PersonelPuantajSistemi/"/>
+    <summary>Sepana şopandina nobet û dem-tomarkirinê (Electron masaüstü û web; tirkî/ingilîzî). Lîsteyên nobetê (personelê paqijkirinê jî), saetên saf, şevê, karê zêde û cejnên fermî yên otomatîk, pênaseyên yekîne û rolê, rêberê personelê yê bi wêne, têkiliyên acil, îthalata Excel, destûr û berdestî, guhertin, sertîfîka, notên performansê, şablon, pejirandin û kilitkirina demê, tomara denetimê, hişyarî, berawirdî, arşîva PDF, Excel a mûçeyê û kopiyên yedek.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/08Analiz#guncelleme-2026-08-19T22:03:13Z</id>
+    <title>08Analiz nûkirin</title>
+    <updated>2026-08-19T22:03:13.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/08Analiz"/>
+    <summary>Platforma analîza teknîkî û sînyalê ya pir borsayî (Binance, Bitget, Bybit, Gate.io, Kraken, KuCoin, OKX): nîşanderên RSI, MACD, EMA, Bollinger, ATR, ADX, CCI, OBV, Supertrend û VWAP, 12 çarçoveyên demê, panela sînyalê, bazirganiya virtual (paper), backtest, portfolyo, risk, hişyarî û dakêşana CSV/JSON. Li ser GitHub Pages bi têketin/rêveberiya Supabase û IndexedDB dixebite.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AtikAnaliz#guncelleme-2026-05-17T04:29:33Z</id>
+    <title>AtikAnaliz nûkirin</title>
+    <updated>2026-05-17T04:29:33.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AtikAnaliz/"/>
+    <summary>Platforma sînyalên krîpto û bazirganiya otomatîk ji bo Binance futures (web, Android û masaüstü): nîşanderên RSI, MACD, Bollinger, EMA û KDJ, daneyên WebSocket ên zindî, çêkirina sînyalê, otopilot (girtina pozîsyonê bi take-profit/stop-loss), rêveberiya leveraj û riskê, agahdariyên Telegram/WhatsApp. Bi kilîla API dikare fermanên rast bişîne.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/PatientSelection#guncelleme-2026-04-17T18:18:32Z</id>
+    <title>PatientSelection nûkirin</title>
+    <updated>2026-04-17T18:18:32.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/PatientSelection/"/>
+    <summary>Panela berhevkirina daneyan a otomatîk a bi piştgiriya OCR ji bo Pergala Rêveberiya Agahdariya Nexweşxaneyê: pêvajoya belgeyên PDF/JPG/PNG, OCR ya tirkî û îngilîzî bi Tesseract.js, PDF.js, naskirina laboratuvar (Hb, D-Dimer, INR û hwd) û raporê radyolojiyê, piştrastkirina navê nexweş (Levenshtein), derketina Excel û statîstîkên DVT. Bi temamî li aliyê xerîdar dixebite, server lazim nake.</summary>
+  </entry>
+</feed>

@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="he">
+  <title>Mustafa UYGUR | עדכונים</title>
+  <id>https://cehennemgibiyim.github.io/</id>
+  <link href="https://cehennemgibiyim.github.io/feed-he.xml" rel="self"/>
+  <link href="https://cehennemgibiyim.github.io/"/>
+  <updated>2026-12-22T19:09:26.000Z</updated>
+  <author><name>Mustafa UYGUR</name></author>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-22T19:09:26Z</id>
+    <title>BabelOS עודכן</title>
+    <updated>2026-12-22T19:09:26.000Z</updated>
+    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
+    <summary>סביבת שולחן עבודה של בינה מלאכותית רב-לשונית (70+) בקוד פתוח, הפועלת בדפדפן: מנהל חלונות, טבלת תהליכים, דיסק וירטואלי קבוע (babel-vfs), ארגז חול, טרמינל עם למעלה מ-40 פקודות, מפעל אפליקציות הבונה אפליקציה ממשפט אחד, חבילות אפליקציות .bapp, תוספי דפדפן .bext, חנות תוספים חתומה (.bcatalog), שירותי רשת וחומת אש (nftables), פרוקסי חנות, Babel Intelligence עם צ'אט זורם (Ollama, Puter, Groq, Nucleus) ומרכז בדיקות. כולל הדגמת web, ISO, חבילות Windows .exe ו-Linux .deb ומעטפת קיוסק Wayland (Hyprland).</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-22T19:09:02Z</id>
+    <title>HisseBildirimSistemi עודכן</title>
+    <updated>2026-12-22T19:09:02.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
+    <summary>פאנל web סטטי טורקי בערכת נושא כהה של 'טרמינל מסחר', הסורק את כל הבורסות בארה&quot;ב (NASDAQ, NYSE, AMEX, OTC, CBOE), מציג מניות שחצו את סף התנועה של 10–50% כאותות ומעביר כותרות חדשות בניתוח סנטימנט. ארכיטקטורה ללא שרת: GitHub Actions סורק כל 2 דקות וכותב את market.json לענף data, שהפאנל קורא.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-22T19:07:42Z</id>
+    <title>TikTok עודכן</title>
+    <updated>2026-12-22T19:07:42.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTok"/>
+    <summary>פאנל מעקב אחר תיבות והכנסות 'Sandık Radarı PRO' ליוצרי TikTok LIVE (GitHub Pages; דפי משנה /firsat/ ו-/live/): רדאר, מחשבון הכנסות (מטבעות → ניכויים → לירות נטו), חשבונות, סוכנויות, מעקב אחר תיבות/מעטפות/פורטלים (ספירה לאחור, QR, הוספה מרובה, גיבוי), סורק Actions (tiktok-live-connector), התראות ntfy, מחסנית Docker מקומית, הזנה מהטלפון ואפליקציית Electron.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-22T18:43:08Z</id>
+    <title>AoT-PNASF עודכן</title>
+    <updated>2026-12-22T18:43:08.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
+    <summary>ערכת כלים טורקית ופיד בינה מלאכותית למשחק Albion Online: מחירי שוק בזמן אמת (AODP; EU/US/Asia, 11 מיקומים), גרפי היסטוריית מחירים, פליפ וארביטראז', מחשבוני רווח ליצירה/זיקוק/חקלאות, ספריית בילדים ובונה, פרופילי שחקנים וגילדות, פיד הריגות, ארכיון קרבות, פיד PvP, מפות אזורים, תמיכה ב-9 שפות, 8 ערכות נושא ומדריך בינה מלאכותית Gemini. קיימות גרסאות GitHub Pages ושולחן עבודה (Electron/Tauri).</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-22T18:31:05Z</id>
+    <title>ArenaSag עודכן</title>
+    <updated>2026-12-22T18:31:05.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
+    <summary>רדאר סוכנויות TikTok LIVE 'Arena Live OS': סריקת Actions כל 10 דקות כותבת ל-GitHub Pages (שידורים, רדאר תיבות, OBS overlay); מתריע Windows עם עדכון אוטומטי. פאנל מלא: אולפן חי, CSV של חשבונות/סוכנויות/הכנסות, בוט צ'אט והתראות, מאמן בינה מלאכותית (OpenAI אופציונלי) וסוכן מקומי.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-22T17:30:41Z</id>
+    <title>ArenaSol עודכן</title>
+    <updated>2026-12-22T17:30:41.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
+    <summary>רדאר סוכנויות TikTok LIVE 'Arena Live OS': אולפן חי, רדאר, רדאר תיבות (16 לשוניות, QR), סריקת 123 אזורים (נדרש מפתח), סוכן שפותח את השידור ומתריע (לעולם לא אוסף מטבעות), ספריית overlay, מתקין Windows ועזרה.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AtikViewer#guncelleme-2026-12-22T17:24:53Z</id>
+    <title>AtikViewer עודכן</title>
+    <updated>2026-12-22T17:24:53.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AtikViewer/"/>
+    <summary>אפליקציית הדמיה רדיולוגית: DICOM, ECG/SR/PDF, MPR, זיהוי מועמדים לדימום וגושים ב-CT, בינה מלאכותית לצילום חזה, דיווח, PACS, הזמנות HIS ויומן ביקורת. גרסת האחות של AtikViewer0; הגרסה החדשה יותר מוסיפה בינה מלאכותית לצילום חזה והודעת עדכון.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-22T15:10:16Z</id>
+    <title>ArenaViewer עודכן</title>
+    <updated>2026-12-22T15:10:16.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
+    <summary>תחנת עבודה לרדיולוגיה למחקר והדגמה (לא לשימוש קליני): צפייה ב-DICOM, MPR/MIP, פרוטוקולי תלייה, 3D STL, סגמנטציה, RECIST, בינה מלאכותית מקומית MONAI לגושי ריאה, ציון סידן, פרפוזיה של שבץ, PET SUV, פיוז'ן, השוואה לתמונות קודמות, דיווח ואישור, הכתבה, התראות קריטיות, PACS (DICOMweb/DIMSE), תקליטור מטופל, הסרת זיהוי, שיתוף, קבוצות, ביקורת עמיתים, מינון ו-FHIR עם ביקורת KVKK. פועל ב-Docker, Windows, Linux ו-macOS.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-22T15:07:11Z</id>
+    <title>TikTokV1 עודכן</title>
+    <updated>2026-12-22T15:07:11.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
+    <summary>רדאר תיבות פשוט יותר: סורק, פאנל סטטי, שרת מקומי ל-Windows, יחס מטבעות לאדם וסריקת Actions כל 4 שעות.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0</id>
+    <title>BabelOS v0.12.0 פורסם</title>
+    <updated>2026-12-22T14:45:13.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0"/>
+    <summary>סביבת שולחן עבודה של בינה מלאכותית רב-לשונית (70+) בקוד פתוח, הפועלת בדפדפן: מנהל חלונות, טבלת תהליכים, דיסק וירטואלי קבוע (babel-vfs), ארגז חול, טרמינל עם למעלה מ-40 פקודות, מפעל אפליקציות הבונה אפליקציה ממשפט אחד, חבילות אפליקציות .bapp, תוספי דפדפן .bext, חנות תוספים חתומה (.bcatalog), שירותי רשת וחומת אש (nftables), פרוקסי חנות, Babel Intelligence עם צ'אט זורם (Ollama, Puter, Groq, Nucleus) ומרכז בדיקות. כולל הדגמת web, ISO, חבילות Windows .exe ו-Linux .deb ומעטפת קיוסק Wayland (Hyprland).</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AtikViewer0#guncelleme-2026-12-22T13:54:30Z</id>
+    <title>AtikViewer0 עודכן</title>
+    <updated>2026-12-22T13:54:30.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AtikViewer0/"/>
+    <summary>אפליקציית הדמיה רדיולוגית: DICOM, ECG/SR/PDF, MPR, זיהוי מועמדים לדימום וגושים ב-CT, דיווח, PACS, הזמנות HIS ויומן ביקורת. גרסת האחות הישנה יותר של AtikViewer.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/Personel26#guncelleme-2026-12-21T18:18:09Z</id>
+    <title>Personel26 עודכן</title>
+    <updated>2026-12-21T18:18:09.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/Personel26"/>
+    <summary>מערכת ניהול תורנויות ודוחות נוכחות לבתי חולים ומוסדות. מבוססת על Next.js ו-PostgreSQL; פועלת כמתקין Windows (Electron) או בדפדפן ב-GitHub Pages (PGlite). כוללת לוח תורנויות, דוח נוכחות, שכר (מסים, SGK, BES, שעות נוספות), תבניות משמרות, ניהול כוח אדם (ייבוא Excel, מיסוך TC), 9 סוגי חופשות באישור בשלושה שלבים, בקשות החלפה, ניתוח הוגנות (מקדם ג'יני), התראות דיני עבודה (11 שעות מנוחה, שבוע של 45/40 שעות, מגבלות לילה), הודעות, גיבוי ועזרה. שעות נטו אוטומטיות, מקדמים של ×1.5 בסוף שבוע ו-×2 בחגים רשמיים, נעילת תקופה, פלטי Excel/CSV/PDF חתומים וחיפוש /personel ללא סיסמה.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.3</id>
+    <title>AoT-PNASF v1.1.3 פורסם</title>
+    <updated>2026-12-20T18:16:48.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.3"/>
+    <summary>ערכת כלים טורקית ופיד בינה מלאכותית למשחק Albion Online: מחירי שוק בזמן אמת (AODP; EU/US/Asia, 11 מיקומים), גרפי היסטוריית מחירים, פליפ וארביטראז', מחשבוני רווח ליצירה/זיקוק/חקלאות, ספריית בילדים ובונה, פרופילי שחקנים וגילדות, פיד הריגות, ארכיון קרבות, פיד PvP, מפות אזורים, תמיכה ב-9 שפות, 8 ערכות נושא ומדריך בינה מלאכותית Gemini. קיימות גרסאות GitHub Pages ושולחן עבודה (Electron/Tauri).</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.6</id>
+    <title>Personel26 v1.8.6 פורסם</title>
+    <updated>2026-12-11T10:52:43.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/Personel26/releases/tag/v1.8.6"/>
+    <summary>מערכת ניהול תורנויות ודוחות נוכחות לבתי חולים ומוסדות. מבוססת על Next.js ו-PostgreSQL; פועלת כמתקין Windows (Electron) או בדפדפן ב-GitHub Pages (PGlite). כוללת לוח תורנויות, דוח נוכחות, שכר (מסים, SGK, BES, שעות נוספות), תבניות משמרות, ניהול כוח אדם (ייבוא Excel, מיסוך TC), 9 סוגי חופשות באישור בשלושה שלבים, בקשות החלפה, ניתוח הוגנות (מקדם ג'יני), התראות דיני עבודה (11 שעות מנוחה, שבוע של 45/40 שעות, מגבלות לילה), הודעות, גיבוי ועזרה. שעות נטו אוטומטיות, מקדמים של ×1.5 בסוף שבוע ו-×2 בחגים רשמיים, נעילת תקופה, פלטי Excel/CSV/PDF חתומים וחיפוש /personel ללא סיסמה.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/DeepLearning#guncelleme-2026-12-10T15:45:08Z</id>
+    <title>DeepLearning עודכן</title>
+    <updated>2026-12-10T15:45:08.000Z</updated>
+    <link href="https://CehennemGibiyim.github.io/DeepLearning"/>
+    <summary>אב-טיפוס של ממשק web בשם 'Derinlik' המאגד משימות למידה עמוקה שונות במרחב עבודה מקומי אחד: צ'אט מקומי (זורם, Ollama), ניתוח תמונות, מדיה חיה (מצלמת רשת), עיבוד שמע (TTS ותמלול Whisper), ניסויי אימון (ייבוא CSV, kNN, MLP, k-means, זיהוי חריגות, סדרות זמן), ספריית מודלים והיסטוריית תוצאות. פועל עם מנוע מקומי ב-Python (v0.6).</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10</id>
+    <title>ArenaSol windows-v10 פורסם</title>
+    <updated>2026-11-27T19:47:45.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10"/>
+    <summary>רדאר סוכנויות TikTok LIVE 'Arena Live OS': אולפן חי, רדאר, רדאר תיבות (16 לשוניות, QR), סריקת 123 אזורים (נדרש מפתח), סוכן שפותח את השידור ומתריע (לעולם לא אוסף מטבעות), ספריית overlay, מתקין Windows ועזרה.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AtikViewer/releases/tag/v0.1.0</id>
+    <title>AtikViewer v0.1.0 פורסם</title>
+    <updated>2026-11-23T06:15:11.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/AtikViewer/releases/tag/v0.1.0"/>
+    <summary>אפליקציית הדמיה רדיולוגית: DICOM, ECG/SR/PDF, MPR, זיהוי מועמדים לדימום וגושים ב-CT, בינה מלאכותית לצילום חזה, דיווח, PACS, הזמנות HIS ויומן ביקורת. גרסת האחות של AtikViewer0; הגרסה החדשה יותר מוסיפה בינה מלאכותית לצילום חזה והודעת עדכון.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/StockManager/releases/tag/v1.1.1</id>
+    <title>StockManager v1.1.1 פורסם</title>
+    <updated>2026-11-23T04:57:38.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/StockManager/releases/tag/v1.1.1"/>
+    <summary>פאנל תפעול טורקי בערכת נושא כהה לניהול מוצרים, מלאי, תנועות, רכישות ודוחות (web ומתקין Windows): הוספה/עריכה/מחיקה של מוצרים, קוד מלאי, קטגוריה, סף מלאי נמוך ומעקב אחר מחיר יחידה, תנועות כניסה/יציאה של מלאי, רשומות רכישה וסיכומי ספקים, התראות על מוצרים קריטיים/אזלים, טבלת ציר קטגוריות וגרפי סטטיסטיקה, ייצוא CSV, הדפסת A4, גיבוי JSON, גיבוי אוטומטי, מרכז עזרה מאויר וסיור מודרך עם קריינות. הנתונים נשארים מקומיים; אין צורך בחשבון ענן.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/StockManager#guncelleme-2026-11-23T04:55:41Z</id>
+    <title>StockManager עודכן</title>
+    <updated>2026-11-23T04:55:41.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/StockManager/"/>
+    <summary>פאנל תפעול טורקי בערכת נושא כהה לניהול מוצרים, מלאי, תנועות, רכישות ודוחות (web ומתקין Windows): הוספה/עריכה/מחיקה של מוצרים, קוד מלאי, קטגוריה, סף מלאי נמוך ומעקב אחר מחיר יחידה, תנועות כניסה/יציאה של מלאי, רשומות רכישה וסיכומי ספקים, התראות על מוצרים קריטיים/אזלים, טבלת ציר קטגוריות וגרפי סטטיסטיקה, ייצוא CSV, הדפסת A4, גיבוי JSON, גיבוי אוטומטי, מרכז עזרה מאויר וסיור מודרך עם קריינות. הנתונים נשארים מקומיים; אין צורך בחשבון ענן.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0</id>
+    <title>ArenaSag v1.4.0 פורסם</title>
+    <updated>2026-11-18T22:31:38.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0"/>
+    <summary>רדאר סוכנויות TikTok LIVE 'Arena Live OS': סריקת Actions כל 10 דקות כותבת ל-GitHub Pages (שידורים, רדאר תיבות, OBS overlay); מתריע Windows עם עדכון אוטומטי. פאנל מלא: אולפן חי, CSV של חשבונות/סוכנויות/הכנסות, בוט צ'אט והתראות, מאמן בינה מלאכותית (OpenAI אופציונלי) וסוכן מקומי.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/SecurityPoint/releases/tag/v1.3.0</id>
+    <title>SecurityPoint v1.3.0 פורסם</title>
+    <updated>2026-11-16T00:44:14.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/SecurityPoint/releases/tag/v1.3.0"/>
+    <summary>מערכת בקרת כניסה בזיהוי פנים וניהול נוכחות/שכר (Windows, Linux, PWA ו-GitHub Pages; מודלי face-api נמצאים במאגר). פאנל חי, טרמינל/קיוסק פנים, רישום חיות, דלתות והרשאות, ספר חתימות, הפסקות, משמרות, חופשות, כרטיס מבקר QR, מניעת מעבר כפול, תפוסה, רשימה שחורה וזיהוי זיוף, מפקד חירום, קפיטריה, CSV עבור Logo/Paraşüt/Mikro, מיסוך KVKK, כניסה עם PIN וסנכרון כוח אדם עם מודולי Personel26.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/SecurityPoint#guncelleme-2026-11-16T00:40:00Z</id>
+    <title>SecurityPoint עודכן</title>
+    <updated>2026-11-16T00:40:00.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/SecurityPoint/"/>
+    <summary>מערכת בקרת כניסה בזיהוי פנים וניהול נוכחות/שכר (Windows, Linux, PWA ו-GitHub Pages; מודלי face-api נמצאים במאגר). פאנל חי, טרמינל/קיוסק פנים, רישום חיות, דלתות והרשאות, ספר חתימות, הפסקות, משמרות, חופשות, כרטיס מבקר QR, מניעת מעבר כפול, תפוסה, רשימה שחורה וזיהוי זיוף, מפקד חירום, קפיטריה, CSV עבור Logo/Paraşüt/Mikro, מיסוך KVKK, כניסה עם PIN וסנכרון כוח אדם עם מודולי Personel26.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.4.19</id>
+    <title>TikTok v1.4.19 פורסם</title>
+    <updated>2026-11-15T03:30:31.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.4.19"/>
+    <summary>פאנל מעקב אחר תיבות והכנסות 'Sandık Radarı PRO' ליוצרי TikTok LIVE (GitHub Pages; דפי משנה /firsat/ ו-/live/): רדאר, מחשבון הכנסות (מטבעות → ניכויים → לירות נטו), חשבונות, סוכנויות, מעקב אחר תיבות/מעטפות/פורטלים (ספירה לאחור, QR, הוספה מרובה, גיבוי), סורק Actions (tiktok-live-connector), התראות ntfy, מחסנית Docker מקומית, הזנה מהטלפון ואפליקציית Electron.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/sms#guncelleme-2026-11-15T00:23:29Z</id>
+    <title>sms עודכן</title>
+    <updated>2026-11-15T00:23:29.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/sms/"/>
+    <summary>כלי שליחת SMS מרובה 'Enough V2' המשתמש בנקודות הקצה לשליחת SMS/OTP של 83 מותגים טורקיים שונים (Python CLI, פאנל web ב-React ו-Electron לשולחן עבודה): רשימת שירותים, סינון, הפעלה דרך פרוקסי, הוספת שירותים מותאמים אישית ועדכון אוטומטי שקט. נגזר מ-Enough-Reborn.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/sms/releases/tag/v1.0.4</id>
+    <title>sms v1.0.4 פורסם</title>
+    <updated>2026-11-14T23:48:18.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/sms/releases/tag/v1.0.4"/>
+    <summary>כלי שליחת SMS מרובה 'Enough V2' המשתמש בנקודות הקצה לשליחת SMS/OTP של 83 מותגים טורקיים שונים (Python CLI, פאנל web ב-React ו-Electron לשולחן עבודה): רשימת שירותים, סינון, הפעלה דרך פרוקסי, הוספת שירותים מותאמים אישית ועדכון אוטומטי שקט. נגזר מ-Enough-Reborn.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/HastanePYD#guncelleme-2026-10-02T17:39:58Z</id>
+    <title>HastanePYD עודכן</title>
+    <updated>2026-10-02T17:39:58.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/HastanePYD/"/>
+    <summary>פאנל ניהול בית חולים סטטי הפועל ב-GitHub Pages, עם ניתוב hash ושימוש לא מקוון: 242 עמודים (כוח אדם, תורנויות, נוכחות, זרימת מטופלים, איכות קלינית, זיהום, חדר ניתוח, טיפול נמרץ, בנק דם, מעבדה, בטיחות תרופות, KVKK, ביקורת ודיווח). הנתונים נשמרים בדפדפן; כולל כלי הורדת ZIP וגיבוי.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/PersonelPuantajSistemi#guncelleme-2026-09-20T01:41:03Z</id>
+    <title>PersonelPuantajSistemi עודכן</title>
+    <updated>2026-09-20T01:41:03.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/PersonelPuantajSistemi/"/>
+    <summary>אפליקציית מעקב אחר תורנויות ונוכחות (Electron לשולחן העבודה ו-web; טורקית/אנגלית). רשימות תורנויות (כולל צוות ניקיון), שעות נטו, לילה, שעות נוספות וחגים רשמיים אוטומטיות, הגדרות יחידות ותפקידים, מדריך כוח אדם עם תמונות, אנשי קשר לחירום, ייבוא Excel, חופשות וזמינות, החלפות, תעודות, הערות ביצועים, תבניות, אישור ונעילת תקופה, יומן ביקורת, התראות, השוואות, ארכיון PDF, Excel שכר וגיבויים.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/08Analiz#guncelleme-2026-08-19T22:03:13Z</id>
+    <title>08Analiz עודכן</title>
+    <updated>2026-08-19T22:03:13.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/08Analiz"/>
+    <summary>פלטפורמת ניתוח טכני ואותות למספר בורסות (Binance, Bitget, Bybit, Gate.io, Kraken, KuCoin, OKX): אינדיקטורים RSI, MACD, EMA, Bollinger, ATR, ADX, CCI, OBV, Supertrend ו-VWAP, 12 מסגרות זמן, לוח אותות, מסחר וירטואלי (paper), backtest, תיק, סיכון, התראות וייצוא CSV/JSON. פועל ב-GitHub Pages עם כניסה/ניהול Supabase ו-IndexedDB.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AtikAnaliz#guncelleme-2026-05-17T04:29:33Z</id>
+    <title>AtikAnaliz עודכן</title>
+    <updated>2026-05-17T04:29:33.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AtikAnaliz/"/>
+    <summary>פלטפורמת אותות קריפטו ומסחר אוטומטי לחוזים עתידיים של Binance (web, Android ושולחן עבודה): אינדיקטורים RSI, MACD, Bollinger, EMA ו-KDJ, נתוני WebSocket חיים, יצירת אותות, טייס אוטומטי (סגירת פוזיציות ב-take-profit/stop-loss), ניהול מינוף וסיכונים, התראות Telegram/WhatsApp. יכול להוציא פקודות אמיתיות עם מפתח API.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/PatientSelection#guncelleme-2026-04-17T18:18:32Z</id>
+    <title>PatientSelection עודכן</title>
+    <updated>2026-04-17T18:18:32.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/PatientSelection/"/>
+    <summary>פאנל איסוף נתונים אוטומטי עם OCR למערכת ניהול מידע בית חולים: עיבוד מסמכי PDF/JPG/PNG, OCR בטורקית ובאנגלית עם Tesseract.js, PDF.js, זיהוי דוחות מעבדה (Hb, D-Dimer, INR ועוד) ורדיולוגיה, אימות שמות מטופלים (Levenshtein), ייצוא ל-Excel וסטטיסטיקות DVT. פועל כולו בצד הלקוח, ללא צורך בשרת.</summary>
+  </entry>
+</feed>

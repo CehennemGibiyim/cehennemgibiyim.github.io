@@ -10,7 +10,7 @@ SİTE KURULUMU (bir kez yapılır)
    - .github/workflows/update-data.yml
 4) Settings > Actions > General > Workflow permissions bölümünde "Read and write permissions" seçili olsun.
 5) Actions sekmesi > "Proje verilerini güncelle" > Run workflow. Birkaç dakika sonra depoda data.json oluşur.
-   Bundan sonra her 30 dakikada bir kendiliğinden güncellenir.
+   Sonrasında kendiliğinden güncellenir; 10 dakikada bir olması için en alttaki AŞAMA 7'ye bak.
 
 İSTEĞE BAĞLI
 - Ziyaret sayacı: goatcounter.com'da ücretsiz hesap aç, kodunu index.html içindeki
@@ -143,21 +143,102 @@ Nasıl kullanılır: depodaki config.json dosyasını açıp "descriptions" böl
 - Proje adı GitHub'daki depo adıyla aynı olmalı (büyük/küçük harf fark etmez).
 - Dillerin hepsini yazman gerekmez. Seçilen dilde açıklama yoksa sırayla İngilizce, sonra Türkçe, sonra GitHub'daki
   açıklama gösterilir. Dil kodları: tr, en, ru, az, ar, fa.
-- Personel26, AoT-PNASF, 08Analiz ve Albion projesinin 6 dildeki açıklamaları sayfanın içinde hazır gelir.
+- Personel26, AoT-PNASF ve 08Analiz projelerinin 6 dildeki açıklamaları sayfanın içinde hazır gelir.
 - config.json'ı kaydettikten sonra Actions > "Proje verilerini güncelle" > Run workflow ile bir kez çalıştır.
 
 AŞAMA 5a (bu sürüm): Kazakça + Özbekçe
 Üzerine yazılacak dosya: index.html (başka dosya değişmedi). Bu zipte config.json YOK; sendeki config.json'a dokunma.
 - Dil seçicide artık sekiz dil var: Türkçe, English, Русский, Azərbaycanca, العربية, فارسی, Қазақша, O‘zbekcha.
 - Özbekçe Latin alfabesiyle yazılmıştır.
-- Personel26, AoT-PNASF, 08Analiz ve Albion açıklamaları bu iki dilde de hazırdır.
+- Personel26, AoT-PNASF ve 08Analiz açıklamaları bu iki dilde de hazırdır.
 - Çeviriler benim yazdığım metinlerdir; resmî kullanım için ana dili konuşan birine okutmanı öneririm.
 - Sıradaki: Kürtçe (Kurmancî), ardından sağdan sola yazılan Urduca ve İbranice.
 
 AŞAMA 5b (bu sürüm): Kürtçe (Kurmancî)
 Üzerine yazılacak dosya: index.html (başka dosya değişmedi). Bu zipte config.json YOK; sendeki config.json'a dokunma.
 - Dil seçicide artık dokuz dil var; yeni olan "Kurdî" (Kurmancî lehçesi, Latin alfabesi).
-- Personel26, AoT-PNASF, 08Analiz ve Albion açıklamaları Kürtçe de hazırdır.
+- Personel26, AoT-PNASF ve 08Analiz açıklamaları Kürtçe de hazırdır.
 - config.json içinde Kürtçe açıklama için dil kodu: ku.
 - Çeviriler benim yazdığım metinlerdir; Kürtçede özellikle ana dili konuşan birine okutmanı öneririm.
 - Sıradaki: Urduca ve İbranice (sağdan sola yazılan diller).
+
+AŞAMA 6 (bu sürüm): Urduca + İbranice, telefon ve sağdan sola düzeltmeleri
+Değişen dosyalar: index.html, KURULUM.txt, scripts/build-data.mjs, .github/workflows/watchdog.yml
+- Dil seçicide artık on bir dil var; yeniler اردو (Urduca) ve עברית (İbranice), ikisi de sağdan sola.
+- İbranice "Noto Sans Hebrew", Urduca "Noto Nastaliq Urdu" yazı tipiyle gösterilir (Google Fonts'tan yüklenir).
+- Personel26, AoT-PNASF ve 08Analiz açıklamaları bu iki dilde de hazırdır.
+- config.json içinde açıklama için dil kodları: ur, he.
+- Telefonda sayfanın yana kayması düzeltildi. Dar ekranda "Ara" ve "Menü" artık ikon (yazılı hâli ekran dışına taşıyordu).
+- Hızlı arama ve gizlilik pencereleri artık ekranın ortasında açılıyor.
+- Sağdan sola dillerde Türkçe/İngilizce açıklamalar, sürüm etiketleri ve dosya boyutları doğru sırada görünür.
+- Ondalık ayırıcı seçili dile göre yazılır (23,3 MB / 23.3 MB).
+- Daha önce çevrilmeden kalan kısa metinler (görsel açıklamaları, "Sayfa", "Kopyala:" vb.) de çevriliyor.
+- İndirme listesinde aynı dosya iki adla yüklenmişse bir kez gösterilir; sürüm notunda tekrarlanan satırlar sadeleşir.
+- Çeviriler benim yazdığım metinlerdir; Urduca ve İbranicede ana dili konuşan birine okutmanı öneririm.
+- Bekçi iş akışı (.github/workflows/watchdog.yml) artık 30 saatlik gecikmede uyarır. Eski 2 saatlik eşik boş yere
+  hata e-postası gönderiyordu: GitHub 10 dakikalık zamanlamayı pratikte birkaç saatte bir çalıştırıyor.
+- "Son 12 hafta" etkinlik grafiği artık görünecek (scripts/build-data.mjs). GitHub bu istatistiği ilk istekte boş
+  döndürüyordu; betik artık bekleyip yeniden deniyor, alınamazsa son bilinen değeri koruyor.
+
+AŞAMA 8 (bu sürüm): ayrıntılı çok dilli açıklamalar + 10 dakikada bir güncelleme
+Değişen dosyalar: index.html, KURULUM.txt, scripts/build-data.mjs, scripts/aciklama.mjs,
+.github/workflows/update-data.yml, .github/workflows/watchdog.yml, aciklama-kaynak.json (yeni),
+aciklamalar.json ve data.json (kendiliğinden güncellenir)
+
+10 DAKİKADA BİR GÜNCELLEME (bir kez ayarlanır)
+1) Depoda Settings > Environments > "zamanlayici" ortamını aç (listede yoksa "New environment" ile bu adla oluştur).
+2) "Wait timer" kutusunu işaretle, 10 yaz, "Save protection rules" düğmesine bas.
+3) Actions > "Proje verilerini güncelle" > Run workflow ile bir kez başlat. Gerisi kendiliğinden sürer.
+- Bekleme sırasında sunucu çalışmaz; herkese açık depoda ücretsizdir.
+- Ayarlanmazsa site yine güncellenir ama GitHub'ın zamanlaması saatlerce gecikebilir.
+- Durdurmak için Wait timer işaretini kaldırman yeter.
+- Ayrıca ziyaretçinin açık sayfası depo listesini 5 dakikada bir GitHub'dan canlı yeniler.
+- Bekçi iş akışı, zamanlayıcı ayarlıysa 3 saat, değilse 30 saat gecikmede uyarır.
+
+OTOMATİK AÇIKLAMALAR
+- Her projeye 11 dilde ayrıntılı açıklama hazırlanır. Türkçe kaynak metin aciklama-kaynak.json içindedir;
+  GitHub Copilot bu metni diğer 10 dile çevirir. Kaynak metni olmayan yeni depolarda depo açıklaması, README,
+  programlama dili ve dosya adları yedek bilgi olarak kullanılır.
+- Yalnızca yeni projeler ve Türkçe kaynağı ya da yedek metadata'sı değişenler yeniden yazılır
+  (aynı proje en sık 12 saatte bir). aciklama-kaynak.json değişince iş akışı da tetiklenir.
+- Kendi yazdığın açıklama her zaman önceliklidir: config.json içindeki "descriptions" (bkz. AŞAMA 4).
+  Ardından otomatik çok dilli metin, GitHub açıklaması ve README özeti gelir.
+- Kullanım senin GitHub Copilot hakkından (AI kredisi) düşer. Hak biterse eski açıklamalar kalır, yeni projede
+  GitHub açıklaması görünür; 6 saat sonra yeniden denenir.
+- Yazılanlar aciklamalar.json, oradan data.json içine aktarılır. Türkçe kaynağı değiştirmek için
+  aciklama-kaynak.json'ı, tek projeye özel geçici düzeltme için config.json'ı kullan.
+- Metinler yapay zekâ ürünüdür; arada yanlış ya da abartılı olanı kaynağında veya config.json ile düzelt.
+- Kartlarda açıklama en fazla 4 satır gösterilir; önizleme panelinde ve açıklama ipucunda metin tam görünür.
+
+AŞAMA 9 (bu sürüm): veri tutarlılığı, çok dilli RSS, sitemap ve liste düzeni
+Değişen dosyalar: index.html, KURULUM.txt, config.json, scripts/build-data.mjs,
+scripts/validate-aciklamalar.mjs ve scripts/validate-site.mjs (yeni),
+scripts/validate-release-assets.mjs (yeni), .github/workflows/update-data.yml ve
+.github/workflows/site-check.yml (yeni), profile-readme.md, feed.xml, feed-*.xml,
+sitemap.xml, data.json ve stats.json
+
+- Profil README'si ve RSS özetleri artık GitHub'ın kısa açıklaması yerine ayrıntılı Türkçe çok dilli metni
+  önceliklendirir; profil özetleri kelimeyi bölmeden 160 karaktere kadar kısaltılır.
+- RSS artık 11 dilde üretilir: varsayılan feed.xml Türkçe; diğer diller feed-en.xml, feed-ru.xml, feed-az.xml,
+  feed-kk.xml, feed-uz.xml, feed-ku.xml, feed-ar.xml, feed-fa.xml, feed-ur.xml ve feed-he.xml dosyalarıdır.
+  Sayfadaki hem RSS bağlantısı hem de RSS başlığı seçilen dile göre dosya ve başlığı günceller.
+  Sürüm girişlerinde de tekrarlayan otomatik changelog satırları yerine proje özeti kullanılır;
+  ArenaSag'ın upstream sürüm notları bu çalışmada değiştirilmemiştir.
+- sitemap.xml içindeki lastmod, listelenen projelerin en son güncelleme tarihinden otomatik türetilir.
+- config.json içinde test, test1, test2 ve atikremotemanager gizlidir. Fork'lar kendi proje listesinde
+  gösterilmez; bu mevcut listeleme kuralı korunmuştur.
+- Aynı SHA-256 değerine sahip sürüm dosyaları (ör. ArenaSag'dakiler) site listesinde tek kez gösterilir.
+- scripts/validate-aciklamalar.mjs, kaynak metinler, 11 dil, anahtarlar, data.json i18n eşleşmesi,
+  RSS kayıtları, sitemap tarihi ve sabit kalan eski proje adlarını kontrol eder. Betik hem yerel olarak
+  hem de update-data iş akışında çalıştırılır:
+  node scripts/validate-aciklamalar.mjs
+- scripts/validate-site.mjs yerel bağlantıları, manifest'i, JSON-LD'yi ve JavaScript sözdizimini;
+  site-check.yml iş akışı da bu kontrolleri PR ve main'de çalıştırır:
+  node scripts/validate-site.mjs
+- scripts/validate-release-assets.mjs varsayılan olarak sürüm dosyalarının SHA-256 metadata'sını
+  offline denetler. Canlı sürümün SHA256SUMS.txt dosyasını ve istenirse gerçek baytları kontrol etmek için:
+  node scripts/validate-release-assets.mjs --repo ArenaSag
+  node scripts/validate-release-assets.mjs --repo ArenaSag --bytes
+  ArenaSag'daki sürumsuz kurulum dosyası sürümlü dosyanın kopyasıdır; kaynak sürüm değiştirilmemiştir.
+- Urduca TikTok metinlerindeki "sandık" ifadesindeki açık göğüs anlamına gelen yanlışlık düzeltildi.
+  Native dil incelemesi ve gerçek telefon testi yine önerilir; otomatik test bunların yerine geçmez.

@@ -1,0 +1,26 @@
+name: Site smoke testi
+
+# Harici API veya gizli bilgi gerektirmez; PR ve main'e aktarım öncesi yerel dosyaları denetler.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Yerel bağlantılar ve JavaScript
+        run: node scripts/validate-site.mjs
+      - name: Açıklama, RSS ve sitemap tutarlılığı
+        run: node scripts/validate-aciklamalar.mjs
+      - name: Sürüm hash metadata'sı
+        run: node scripts/validate-release-assets.mjs

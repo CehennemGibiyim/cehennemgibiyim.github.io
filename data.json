@@ -1,7 +1,12 @@
 {
- "generated": "2026-12-22T19:09:39.496Z",
+ "generated": "2026-12-22T20:07:41.655Z",
  "user": "CehennemGibiyim",
- "hide": [],
+ "hide": [
+  "test",
+  "test1",
+  "test2",
+  "atikremotemanager"
+ ],
  "descriptions": {},
  "repos": [
   {
@@ -64,7 +69,20 @@
     "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/src/assets/apps/babel.webp",
     "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/docs/babelos-desktop.webp"
    ],
-   "activity": []
+   "activity": [],
+   "i18n": {
+    "tr": "Tarayıcıda çalışan, çok dilli (70+) ve açık kaynaklı yapay zekâ masaüstü ortamı: pencere yöneticisi, süreç tablosu, kalıcı sanal disk (babel-vfs), sandbox, 40'tan fazla komutlu terminal, tek cümleyle uygulama üreten Uygulama Fabrikası, .bapp uygulama paketleri, .bext tarayıcı eklentileri, imzalı eklenti mağazası (.bcatalog), ağ servisleri ve güvenlik duvarı (nftables), mağaza proxy'si, akışlı sohbetli Babel Zeka (Ollama, Puter, Groq, Nucleus) ve test merkezi. Web demosu, ISO, Windows .exe ve Linux .deb paketleri ile Wayland (Hyprland) kiosk kabuğu içerir.",
+    "en": "A multilingual (70+) open-source AI desktop environment that runs in the browser: window manager, process table, persistent virtual disk (babel-vfs), sandbox, terminal with 40+ commands, App Factory that builds an app from a single sentence, .bapp app packages, .bext browser extensions, signed extension store (.bcatalog), network services and firewall (nftables), store proxy, streaming-chat Babel Intelligence (Ollama, Puter, Groq, Nucleus) and a test centre. Includes a web demo, ISO, Windows .exe and Linux .deb packages and a Wayland (Hyprland) kiosk shell.",
+    "ru": "Многоязычная (70+) открытая среда ИИ-рабочего стола, работающая в браузере: менеджер окон, таблица процессов, постоянный виртуальный диск (babel-vfs), песочница, терминал с 40+ командами, фабрика приложений, создающая приложение из одного предложения, пакеты приложений .bapp, расширения браузера .bext, подписанный магазин расширений (.bcatalog), сетевые службы и межсетевой экран (nftables), прокси магазина, потоковый чат Babel Intelligence (Ollama, Puter, Groq, Nucleus) и центр тестирования. Включает веб-демо, ISO, пакеты Windows .exe и Linux .deb, а также киоск-оболочку Wayland (Hyprland).",
+    "az": "Brauzerdə işləyən, çoxdilli (70+) və açıq mənbəli süni intellekt masaüstü mühiti: pəncərə meneceri, proses cədvəli, qalıcı virtual disk (babel-vfs), sandbox, 40-dan çox əmrli terminal, tək cümlə ilə tətbiq yaradan Tətbiq Fabriki, .bapp tətbiq paketləri, .bext brauzer əlavələri, imzalı əlavə mağazası (.bcatalog), şəbəkə xidmətləri və firewall (nftables), mağaza proxy-si, axınlı çatlı Babel Zeka (Ollama, Puter, Groq, Nucleus) və test mərkəzi. Veb demo, ISO, Windows .exe və Linux .deb paketləri və Wayland (Hyprland) kiosk qabığı daxildir.",
+    "kk": "Браузерде жұмыс істейтін, көптілді (70+) және ашық бастапқы кодты жасанды интеллект жұмыс үстелі ортасы: терезе менеджері, процесс кестесі, тұрақты виртуалды диск (babel-vfs), құмсалғыш (sandbox), 40-тан астам бұйрықты терминал, бір сөйлеммен қосымша жасайтын Қосымша Фабрикасы, .bapp қосымша пакеттері, .bext браузер кеңейтімдері, қол қойылған кеңейтім дүкені (.bcatalog), желі қызметтері және брандмауэр (nftables), дүкен проксиі, ағынды чаты бар Babel Intelligence (Ollama, Puter, Groq, Nucleus) және тест орталығы. Веб-демо, ISO, Windows .exe және Linux .deb пакеттері және Wayland (Hyprland) киоск қабығы қамтылған.",
+    "uz": "Brauzerda ishlaydigan, ko'p tilli (70+) va ochiq kodli sun'iy intellekt ish stoli muhiti: oyna menejeri, jarayon jadvali, doimiy virtual disk (babel-vfs), sandbox, 40 dan ortiq buyruqli terminal, bitta jumla bilan ilova yaratadigan Ilova Fabrikasi, .bapp ilova paketlari, .bext brauzer kengaytmalari, imzolangan kengaytma do'koni (.bcatalog), tarmoq xizmatlari va xavfsizlik devori (nftables), do'kon proksisi, oqimli chatli Babel Intelligence (Ollama, Puter, Groq, Nucleus) va test markazi. Veb demo, ISO, Windows .exe va Linux .deb paketlari hamda Wayland (Hyprland) kiosk qobig'i o'z ichiga oladi.",
+    "ku": "Jîngeheke masaüstü ya AI ya pirzimanî (70+) û çavkaniya vekirî ku di gerokê de dixebite: rêveberê pencereyê, tabloya pêvajoyê, dîska virtual a mayinde (babel-vfs), sandbox, termînala bi zêdetirî 40 fermana, Fabrîkaya Sepanê ku bi hevokekê sepanekê çêdike, pakêtên sepanê .bapp, pêvekerên gerokê .bext, dikana pêvekeran a îmzekirî (.bcatalog), xizmetên torê û dîwarê ewlehiyê (nftables), proxy ya dikanê, Babel Intelligence ya bi sohbeta herikbar (Ollama, Puter, Groq, Nucleus) û navenda testê. Demo ya web, ISO, pakêtên Windows .exe û Linux .deb û qalikê kiosk a Wayland (Hyprland) dihewîne.",
+    "ar": "بيئة سطح مكتب ذكاء اصطناعي متعددة اللغات (70+) ومفتوحة المصدر تعمل في المتصفح: مدير نوافذ، جدول عمليات، قرص افتراضي دائم (babel-vfs)، صندوق رمل، طرفية بأكثر من 40 أمرًا، مصنع تطبيقات يبني تطبيقًا من جملة واحدة، حزم تطبيقات .bapp، إضافات متصفح .bext، متجر إضافات موقّع (.bcatalog)، خدمات شبكة وجدار ناري (nftables)، بروكسي متجر، Babel Intelligence بدردشة متدفقة (Ollama وPuter وGroq وNucleus) ومركز اختبار. يشمل عرضًا تجريبيًا للويب وISO وحزم Windows .exe وLinux .deb وقشرة كشك Wayland (Hyprland).",
+    "fa": "محیط دسکتاپ هوش مصنوعی چندزبانه (۷۰+) و متن‌باز که در مرورگر اجرا می‌شود: مدیر پنجره، جدول فرایندها، دیسک مجازی دائمی (babel-vfs)، سندباکس، ترمینال با بیش از ۴۰ دستور، کارخانه برنامه که از یک جمله برنامه می‌سازد، بسته‌های برنامه .bapp، افزونه‌های مرورگر .bext، فروشگاه افزونه امضاشده (.bcatalog)، خدمات شبکه و دیوار آتش (nftables)، پروکسی فروشگاه، Babel Intelligence با چت جریانی (Ollama، Puter، Groq، Nucleus) و مرکز آزمایش. شامل دمو وب، ISO، بسته‌های Windows .exe و Linux .deb و پوسته کیوسک Wayland (Hyprland) است.",
+    "ur": "براؤزر میں چلنے والا، کثیر لسانی (70+) اور اوپن سورس AI ڈیسک ٹاپ ماحول: ونڈو مینیجر، پروسیس ٹیبل، مستقل ورچوئل ڈسک (babel-vfs)، سینڈ باکس، 40 سے زیادہ کمانڈز والا ٹرمینل، ایک جملے سے ایپ بنانے والی ایپ فیکٹری، .bapp ایپ پیکیجز، .bext براؤزر ایکسٹینشنز، دستخط شدہ ایکسٹینشن اسٹور (.bcatalog)، نیٹ ورک سروسز اور فائر وال (nftables)، اسٹور پروکسی، اسٹریمنگ چیٹ کے ساتھ Babel Intelligence (Ollama، Puter، Groq، Nucleus) اور ٹیسٹ سینٹر۔ ویب ڈیمو، ISO، Windows .exe اور Linux .deb پیکیجز اور Wayland (Hyprland) کیوسک شیل شامل ہے۔",
+    "he": "סביבת שולחן עבודה של בינה מלאכותית רב-לשונית (70+) בקוד פתוח, הפועלת בדפדפן: מנהל חלונות, טבלת תהליכים, דיסק וירטואלי קבוע (babel-vfs), ארגז חול, טרמינל עם למעלה מ-40 פקודות, מפעל אפליקציות הבונה אפליקציה ממשפט אחד, חבילות אפליקציות .bapp, תוספי דפדפן .bext, חנות תוספים חתומה (.bcatalog), שירותי רשת וחומת אש (nftables), פרוקסי חנות, Babel Intelligence עם צ'אט זורם (Ollama, Puter, Groq, Nucleus) ומרכז בדיקות. כולל הדגמת web, ISO, חבילות Windows .exe ו-Linux .deb ומעטפת קיוסק Wayland (Hyprland)."
+   }
   },
   {
    "name": "HisseBildirimSistemi",
@@ -100,7 +118,20 @@
     2,
     0,
     92
-   ]
+   ],
+   "i18n": {
+    "tr": "Tüm ABD borsalarını (NASDAQ, NYSE, AMEX, OTC, CBOE) tarayıp %10–%50 hareket eşiğini aşan hisseleri sinyal olarak listeleyen ve haber manşetlerini duygu analizinden geçiren Türkçe, koyu 'trading terminal' temalı statik web paneli. Sunucusuz mimari: GitHub Actions 2 dakikada bir tarama yapıp data dalına market.json yazar, panel bu dosyayı okur.",
+    "en": "Turkish, dark 'trading terminal'-themed static web panel that scans all US exchanges (NASDAQ, NYSE, AMEX, OTC, CBOE), lists stocks crossing the 10–50% move threshold as signals and runs news headlines through sentiment analysis. Serverless architecture: GitHub Actions scans every 2 minutes and writes market.json to the data branch, which the panel reads.",
+    "ru": "Турецкая статическая веб-панель в тёмной теме «торгового терминала», сканирующая все биржи США (NASDAQ, NYSE, AMEX, OTC, CBOE), выводящая акции, преодолевшие порог движения 10–50%, как сигналы, и прогоняющая новостные заголовки через анализ настроений. Бессерверная архитектура: GitHub Actions сканирует каждые 2 минуты и записывает market.json в ветку data, которую читает панель.",
+    "az": "Bütün ABŞ birjalarını (NASDAQ, NYSE, AMEX, OTC, CBOE) skan edib 10–50% hərəkət həddini keçən səhmləri siqnal kimi sadalayan və xəbər manşetlərini əhval-ruhiyyə təhlilindən keçirən türk, tünd 'treydinq terminalı' temalı statik veb panel. Serverless arxitektura: GitHub Actions hər 2 dəqiqədən bir skan edib data qoluna market.json yazır, panel bu faylı oxuyur.",
+    "kk": "Барлық АҚШ биржаларын (NASDAQ, NYSE, AMEX, OTC, CBOE) сканерлеп, 10–50% қозғалыс шегінен өткен акцияларды сигнал ретінде тізімдейтін және жаңалық тақырыптарын көңіл-күй талдауынан өткізетін түрік, қою «сауда терминалы» тақырыпты статикалық веб-панель. Серверсіз архитектура: GitHub Actions әр 2 минут сайын сканерлеп, data тармағына market.json жазады, панель осы файлды оқиды.",
+    "uz": "Barcha AQSh birjalarini (NASDAQ, NYSE, AMEX, OTC, CBOE) skanerlab, 10–50% harakat chegarasidan o'tgan aksiyalarni signal sifatida ro'yxatlaydigan va yangilik sarlavhalarini kayfiyat tahlilidan o'tkazadigan turk, to'q «treyding terminal» mavzuli statik veb panel. Serverless arxitektura: GitHub Actions har 2 daqiqada skanerlab, data tarmog'iga market.json yozadi, panel bu faylni o'qiydi.",
+    "ku": "Panela web a statîk a bi tirkî û temaya tarî ya 'termînala bazirganiyê' ku hemû borsayên DYA (NASDAQ, NYSE, AMEX, OTC, CBOE) dişopîne, parveyên astara tevgera %10–%50 derbas dikin wekî sînyal lîste dike û sernavên nûçeyan di analîza hestê re derbas dike. Mîmariya bêserver: GitHub Actions her 2 deqîqan dişopîne û market.json li ser şaxê data dinivîse, panel vê dosyayê dixwîne.",
+    "ar": "لوحة ويب ثابتة تركية داكنة السمة على طراز 'محطة التداول' تمسح جميع البورصات الأمريكية (NASDAQ وNYSE وAMEX وOTC وCBOE)، وتدرج الأسهم التي تتجاوز عتبة حركة 10–50% كإشارات، وتمرر عناوين الأخبار عبر تحليل المشاعر. بنية بلا خادم: يمسح GitHub Actions كل دقيقتين ويكتب market.json في فرع data الذي تقرأه اللوحة.",
+    "fa": "پنل وب استاتیک ترکی با تم تیره «ترمینال معاملاتی» که همه بورس‌های آمریکا (NASDAQ، NYSE، AMEX، OTC، CBOE) را اسکن می‌کند، سهام‌هایی را که از آستانه حرکت ۱۰ تا ۵۰ درصد می‌گذرند به‌عنوان سیگنال فهرست می‌کند و تیترهای خبری را از تحلیل احساسات می‌گذراند. معماری بدون سرور: GitHub Actions هر ۲ دقیقه اسکن می‌کند و market.json را در شاخه data می‌نویسد که پنل آن را می‌خواند.",
+    "ur": "تمام امریکی ایکسچینجز (NASDAQ، NYSE، AMEX، OTC، CBOE) کو اسکین کر کے 10–50% حرکت کی حد سے تجاوز کرنے والے اسٹاکس کو سگنلز کے طور پر درج کرنے والا اور خبروں کی سرخیوں کو سینٹیمنٹ تجزیے سے گزارنے والا ترک، گہرا 'ٹریڈنگ ٹرمینل' تھیم والا اسٹیٹک ویب پینل۔ سرور لیس آرکیٹیکچر: GitHub Actions ہر 2 منٹ میں اسکین کرتا ہے اور data برانچ میں market.json لکھتا ہے جسے پینل پڑھتا ہے۔",
+    "he": "פאנל web סטטי טורקי בערכת נושא כהה של 'טרמינל מסחר', הסורק את כל הבורסות בארה\"ב (NASDAQ, NYSE, AMEX, OTC, CBOE), מציג מניות שחצו את סף התנועה של 10–50% כאותות ומעביר כותרות חדשות בניתוח סנטימנט. ארכיטקטורה ללא שרת: GitHub Actions סורק כל 2 דקות וכותב את market.json לענף data, שהפאנל קורא."
+   }
   },
   {
    "name": "TikTok",
@@ -159,7 +190,20 @@
    },
    "files": [],
    "shots": [],
-   "activity": []
+   "activity": [],
+   "i18n": {
+    "tr": "TikTok LIVE yayıncıları için sandık ve gelir takip paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ ve /live/ alt sayfaları): radar, gelir hesaplayıcı (jeton → kesinti → net TL), hesaplar, ajanslar, sandık/zarf/portal takibi (geri sayım, QR, toplu ekleme, yedekleme), Actions tarayıcı (tiktok-live-connector), ntfy bildirimleri, yerel Docker yığını, telefon girişi ve Electron uygulaması.",
+    "en": "Loot box and revenue tracking panel 'Sandık Radarı PRO' for TikTok LIVE creators (GitHub Pages; /firsat/ and /live/ sub-pages): radar, revenue calculator (coins → cuts → net TL), accounts, agencies, loot box/envelope/portal tracking (countdown, QR, bulk add, backup), Actions scanner (tiktok-live-connector), ntfy notifications, local Docker stack, phone ingest and an Electron app.",
+    "ru": "Панель отслеживания сундуков и дохода «Sandık Radarı PRO» для авторов TikTok LIVE (GitHub Pages; подстраницы /firsat/ и /live/): радар, калькулятор дохода (монеты → удержания → чистые лиры), аккаунты, агентства, отслеживание сундуков/конвертов/порталов (обратный отсчёт, QR, массовое добавление, резервные копии), сканер Actions (tiktok-live-connector), уведомления ntfy, локальный стек Docker, ввод с телефона и приложение Electron.",
+    "az": "TikTok LIVE yayımçıları üçün sandıq və gəlir izləmə paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ və /live/ alt səhifələri): radar, gəlir kalkulyatoru (jeton → kəsmə → xalis TL), hesablar, agentliklər, sandıq/zərf/portal izləmə (geri sayım, QR, toplu əlavə, ehtiyat nüsxə), Actions skaneri (tiktok-live-connector), ntfy bildirişləri, yerli Docker yığını, telefon girişi və Electron tətbiqi.",
+    "kk": "TikTok LIVE авторларына арналған сандық және кірісті бақылау панелі «Sandık Radarı PRO» (GitHub Pages; /firsat/ және /live/ ішкі беттері): радар, кіріс калькуляторы (монета → ұсталым → таза TL), шоттар, агенттіктер, сандық/конверт/портал бақылау (кері санақ, QR, жаппай қосу, сақтық көшірме), Actions сканері (tiktok-live-connector), ntfy хабарландырулары, жергілікті Docker стегі, телефоннан енгізу және Electron қосымшасы.",
+    "uz": "TikTok LIVE mualliflari uchun sandiq va daromad kuzatuvi paneli «Sandık Radarı PRO» (GitHub Pages; /firsat/ va /live/ sahifalari): radar, daromad kalkulyatori (tangalar → chegirmalar → sof TL), hisoblar, agentliklar, sandiq/konvert/portal kuzatuvi (ortga hisob, QR, ommaviy qo'shish, zaxira nusxa), Actions skaneri (tiktok-live-connector), ntfy bildirishnomalari, lokal Docker stegi, telefondan kiritish va Electron ilovasi.",
+    "ku": "Panela şopandina sandiq û dahatê 'Sandık Radarı PRO' ji bo weşanerên TikTok LIVE (GitHub Pages; rûpelên /firsat/ û /live/): radar, hesabkerê dahatê (coin → birrîn → TL ya saf), hesab, ajans, şopandina sandiq/zarf/portal (hejmarina berevajî, QR, zêdekirina komî, kopiya yedek), skanera Actions (tiktok-live-connector), agahdariyên ntfy, steka Docker a herêmî, têxistina telefonê û sepana Electron.",
+    "ar": "لوحة تتبع الصناديق والإيرادات 'Sandık Radarı PRO' لناشري TikTok LIVE (GitHub Pages؛ صفحتا /firsat/ و/live/ الفرعيتان): رادار، حاسبة إيرادات (عملات → خصومات → صافي ليرة)، حسابات، وكالات، تتبع الصناديق/الأظرف/البوابات (عد تنازلي، QR، إضافة جماعية، نسخ احتياطي)، ماسح Actions (tiktok-live-connector)، إشعارات ntfy، حزمة Docker محلية، إدخال من الهاتف وتطبيق Electron.",
+    "fa": "پنل ردیابی صندوق و درآمد «Sandık Radarı PRO» برای پخش‌کنندگان TikTok LIVE (GitHub Pages؛ زیرصفحه‌های /firsat/ و /live/): رادار، ماشین‌حساب درآمد (سکه → کسر → لیر خالص)، حساب‌ها، آژانس‌ها، ردیابی صندوق/پاکت/پورتال (شمارش معکوس، QR، افزودن گروهی، پشتیبان‌گیری)، اسکنر Actions (tiktok-live-connector)، اعلان‌های ntfy، پشته Docker محلی، ورود از تلفن و برنامه Electron.",
+    "ur": "TikTok LIVE تخلیق کاروں کے لیے صندوق اور آمدنی ٹریکنگ پینل 'Sandık Radarı PRO' (GitHub Pages؛ /firsat/ اور /live/ ذیلی صفحات): ریڈار، آمدنی کیلکولیٹر (سکے → کٹوتیاں → خالص TL)، اکاؤنٹس، ایجنسیاں، صندوق/لفافہ/پورٹل ٹریکنگ (الٹی گنتی، QR، بلک شامل، بیک اپ)، Actions اسکینر (tiktok-live-connector)، ntfy اطلاعات، مقامی Docker اسٹیک، فون سے ان پٹ اور Electron ایپ۔",
+    "he": "פאנל מעקב אחר תיבות והכנסות 'Sandık Radarı PRO' ליוצרי TikTok LIVE (GitHub Pages; דפי משנה /firsat/ ו-/live/): רדאר, מחשבון הכנסות (מטבעות → ניכויים → לירות נטו), חשבונות, סוכנויות, מעקב אחר תיבות/מעטפות/פורטלים (ספירה לאחור, QR, הוספה מרובה, גיבוי), סורק Actions (tiktok-live-connector), התראות ntfy, מחסנית Docker מקומית, הזנה מהטלפון ואפליקציית Electron."
+   }
   },
   {
    "name": "AoT-PNASF",
@@ -297,7 +341,20 @@
     49,
     83,
     59
-   ]
+   ],
+   "i18n": {
+    "tr": "Albion Online oyunu için Türkçe araç seti ve yapay zekâ akışı: gerçek zamanlı pazar fiyatları (AODP; EU/US/Asia, 11 lokasyon), fiyat geçmişi grafikleri, flip ve arbitraj, üretim/rafine/çiftlik kâr hesaplayıcıları, build kütüphanesi ve yapıcı, oyuncu ve lonca profilleri, kill feed, savaş arşivi, PvP akışı, zon haritaları, 9 dil desteği, 8 tema ve Gemini yapay zekâ rehberi. GitHub Pages ve masaüstü (Electron/Tauri) sürümleri vardır.",
+    "en": "Turkish toolset and AI feed for Albion Online: real-time market prices (AODP; EU/US/Asia, 11 locations), price-history charts, flip and arbitrage, crafting/refining/farming profit calculators, build library and maker, player and guild profiles, kill feed, battle archive, PvP feed, zone maps, 9-language support, 8 themes and a Gemini AI guide. Has GitHub Pages and desktop (Electron/Tauri) versions.",
+    "ru": "Турецкий набор инструментов и ИИ-лента для Albion Online: цены рынка в реальном времени (AODP; EU/US/Asia, 11 локаций), графики истории цен, флип и арбитраж, калькуляторы прибыли крафта/переработки/фермерства, библиотека и конструктор билдов, профили игроков и гильдий, kill feed, архив боёв, PvP-лента, карты зон, поддержка 9 языков, 8 тем и ИИ-гид Gemini. Есть версии для GitHub Pages и рабочего стола (Electron/Tauri).",
+    "az": "Albion Online oyunu üçün türk alətlər dəsti və süni intellekt axını: real vaxt bazar qiymətləri (AODP; EU/US/Asia, 11 məkan), qiymət tarixçəsi qrafikləri, flip və arbitraj, istehsal/emal/ferma mənfəət kalkulyatorları, build kitabxanası və konstruktoru, oyunçu və lonca profilləri, kill feed, döyüş arxivi, PvP axını, zona xəritələri, 9 dil dəstəyi, 8 tema və Gemini süni intellekt bələdçisi. GitHub Pages və masaüstü (Electron/Tauri) versiyaları var.",
+    "kk": "Albion Online ойынына арналған түрік құралдар жиынтығы және жасанды интеллект ағыны: нақты уақыттағы нарық бағалары (AODP; EU/US/Asia, 11 орын), бағалар тарихы графиктері, флип және арбитраж, өндіріс/өңдеу/ферма пайда калькуляторлары, билд кітапханасы және конструкторы, ойыншы және гильдия профильдері, kill feed, шайқас мұрағаты, PvP ағыны, аймақ карталары, 9 тілді қолдау, 8 тақырып және Gemini жасанды интеллект нұсқаулығы. GitHub Pages және жұмыс үстелі (Electron/Tauri) нұсқалары бар.",
+    "uz": "Albion Online o'yini uchun turk asboblar to'plami va sun'iy intellekt oqimi: real vaqt bozor narxlari (AODP; EU/US/Asia, 11 manzil), narxlar tarixi grafiklari, flip va arbitraj, ishlab chiqarish/qayta ishlash/ferma foyda kalkulyatorlari, build kutubxonasi va konstruktori, o'yinchi va gildiya profillari, kill feed, jang arxivi, PvP oqimi, zona xaritasi, 9 tilli qo'llab-quvvatlash, 8 tema va Gemini sun'iy intellekt qo'llanmasi. GitHub Pages va ish stoli (Electron/Tauri) versiyalari mavjud.",
+    "ku": "Komeka amûrên tirkî û herika AI ji bo lîstika Albion Online: bihayên bazarê yên dem-rast (AODP; EU/US/Asia, 11 cih), grafîkên dîroka bihayê, flip û arbitraj, hesabkerên qezenca çêkirin/rafîne/çandiniyê, pirtûkxaneya build û çêker, profîlên lîstikvan û lonca, kill feed, arşîva şer, herika PvP, nexşeyên zonê, piştgiriya 9 zimanan, 8 tema û rêberek AI ya Gemini. Guhertoyên GitHub Pages û masaüstü (Electron/Tauri) hene.",
+    "ar": "مجموعة أدوات تركية وخلاصة ذكاء اصطناعي للعبة Albion Online: أسعار سوق فورية (AODP؛ EU/US/Asia، 11 موقعًا)، رسوم تاريخ الأسعار، المضاربة والمراجحة، حاسبات ربح التصنيع/التكرير/المزرعة، مكتبة البناء وصانعه، ملفات اللاعبين والنقابات، خلاصة القتلى، أرشيف المعارك، خلاصة PvP، خرائط المناطق، دعم 9 لغات، 8 سمات ودليل ذكاء اصطناعي Gemini. توجد إصدارات GitHub Pages وسطح المكتب (Electron/Tauri).",
+    "fa": "مجموعه ابزار ترکی و فید هوش مصنوعی برای بازی Albion Online: قیمت‌های لحظه‌ای بازار (AODP؛ EU/US/Asia، ۱۱ مکان)، نمودارهای تاریخچه قیمت، فلیپ و آربیتراژ، ماشین‌حساب‌های سود ساخت/پالایش/کشاورزی، کتابخانه و سازنده بیلد، پروفایل بازیکنان و گیلدها، فید کشته‌ها، بایگانی نبردها، فید PvP، نقشه‌های زون، پشتیبانی از ۹ زبان، ۸ تم و راهنمای هوش مصنوعی Gemini. نسخه‌های GitHub Pages و دسکتاپ (Electron/Tauri) دارد.",
+    "ur": "Albion Online گیم کے لیے ترک ٹول سیٹ اور AI فیڈ: ریئل ٹائم مارکیٹ قیمتیں (AODP؛ EU/US/Asia، 11 مقامات)، قیمت کی تاریخ کے چارٹس، فلپ اور آربیٹریج، کرافٹنگ/ریفائننگ/فارمنگ منافع کیلکولیٹرز، بلڈ لائبریری اور میکر، کھلاڑی اور گلڈ پروفائلز، کل فیڈ، جنگی آرکائیو، PvP فیڈ، زون میپس، 9 زبانوں کی سپورٹ، 8 تھیمز اور Gemini AI گائیڈ۔ GitHub Pages اور ڈیسک ٹاپ (Electron/Tauri) ورژنز موجود ہیں۔",
+    "he": "ערכת כלים טורקית ופיד בינה מלאכותית למשחק Albion Online: מחירי שוק בזמן אמת (AODP; EU/US/Asia, 11 מיקומים), גרפי היסטוריית מחירים, פליפ וארביטראז', מחשבוני רווח ליצירה/זיקוק/חקלאות, ספריית בילדים ובונה, פרופילי שחקנים וגילדות, פיד הריגות, ארכיון קרבות, פיד PvP, מפות אזורים, תמיכה ב-9 שפות, 8 ערכות נושא ומדריך בינה מלאכותית Gemini. קיימות גרסאות GitHub Pages ושולחן עבודה (Electron/Tauri)."
+   }
   },
   {
    "name": "ArenaSag",
@@ -347,14 +404,6 @@
       "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
      },
      {
-      "name": "ArenaRadar-Setup.exe",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup.exe",
-      "size": 24415325,
-      "downloads": 0,
-      "os": "windows",
-      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
-     },
-     {
       "name": "ArenaRadar-windows.zip",
       "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-windows.zip",
       "size": 36393139,
@@ -399,7 +448,20 @@
     0,
     0,
     0
-   ]
+   ],
+   "i18n": {
+    "tr": "TikTok LIVE ajans radarı 'Arena Live OS': 10 dakikada bir Actions taraması GitHub Pages'e (yayınlar, sandık radarı, OBS overlay) yazar; otomatik güncellemeli Windows bildirici. Tam panel: canlı stüdyo, hesap/ajans/gelir CSV, sohbet botu ve uyarılar, yapay zekâ koçu (isteğe bağlı OpenAI) ve yerel ajan.",
+    "en": "TikTok LIVE agency radar 'Arena Live OS': an Actions scan every 10 minutes writes to GitHub Pages (streams, loot box radar, OBS overlay); Windows notifier with auto-update. Full panel: live studio, accounts/agencies/income CSV, chat bot and alerts, AI coach (optional OpenAI) and a local agent.",
+    "ru": "Радар агентств TikTok LIVE «Arena Live OS»: сканирование Actions каждые 10 минут записывает данные на GitHub Pages (трансляции, радар сундуков, OBS overlay); уведомления для Windows с автообновлением. Полная панель: живая студия, CSV аккаунтов/агентств/дохода, чат-бот и оповещения, ИИ-тренер (опционально OpenAI) и локальный агент.",
+    "az": "TikTok LIVE agentlik radarı 'Arena Live OS': 10 dəqiqədən bir Actions skanı GitHub Pages-ə (yayımlar, sandıq radarı, OBS overlay) yazır; avtomatik yeniləməli Windows bildiricisi. Tam panel: canlı studiya, hesab/agentlik/gəlir CSV, çat botu və xəbərdarlıqlar, süni intellekt məşqçisi (isteğe bağlı OpenAI) və yerli agent.",
+    "kk": "TikTok LIVE агенттік радар «Arena Live OS»: 10 минут сайын Actions сканері GitHub Pages-ке (трансляциялар, сандық радар, OBS overlay) жазады; автожаңартылатын Windows хабарландыруы. Толық панель: тікелей студия, шот/агенттік/кіріс CSV, чат-бот және ескертулер, жасанды интеллект жаттықтырушысы (міндетті емес OpenAI) және жергілікті агент.",
+    "uz": "TikTok LIVE agentlik radari «Arena Live OS»: har 10 daqiqada Actions skaneri GitHub Pages'ga (jonli efirlar, sandiq radari, OBS overlay) yozadi; avtomatik yangilanadigan Windows bildirishnomasi. To'liq panel: jonli studiya, hisob/agentlik/daromad CSV, chat bot va ogohlantirishlar, sun'iy intellekt murabbiyi (ixtiyoriy OpenAI) va lokal agent.",
+    "ku": "Radara ajansa TikTok LIVE 'Arena Live OS': skaneke Actions her 10 deqîqan li GitHub Pages dinivîse (weşan, radara sandiqê, OBS overlay); agahdarkera Windows bi nûkirina otomatîk. Panela tam: stûdyoya zindî, CSV ya hesab/ajans/dahatê, botê sohbetê û hişyarî, rahênerê AI (OpenAI ya bijartî) û ajanekî herêmî.",
+    "ar": "رادار وكالات TikTok LIVE 'Arena Live OS': مسح Actions كل 10 دقائق يكتب إلى GitHub Pages (البثوث، رادار الصناديق، OBS overlay)؛ منبّه Windows بتحديث تلقائي. لوحة كاملة: استوديو مباشر، CSV للحسابات/الوكالات/الإيرادات، بوت محادثة وتنبيهات، مدرب ذكاء اصطناعي (OpenAI اختياري) ووكيل محلي.",
+    "fa": "رادار آژانس‌های TikTok LIVE «Arena Live OS»: اسکن Actions هر ۱۰ دقیقه در GitHub Pages می‌نویسد (پخش‌ها، رادار صندوق، OBS overlay)؛ اعلان‌گر Windows با به‌روزرسانی خودکار. پنل کامل: استودیوی زنده، CSV حساب‌ها/آژانس‌ها/درآمد، ربات چت و هشدارها، مربی هوش مصنوعی (OpenAI اختیاری) و عامل محلی.",
+    "ur": "TikTok LIVE ایجنسی ریڈار 'Arena Live OS': ہر 10 منٹ میں Actions اسکین GitHub Pages پر لکھتا ہے (اسٹریمز، صندوق ریڈار، OBS overlay)؛ خودکار اپ ڈیٹ کے ساتھ Windows نوٹیفائر۔ مکمل پینل: لائیو اسٹوڈیو، اکاؤنٹس/ایجنسیاں/آمدنی CSV، چیٹ بوٹ اور الرٹس، AI کوچ (اختیاری OpenAI) اور مقامی ایجنٹ۔",
+    "he": "רדאר סוכנויות TikTok LIVE 'Arena Live OS': סריקת Actions כל 10 דקות כותבת ל-GitHub Pages (שידורים, רדאר תיבות, OBS overlay); מתריע Windows עם עדכון אוטומטי. פאנל מלא: אולפן חי, CSV של חשבונות/סוכנויות/הכנסות, בוט צ'אט והתראות, מאמן בינה מלאכותית (OpenAI אופציונלי) וסוכן מקומי."
+   }
   },
   {
    "name": "ArenaSol",
@@ -501,7 +563,20 @@
     15,
     22,
     12
-   ]
+   ],
+   "i18n": {
+    "tr": "TikTok LIVE ajans radarı 'Arena Live OS': canlı stüdyo, radar, sandık radarı (16 sekme, QR), 123 bölge taraması (anahtar gerekir), yayın açıp bildiren ajan (jeton toplamaz), overlay kütüphanesi, Windows kurulumu ve yardım.",
+    "en": "TikTok LIVE agency radar 'Arena Live OS': live studio, radar, loot box radar (16 tabs, QR), 123-region scan (needs a key), an agent that opens the stream and notifies (never collects coins), overlay library, Windows installer and help.",
+    "ru": "Радар агентств TikTok LIVE «Arena Live OS»: живая студия, радар, радар сундуков (16 вкладок, QR), сканирование 123 регионов (нужен ключ), агент, открывающий трансляцию и уведомляющий (монеты не собирает), библиотека оверлеев, установщик для Windows и справка.",
+    "az": "TikTok LIVE agentlik radarı 'Arena Live OS': canlı studiya, radar, sandıq radarı (16 sekme, QR), 123 region skanı (açar lazımdır), yayımı açıb xəbərdar edən agent (jeton toplamır), overlay kitabxanası, Windows quraşdırıcısı və kömək.",
+    "kk": "TikTok LIVE агенттік радар «Arena Live OS»: тікелей студия, радар, сандық радар (16 қойынды, QR), 123 өңір сканері (кілт қажет), трансляцияны ашып хабарлайтын агент (монета жинамайды), оверлей кітапханасы, Windows орнатушысы және көмек.",
+    "uz": "TikTok LIVE agentlik radari «Arena Live OS»: jonli studiya, radar, sandiq radari (16 tab, QR), 123 mintaqa skaneri (kalit kerak), efirni ochib xabar beradigan agent (tanga yig'maydi), overlay kutubxonasi, Windows o'rnatuvchisi va yordam.",
+    "ku": "Radara ajansa TikTok LIVE 'Arena Live OS': stûdyoya zindî, radar, radara sandiqê (16 tab, QR), skana 123 herêmî (kilît lazim e), ajanê weşanê vedike û agahdar dike (coin nagire), pirtûkxaneya overlay, sazkerê Windows û alîkarî.",
+    "ar": "رادار وكالات TikTok LIVE 'Arena Live OS': استوديو مباشر، رادار، رادار صناديق (16 علامة تبويب، QR)، مسح 123 منطقة (يتطلب مفتاحًا)، وكيل يفتح البث وينبّه (لا يجمع العملات أبدًا)، مكتبة overlays، منصّب Windows ومساعدة.",
+    "fa": "رادار آژانس‌های TikTok LIVE «Arena Live OS»: استودیوی زنده، رادار، رادار صندوق (۱۶ زبانه، QR)، اسکن ۱۲۳ منطقه (نیازمند کلید)، عاملی که پخش را باز می‌کند و اطلاع می‌دهد (هرگز سکه جمع نمی‌کند)، کتابخانه overlay، نصب‌کننده Windows و راهنما.",
+    "ur": "TikTok LIVE ایجنسی ریڈار 'Arena Live OS': لائیو اسٹوڈیو، ریڈار، صندوق ریڈار (16 ٹیبز، QR)، 123 علاقوں کا اسکین (کلید چاہیے)، اسٹریم کھولنے اور اطلاع دینے والا ایجنٹ (سکے کبھی نہیں جمع کرتا)، overlay لائبریری، Windows انسٹالر اور مدد۔",
+    "he": "רדאר סוכנויות TikTok LIVE 'Arena Live OS': אולפן חי, רדאר, רדאר תיבות (16 לשוניות, QR), סריקת 123 אזורים (נדרש מפתח), סוכן שפותח את השידור ומתריע (לעולם לא אוסף מטבעות), ספריית overlay, מתקין Windows ועזרה."
+   }
   },
   {
    "name": "AtikViewer",
@@ -578,7 +653,20 @@
     0,
     0,
     0
-   ]
+   ],
+   "i18n": {
+    "tr": "Radyoloji görüntüleme uygulaması: DICOM, EKG/SR/PDF, MPR, CT kanama ve nodül aday tespiti, göğüs röntgeni yapay zekâsı, raporlama, PACS, HIS siparişleri ve denetim kaydı. AtikViewer0'ın kardeş sürümüdür; daha yeni sürümde göğüs röntgeni yapay zekâsı ve güncelleme bildirimi bulunur.",
+    "en": "Radiology imaging application: DICOM, ECG/SR/PDF, MPR, CT haemorrhage and nodule candidate detection, chest X-ray AI, reporting, PACS, HIS orders and audit log. Sibling of AtikViewer0; the newer version adds chest X-ray AI and an update notice.",
+    "ru": "Приложение для просмотра радиологических изображений: DICOM, ЭКГ/SR/PDF, MPR, выявление кандидатов на кровоизлияние и узелки на КТ, ИИ для рентгенографии грудной клетки, отчёты, PACS, заказы HIS и журнал аудита. Парный проект AtikViewer0; в более новой версии добавлены ИИ для рентгенографии грудной клетки и уведомление об обновлении.",
+    "az": "Radiologiya görüntüləmə tətbiqi: DICOM, EKG/SR/PDF, MPR, CT qanaxma və düyün namizədi aşkarlanması, döş qəfəsi rentgeni süni intellekti, hesabat, PACS, HIS sifarişləri və audit jurnalı. AtikViewer0-ın qardaş sürümüdür; daha yeni sürümdə döş qəfəsi rentgeni süni intellekti və yeniləmə bildirişi var.",
+    "kk": "Радиология кескіндерін көру қосымшасы: DICOM, ЭКГ/SR/PDF, MPR, КТ-да қан құйылу және түйін үміткерлерін анықтау, кеуде рентгені жасанды интеллекті, есеп беру, PACS, HIS тапсырыстары және аудит журналы. AtikViewer0-дың бауырлас нұсқасы; жаңа нұсқада кеуде рентгені жасанды интеллекті және жаңарту туралы хабарлама бар.",
+    "uz": "Radiologiya tasvirlarini ko'rish ilovasi: DICOM, EKG/SR/PDF, MPR, KT qon ketishi va tugun nomzodlarini aniqlash, ko'krak rentgeni sun'iy intellekti, hisobot, PACS, HIS buyurtmalari va audit jurnali. AtikViewer0 ning qardosh versiyasi; yangi versiyada ko'krak rentgeni sun'iy intellekti va yangilanish eslatmasi mavjud.",
+    "ku": "Sepana temaşekirina radyolojiyê: DICOM, EKG/SR/PDF, MPR, tespîtkirina berendam û girêkê li ser CT, AI ya röntgenê singê, rapor, PACS, fermanên HIS û tomara denetimê. Xwişkê AtikViewer0 e; di versiyona nûtir de AI ya röntgenê singê û agahdariya nûkirinê heye.",
+    "ar": "تطبيق عرض صور الأشعة: DICOM، تخطيط القلب/SR/PDF، MPR، اكتشاف مرشحي النزيف والعقيدات في CT، ذكاء أشعة الصدر، التقارير، PACS، طلبات HIS وسجل التدقيق. شقيق AtikViewer0؛ الإصدار الأحدث يضيف ذكاء أشعة الصدر وإشعار التحديث.",
+    "fa": "برنامه مشاهده تصاویر رادیولوژی: DICOM، ECG/SR/PDF، MPR، تشخیص نامزدهای خونریزی و ندول در CT، هوش مصنوعی رادیوگرافی قفسه سینه، گزارش، PACS، سفارش‌های HIS و گزارش حسابرسی. خواهر AtikViewer0 است؛ نسخه جدیدتر هوش مصنوعی رادیوگرافی قفسه سینه و اعلان به‌روزرسانی را اضافه می‌کند.",
+    "ur": "ریڈیولوجی امیجنگ ایپ: DICOM، ECG/SR/PDF، MPR، CT خون بہاؤ اور نوڈول امیدواروں کی شناخت، سینے کے ایکس رے AI، رپورٹنگ، PACS، HIS آرڈرز اور آڈٹ لاگ۔ AtikViewer0 کا بھائی ورژن؛ نئے ورژن میں سینے کے ایکس رے AI اور اپ ڈیٹ نوٹس شامل ہے۔",
+    "he": "אפליקציית הדמיה רדיולוגית: DICOM, ECG/SR/PDF, MPR, זיהוי מועמדים לדימום וגושים ב-CT, בינה מלאכותית לצילום חזה, דיווח, PACS, הזמנות HIS ויומן ביקורת. גרסת האחות של AtikViewer0; הגרסה החדשה יותר מוסיפה בינה מלאכותית לצילום חזה והודעת עדכון."
+   }
   },
   {
    "name": "ArenaViewer",
@@ -621,7 +709,20 @@
     124,
     82,
     23
-   ]
+   ],
+   "i18n": {
+    "tr": "Araştırma ve gösterim amaçlı radyoloji iş istasyonu (klinik kullanım için değil): DICOM görüntüleme, MPR/MIP, asma protokolleri, 3D STL, segmentasyon, RECIST, yerel MONAI akciğer nodülü yapay zekâsı, kalsiyum skoru, inme perfüzyonu, PET SUV, füzyon, önceki görüntüyle karşılaştırma, raporlama ve onay, sesli yazdırma, kritik uyarılar, PACS (DICOMweb/DIMSE), hasta CD'si, kimliksizleştirme, paylaşım, kohortlar, akran incelemesi, doz ve FHIR ile KVKK denetimi. Docker, Windows, Linux ve macOS'ta çalışır.",
+    "en": "Research and demonstration radiology workstation (not for clinical use): DICOM viewing, MPR/MIP, hanging protocols, 3D STL, segmentation, RECIST, local MONAI lung-nodule AI, calcium score, stroke perfusion, PET SUV, fusion, prior comparison, reporting and approval, dictation, critical alerts, PACS (DICOMweb/DIMSE), patient CD, de-identification, sharing, cohorts, peer review, dose and FHIR with KVKK audit. Runs on Docker, Windows, Linux and macOS.",
+    "ru": "Радиологическая рабочая станция для исследований и демонстрации (не для клинического применения): просмотр DICOM, MPR/MIP, протоколы раскладки, 3D STL, сегментация, RECIST, локальный ИИ MONAI для лёгочных узелков, кальциевый индекс, перфузия при инсульте, PET SUV, слияние, сравнение с предыдущими снимками, отчёты и утверждение, диктовка, критические оповещения, PACS (DICOMweb/DIMSE), CD пациента, деидентификация, обмен, когорты, рецензирование, доза и FHIR с аудитом KVKK. Работает в Docker, Windows, Linux и macOS.",
+    "az": "Tədqiqat və nümayiş məqsədli radiologiya iş stansiyası (klinik istifadə üçün deyil): DICOM görüntüləmə, MPR/MIP, asma protokolları, 3D STL, seqmentasiya, RECIST, yerli MONAI ağciyər düyünü süni intellekti, kalsium skoru, insult perfuziyası, PET SUV, füzyon, əvvəlki görüntülərlə müqayisə, hesabat və təsdiq, səsli yazdırma, kritik xəbərdarlıqlar, PACS (DICOMweb/DIMSE), xəstə CD-si, şəxsiyyətsizləşdirmə, paylaşma, kohortlar, həmkar baxışı, doza və FHIR ilə KVKK auditi. Docker, Windows, Linux və macOS-da işləyir.",
+    "kk": "Зерттеу және көрсету мақсатындағы радиология жұмыс станциясы (клиникалық қолдануға арналмаған): DICOM көру, MPR/MIP, іліну хаттамалары, 3D STL, сегментация, RECIST, жергілікті MONAI өкпе түйіні жасанды интеллекті, кальций индексі, инсульт перфузиясы, PET SUV, біріктіру, бұрынғы суреттермен салыстыру, есеп беру және бекіту, диктовка, сыни ескертулер, PACS (DICOMweb/DIMSE), науқас CD-і, сәйкестендіруді жою, бөлісу, когорталар, сараптама, доза және FHIR, KVKK аудиті. Docker, Windows, Linux және macOS-та жұмыс істейді.",
+    "uz": "Tadqiqot va namoyish uchun radiologiya ish stansiyasi (klinik foydalanish uchun emas): DICOM ko'rish, MPR/MIP, osish protokollari, 3D STL, segmentatsiya, RECIST, lokal MONAI o'pka tuguni sun'iy intellekti, kalsiy indeksi, insult perfuziyasi, PET SUV, fyuziya, oldingi tasvirlar bilan taqqoslash, hisobot va tasdiqlash, diktant, kritik ogohlantirishlar, PACS (DICOMweb/DIMSE), bemor CD-si, shaxsiylashtirishni olib tashlash, ulashish, kohortalar, hamkasblar ekspertizasi, doza va FHIR, KVKK auditi. Docker, Windows, Linux va macOS'da ishlaydi.",
+    "ku": "Îstasyona karê radyolojiyê ji bo lêkolîn û nîşandanê (ne ji bo bikaranîna klînîkî): temaşekirina DICOM, MPR/MIP, protokolên daliqandinê, 3D STL, segmentasyon, RECIST, AI ya MONAI ya herêmî ji bo girêka pişikê, skora kalsiyûmê, perfüzyona felcê, PET SUV, fûzyon, berawirdkirina bi wêneyên berê, rapor û pejirandin, dîktasyon, hişyariyên krîtîk, PACS (DICOMweb/DIMSE), CD ya nexweş, bêşexsiyetkirin, parvekirin, kohort, nirxandina hevkar, doz û FHIR bi denetimê KVKK. Li ser Docker, Windows, Linux û macOS dixebite.",
+    "ar": "محطة عمل أشعة لأغراض البحث والعرض (ليست للاستخدام السريري): عرض DICOM، MPR/MIP، بروتوكولات التعليق، 3D STL، التجزئة، RECIST، ذكاء MONAI المحلي لعقيدات الرئة، درجة الكالسيوم، تروية السكتة، PET SUV، الدمج، المقارنة مع الصور السابقة، التقارير والاعتماد، الإملاء، التنبيهات الحرجة، PACS (DICOMweb/DIMSE)، قرص المريض، إزالة الهوية، المشاركة، الأفواج، مراجعة الأقران، الجرعة وFHIR مع تدقيق KVKK. يعمل على Docker وWindows وLinux وmacOS.",
+    "fa": "ایستگاه کاری رادیولوژی برای تحقیق و نمایش (نه برای استفاده بالینی): مشاهده DICOM، MPR/MIP، پروتکل‌های آویزان، 3D STL، قطعه‌بندی، RECIST، هوش مصنوعی محلی MONAI برای ندول‌های ریوی، امتیاز کلسیم، پرفیوژن سکته، PET SUV، فیوژن، مقایسه با تصاویر قبلی، گزارش و تأیید، دیکته، هشدارهای بحرانی، PACS (DICOMweb/DIMSE)، CD بیمار، ناشناس‌سازی، اشتراک‌گذاری، کوهورت‌ها، داوری همتا، دوز و FHIR با حسابرسی KVKK. روی Docker، Windows، Linux و macOS اجرا می‌شود.",
+    "ur": "تحقیق اور مظاہرے کے لیے ریڈیولوجی ورک اسٹیشن (کلینیکل استعمال کے لیے نہیں): DICOM دیکھنا، MPR/MIP، ہینگنگ پروٹوکولز، 3D STL، سیگمنٹیشن، RECIST، لوکل MONAI پھیپھڑوں کے نوڈول AI، کیلشیم اسکور، اسٹروک پرفیوژن، PET SUV، فیوژن، پچھلی تصاویر سے موازنہ، رپورٹنگ اور منظوری، ڈکٹیشن، اہم الرٹس، PACS (DICOMweb/DIMSE)، مریض CD، ڈی آئیڈنٹیفیکیشن، شیئرنگ، کوہورٹس، پیر ریویو، خوراک اور FHIR، KVKK آڈٹ کے ساتھ۔ Docker، Windows، Linux اور macOS پر چلتا ہے۔",
+    "he": "תחנת עבודה לרדיולוגיה למחקר והדגמה (לא לשימוש קליני): צפייה ב-DICOM, MPR/MIP, פרוטוקולי תלייה, 3D STL, סגמנטציה, RECIST, בינה מלאכותית מקומית MONAI לגושי ריאה, ציון סידן, פרפוזיה של שבץ, PET SUV, פיוז'ן, השוואה לתמונות קודמות, דיווח ואישור, הכתבה, התראות קריטיות, PACS (DICOMweb/DIMSE), תקליטור מטופל, הסרת זיהוי, שיתוף, קבוצות, ביקורת עמיתים, מינון ו-FHIR עם ביקורת KVKK. פועל ב-Docker, Windows, Linux ו-macOS."
+   }
   },
   {
    "name": "TikTokV1",
@@ -658,7 +759,20 @@
     243,
     502,
     211
-   ]
+   ],
+   "i18n": {
+    "tr": "Daha sade sandık radarı: tarayıcı, statik panel, Windows yerel sunucusu, jeton/kişi oranı ve 4 saatte bir Actions taraması.",
+    "en": "A simpler loot box radar: scanner, static panel, Windows local server, coin-per-person ratio and an Actions scan every 4 hours.",
+    "ru": "Упрощённый радар сундуков: сканер, статическая панель, локальный сервер для Windows, соотношение монет на человека и сканирование Actions каждые 4 часа.",
+    "az": "Daha sadə sandıq radarı: skaner, statik panel, Windows yerli serveri, jeton/şəxs nisbəti və 4 saatda bir Actions skanı.",
+    "kk": "Ықшамдалған сандық радар: сканер, статикалық панель, Windows жергілікті сервері, адам басына монета қатынасы және 4 сағат сайын Actions сканері.",
+    "uz": "Soddalashtirilgan sandiq radari: skaner, statik panel, Windows lokal serveri, kishi boshiga tanga nisbati va har 4 soatda Actions skaneri.",
+    "ku": "Radara sandiqê ya sade: skaner, panela statîk, serverê herêmî yê Windows, rêjeya coin/kes û skaneke Actions her 4 saetan.",
+    "ar": "رادار صناديق أبسط: ماسح، لوحة ثابتة، خادم محلي لـ Windows، نسبة العملات لكل شخص ومسح Actions كل 4 ساعات.",
+    "fa": "رادار صندوق ساده‌تر: اسکنر، پنل ثابت، سرور محلی Windows، نسبت سکه به نفر و اسکن Actions هر ۴ ساعت.",
+    "ur": "آسان صندوق ریڈار: اسکینر، اسٹیٹک پینل، Windows مقامی سرور، فی شخص سکے کا تناسب اور ہر 4 گھنٹے میں Actions اسکین۔",
+    "he": "רדאר תיבות פשוט יותר: סורק, פאנל סטטי, שרת מקומי ל-Windows, יחס מטבעות לאדם וסריקת Actions כל 4 שעות."
+   }
   },
   {
    "name": "AtikViewer0",
@@ -699,7 +813,20 @@
     0,
     0,
     0
-   ]
+   ],
+   "i18n": {
+    "tr": "Radyoloji görüntüleme uygulaması: DICOM, EKG/SR/PDF, MPR, CT kanama ve nodül aday tespiti, raporlama, PACS, HIS siparişleri ve denetim kaydı. AtikViewer'ın daha eski kardeş sürümüdür.",
+    "en": "Radiology imaging application: DICOM, ECG/SR/PDF, MPR, CT haemorrhage and nodule candidate detection, reporting, PACS, HIS orders and audit log. The older sibling of AtikViewer.",
+    "ru": "Приложение для просмотра радиологических изображений: DICOM, ЭКГ/SR/PDF, MPR, выявление кандидатов на кровоизлияние и узелки на КТ, отчёты, PACS, заказы HIS и журнал аудита. Более ранний парный проект AtikViewer.",
+    "az": "Radiologiya görüntüləmə tətbiqi: DICOM, EKG/SR/PDF, MPR, CT qanaxma və düyün namizədi aşkarlanması, hesabat, PACS, HIS sifarişləri və audit jurnalı. AtikViewer-ın daha köhnə qardaş sürümüdür.",
+    "kk": "Радиология кескіндерін көру қосымшасы: DICOM, ЭКГ/SR/PDF, MPR, КТ-да қан құйылу және түйін үміткерлерін анықтау, есеп беру, PACS, HIS тапсырыстары және аудит журналы. AtikViewer-дың бұрынғы бауырлас нұсқасы.",
+    "uz": "Radiologiya tasvirlarini ko'rish ilovasi: DICOM, EKG/SR/PDF, MPR, KT qon ketishi va tugun nomzodlarini aniqlash, hisobot, PACS, HIS buyurtmalari va audit jurnali. AtikViewer ning eski qardosh versiyasi.",
+    "ku": "Sepana temaşekirina radyolojiyê: DICOM, EKG/SR/PDF, MPR, tespîtkirina berendam û girêkê li ser CT, rapor, PACS, fermanên HIS û tomara denetimê. Xwişkê kevn ê AtikViewer e.",
+    "ar": "تطبيق عرض صور الأشعة: DICOM، تخطيط القلب/SR/PDF، MPR، اكتشاف مرشحي النزيف والعقيدات في CT، التقارير، PACS، طلبات HIS وسجل التدقيق. الشقيق الأقدم لـ AtikViewer.",
+    "fa": "برنامه مشاهده تصاویر رادیولوژی: DICOM، ECG/SR/PDF، MPR، تشخیص نامزدهای خونریزی و ندول در CT، گزارش، PACS، سفارش‌های HIS و گزارش حسابرسی. خواهر قدیمی‌تر AtikViewer است.",
+    "ur": "ریڈیولوجی امیجنگ ایپ: DICOM، ECG/SR/PDF، MPR، CT خون بہاؤ اور نوڈول امیدواروں کی شناخت، رپورٹنگ، PACS، HIS آرڈرز اور آڈٹ لاگ۔ AtikViewer کا پرانا بھائی ورژن۔",
+    "he": "אפליקציית הדמיה רדיולוגית: DICOM, ECG/SR/PDF, MPR, זיהוי מועמדים לדימום וגושים ב-CT, דיווח, PACS, הזמנות HIS ויומן ביקורת. גרסת האחות הישנה יותר של AtikViewer."
+   }
   },
   {
    "name": "Personel26",
@@ -804,7 +931,20 @@
     44,
     25,
     29
-   ]
+   ],
+   "i18n": {
+    "tr": "Hastane ve kurumlar için nöbet çizelgesi ve puantaj yönetim sistemi. Next.js ve PostgreSQL tabanlıdır; Windows kurulum paketi (Electron) ya da GitHub Pages üzerinde tarayıcıda (PGlite) çalışır. Nöbet çizelgesi, puantaj, bordro (vergi, SGK, BES, fazla mesai), vardiya şablonları, personel yönetimi (Excel içe aktarma, TC maskeleme), 9 izin türü ve 3 aşamalı onay, takas talepleri, adalet analizi (Gini katsayısı), iş hukuku uyarıları (11 saat dinlenme, 45/40 saat hafta, gece limitleri), duyurular, yedekleme ve yardım içerir. Otomatik net saat, hafta sonu ×1,5 ve resmî tatil ×2 çarpanları, dönem kilidi, imzalı Excel/CSV/PDF çıktısı ve şifresiz /personel sorgulama sunar.",
+    "en": "Duty roster and timesheet management system for hospitals and institutions. Built on Next.js and PostgreSQL; runs as a Windows installer (Electron) or in the browser on GitHub Pages (PGlite). Includes duty chart, timesheet, payroll (taxes, SGK, BES, overtime), shift templates, personnel management (Excel import, TC masking), 9 leave types with 3-stage approval, swap requests, fairness analysis (Gini coefficient), labour-law warnings (11-hour rest, 45/40-hour week, night limits), announcements, backup and help. Offers automatic net hours, weekend ×1.5 and public-holiday ×2 multipliers, period lock, signed Excel/CSV/PDF output and a passwordless /personel lookup.",
+    "ru": "Система составления графиков дежурств и учёта рабочего времени для больниц и организаций. Построена на Next.js и PostgreSQL; работает как установщик для Windows (Electron) или в браузере на GitHub Pages (PGlite). Включает график дежурств, табель, расчёт зарплаты (налоги, SGK, BES, сверхурочные), шаблоны смен, управление персоналом (импорт из Excel, маскирование TC), 9 типов отпусков с трёхэтапным согласованием, заявки на обмен смен, анализ справедливости (коэффициент Джини), предупреждения по трудовому праву (11 часов отдыха, 45/40-часовая неделя, ночные ограничения), объявления, резервное копирование и справку. Автоматический расчёт чистых часов, коэффициенты ×1,5 в выходные и ×2 в праздники, блокировка периода, подписанные выгрузки Excel/CSV/PDF и поиск /personel без пароля.",
+    "az": "Xəstəxanalar və qurumlar üçün növbə cədvəli və iş vaxtı uçotu sistemi. Next.js və PostgreSQL əsasında qurulub; Windows quraşdırıcısı (Electron) və ya GitHub Pages-də brauzerdə (PGlite) işləyir. Növbə cədvəli, tabel, əmək haqqı (vergilər, SGK, BES, əlavə iş), növbə şablonları, personal idarəetməsi (Excel idxalı, TC maskalanması), 3 mərhələli təsdiqlə 9 məzuniyyət növü, dəyişiklik sorğuları, ədalət analizi (Cini əmsalı), əmək hüququ xəbərdarlıqları (11 saat istirahət, 45/40 saatlıq həftə, gecə limitləri), elanlar, ehtiyat nüsxə və kömək daxildir. Avtomatik xalis saatlar, həftə sonu ×1,5 və rəsmi bayram ×2 əmsalları, dövr kilidi, imzalı Excel/CSV/PDF çıxışı və parolsuz /personel axtarışı təklif edir.",
+    "kk": "Ауруханалар мен ұйымдарға арналған кезекшілік кестесі және жұмыс уақытын есептеу жүйесі. Next.js және PostgreSQL негізінде; Windows орнатушысы (Electron) немесе GitHub Pages-те браузерде (PGlite) жұмыс істейді. Кезекшілік кестесі, табель, жалақы (салықтар, SGK, BES, артық жұмыс), ауысым үлгілері, қызметкерлерді басқару (Excel-ден импорт, TC бүркемелеу), 3 кезеңді бекітумен 9 демалыс түрі, ауыстыру өтініштері, әділдік талдауы (Джини коэффициенті), еңбек құқығы ескертулері (11 сағат демалыс, 45/40 сағаттық апта, түнгі шектеулер), хабарландырулар, сақтық көшірме және көмек қамтылған. Автоматты таза сағаттар, демалыс күндері ×1,5 және мереке күндері ×2 коэффициенттері, кезеңді бұғаттау, қол қойылған Excel/CSV/PDF шығысы және парольсіз /personel іздеуі бар.",
+    "uz": "Kasalxonalar va muassasalar uchun navbatchilik jadvali va ish vaqti hisobi tizimi. Next.js va PostgreSQL asosida; Windows o'rnatuvchisi (Electron) yoki GitHub Pages'da brauzerda (PGlite) ishlaydi. Navbatchilik jadvali, tabel, ish haqi (soliqlar, SGK, BES, qo'shimcha ish), smena shablonlari, xodimlarni boshqarish (Excel importi, TC niqoblash), 3 bosqichli tasdiqlash bilan 9 ta ta'til turi, almashtirish so'rovlari, adolat tahlili (Jini koeffitsienti), mehnat huquqi ogohlantirishlari (11 soat dam olish, 45/40 soatlik hafta, tungi cheklovlar), e'lonlar, zaxira nusxa va yordam o'z ichiga oladi. Avtomatik sof soatlar, dam olish kunlari ×1,5 va bayram kunlari ×2 koeffitsientlari, davrni bloklash, imzolangan Excel/CSV/PDF eksporti va parolsiz /personel qidiruvi mavjud.",
+    "ku": "Pergala danana nobet û hesabkirina dema karê ji bo nexweşxane û saziyan re. Li ser Next.js û PostgreSQL hatiye avakirin; wekî sazkerê Windows (Electron) an jî di gerokê de li ser GitHub Pages (PGlite) dixebite. Danaya nobetê, dem-tomarkirinê, mûçe (bac, SGK, BES, karê zêde), şablonên nobetê, rêveberiya personelê (îthalata Excel, maskekirina TC), 9 cureyên destûrê bi pejirandina 3 qonaxî, daxwazên guhertinê, analîza dadperweriyê (koefîsyenta Gini), hişyariyên hiqûqa karî (11 saet bêhnvedan, hefteya 45/40 saet, sînorên şevê), ragihandin, kopiyên yedek û alîkariyê dihewîne. Saetên saf ên otomatîk, katsayiyên dawiya hefteyê ×1,5 û cejnên fermî ×2, kilitkirina demê, derketina Excel/CSV/PDF ya îmzekirî û lêgerîna /personel a bê şîfre pêşkêş dike.",
+    "ar": "نظام جدولة المناوبات وتتبع الدوام للمستشفيات والمؤسسات. مبني على Next.js وPostgreSQL؛ يعمل كمنصّب Windows (Electron) أو في المتصفح على GitHub Pages (PGlite). يشمل جدول المناوبات، كشف الدوام، الرواتب (الضرائب، SGK، BES، العمل الإضافي)، قوالب الورديات، إدارة الموظفين (استيراد Excel، إخفاء TC)، 9 أنواع إجازات بموافقة من 3 مراحل، طلبات التبادل، تحليل العدالة (معامل جيني)، تنبيهات قانون العمل (11 ساعة راحة، أسبوع 45/40 ساعة، حدود الليل)، الإعلانات، النسخ الاحتياطي والمساعدة. ساعات صافية تلقائية، معاملات عطلة نهاية الأسبوع ×1,5 والأعياد الرسمية ×2، قفل الفترة، مخرجات Excel/CSV/PDF موقعة وبحث /personel بدون كلمة مرور.",
+    "fa": "سیستم برنامه‌ریزی شیفت و ثبت ساعات کاری برای بیمارستان‌ها و سازمان‌ها. بر پایه Next.js و PostgreSQL؛ به‌صورت نصب‌کننده Windows (Electron) یا در مرورگر روی GitHub Pages (PGlite) اجرا می‌شود. شامل جدول شیفت، جدول حضور، حقوق و دستمزد (مالیات، SGK، BES، اضافه‌کاری)، قالب‌های شیفت، مدیریت پرسنل (درون‌ریزی Excel، ماسک‌کردن TC)، ۹ نوع مرخصی با تأیید سه‌مرحله‌ای، درخواست‌های تعویض، تحلیل عدالت (ضریب جینی)، هشدارهای قانون کار (۱۱ ساعت استراحت، هفته ۴۵/۴۰ ساعته، محدودیت‌های شبانه)، اطلاعیه‌ها، پشتیبان‌گیری و راهنما. ساعات خالص خودکار، ضرایب آخر هفته ×۱٫۵ و تعطیلات رسمی ×۲، قفل دوره، خروجی‌های Excel/CSV/PDF امضاشده و جست‌وجوی /personel بدون رمز.",
+    "ur": "اسپتالوں اور اداروں کے لیے ڈیوٹی روسٹر اور حاضری کے نظام۔ Next.js اور PostgreSQL پر مبنی؛ Windows انسٹالر (Electron) یا GitHub Pages پر براؤزر میں (PGlite) چلتا ہے۔ ڈیوٹی چارٹ، حاضری، تنخواہ (ٹیکس، SGK، BES، اوورٹائم)، شفٹ ٹیمپلیٹس، عملے کی انتظامیہ (Excel درآمد، TC ماسکنگ)، 3 مرحلوں کی منظوری کے ساتھ 9 اقسام کی چھٹیاں، تبادلے کی درخواستیں، انصاف کا تجزیہ (Gini گتانک)، مزدوری قانون کی تنبیہات (11 گھنٹے آرام، 45/40 گھنٹے ہفتہ، رات کی حدود)، اعلانات، بیک اپ اور مدد شامل ہے۔ خودکار خالص گھنٹے، اختتام ہفتہ ×1.5 اور سرکاری تعطیل ×2 گتانک، مدت کی لاک، دستخط شدہ Excel/CSV/PDF آؤٹ پٹ اور بغیر پاس ورڈ /personel تلاش شامل ہے۔",
+    "he": "מערכת ניהול תורנויות ודוחות נוכחות לבתי חולים ומוסדות. מבוססת על Next.js ו-PostgreSQL; פועלת כמתקין Windows (Electron) או בדפדפן ב-GitHub Pages (PGlite). כוללת לוח תורנויות, דוח נוכחות, שכר (מסים, SGK, BES, שעות נוספות), תבניות משמרות, ניהול כוח אדם (ייבוא Excel, מיסוך TC), 9 סוגי חופשות באישור בשלושה שלבים, בקשות החלפה, ניתוח הוגנות (מקדם ג'יני), התראות דיני עבודה (11 שעות מנוחה, שבוע של 45/40 שעות, מגבלות לילה), הודעות, גיבוי ועזרה. שעות נטו אוטומטיות, מקדמים של ×1.5 בסוף שבוע ו-×2 בחגים רשמיים, נעילת תקופה, פלטי Excel/CSV/PDF חתומים וחיפוש /personel ללא סיסמה."
+   }
   },
   {
    "name": "DeepLearning",
@@ -840,7 +980,20 @@
     7,
     0,
     0
-   ]
+   ],
+   "i18n": {
+    "tr": "Farklı derin öğrenme görevlerini tek yerel çalışma alanında toplayan web arayüzü prototipi 'Derinlik': yerel sohbet (akışlı, Ollama), görüntü analizi, canlı medya (webcam), ses işleme (TTS ve Whisper deşifre), eğitim deneyi (CSV içe aktarma, kNN, MLP, k-means, anomali tespiti, zaman serisi), model kütüphanesi ve sonuç geçmişi. Python yerel motoru (v0.6) ile çalışır.",
+    "en": "Web-interface prototype 'Derinlik' that gathers different deep-learning tasks in a single local workspace: local chat (streaming, Ollama), image analysis, live media (webcam), audio processing (TTS and Whisper transcription), training experiments (CSV import, kNN, MLP, k-means, anomaly detection, time series), model library and result history. Runs with a Python local engine (v0.6).",
+    "ru": "Прототип веб-интерфейса «Derinlik», объединяющий разные задачи глубокого обучения в одном локальном рабочем пространстве: локальный чат (потоковый, Ollama), анализ изображений, живое медиа (веб-камера), обработка аудио (TTS и транскрибация Whisper), учебные эксперименты (импорт CSV, kNN, MLP, k-means, обнаружение аномалий, временные ряды), библиотека моделей и история результатов. Работает с локальным движком на Python (v0.6).",
+    "az": "Fərqli dərin öyrənmə tapşırıqlarını tək bir yerli iş sahəsində toplayan veb interfeysi prototipi 'Derinlik': yerli çat (axınlı, Ollama), görüntü analizi, canlı media (veb kamera), səs emalı (TTS və Whisper deşifrə), təlim eksperimenti (CSV idxalı, kNN, MLP, k-means, anomaliya aşkarlanması, zaman sırası), model kitabxanası və nəticə tarixçəsi. Python yerli mühərriki (v0.6) ilə işləyir.",
+    "kk": "Әртүрлі терең оқыту міндеттерін бір жергілікті жұмыс кеңістігінде біріктіретін веб-интерфейс прототипі «Derinlik»: жергілікті чат (ағынды, Ollama), кескін талдауы, тікелей медиа (веб-камера), дыбысты өңдеу (TTS және Whisper транскрипциясы), оқыту тәжірибесі (CSV импорт, kNN, MLP, k-means, аномалияны анықтау, уақыт қатары), модель кітапханасы және нәтижелер тарихы. Python жергілікті қозғалтқышы (v0.6) арқылы жұмыс істейді.",
+    "uz": "Turli chuqur o'rganish vazifalarini bitta lokal ish maydonida to'playdigan veb interfeys prototipi «Derinlik»: lokal chat (oqimli, Ollama), tasvir tahlili, jonli media (veb kamera), ovozga ishlov berish (TTS va Whisper transkripsiyasi), o'quv tajribasi (CSV importi, kNN, MLP, k-means, anomaliyalarni aniqlash, vaqt qatori), model kutubxonasi va natijalar tarixi. Python lokal dvigateli (v0.6) bilan ishlaydi.",
+    "ku": "Prototîpa navrûya webê 'Derinlik' ku karên fêrbûna kûr a cuda di yek qada karê herêmî de kom dike: sohbeta herêmî (herikbar, Ollama), analîza wêneyê, medyaya zindî (webcam), pêvajoya deng (TTS û transkrîpsiyona Whisper), ceribandina perwerdeyê (îthalata CSV, kNN, MLP, k-means, tespîtkirina anomaliyê, rêza demê), pirtûkxaneya modelê û dîroka encaman. Bi motorê herêmî yê Python (v0.6) dixebite.",
+    "ar": "نموذج أولي لواجهة ويب 'Derinlik' يجمع مهام تعلم عميق مختلفة في مساحة عمل محلية واحدة: دردشة محلية (متدفقة، Ollama)، تحليل الصور، وسائط حية (كاميرا ويب)، معالجة الصوت (TTS ونسخ Whisper)، تجارب تدريب (استيراد CSV، kNN، MLP، k-means، كشف الشذوذ، السلاسل الزمنية)، مكتبة النماذج وسجل النتائج. يعمل بمحرك Python محلي (v0.6).",
+    "fa": "نمونه اولیه رابط وب «Derinlik» که وظایف مختلف یادگیری عمیق را در یک فضای کاری محلی گرد می‌آورد: چت محلی (جریانی، Ollama)، تحلیل تصویر، رسانه زنده (وب‌کم)، پردازش صدا (TTS و رونویسی Whisper)، آزمایش‌های آموزش (درون‌ریزی CSV، kNN، MLP، k-means، تشخیص ناهنجاری، سری زمانی)، کتابخانه مدل و تاریخچه نتایج. با موتور محلی Python (v0.6) کار می‌کند.",
+    "ur": "مختلف ڈیپ لرننگ کاموں کو ایک مقامی ورک اسپیس میں جمع کرنے والا ویب انٹرفیس پروٹوٹائپ 'Derinlik': لوکل چیٹ (اسٹریمنگ، Ollama)، تصویر کا تجزیہ، لائیو میڈیا (ویب کیم)، آڈیو پروسیسنگ (TTS اور Whisper ٹرانسکرپشن)، تربیتی تجربات (CSV درآمد، kNN، MLP، k-means، بے ضابطگی کی شناخت، ٹائم سیریز)، ماڈل لائبریری اور نتائج کی تاریخ۔ Python لوکل انجن (v0.6) کے ساتھ چلتا ہے۔",
+    "he": "אב-טיפוס של ממשק web בשם 'Derinlik' המאגד משימות למידה עמוקה שונות במרחב עבודה מקומי אחד: צ'אט מקומי (זורם, Ollama), ניתוח תמונות, מדיה חיה (מצלמת רשת), עיבוד שמע (TTS ותמלול Whisper), ניסויי אימון (ייבוא CSV, kNN, MLP, k-means, זיהוי חריגות, סדרות זמן), ספריית מודלים והיסטוריית תוצאות. פועל עם מנוע מקומי ב-Python (v0.6)."
+   }
   },
   {
    "name": "StockManager",
@@ -920,7 +1073,20 @@
     0,
     0,
     0
-   ]
+   ],
+   "i18n": {
+    "tr": "Ürün, stok, hareket, alım ve rapor yönetimi için koyu temalı Türkçe operasyon paneli (web ve Windows kurulum paketi): ürün ekleme/düzenleme/silme, stok kodu, kategori, alt limit ve birim fiyat takibi, stok giriş/çıkış hareketleri, alım kayıtları ve tedarikçi özetleri, kritik/tükenen ürün uyarıları, kategori pivot tablosu ve istatistik grafikleri, CSV dışa aktarma, A4 yazdırma, JSON yedekleme, otomatik yedekleme, resimli yardım merkezi ve sesli anlatımlı rehber turu. Veriler yerel kalır; bulut hesabı gerekmez.",
+    "en": "Dark-themed Turkish operations panel for product, stock, movement, purchase and report management (web and Windows installer): product add/edit/delete, stock code, category, low-stock limit and unit-price tracking, stock in/out movements, purchase records and supplier summaries, critical/out-of-stock warnings, category pivot table and statistics charts, CSV export, A4 printing, JSON backup, automatic backup, illustrated help centre and a voice-narrated guided tour. Data stays local; no cloud account needed.",
+    "ru": "Тёмная турецкая операционная панель для управления товарами, запасами, перемещениями, закупками и отчётами (веб и установщик для Windows): добавление/редактирование/удаление товаров, код товара, категория, порог низкого запаса и цена за единицу, перемещения запасов, записи о закупках и сводки по поставщикам, предупреждения о критических/исчерпанных товарах, сводная таблица по категориям и графики статистики, выгрузка CSV, печать A4, резервные копии JSON, автоматическое резервное копирование, иллюстрированный центр помощи и экскурсия с голосовым сопровождением. Данные остаются локально; облачный аккаунт не нужен.",
+    "az": "Məhsul, ehtiyat, hərəkət, alış və hesabat idarəetməsi üçün tünd temalı türk əməliyyat paneli (veb və Windows quraşdırıcısı): məhsul əlavə/etmə/silmə, ehtiyat kodu, kateqoriya, aşağı hədd və vahid qiymət izləmə, ehtiyat giriş/çıxış hərəkətləri, alış qeydləri və təchizatçı xülasələri, kritik/tükənən məhsul xəbərdarlıqları, kateqoriya pivot cədvəli və statistika qrafikləri, CSV ixracı, A4 çap, JSON ehtiyat nüsxə, avtomatik ehtiyat nüsxə, şəkilli kömək mərkəzi və səslə şərh olunan bələdçi turu. Məlumatlar yerli qalır; bulud hesabı tələb olunmur.",
+    "kk": "Өнім, қор, қозғалыс, сатып алу және есеп басқаруға арналған қою тақырыпты түрік операциялық панелі (веб және Windows орнатушысы): өнім қосу/өңдеу/өшіру, қор коды, санат, төменгі шек және бірлік бағасын бақылау, қордың кіріс/шығыс қозғалыстары, сатып алу жазбалары және жеткізуші қорытындылары, сыни/тауылған өнім ескертулері, санат сводтық кестесі және статистика графиктері, CSV экспорт, A4 басып шығару, JSON сақтық көшірме, автоматты сақтық көшірме, суретті көмек орталығы және дауыстық нұсқаулық туры. Деректер жергілікті қалады; бұлттық шот қажет емес.",
+    "uz": "Mahsulot, zaxira, harakat, xarid va hisobot boshqaruvi uchun to'q mavzuli turk operatsion paneli (veb va Windows o'rnatuvchisi): mahsulot qo'shish/tahrirlash/o'chirish, zaxira kodi, kategoriya, pastki chegara va birlik narxini kuzatish, zaxira kirish/chiqish harakatlari, xarid yozuvlari va yetkazib beruvchi xulosalari, kritik/tugayotgan mahsulot ogohlantirishlari, kategoriya pivot jadvali va statistika grafiklari, CSV eksporti, A4 chop etish, JSON zaxira nusxa, avtomatik zaxira nusxa, rasmlar bilan yordam markazi va ovozli sharhli qo'llanma turi. Ma'lumotlar lokal qoladi; bulut hisobi talab qilinmaydi.",
+    "ku": "Panela operasyonê ya bi tirkî û temaya tarî ji bo rêveberiya hilber, stok, tevger, kirîn û raporê (web û sazkerê Windows): zêdekirin/guherandin/jêbirina hilberê, koda stokê, kategorî, sînorê jêrîn û şopandina bihayê yekîneyê, tevgerên ketin/derketina stokê, qeydên kirînê û kurteyên dabînkeran, hişyariyên hilberên krîtîk/kêm, tabloya pivot a kategoriyê û grafîkên statîstîkê, derketina CSV, çapkirina A4, kopiya yedek a JSON, kopiya yedek a otomatîk, navenda alîkariyê ya bi wêne û tûra rêber a bi vegotina dengî. Dane herêmî dimînin; hesabê ewr lazim nake.",
+    "ar": "لوحة عمليات تركية داكنة السمة لإدارة المنتجات والمخزون والحركات والمشتريات والتقارير (ويب ومنصّب Windows): إضافة/تعديل/حذف المنتجات، رمز المخزون، الفئة، الحد الأدنى وتتبع سعر الوحدة، حركات دخول/خروج المخزون، سجلات المشتريات وملخصات الموردين، تنبيهات المنتجات الحرجة/النافدة، جدول محوري للفئات ورسوم إحصائية، تصدير CSV، طباعة A4، نسخ احتياطي JSON، نسخ احتياطي تلقائي، مركز مساعدة مصور وجولة إرشادية مسرودة صوتيًا. تبقى البيانات محلية؛ لا حاجة لحساب سحابي.",
+    "fa": "پنل عملیات ترکی با تم تیره برای مدیریت محصول، موجودی، حرکت، خرید و گزارش (وب و نصب‌کننده Windows): افزودن/ویرایش/حذف محصول، کد موجودی، دسته‌بندی، حد پایین و ردیابی قیمت واحد، حرکت‌های ورود/خروج موجودی، سوابق خرید و خلاصه تأمین‌کنندگان، هشدارهای محصولات بحرانی/تمام‌شده، جدول محوری دسته‌بندی و نمودارهای آمار، خروجی CSV، چاپ A4، پشتیبان JSON، پشتیبان خودکار، مرکز راهنمای تصویری و تور راهنمای صوتی. داده‌ها محلی می‌مانند؛ حساب ابری لازم نیست.",
+    "ur": "پروڈکٹ، اسٹاک، حرکت، خرید اور رپورٹ کے انتظام کے لیے گہرے تھیم والا ترک آپریشنز پینل (ویب اور Windows انسٹالر): پروڈکٹ شامل/ترمیم/حذف، اسٹاک کوڈ، کیٹیگری، کم حد اور یونٹ قیمت کی ٹریکنگ، اسٹاک ان/آؤٹ حرکتیں، خرید کے ریکارڈز اور سپلائر خلاصے، اہم/ختم ہونے والی پروڈکٹس کی تنبیہات، کیٹیگری پائیوٹ ٹیبل اور شماریات چارٹس، CSV ایکسپورٹ، A4 پرنٹنگ، JSON بیک اپ، خودکار بیک اپ، تصویری مدد مرکز اور آواز کے ساتھ گائیڈڈ ٹور۔ ڈیٹا مقامی رہتا ہے؛ کلاؤڈ اکاؤنٹ کی ضرورت نہیں۔",
+    "he": "פאנל תפעול טורקי בערכת נושא כהה לניהול מוצרים, מלאי, תנועות, רכישות ודוחות (web ומתקין Windows): הוספה/עריכה/מחיקה של מוצרים, קוד מלאי, קטגוריה, סף מלאי נמוך ומעקב אחר מחיר יחידה, תנועות כניסה/יציאה של מלאי, רשומות רכישה וסיכומי ספקים, התראות על מוצרים קריטיים/אזלים, טבלת ציר קטגוריות וגרפי סטטיסטיקה, ייצוא CSV, הדפסת A4, גיבוי JSON, גיבוי אוטומטי, מרכז עזרה מאויר וסיור מודרך עם קריינות. הנתונים נשארים מקומיים; אין צורך בחשבון ענן."
+   }
   },
   {
    "name": "SecurityPoint",
@@ -1013,7 +1179,20 @@
     0,
     0,
     0
-   ]
+   ],
+   "i18n": {
+    "tr": "Yüz tanıma ile kapı erişim kontrolü ve puantaj/bordro sistemi (Windows, Linux, PWA ve GitHub Pages; yüz modeli face-api depoda bulunur). Canlı panel, yüz terminali/kiosk, canlılık kaydı, kapılar ve yetkiler, imza defteri, molalar, vardiyalar, izinler, QR ziyaretçi kartı, anti-passback, doluluk, kara liste ve sahte yüz tespiti, acil durum yoklaması, yemekhane, Logo/Paraşüt/Mikro için CSV, KVKK maskeleme, PIN giriş ve Personel26 modülleriyle personel senkronu içerir.",
+    "en": "Face-recognition door access control and timesheet/payroll system (Windows, Linux, PWA and GitHub Pages; face-api models are in the repo). Live panel, face terminal/kiosk, liveness enrolment, doors and permissions, signature book, breaks, shifts, leaves, QR visitor pass, anti-passback, occupancy, blacklist and spoof detection, emergency roll call, cafeteria, CSV for Logo/Paraşüt/Mikro, KVKK masking, PIN login and personnel sync with Personel26 modules.",
+    "ru": "Система контроля доступа по распознаванию лиц и учёта рабочего времени/зарплаты (Windows, Linux, PWA и GitHub Pages; модели face-api находятся в репозитории). Живая панель, терминал/киоск распознавания лиц, регистрация живости, двери и права, журнал подписей, перерывы, смены, отпуска, QR-пропуск для посетителей, антипроход, контроль заполненности, чёрный список и обнаружение подделки, экстренная перекличка, столовая, CSV для Logo/Paraşüt/Mikro, маскирование KVKK, вход по PIN-коду и синхронизация персонала с модулями Personel26.",
+    "az": "Üz tanıma ilə qapı giriş nəzarəti və iş vaxtı/əmək haqqı sistemi (Windows, Linux, PWA və GitHub Pages; face-api modelləri depodadır). Canlı panel, üz terminali/kiosk, canlılıq qeydi, qapılar və səlahiyyətlər, imza dəftəri, fasilələr, növbələr, məzuniyyətlər, QR ziyarətçi kartı, anti-passback, doluluq, qara siyahı və saxta üz aşkarlanması, təcili yoxlama, yeməkxana, Logo/Paraşüt/Mikro üçün CSV, KVKK maskalanması, PIN giriş və Personel26 modulları ilə personal sinxronu.",
+    "kk": "Бетті тану арқылы есікке кіруді бақылау және жұмыс уақыты/жалақы жүйесі (Windows, Linux, PWA және GitHub Pages; face-api үлгілері репозиторийде). Жанды панель, бет терминалы/киоск, тірілік тіркеуі, есіктер және құқықтар, қол қою журналы, үзілістер, ауысымдар, демалыстар, QR келуші картасы, anti-passback, толымдылық, қара тізім және жалған бетті анықтау, шұғыл түгендеу, асхана, Logo/Paraşüt/Mikro үшін CSV, KVKK бүркемелеу, PIN кіру және Personel26 модульдерімен қызметкерлерді синхрондау.",
+    "uz": "Yuzni tanish orqali eshikdan kirishni nazorat qilish va ish vaqti/ish haqi tizimi (Windows, Linux, PWA va GitHub Pages; face-api modellari repozitoriyda). Jonli panel, yuz terminali/kiosk, jonlilik ro'yxati, eshiklar va huquqlar, imzo daftari, tanaffuslar, smenalar, ta'tillar, QR mehmon kartasi, anti-passback, to'ldirilganlik, qora ro'yxat va soxta yuzni aniqlash, favqulodda yo'qlama, oshxona, Logo/Paraşüt/Mikro uchun CSV, KVKK niqoblash, PIN kirish va Personel26 modullari bilan xodimlarni sinxronlash.",
+    "ku": "Pergala kontrola derî bi naskirina rûy û dem-tomarkirin/mûçe (Windows, Linux, PWA û GitHub Pages; modelên face-api di repo de ne). Panela zindî, termînal/kiosk a rûy, qeydkirina zindîbûnê, derî û desthilat, deftera îmzeyê, navber, nobet, destûr, karta mêvan a QR, anti-passback, dagirtî, lîsta reş û tespîtkirina rûyê sexte, yoklamaya acil, xwarin, CSV ji bo Logo/Paraşüt/Mikro, maskekirina KVKK, ketina PIN û hevgirtina personelê bi modûlên Personel26.",
+    "ar": "نظام التحكم في الوصول بالتعرف على الوجه وتتبع الدوام/الرواتب (Windows وLinux وPWA وGitHub Pages؛ نماذج face-api في المستودع). لوحة حية، طرفية/كشك وجه، تسجيل الحيوية، الأبواب والأذونات، سجل التوقيع، الاستراحات، الورديات، الإجازات، بطاقة زائر QR، منع العبور المزدوج، الإشغال، القائمة السوداء وكشف التزييف، حصر الطوارئ، الكافتيريا، CSV لـ Logo/Paraşüt/Mikro، إخفاء KVKK، الدخول بـ PIN ومزامنة الموظفين مع وحدات Personel26.",
+    "fa": "سیستم کنترل دسترسی با تشخیص چهره و ثبت ساعات کاری/حقوق (Windows، Linux، PWA و GitHub Pages؛ مدل‌های face-api در مخزن هستند). پنل زنده، ترمینال/کیوسک چهره، ثبت زنده‌بودن، درها و مجوزها، دفتر امضا، استراحت‌ها، شیفت‌ها، مرخصی‌ها، کارت بازدید QR، ضد عبور مجدد، اشغال، فهرست سیاه و تشخیص جعل، حضور اضطراری، سلف، CSV برای Logo/Paraşüt/Mikro، ماسک‌کردن KVKK، ورود با PIN و همگام‌سازی پرسنل با ماژول‌های Personel26.",
+    "ur": "چہرے کی شناخت سے دروازے کے رسائی کنٹرول اور حاضری/تنخواہ کا نظام (Windows، Linux، PWA اور GitHub Pages؛ face-api ماڈلز ریپو میں ہیں)۔ لائیو پینل، چہرہ ٹرمینل/کیوسک، زندہ پن اندراج، دروازے اور اجازتیں، دستخط رجسٹر، وقفے، شفٹیں، چھٹیاں، QR مہمان پاس، اینٹی پاس بیک، بھرا ہوا، بلیک لسٹ اور جعلی چہرے کی شناخت، ایمرجنسی حاضری، کیفے ٹیریا، Logo/Paraşüt/Mikro کے لیے CSV، KVKK ماسکنگ، PIN لاگ ان اور Personel26 ماڈیولز کے ساتھ عملے کی سنکرونائزیشن۔",
+    "he": "מערכת בקרת כניסה בזיהוי פנים וניהול נוכחות/שכר (Windows, Linux, PWA ו-GitHub Pages; מודלי face-api נמצאים במאגר). פאנל חי, טרמינל/קיוסק פנים, רישום חיות, דלתות והרשאות, ספר חתימות, הפסקות, משמרות, חופשות, כרטיס מבקר QR, מניעת מעבר כפול, תפוסה, רשימה שחורה וזיהוי זיוף, מפקד חירום, קפיטריה, CSV עבור Logo/Paraşüt/Mikro, מיסוך KVKK, כניסה עם PIN וסנכרון כוח אדם עם מודולי Personel26."
+   }
   },
   {
    "name": "sms",
@@ -1079,44 +1258,20 @@
     0,
     0,
     0
-   ]
-  },
-  {
-   "name": "test2",
-   "url": "https://github.com/CehennemGibiyim/test2",
-   "description": "",
-   "readme": "",
-   "language": "JavaScript",
-   "langs": {
-    "JavaScript": 220088,
-    "HTML": 80162,
-    "CSS": 1538,
-    "Batchfile": 1322
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-14T22:30:53Z",
-   "pushed_at": "2026-11-14T22:32:04Z",
-   "homepage": "",
-   "site": "",
-   "icon": "",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   ],
+   "i18n": {
+    "tr": "83 farklı Türk markasının SMS/OTP gönderim uç noktalarını kullanan toplu SMS gönderim aracı 'Enough V2' (Python CLI, React web paneli ve Electron masaüstü): servis listesi, filtreleme, proxy üzerinden çalıştırma, özel servis ekleme ve sessiz otomatik güncelleme. Enough-Reborn'dan türetilmiştir.",
+    "en": "Bulk SMS sending tool 'Enough V2' that uses the SMS/OTP sending endpoints of 83 different Turkish brands (Python CLI, React web panel and Electron desktop): service list, filtering, running through a proxy, adding custom services and silent auto-update. Derived from Enough-Reborn.",
+    "ru": "Инструмент массовой отправки SMS «Enough V2», использующий конечные точки отправки SMS/OTP 83 различных турецких брендов (Python CLI, веб-панель React и Electron для рабочего стола): список сервисов, фильтрация, работа через прокси, добавление собственных сервисов и тихое автообновление. Создан на основе Enough-Reborn.",
+    "az": "83 fərqli türk markasının SMS/OTP göndərmə uç nöqtələrindən istifadə edən kütləvi SMS göndərmə aləti 'Enough V2' (Python CLI, React veb paneli və Electron masaüstü): xidmət siyahısı, filtrləmə, proxy ilə işə salma, xüsusi xidmət əlavə etmə və səssiz avtomatik yeniləmə. Enough-Reborn-dan törəmişdir.",
+    "kk": "83 түрлі түрік брендінің SMS/OTP жіберу соңғы нүктелерін пайдаланатын жаппай SMS жіберу құралы «Enough V2» (Python CLI, React веб-панелі және Electron жұмыс үстелі): қызметтер тізімі, сүзгілеу, прокси арқылы іске қосу, арнайы қызмет қосу және үнсіз автожаңарту. Enough-Reborn негізінде жасалған.",
+    "uz": "83 ta turli turk brendining SMS/OTP yuborish so'nggi nuqtalaridan foydalanadigan ommaviy SMS yuborish vositasi «Enough V2» (Python CLI, React veb paneli va Electron ish stoli): xizmatlar ro'yxati, filtrlash, proksi orqali ishga tushirish, maxsus xizmat qo'shish va jim avtomatik yangilanish. Enough-Reborn'dan olingan.",
+    "ku": "Amûra şandina SMS a komî 'Enough V2' ku xalên dawî yên şandina SMS/OTP yên 83 markayên tirkî yên cuda bi kar tîne (Python CLI, panela web a React û Electron masaüstü): lîsteya xizmetê, parzûnkirin, xebitandin bi proxy, zêdekirina xizmetên taybet û nûkirina otomatîk a bêdeng. Ji Enough-Reborn hatiye girtin.",
+    "ar": "أداة إرسال SMS جماعي 'Enough V2' تستخدم نقاط إرسال SMS/OTP لـ 83 علامة تركية مختلفة (Python CLI ولوحة ويب React وElectron لسطح المكتب): قائمة الخدمات، التصفية، التشغيل عبر بروكسي، إضافة خدمات مخصصة وتحديث تلقائي صامت. مشتقة من Enough-Reborn.",
+    "fa": "ابزار ارسال انبوه پیامک «Enough V2» که از نقاط پایانی ارسال SMS/OTP در ۸۳ برند مختلف ترکی استفاده می‌کند (Python CLI، پنل وب React و Electron دسکتاپ): فهرست سرویس‌ها، پالایش، اجرا از طریق پروکسی، افزودن سرویس سفارشی و به‌روزرسانی خودکار بی‌صدا. برگرفته از Enough-Reborn است.",
+    "ur": "83 مختلف ترک برانڈز کے SMS/OTP بھیجنے والے اینڈ پوائنٹس استعمال کرنے والا بلک SMS بھیجنے کا ٹول 'Enough V2' (Python CLI، React ویب پینل اور Electron ڈیسک ٹاپ): سروسز کی فہرست، فلٹرنگ، پروکسی کے ذریعے چلانا، کسٹم سروسز شامل کرنا اور خاموش خودکار اپ ڈیٹ۔ Enough-Reborn سے ماخوذ۔",
+    "he": "כלי שליחת SMS מרובה 'Enough V2' המשתמש בנקודות הקצה לשליחת SMS/OTP של 83 מותגים טורקיים שונים (Python CLI, פאנל web ב-React ו-Electron לשולחן עבודה): רשימת שירותים, סינון, הפעלה דרך פרוקסי, הוספת שירותים מותאמים אישית ועדכון אוטומטי שקט. נגזר מ-Enough-Reborn."
+   }
   },
   {
    "name": "HastanePYD",
@@ -1152,7 +1307,20 @@
     0,
     0,
     0
-   ]
+   ],
+   "i18n": {
+    "tr": "GitHub Pages üzerinde çalışan, hash yönlendirmeli ve çevrimdışı kullanılabilen statik hastane yönetim paneli: 242 sayfa (personel, nöbet, puantaj, hasta akışı, klinik kalite, enfeksiyon, ameliyathane, yoğun bakım, kan bankası, laboratuvar, ilaç güvenliği, KVKK, denetim ve raporlama). Veriler tarayıcıda saklanır; ZIP indirme ve yedekleme araçları içerir.",
+    "en": "Static hospital management panel running on GitHub Pages, with hash routing and offline use: 242 pages (personnel, duty, timesheet, patient flow, clinical quality, infection, operating theatre, intensive care, blood bank, laboratory, medication safety, KVKK, audit and reporting). Data is stored in the browser; includes ZIP download and backup tools.",
+    "ru": "Статическая панель управления больницей на GitHub Pages с хэш-маршрутизацией и офлайн-использованием: 242 страницы (персонал, дежурства, табель, поток пациентов, клиническое качество, инфекции, операционная, реанимация, банк крови, лаборатория, безопасность лекарств, KVKK, аудит и отчётность). Данные хранятся в браузере; есть инструменты загрузки ZIP и резервного копирования.",
+    "az": "GitHub Pages-də işləyən, hash yönləndirməli və oflayn istifadə olunan statik xəstəxana idarəetmə paneli: 242 səhifə (personal, növbə, tabel, xəstə axını, klinik keyfiyyət, infeksiya, əməliyyatxana, reanimasiya, qan bankı, laboratoriya, dərman təhlükəsizliyi, KVKK, audit və hesabat). Məlumatlar brauzerdə saxlanılır; ZIP yükləmə və ehtiyat nüsxə alətləri daxildir.",
+    "kk": "GitHub Pages-те жұмыс істейтін, хэш-бағыттаулы және офлайн пайдалануға болатын статикалық аурухананы басқару панелі: 242 бет (қызметкерлер, кезекшілік, табель, науқас ағыны, клиникалық сапа, инфекция, операция бөлмесі, реанимация, қан банкі, зертхана, дәрі қауіпсіздігі, KVKK, аудит және есеп беру). Деректер браузерде сақталады; ZIP жүктеу және сақтық көшірме құралдары бар.",
+    "uz": "GitHub Pages'da ishlaydigan, hash yo'naltirishli va oflayn foydalaniladigan statik kasalxona boshqaruv paneli: 242 sahifa (xodimlar, navbatchilik, tabel, bemor oqimi, klinik sifat, infeksiya, operatsiya xonasi, reanimatsiya, qon banki, laboratoriya, dori xavfsizligi, KVKK, audit va hisobot). Ma'lumotlar brauzerda saqlanadi; ZIP yuklab olish va zaxira nusxa asboblari mavjud.",
+    "ku": "Panela rêveberiya nexweşxaneyê ya statîk ku li ser GitHub Pages dixebite, bi rûtkirina hash û bikaranîna bêserhêl: 242 rûpel (personel, nobet, dem-tomarkirin, herika nexweşan, kalîteya klînîkî, enfeksiyon, odeya emeliyatê, lênêrîna giran, banka xwînê, laboratuvar, ewlehiya derman, KVKK, denetim û rapor). Dane di gerokê de têne hilanîn; amûrên dakêşana ZIP û kopiya yedekê dihewîne.",
+    "ar": "لوحة إدارة مستشفى ثابتة تعمل على GitHub Pages، بتوجيه hash واستخدام دون اتصال: 242 صفحة (الموظفون، المناوبات، الدوام، تدفق المرضى، الجودة السريرية، العدوى، غرفة العمليات، العناية المركزة، بنك الدم، المختبر، سلامة الأدوية، KVKK، التدقيق والتقارير). تُحفظ البيانات في المتصفح؛ تشمل أدوات تنزيل ZIP والنسخ الاحتياطي.",
+    "fa": "پنل مدیریت بیمارستان استاتیک روی GitHub Pages با مسیریابی هش و استفاده آفلاین: ۲۴۲ صفحه (پرسنل، شیفت، حضور، جریان بیمار، کیفیت بالینی، عفونت، اتاق عمل، مراقبت ویژه، بانک خون، آزمایشگاه، ایمنی دارو، KVKK، حسابرسی و گزارش). داده‌ها در مرورگر ذخیره می‌شوند؛ ابزارهای دانلود ZIP و پشتیبان‌گیری دارد.",
+    "ur": "GitHub Pages پر چلنے والا، ہیش روٹنگ اور آف لائن استعمال کے قابل اسٹیٹک اسپتال انتظامی پینل: 242 صفحات (عملہ، ڈیوٹی، حاضری، مریضوں کا بہاؤ، کلینیکل معیار، انفیکشن، آپریشن تھیٹر، انتہائی نگہداشت، بلڈ بینک، لیبارٹری، ادویات کی حفاظت، KVKK، آڈٹ اور رپورٹنگ)۔ ڈیٹا براؤزر میں محفوظ ہوتا ہے؛ ZIP ڈاؤن لوڈ اور بیک اپ ٹولز شامل ہیں۔",
+    "he": "פאנל ניהול בית חולים סטטי הפועל ב-GitHub Pages, עם ניתוב hash ושימוש לא מקוון: 242 עמודים (כוח אדם, תורנויות, נוכחות, זרימת מטופלים, איכות קלינית, זיהום, חדר ניתוח, טיפול נמרץ, בנק דם, מעבדה, בטיחות תרופות, KVKK, ביקורת ודיווח). הנתונים נשמרים בדפדפן; כולל כלי הורדת ZIP וגיבוי."
+   }
   },
   {
    "name": "PersonelPuantajSistemi",
@@ -1188,7 +1356,20 @@
     0,
     0,
     0
-   ]
+   ],
+   "i18n": {
+    "tr": "Nöbet ve puantaj takip uygulaması (Electron masaüstü ve web; Türkçe/İngilizce). Nöbet listeleri (temizlik personeli dahil), otomatik net, gece, fazla mesai ve resmî tatil saatleri, birim ve rol tanımları, fotoğraflı personel rehberi, acil durum kişileri, Excel içe aktarma, izin ve müsaitlik, takas, sertifikalar, performans notları, şablonlar, dönem onay ve kilidi, denetim kaydı, uyarılar, karşılaştırmalar, PDF arşivi, bordro Excel'i ve yedekleme içerir.",
+    "en": "Duty and timesheet tracking app (Electron desktop and web; Turkish/English). Duty lists (including cleaning staff), automatic net, night, overtime and public-holiday hours, unit and role definitions, photo personnel directory, emergency contacts, Excel import, leave and availability, swaps, certificates, performance notes, templates, period approval and lock, audit log, warnings, comparisons, PDF archive, payroll Excel and backups.",
+    "ru": "Приложение для отслеживания дежурств и рабочего времени (Electron для рабочего стола и веб; турецкий/английский). Списки дежурств (включая уборщиков), автоматический расчёт чистых, ночных, сверхурочных и праздничных часов, определение подразделений и ролей, справочник персонала с фото, экстренные контакты, импорт из Excel, отпуска и доступность, обмены смен, сертификаты, заметки о производительности, шаблоны, утверждение и блокировка периода, журнал аудита, предупреждения, сравнения, PDF-архив, Excel для зарплаты и резервные копии.",
+    "az": "Növbə və iş vaxtı uçotu tətbiqi (Electron masaüstü və veb; türk/ingilis). Növbə siyahıları (təmizlik personalı daxil), avtomatik xalis, gecə, əlavə iş və rəsmi bayram saatları, bölmə və rol tanımları, fotoşəkilli personal bələdçisi, təcili əlaqələr, Excel idxalı, məzuniyyət və müsaitlik, dəyişiklik, sertifikatlar, performans qeydləri, şablonlar, dövr təsdiqi və kilidi, audit jurnalı, xəbərdarlıqlar, müqayisələr, PDF arxivi, əmək haqqı Excel-i və ehtiyat nüsxələr.",
+    "kk": "Кезекшілік және жұмыс уақытын бақылау қосымшасы (Electron жұмыс үстелі және веб; түрік/ағылшын). Кезекшілік тізімдері (тазалық қызметкерлері қоса), автоматты таза, түнгі, артық жұмыс және мерекелік сағаттар, бөлім және рөл анықтамалары, фотосы бар қызметкерлер анықтамалығы, шұғыл байланыстар, Excel импорт, демалыс және қолжетімділік, ауыстыру, сертификаттар, өнімділік жазбалары, үлгілер, кезеңді бекіту және бұғаттау, аудит журналы, ескертулер, салыстырулар, PDF мұрағаты, жалақы Excel-і және сақтық көшірмелер.",
+    "uz": "Navbatchilik va ish vaqti kuzatuvi ilovasi (Electron ish stoli va veb; turk/ingliz). Navbatchilik ro'yxatlari (tozalash xodimlari ham), avtomatik sof, tungi, qo'shimcha ish va bayram soatlari, bo'lim va rol ta'riflari, fotosuratli xodimlar ma'lumotnomasi, favqulodda aloqalar, Excel importi, ta'til va mavjudlik, almashtirish, sertifikatlar, samaradorlik yozuvlari, shablonlar, davrni tasdiqlash va bloklash, audit jurnali, ogohlantirishlar, taqqoslashlar, PDF arxiv, ish haqi Excel-i va zaxira nusxalar.",
+    "ku": "Sepana şopandina nobet û dem-tomarkirinê (Electron masaüstü û web; tirkî/ingilîzî). Lîsteyên nobetê (personelê paqijkirinê jî), saetên saf, şevê, karê zêde û cejnên fermî yên otomatîk, pênaseyên yekîne û rolê, rêberê personelê yê bi wêne, têkiliyên acil, îthalata Excel, destûr û berdestî, guhertin, sertîfîka, notên performansê, şablon, pejirandin û kilitkirina demê, tomara denetimê, hişyarî, berawirdî, arşîva PDF, Excel a mûçeyê û kopiyên yedek.",
+    "ar": "تطبيق تتبع المناوبات والدوام (Electron لسطح المكتب والويب؛ تركي/إنجليزي). قوائم المناوبات (بما فيها عمال النظافة)، ساعات صافية وليلية وإضافية ورسمية تلقائية، تعريفات الوحدات والأدوار، دليل موظفين بالصور، جهات اتصال الطوارئ، استيراد Excel، الإجازات والتوفر، التبادل، الشهادات، ملاحظات الأداء، القوالب، اعتماد الفترة وقفلها، سجل التدقيق، التنبيهات، المقارنات، أرشيف PDF، Excel الرواتب والنسخ الاحتياطي.",
+    "fa": "برنامه ردیابی شیفت و ساعات کاری (Electron دسکتاپ و وب؛ ترکی/انگلیسی). فهرست‌های شیفت (شامل کارکنان نظافت)، ساعات خالص، شبانه، اضافه‌کاری و تعطیلات رسمی خودکار، تعریف واحدها و نقش‌ها، راهنمای پرسنل با عکس، مخاطبین اضطراری، درون‌ریزی Excel، مرخصی و در دسترس بودن، تعویض، گواهی‌ها، یادداشت‌های عملکرد، قالب‌ها، تأیید و قفل دوره، گزارش حسابرسی، هشدارها، مقایسه‌ها، بایگانی PDF، Excel حقوق و پشتیبان‌گیری.",
+    "ur": "ڈیوٹی اور حاضری سے باخبر رہنے والی ایپ (Electron ڈیسک ٹاپ اور ویب؛ ترکی/انگریزی)۔ ڈیوٹی فہرستیں (صفائی عملہ سمیت)، خودکار خالص، رات، اوورٹائم اور سرکاری تعطیل کے گھنٹے، یونٹ اور کردار کی تعریفیں، تصاویر کے ساتھ عملے کی ڈائریکٹری، ایمرجنسی رابطے، Excel درآمد، چھٹی اور دستیابی، تبادلے، سرٹیفکیٹس، کارکردگی کے نوٹس، ٹیمپلیٹس، مدت کی منظوری اور لاک، آڈٹ لاگ، تنبیہات، موازنات، PDF آرکائیو، تنخواہ Excel اور بیک اپ۔",
+    "he": "אפליקציית מעקב אחר תורנויות ונוכחות (Electron לשולחן העבודה ו-web; טורקית/אנגלית). רשימות תורנויות (כולל צוות ניקיון), שעות נטו, לילה, שעות נוספות וחגים רשמיים אוטומטיות, הגדרות יחידות ותפקידים, מדריך כוח אדם עם תמונות, אנשי קשר לחירום, ייבוא Excel, חופשות וזמינות, החלפות, תעודות, הערות ביצועים, תבניות, אישור ונעילת תקופה, יומן ביקורת, התראות, השוואות, ארכיון PDF, Excel שכר וגיבויים."
+   }
   },
   {
    "name": "08Analiz",
@@ -1243,7 +1424,20 @@
     0,
     0,
     0
-   ]
+   ],
+   "i18n": {
+    "tr": "Çok borsalı (Binance, Bitget, Bybit, Gate.io, Kraken, KuCoin, OKX) teknik analiz ve sinyal platformu: RSI, MACD, EMA, Bollinger, ATR, ADX, CCI, OBV, Supertrend ve VWAP göstergeleri, 12 zaman dilimi, sinyal panosu, sanal (paper) işlem, backtest, portföy, risk, uyarılar ve CSV/JSON indirme. GitHub Pages üzerinde Supabase giriş/yönetim ve IndexedDB ile çalışır.",
+    "en": "Multi-exchange (Binance, Bitget, Bybit, Gate.io, Kraken, KuCoin, OKX) technical analysis and signal platform: RSI, MACD, EMA, Bollinger, ATR, ADX, CCI, OBV, Supertrend and VWAP indicators, 12 timeframes, signal board, paper trading, backtest, portfolio, risk, alerts and CSV/JSON export. Runs on GitHub Pages with Supabase login/admin and IndexedDB.",
+    "ru": "Платформа технического анализа и сигналов для нескольких бирж (Binance, Bitget, Bybit, Gate.io, Kraken, KuCoin, OKX): индикаторы RSI, MACD, EMA, Bollinger, ATR, ADX, CCI, OBV, Supertrend и VWAP, 12 таймфреймов, доска сигналов, бумажная торговля, бэктест, портфель, риск, оповещения и выгрузка CSV/JSON. Работает на GitHub Pages с входом/администрированием Supabase и IndexedDB.",
+    "az": "Çox birjalı (Binance, Bitget, Bybit, Gate.io, Kraken, KuCoin, OKX) texniki analiz və siqnal platforması: RSI, MACD, EMA, Bollinger, ATR, ADX, CCI, OBV, Supertrend və VWAP göstəriciləri, 12 zaman çərçivəsi, siqnal lövhəsi, virtual (paper) ticarət, backtest, portfel, risk, xəbərdarlıqlar və CSV/JSON yükləmə. GitHub Pages-də Supabase giriş/idarəetmə və IndexedDB ilə işləyir.",
+    "kk": "Көп биржалы (Binance, Bitget, Bybit, Gate.io, Kraken, KuCoin, OKX) техникалық талдау және сигнал платформасы: RSI, MACD, EMA, Bollinger, ATR, ADX, CCI, OBV, Supertrend және VWAP индикаторлары, 12 таймфрейм, сигнал тақтасы, виртуалды (paper) сауда, бэктест, портфель, тәуекел, ескертулер және CSV/JSON жүктеу. GitHub Pages-те Supabase кіру/басқару және IndexedDB арқылы жұмыс істейді.",
+    "uz": "Ko'p birjali (Binance, Bitget, Bybit, Gate.io, Kraken, KuCoin, OKX) texnik tahlil va signal platformasi: RSI, MACD, EMA, Bollinger, ATR, ADX, CCI, OBV, Supertrend va VWAP indikatorlari, 12 vaqt oralig'i, signal paneli, virtual (paper) savdo, backtest, portfel, risk, ogohlantirishlar va CSV/JSON yuklab olish. GitHub Pages'da Supabase kirish/boshqaruv va IndexedDB bilan ishlaydi.",
+    "ku": "Platforma analîza teknîkî û sînyalê ya pir borsayî (Binance, Bitget, Bybit, Gate.io, Kraken, KuCoin, OKX): nîşanderên RSI, MACD, EMA, Bollinger, ATR, ADX, CCI, OBV, Supertrend û VWAP, 12 çarçoveyên demê, panela sînyalê, bazirganiya virtual (paper), backtest, portfolyo, risk, hişyarî û dakêşana CSV/JSON. Li ser GitHub Pages bi têketin/rêveberiya Supabase û IndexedDB dixebite.",
+    "ar": "منصة تحليل فني وإشارات متعددة البورصات (Binance وBitget وBybit وGate.io وKraken وKuCoin وOKX): مؤشرات RSI وMACD وEMA وBollinger وATR وADX وCCI وOBV وSupertrend وVWAP، 12 إطارًا زمنيًا، لوحة إشارات، تداول تجريبي، اختبار رجعي، محفظة، مخاطر، تنبيهات وتصدير CSV/JSON. يعمل على GitHub Pages مع دخول/إدارة Supabase وIndexedDB.",
+    "fa": "پلتفرم تحلیل تکنیکال و سیگنال چند صرافی (Binance، Bitget، Bybit، Gate.io، Kraken، KuCoin، OKX): اندیکاتورهای RSI، MACD، EMA، Bollinger، ATR، ADX، CCI، OBV، Supertrend و VWAP، ۱۲ بازه زمانی، تابلوی سیگنال، معامله کاغذی، بک‌تست، پرتفو، ریسک، هشدارها و خروجی CSV/JSON. روی GitHub Pages با ورود/مدیریت Supabase و IndexedDB اجرا می‌شود.",
+    "ur": "ملٹی ایکسچینج (Binance، Bitget، Bybit، Gate.io، Kraken، KuCoin، OKX) تکنیکی تجزیہ اور سگنل پلیٹ فارم: RSI، MACD، EMA، Bollinger، ATR، ADX، CCI، OBV، Supertrend اور VWAP انڈیکیٹرز، 12 ٹائم فریمز، سگنل بورڈ، پیپر ٹریڈنگ، بیک ٹیسٹ، پورٹ فولیو، رسک، الرٹس اور CSV/JSON ایکسپورٹ۔ GitHub Pages پر Supabase لاگ ان/ایڈمن اور IndexedDB کے ساتھ چلتا ہے۔",
+    "he": "פלטפורמת ניתוח טכני ואותות למספר בורסות (Binance, Bitget, Bybit, Gate.io, Kraken, KuCoin, OKX): אינדיקטורים RSI, MACD, EMA, Bollinger, ATR, ADX, CCI, OBV, Supertrend ו-VWAP, 12 מסגרות זמן, לוח אותות, מסחר וירטואלי (paper), backtest, תיק, סיכון, התראות וייצוא CSV/JSON. פועל ב-GitHub Pages עם כניסה/ניהול Supabase ו-IndexedDB."
+   }
   },
   {
    "name": "AtikAnaliz",
@@ -1283,78 +1477,20 @@
     0,
     0,
     0
-   ]
-  },
-  {
-   "name": "test1",
-   "url": "https://github.com/CehennemGibiyim/test1",
-   "description": "",
-   "readme": "",
-   "language": "JavaScript",
-   "langs": {
-    "JavaScript": 202102,
-    "HTML": 77094,
-    "CSS": 1538,
-    "Batchfile": 1322
-   },
-   "topics": [],
-   "stars": 1,
-   "created_at": "2026-05-03T19:42:28Z",
-   "pushed_at": "2026-05-10T03:38:12Z",
-   "homepage": "",
-   "site": "",
-   "icon": "",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
-  },
-  {
-   "name": "TEST",
-   "url": "https://github.com/CehennemGibiyim/TEST",
-   "description": "",
-   "readme": "\"# TEST\" \"# TEST\"",
-   "language": "HTML",
-   "langs": {
-    "HTML": 49255
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-03-26T18:13:23Z",
-   "pushed_at": "2026-05-03T19:37:42Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/TEST/",
-   "icon": "",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   ],
+   "i18n": {
+    "tr": "Binance vadeli işlemler için kripto sinyal ve otomatik işlem platformu (web, Android ve masaüstü): RSI, MACD, Bollinger, EMA ve KDJ göstergeleri, canlı WebSocket verisi, sinyal üretimi, otopilot (kâr-al/zarar-kes ile pozisyon kapatma), kaldıraç ve risk yönetimi, Telegram/WhatsApp bildirimleri. API anahtarıyla gerçek emir verebilir.",
+    "en": "Crypto signal and automated trading platform for Binance futures (web, Android and desktop): RSI, MACD, Bollinger, EMA and KDJ indicators, live WebSocket data, signal generation, autopilot (closing positions at take-profit/stop-loss), leverage and risk management, Telegram/WhatsApp notifications. Can place real orders with an API key.",
+    "ru": "Платформа криптосигналов и автоматической торговли для фьючерсов Binance (веб, Android и рабочий стол): индикаторы RSI, MACD, Bollinger, EMA и KDJ, живые данные WebSocket, генерация сигналов, автопилот (закрытие позиций по тейку/стопу), управление плечом и рисками, уведомления Telegram/WhatsApp. Может размещать реальные ордера по API-ключу.",
+    "az": "Binance fyuçersləri üçün kripto siqnal və avtomatik ticarət platforması (veb, Android və masaüstü): RSI, MACD, Bollinger, EMA və KDJ göstəriciləri, canlı WebSocket məlumatı, siqnal generasiyası, avtopilot (take-profit/stop-loss ilə pozisiya bağlama), kaldıraç və risk idarəetməsi, Telegram/WhatsApp bildirişləri. API açarı ilə real əmrlər verə bilər.",
+    "kk": "Binance фьючерстеріне арналған крипто сигнал және автоматты сауда платформасы (веб, Android және жұмыс үстелі): RSI, MACD, Bollinger, EMA және KDJ индикаторлары, тікелей WebSocket деректері, сигнал генерациясы, автопилот (тейк/стоп арқылы позиция жабу), кредиттік иін және тәуекелді басқару, Telegram/WhatsApp хабарландырулары. API кілті арқылы нақты ордерлер қоя алады.",
+    "uz": "Binance fyucherslari uchun kripto signal va avtomatik savdo platformasi (veb, Android va ish stoli): RSI, MACD, Bollinger, EMA va KDJ indikatorlari, jonli WebSocket ma'lumotlari, signal generatsiyasi, avtopilot (take-profit/stop-loss bilan pozitsiyani yopish), leveraj va risk boshqaruvi, Telegram/WhatsApp bildirishnomalari. API kaliti bilan real buyurtmalar berishi mumkin.",
+    "ku": "Platforma sînyalên krîpto û bazirganiya otomatîk ji bo Binance futures (web, Android û masaüstü): nîşanderên RSI, MACD, Bollinger, EMA û KDJ, daneyên WebSocket ên zindî, çêkirina sînyalê, otopilot (girtina pozîsyonê bi take-profit/stop-loss), rêveberiya leveraj û riskê, agahdariyên Telegram/WhatsApp. Bi kilîla API dikare fermanên rast bişîne.",
+    "ar": "منصة إشارات تشفير وتداول آلي لعقود Binance الآجلة (ويب وAndroid وسطح المكتب): مؤشرات RSI وMACD وBollinger وEMA وKDJ، بيانات WebSocket حية، توليد الإشارات، الطيار الآلي (إغلاق الصفقات عند جني الربح/وقف الخسارة)، إدارة الرافعة والمخاطر، إشعارات Telegram/WhatsApp. يمكنه تنفيذ أوامر حقيقية بمفتاح API.",
+    "fa": "پلتفرم سیگنال کریپتو و معامله خودکار برای فیوچرز Binance (وب، Android و دسکتاپ): اندیکاتورهای RSI، MACD، Bollinger، EMA و KDJ، داده‌های زنده WebSocket، تولید سیگنال، خلبان خودکار (بستن پوزیشن با حد سود/حد ضرر)، مدیریت لوریج و ریسک، اعلان‌های Telegram/WhatsApp. با کلید API می‌تواند سفارش واقعی ثبت کند.",
+    "ur": "Binance فیوچرز کے لیے کرپٹو سگنل اور خودکار ٹریڈنگ پلیٹ فارم (ویب، Android اور ڈیسک ٹاپ): RSI، MACD، Bollinger، EMA اور KDJ انڈیکیٹرز، لائیو WebSocket ڈیٹا، سگنل جنریشن، آٹو پائلٹ (ٹیک پروفٹ/اسٹاپ لاس پر پوزیشن بند کرنا)، لیوریج اور رسک مینجمنٹ، Telegram/WhatsApp اطلاعات۔ API کلید سے اصل آرڈرز دے سکتا ہے۔",
+    "he": "פלטפורמת אותות קריפטו ומסחר אוטומטי לחוזים עתידיים של Binance (web, Android ושולחן עבודה): אינדיקטורים RSI, MACD, Bollinger, EMA ו-KDJ, נתוני WebSocket חיים, יצירת אותות, טייס אוטומטי (סגירת פוזיציות ב-take-profit/stop-loss), ניהול מינוף וסיכונים, התראות Telegram/WhatsApp. יכול להוציא פקודות אמיתיות עם מפתח API."
+   }
   },
   {
    "name": "PatientSelection",
@@ -1390,39 +1526,20 @@
     0,
     0,
     0
-   ]
-  },
-  {
-   "name": "AtikRemoteManager",
-   "url": "https://github.com/CehennemGibiyim/AtikRemoteManager",
-   "description": "Atik Remote Manager ",
-   "readme": "AtikRemoteManager",
-   "language": "",
-   "langs": {},
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-03-16T01:00:44Z",
-   "pushed_at": "2026-03-16T01:00:45Z",
-   "homepage": "",
-   "site": "",
-   "icon": "",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
+   ],
+   "i18n": {
+    "tr": "Hastane Bilgi Yönetim Sistemi için OCR destekli otomatik veri toplama paneli: PDF/JPG/PNG belge işleme, Tesseract.js ile Türkçe ve İngilizce OCR, PDF.js, laboratuvar (Hb, D-Dimer, INR vb.) ve radyoloji raporu tanıma, hasta adı doğrulama (Levenshtein), Excel aktarma ve DVT istatistikleri. Tamamen istemci tarafında çalışır, sunucu gerektirmez.",
+    "en": "OCR-assisted automatic data collection panel for the Hospital Information Management System: PDF/JPG/PNG document processing, Turkish and English OCR with Tesseract.js, PDF.js, laboratory (Hb, D-Dimer, INR, etc.) and radiology report recognition, patient-name verification (Levenshtein), Excel export and DVT statistics. Runs entirely client-side, no server needed.",
+    "ru": "Панель автоматического сбора данных с OCR для больничной информационной системы: обработка документов PDF/JPG/PNG, OCR на турецком и английском с Tesseract.js, PDF.js, распознавание лабораторных (Hb, D-Dimer, INR и др.) и радиологических отчётов, проверка имён пациентов (Левенштейн), выгрузка в Excel и статистика DVT. Полностью работает на стороне клиента, сервер не нужен.",
+    "az": "Xəstəxana İnformasiya İdarəetmə Sistemi üçün OCR dəstəkli avtomatik məlumat toplama paneli: PDF/JPG/PNG sənəd emalı, Tesseract.js ilə türk və ingilis OCR, PDF.js, laboratoriya (Hb, D-Dimer, INR və s.) və radiologiya hesabatı tanıma, xəstə adı doğrulaması (Levenshtein), Excel ixracı və DVT statistikası. Tamamilə müştəri tərəfində işləyir, server tələb etmir.",
+    "kk": "Аурухана ақпараттық басқару жүйесіне арналған OCR қолдаулы автоматты дерек жинау панелі: PDF/JPG/PNG құжаттарды өңдеу, Tesseract.js арқылы түрік және ағылшын OCR, PDF.js, зертханалық (Hb, D-Dimer, INR және т.б.) және радиология есептерін тану, науқас атын тексеру (Левенштейн), Excel-ге экспорт және DVT статистикасы. Толығымен клиент жағында жұмыс істейді, сервер қажет емес.",
+    "uz": "Kasalxona axborot boshqaruv tizimi uchun OCR qo'llab-quvvatlanadigan avtomatik ma'lumot yig'ish paneli: PDF/JPG/PNG hujjatlarni qayta ishlash, Tesseract.js bilan turk va ingliz OCR, PDF.js, laboratoriya (Hb, D-Dimer, INR va h.k.) va radiologiya hisobotlarini tanish, bemor ismini tekshirish (Levenshtein), Excel eksporti va DVT statistikasi. To'liq mijoz tomonida ishlaydi, server talab qilinmaydi.",
+    "ku": "Panela berhevkirina daneyan a otomatîk a bi piştgiriya OCR ji bo Pergala Rêveberiya Agahdariya Nexweşxaneyê: pêvajoya belgeyên PDF/JPG/PNG, OCR ya tirkî û îngilîzî bi Tesseract.js, PDF.js, naskirina laboratuvar (Hb, D-Dimer, INR û hwd) û raporê radyolojiyê, piştrastkirina navê nexweş (Levenshtein), derketina Excel û statîstîkên DVT. Bi temamî li aliyê xerîdar dixebite, server lazim nake.",
+    "ar": "لوحة جمع بيانات تلقائي مدعومة بـ OCR لنظام إدارة معلومات المستشفى: معالجة مستندات PDF/JPG/PNG، OCR بالتركية والإنجليزية عبر Tesseract.js، PDF.js، التعرف على تقارير المختبر (Hb وD-Dimer وINR وغيرها) والأشعة، التحقق من أسماء المرضى (Levenshtein)، التصدير إلى Excel وإحصاءات DVT. تعمل بالكامل في جانب العميل، لا حاجة لخادم.",
+    "fa": "پنل جمع خودکار داده با پشتیبانی OCR برای سیستم مدیریت اطلاعات بیمارستان: پردازش اسناد PDF/JPG/PNG، OCR ترکی و انگلیسی با Tesseract.js، PDF.js، تشخیص گزارش‌های آزمایشگاهی (Hb، D-Dimer، INR و غیره) و رادیولوژی، راستی‌آزمایی نام بیمار (Levenshtein)، خروجی Excel و آمار DVT. کاملاً سمت کاربر اجرا می‌شود و سرور لازم ندارد.",
+    "ur": "اسپتال انفارمیشن مینجمنٹ سسٹم کے لیے OCR کی مدد سے خودکار ڈیٹا جمع کرنے والا پینل: PDF/JPG/PNG دستاویز پروسیسنگ، Tesseract.js کے ساتھ ترک اور انگریزی OCR، PDF.js، لیبارٹری (Hb، D-Dimer، INR وغیرہ) اور ریڈیولوجی رپورٹ کی شناخت، مریض کے نام کی تصدیق (Levenshtein)، Excel ایکسپورٹ اور DVT شماریات۔ مکمل طور پر کلائنٹ سائیڈ پر چلتا ہے، سرور کی ضرورت نہیں۔",
+    "he": "פאנל איסוף נתונים אוטומטי עם OCR למערכת ניהול מידע בית חולים: עיבוד מסמכי PDF/JPG/PNG, OCR בטורקית ובאנגלית עם Tesseract.js, PDF.js, זיהוי דוחות מעבדה (Hb, D-Dimer, INR ועוד) ורדיולוגיה, אימות שמות מטופלים (Levenshtein), ייצוא ל-Excel וסטטיסטיקות DVT. פועל כולו בצד הלקוח, ללא צורך בשרת."
+   }
   },
   {
    "name": "taksi-bremerhaven",
@@ -1456,7 +1573,20 @@
     0,
     0,
     0
-   ]
+   ],
+   "i18n": {
+    "tr": "Bremerhaven'da taksi hizmeti için Almanca tek sayfalık tanıtım sitesi (Taxi Fatih ÖZTÜRK).",
+    "en": "German one-page promotional website for a taxi service in Bremerhaven (Taxi Fatih ÖZTÜRK).",
+    "ru": "Немецкий одностраничный промо-сайт службы такси в Бремерхафене (Taxi Fatih ÖZTÜRK).",
+    "az": "Bremerhaven-da taksi xidməti üçün almanca tək səhifəlik tanıtım saytı (Taxi Fatih ÖZTÜRK).",
+    "kk": "Bremerhaven-дағы такси қызметіне арналған неміс тіліндегі бір беттік жарнама сайты (Taxi Fatih ÖZTÜRK).",
+    "uz": "Bremerhaven'dagi taksi xizmati uchun nemis tilidagi bir sahifalik tanishtiruv sayti (Taxi Fatih ÖZTÜRK).",
+    "ku": "Malpera danasînê ya yek-rûpel a bi almanî ji bo xizmetê taksiyê li Bremerhaven (Taxi Fatih ÖZTÜRK).",
+    "ar": "موقع تعريفي ألماني من صفحة واحدة لخدمة سيارات أجرة في Bremerhaven (Taxi Fatih ÖZTÜRK).",
+    "fa": "وب‌سایت معرفی یک‌صفحه‌ای آلمانی برای خدمات تاکسی در Bremerhaven (Taxi Fatih ÖZTÜRK).",
+    "ur": "Bremerhaven میں ٹیکسی سروس کے لیے جرمن ایک صفحے کا پروموشنل ویب سائٹ (Taxi Fatih ÖZTÜRK)۔",
+    "he": "אתר תדמית חד-עמודי בגרמנית לשירות מוניות ב-Bremerhaven (Taxi Fatih ÖZTÜRK)."
+   }
   }
  ]
 }

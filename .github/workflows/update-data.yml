@@ -1,46 +1,100 @@
 name: Proje verilerini güncelle
 
+# Nasıl 10 dakikada bir çalışır: her güncellemeden sonra "zamanlayıcı" olarak yeni bir çalışma başlatılır.
+# O çalışma, "zamanlayici" ortamının bekleme süresi dolunca veriyi yeniler ve bir sonrakini başlatır.
+# Beklerken sunucu kullanılmaz. Ayar: Settings → Environments → zamanlayici → Wait timer = 10.
+# Bekleme süresi ayarlı değilse zincir kurulmaz; yalnızca aşağıdaki tetikleyiciler çalışır
+# (GitHub zamanlanmış işleri saatlerce geciktirebiliyor).
+
 on:
   schedule:
     - cron: '*/10 * * * *'
   workflow_dispatch:
+    inputs:
+      bekle:
+        description: Zamanlayıcı (önce bekle, sonra güncelle)
+        type: boolean
+        default: false
   repository_dispatch:
     types: [release-published]
   push:
+    branches: [main]
     paths:
-      - 'scripts/build-data.mjs'
+      - 'scripts/**'
+      - 'aciklama-kaynak.json'
+      - 'config.json'
       - '.github/workflows/update-data.yml'
 
 permissions:
   contents: write
-
-concurrency:
-  group: update-data
-  cancel-in-progress: false
+  actions: write           # sonraki zamanlayıcıyı başlatmak için
+  copilot-requests: write  # açıklamaları Copilot'a yazdırmak için
 
 jobs:
-  build:
+  bekle:
+    name: Bekle (zamanlayıcı)
+    if: inputs.bekle
     runs-on: ubuntu-latest
+    environment:
+      name: zamanlayici
+      deployment: false
+    outputs:
+      tamam: ${{ steps.sure.outputs.tamam }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - id: sure
+        name: Gerçekten beklendi mi?
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          basladi=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .run_started_at)
+          gecen=$(( $(date +%s) - $(date -d "$basladi" +%s) ))
+          echo "Beklenen süre: ${gecen} saniye"
+          if [ "$gecen" -ge 240 ]; then
+            echo "tamam=evet" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning title=Zamanlayıcı kapalı::'zamanlayici' ortamında bekleme süresi ayarlı değil (Settings → Environments)."
+          fi
+
+  guncelle:
+    name: Veriyi güncelle
+    needs: bekle
+    if: ${{ !cancelled() && (needs.bekle.result == 'success' || needs.bekle.result == 'skipped') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    concurrency:
+      group: update-data
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
         with:
-          node-version: 20
-      - name: data.json üret
+          ref: ${{ github.ref_name }}   # bekleme sırasında gelen commit'ler de alınsın
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: data.json ve açıklamaları üret
         run: node scripts/build-data.mjs
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
           GH_USER: ${{ github.repository_owner }}
+          ACIKLAMA: '1'
+      - name: Açıklama ve veri bütünlüğünü doğrula
+        run: node scripts/validate-aciklamalar.mjs
       - name: Değişiklik varsa kaydet
         run: |
-          if [ -n "$(git status --porcelain data.json profile-readme.md feed.xml stats.json)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data.json profile-readme.md feed.xml stats.json
-            git commit -m "data.json güncellendi"
-            git pull --rebase origin main || true
-            git push
-          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in data.json profile-readme.md feed.xml feed-*.xml sitemap.xml stats.json aciklamalar.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "data.json güncellendi"
+          for deneme in 1 2 3; do
+            if git push; then exit 0; fi
+            git pull --rebase -X theirs origin "$GITHUB_REF_NAME" || git rebase --abort || true
+            sleep 5
+          done
+          exit 1
       - name: Yeni sürüm bildirimi (Telegram, isteğe bağlı)
         env:
           TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -68,3 +122,27 @@ jobs:
               git push
             fi
           fi
+
+  sonraki:
+    name: Sonraki zamanlayıcıyı başlat
+    needs: [bekle, guncelle]
+    # Güncelleme hata verse bile zincir sürer
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' && (needs.bekle.result == 'skipped' || needs.bekle.outputs.tamam == 'evet') }}
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! sure=$(gh api "repos/$GITHUB_REPOSITORY/environments/zamanlayici" --jq '[.protection_rules[]? | select(.type == "wait_timer") | .wait_timer] | add // 0' 2>/dev/null); then sure=0; fi
+          case "$sure" in ''|*[!0-9]*) sure=0 ;; esac
+          if [ "$sure" -lt 5 ]; then
+            echo "::warning title=Zamanlayıcı kapalı::10 dakikada bir yenileme için: Settings → Environments → zamanlayici → Wait timer = 10."
+            exit 0
+          fi
+          # Zaten sırada bekleyen bir çalışma varsa zinciri o sürdürür (ikinci zincir açılmaz)
+          for durum in waiting pending queued requested; do
+            sayi=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/update-data.yml/runs?status=$durum&per_page=20" --jq "[.workflow_runs[] | select(.id != $GITHUB_RUN_ID)] | length")
+            if [ "$sayi" -gt 0 ]; then echo "Sırada bekleyen çalışma var; yenisi başlatılmadı."; exit 0; fi
+          done
+          gh workflow run update-data.yml --repo "$GITHUB_REPOSITORY" --ref main -f bekle=true
+          echo "Sonraki güncelleme ${sure} dakika sonra."
