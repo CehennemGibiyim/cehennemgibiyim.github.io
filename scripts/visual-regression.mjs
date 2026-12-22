@@ -23,7 +23,7 @@ const scenarios = [
   { name: 'mobile-ur', lang: 'ur', dir: 'rtl', width: 390, height: 844 },
   { name: 'mobile-he', lang: 'he', dir: 'rtl', width: 390, height: 844 }
 ];
-const maxDiffRatio = Number(process.env.VISUAL_MAX_DIFF_RATIO || 0.05);
+const maxDiffRatio = Number(process.env.VISUAL_MAX_DIFF_RATIO || 0.01);
 const failures = [];
 let browser;
 
