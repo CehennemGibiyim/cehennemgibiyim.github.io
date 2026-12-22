@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T20:22:56.086Z",
+ "generated": "2026-12-22T20:56:59.617Z",
  "user": "CehennemGibiyim",
  "hide": [
   "test",
@@ -23,7 +23,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-06T04:26:08Z",
-   "pushed_at": "2026-12-22T20:21:02Z",
+   "pushed_at": "2026-12-22T20:55:46Z",
    "homepage": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
    "site": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
    "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/HisseBildirimSistemi@main/app/icon.svg",
@@ -59,62 +59,6 @@
    }
   },
   {
-   "name": "ArenaViewer",
-   "url": "https://github.com/CehennemGibiyim/ArenaViewer",
-   "description": "WebLink",
-   "readme": "ATIKVIEWER; DICOM görüntüleme, kesit kesit yapay zekâ destekli inceleme ve yapısal radyoloji raporu üretimini tek ekranda toplayan, Next.js (App Router) + PostgreSQL…",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 9209400,
-    "Python": 303113,
-    "JavaScript": 199569,
-    "Shell": 48617,
-    "PowerShell": 45725,
-    "CSS": 15750,
-    "Dockerfile": 4996,
-    "Inno Setup": 2774,
-    "HTML": 1377,
-    "Batchfile": 1059
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-23T00:22:22Z",
-   "pushed_at": "2026-12-22T20:13:39Z",
-   "homepage": "https://cehennemgibiyim.github.io/ArenaViewer/",
-   "site": "https://cehennemgibiyim.github.io/ArenaViewer/",
-   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/ArenaViewer/main/public/icons/icon-192.png",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    213,
-    75,
-    124,
-    82,
-    23
-   ],
-   "i18n": {
-    "tr": "Araştırma ve gösterim amaçlı radyoloji iş istasyonu (klinik kullanım için değil): DICOM görüntüleme, MPR/MIP, asma protokolleri, 3D STL, segmentasyon, RECIST, yerel MONAI akciğer nodülü yapay zekâsı, kalsiyum skoru, inme perfüzyonu, PET SUV, füzyon, önceki görüntüyle karşılaştırma, raporlama ve onay, sesli yazdırma, kritik uyarılar, PACS (DICOMweb/DIMSE), hasta CD'si, kimliksizleştirme, paylaşım, kohortlar, akran incelemesi, doz ve FHIR ile KVKK denetimi. Docker, Windows, Linux ve macOS'ta çalışır.",
-    "en": "Research and demonstration radiology workstation (not for clinical use): DICOM viewing, MPR/MIP, hanging protocols, 3D STL, segmentation, RECIST, local MONAI lung-nodule AI, calcium score, stroke perfusion, PET SUV, fusion, prior comparison, reporting and approval, dictation, critical alerts, PACS (DICOMweb/DIMSE), patient CD, de-identification, sharing, cohorts, peer review, dose and FHIR with KVKK audit. Runs on Docker, Windows, Linux and macOS.",
-    "ru": "Радиологическая рабочая станция для исследований и демонстрации (не для клинического применения): просмотр DICOM, MPR/MIP, протоколы раскладки, 3D STL, сегментация, RECIST, локальный ИИ MONAI для лёгочных узелков, кальциевый индекс, перфузия при инсульте, PET SUV, слияние, сравнение с предыдущими снимками, отчёты и утверждение, диктовка, критические оповещения, PACS (DICOMweb/DIMSE), CD пациента, деидентификация, обмен, когорты, рецензирование, доза и FHIR с аудитом KVKK. Работает в Docker, Windows, Linux и macOS.",
-    "az": "Tədqiqat və nümayiş məqsədli radiologiya iş stansiyası (klinik istifadə üçün deyil): DICOM görüntüləmə, MPR/MIP, asma protokolları, 3D STL, seqmentasiya, RECIST, yerli MONAI ağciyər düyünü süni intellekti, kalsium skoru, insult perfuziyası, PET SUV, füzyon, əvvəlki görüntülərlə müqayisə, hesabat və təsdiq, səsli yazdırma, kritik xəbərdarlıqlar, PACS (DICOMweb/DIMSE), xəstə CD-si, şəxsiyyətsizləşdirmə, paylaşma, kohortlar, həmkar baxışı, doza və FHIR ilə KVKK auditi. Docker, Windows, Linux və macOS-da işləyir.",
-    "kk": "Зерттеу және көрсету мақсатындағы радиология жұмыс станциясы (клиникалық қолдануға арналмаған): DICOM көру, MPR/MIP, іліну хаттамалары, 3D STL, сегментация, RECIST, жергілікті MONAI өкпе түйіні жасанды интеллекті, кальций индексі, инсульт перфузиясы, PET SUV, біріктіру, бұрынғы суреттермен салыстыру, есеп беру және бекіту, диктовка, сыни ескертулер, PACS (DICOMweb/DIMSE), науқас CD-і, сәйкестендіруді жою, бөлісу, когорталар, сараптама, доза және FHIR, KVKK аудиті. Docker, Windows, Linux және macOS-та жұмыс істейді.",
-    "uz": "Tadqiqot va namoyish uchun radiologiya ish stansiyasi (klinik foydalanish uchun emas): DICOM ko'rish, MPR/MIP, osish protokollari, 3D STL, segmentatsiya, RECIST, lokal MONAI o'pka tuguni sun'iy intellekti, kalsiy indeksi, insult perfuziyasi, PET SUV, fyuziya, oldingi tasvirlar bilan taqqoslash, hisobot va tasdiqlash, diktant, kritik ogohlantirishlar, PACS (DICOMweb/DIMSE), bemor CD-si, shaxsiylashtirishni olib tashlash, ulashish, kohortalar, hamkasblar ekspertizasi, doza va FHIR, KVKK auditi. Docker, Windows, Linux va macOS'da ishlaydi.",
-    "ku": "Îstasyona karê radyolojiyê ji bo lêkolîn û nîşandanê (ne ji bo bikaranîna klînîkî): temaşekirina DICOM, MPR/MIP, protokolên daliqandinê, 3D STL, segmentasyon, RECIST, AI ya MONAI ya herêmî ji bo girêka pişikê, skora kalsiyûmê, perfüzyona felcê, PET SUV, fûzyon, berawirdkirina bi wêneyên berê, rapor û pejirandin, dîktasyon, hişyariyên krîtîk, PACS (DICOMweb/DIMSE), CD ya nexweş, bêşexsiyetkirin, parvekirin, kohort, nirxandina hevkar, doz û FHIR bi denetimê KVKK. Li ser Docker, Windows, Linux û macOS dixebite.",
-    "ar": "محطة عمل أشعة لأغراض البحث والعرض (ليست للاستخدام السريري): عرض DICOM، MPR/MIP، بروتوكولات التعليق، 3D STL، التجزئة، RECIST، ذكاء MONAI المحلي لعقيدات الرئة، درجة الكالسيوم، تروية السكتة، PET SUV، الدمج، المقارنة مع الصور السابقة، التقارير والاعتماد، الإملاء، التنبيهات الحرجة، PACS (DICOMweb/DIMSE)، قرص المريض، إزالة الهوية، المشاركة، الأفواج، مراجعة الأقران، الجرعة وFHIR مع تدقيق KVKK. يعمل على Docker وWindows وLinux وmacOS.",
-    "fa": "ایستگاه کاری رادیولوژی برای تحقیق و نمایش (نه برای استفاده بالینی): مشاهده DICOM، MPR/MIP، پروتکل‌های آویزان، 3D STL، قطعه‌بندی، RECIST، هوش مصنوعی محلی MONAI برای ندول‌های ریوی، امتیاز کلسیم، پرفیوژن سکته، PET SUV، فیوژن، مقایسه با تصاویر قبلی، گزارش و تأیید، دیکته، هشدارهای بحرانی، PACS (DICOMweb/DIMSE)، CD بیمار، ناشناس‌سازی، اشتراک‌گذاری، کوهورت‌ها، داوری همتا، دوز و FHIR با حسابرسی KVKK. روی Docker، Windows، Linux و macOS اجرا می‌شود.",
-    "ur": "تحقیق اور مظاہرے کے لیے ریڈیولوجی ورک اسٹیشن (کلینیکل استعمال کے لیے نہیں): DICOM دیکھنا، MPR/MIP، ہینگنگ پروٹوکولز، 3D STL، سیگمنٹیشن، RECIST، لوکل MONAI پھیپھڑوں کے نوڈول AI، کیلشیم اسکور، اسٹروک پرفیوژن، PET SUV، فیوژن، پچھلی تصاویر سے موازنہ، رپورٹنگ اور منظوری، ڈکٹیشن، اہم الرٹس، PACS (DICOMweb/DIMSE)، مریض CD، ڈی آئیڈنٹیفیکیشن، شیئرنگ، کوہورٹس، پیر ریویو، خوراک اور FHIR، KVKK آڈٹ کے ساتھ۔ Docker، Windows، Linux اور macOS پر چلتا ہے۔",
-    "he": "תחנת עבודה לרדיולוגיה למחקר והדגמה (לא לשימוש קליני): צפייה ב-DICOM, MPR/MIP, פרוטוקולי תלייה, 3D STL, סגמנטציה, RECIST, בינה מלאכותית מקומית MONAI לגושי ריאה, ציון סידן, פרפוזיה של שבץ, PET SUV, פיוז'ן, השוואה לתמונות קודמות, דיווח ואישור, הכתבה, התראות קריטיות, PACS (DICOMweb/DIMSE), תקליטור מטופל, הסרת זיהוי, שיתוף, קבוצות, ביקורת עמיתים, מינון ו-FHIR עם ביקורת KVKK. פועל ב-Docker, Windows, Linux ו-macOS."
-   }
-  },
-  {
    "name": "BabelOS",
    "url": "https://github.com/CehennemGibiyim/BabelOS",
    "description": "BabelOS Yapay Zeka Destekli İşletim Sistemi ",
@@ -129,7 +73,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-12-12T23:53:30Z",
-   "pushed_at": "2026-12-22T20:00:13Z",
+   "pushed_at": "2026-12-22T20:39:35Z",
    "homepage": "CehennemGibiyim.github.io/BabelOS",
    "site": "https://CehennemGibiyim.github.io/BabelOS",
    "icon": "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/build/icon.png",
@@ -186,7 +130,7 @@
     0,
     0,
     264,
-    65
+    66
    ],
    "i18n": {
     "tr": "Tarayıcıda çalışan, çok dilli (70+) ve açık kaynaklı yapay zekâ masaüstü ortamı: pencere yöneticisi, süreç tablosu, kalıcı sanal disk (babel-vfs), sandbox, 40'tan fazla komutlu terminal, tek cümleyle uygulama üreten Uygulama Fabrikası, .bapp uygulama paketleri, .bext tarayıcı eklentileri, imzalı eklenti mağazası (.bcatalog), ağ servisleri ve güvenlik duvarı (nftables), mağaza proxy'si, akışlı sohbetli Babel Zeka (Ollama, Puter, Groq, Nucleus) ve test merkezi. Web demosu, ISO, Windows .exe ve Linux .deb paketleri ile Wayland (Hyprland) kiosk kabuğu içerir.",
@@ -200,6 +144,62 @@
     "fa": "محیط دسکتاپ هوش مصنوعی چندزبانه (۷۰+) و متن‌باز که در مرورگر اجرا می‌شود: مدیر پنجره، جدول فرایندها، دیسک مجازی دائمی (babel-vfs)، سندباکس، ترمینال با بیش از ۴۰ دستور، کارخانه برنامه که از یک جمله برنامه می‌سازد، بسته‌های برنامه .bapp، افزونه‌های مرورگر .bext، فروشگاه افزونه امضاشده (.bcatalog)، خدمات شبکه و دیوار آتش (nftables)، پروکسی فروشگاه، Babel Intelligence با چت جریانی (Ollama، Puter، Groq، Nucleus) و مرکز آزمایش. شامل دمو وب، ISO، بسته‌های Windows .exe و Linux .deb و پوسته کیوسک Wayland (Hyprland) است.",
     "ur": "براؤزر میں چلنے والا، کثیر لسانی (70+) اور اوپن سورس AI ڈیسک ٹاپ ماحول: ونڈو مینیجر، پروسیس ٹیبل، مستقل ورچوئل ڈسک (babel-vfs)، سینڈ باکس، 40 سے زیادہ کمانڈز والا ٹرمینل، ایک جملے سے ایپ بنانے والی ایپ فیکٹری، .bapp ایپ پیکیجز، .bext براؤزر ایکسٹینشنز، دستخط شدہ ایکسٹینشن اسٹور (.bcatalog)، نیٹ ورک سروسز اور فائر وال (nftables)، اسٹور پروکسی، اسٹریمنگ چیٹ کے ساتھ Babel Intelligence (Ollama، Puter، Groq، Nucleus) اور ٹیسٹ سینٹر۔ ویب ڈیمو، ISO، Windows .exe اور Linux .deb پیکیجز اور Wayland (Hyprland) کیوسک شیل شامل ہے۔",
     "he": "סביבת שולחן עבודה של בינה מלאכותית רב-לשונית (70+) בקוד פתוח, הפועלת בדפדפן: מנהל חלונות, טבלת תהליכים, דיסק וירטואלי קבוע (babel-vfs), ארגז חול, טרמינל עם למעלה מ-40 פקודות, מפעל אפליקציות הבונה אפליקציה ממשפט אחד, חבילות אפליקציות .bapp, תוספי דפדפן .bext, חנות תוספים חתומה (.bcatalog), שירותי רשת וחומת אש (nftables), פרוקסי חנות, Babel Intelligence עם צ'אט זורם (Ollama, Puter, Groq, Nucleus) ומרכז בדיקות. כולל הדגמת web, ISO, חבילות Windows .exe ו-Linux .deb ומעטפת קיוסק Wayland (Hyprland)."
+   }
+  },
+  {
+   "name": "ArenaViewer",
+   "url": "https://github.com/CehennemGibiyim/ArenaViewer",
+   "description": "WebLink",
+   "readme": "ATIKVIEWER; DICOM görüntüleme, kesit kesit yapay zekâ destekli inceleme ve yapısal radyoloji raporu üretimini tek ekranda toplayan, Next.js (App Router) + PostgreSQL…",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 9209400,
+    "Python": 303113,
+    "JavaScript": 199569,
+    "Shell": 48617,
+    "PowerShell": 45725,
+    "CSS": 15750,
+    "Dockerfile": 4996,
+    "Inno Setup": 2774,
+    "HTML": 1377,
+    "Batchfile": 1059
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-23T00:22:22Z",
+   "pushed_at": "2026-12-22T20:13:39Z",
+   "homepage": "https://cehennemgibiyim.github.io/ArenaViewer/",
+   "site": "https://cehennemgibiyim.github.io/ArenaViewer/",
+   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/ArenaViewer/main/public/icons/icon-192.png",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    213,
+    75,
+    124,
+    82,
+    23
+   ],
+   "i18n": {
+    "tr": "Araştırma ve gösterim amaçlı radyoloji iş istasyonu (klinik kullanım için değil): DICOM görüntüleme, MPR/MIP, asma protokolleri, 3D STL, segmentasyon, RECIST, yerel MONAI akciğer nodülü yapay zekâsı, kalsiyum skoru, inme perfüzyonu, PET SUV, füzyon, önceki görüntüyle karşılaştırma, raporlama ve onay, sesli yazdırma, kritik uyarılar, PACS (DICOMweb/DIMSE), hasta CD'si, kimliksizleştirme, paylaşım, kohortlar, akran incelemesi, doz ve FHIR ile KVKK denetimi. Docker, Windows, Linux ve macOS'ta çalışır.",
+    "en": "Research and demonstration radiology workstation (not for clinical use): DICOM viewing, MPR/MIP, hanging protocols, 3D STL, segmentation, RECIST, local MONAI lung-nodule AI, calcium score, stroke perfusion, PET SUV, fusion, prior comparison, reporting and approval, dictation, critical alerts, PACS (DICOMweb/DIMSE), patient CD, de-identification, sharing, cohorts, peer review, dose and FHIR with KVKK audit. Runs on Docker, Windows, Linux and macOS.",
+    "ru": "Радиологическая рабочая станция для исследований и демонстрации (не для клинического применения): просмотр DICOM, MPR/MIP, протоколы раскладки, 3D STL, сегментация, RECIST, локальный ИИ MONAI для лёгочных узелков, кальциевый индекс, перфузия при инсульте, PET SUV, слияние, сравнение с предыдущими снимками, отчёты и утверждение, диктовка, критические оповещения, PACS (DICOMweb/DIMSE), CD пациента, деидентификация, обмен, когорты, рецензирование, доза и FHIR с аудитом KVKK. Работает в Docker, Windows, Linux и macOS.",
+    "az": "Tədqiqat və nümayiş məqsədli radiologiya iş stansiyası (klinik istifadə üçün deyil): DICOM görüntüləmə, MPR/MIP, asma protokolları, 3D STL, seqmentasiya, RECIST, yerli MONAI ağciyər düyünü süni intellekti, kalsium skoru, insult perfuziyası, PET SUV, füzyon, əvvəlki görüntülərlə müqayisə, hesabat və təsdiq, səsli yazdırma, kritik xəbərdarlıqlar, PACS (DICOMweb/DIMSE), xəstə CD-si, şəxsiyyətsizləşdirmə, paylaşma, kohortlar, həmkar baxışı, doza və FHIR ilə KVKK auditi. Docker, Windows, Linux və macOS-da işləyir.",
+    "kk": "Зерттеу және көрсету мақсатындағы радиология жұмыс станциясы (клиникалық қолдануға арналмаған): DICOM көру, MPR/MIP, іліну хаттамалары, 3D STL, сегментация, RECIST, жергілікті MONAI өкпе түйіні жасанды интеллекті, кальций индексі, инсульт перфузиясы, PET SUV, біріктіру, бұрынғы суреттермен салыстыру, есеп беру және бекіту, диктовка, сыни ескертулер, PACS (DICOMweb/DIMSE), науқас CD-і, сәйкестендіруді жою, бөлісу, когорталар, сараптама, доза және FHIR, KVKK аудиті. Docker, Windows, Linux және macOS-та жұмыс істейді.",
+    "uz": "Tadqiqot va namoyish uchun radiologiya ish stansiyasi (klinik foydalanish uchun emas): DICOM ko'rish, MPR/MIP, osish protokollari, 3D STL, segmentatsiya, RECIST, lokal MONAI o'pka tuguni sun'iy intellekti, kalsiy indeksi, insult perfuziyasi, PET SUV, fyuziya, oldingi tasvirlar bilan taqqoslash, hisobot va tasdiqlash, diktant, kritik ogohlantirishlar, PACS (DICOMweb/DIMSE), bemor CD-si, shaxsiylashtirishni olib tashlash, ulashish, kohortalar, hamkasblar ekspertizasi, doza va FHIR, KVKK auditi. Docker, Windows, Linux va macOS'da ishlaydi.",
+    "ku": "Îstasyona karê radyolojiyê ji bo lêkolîn û nîşandanê (ne ji bo bikaranîna klînîkî): temaşekirina DICOM, MPR/MIP, protokolên daliqandinê, 3D STL, segmentasyon, RECIST, AI ya MONAI ya herêmî ji bo girêka pişikê, skora kalsiyûmê, perfüzyona felcê, PET SUV, fûzyon, berawirdkirina bi wêneyên berê, rapor û pejirandin, dîktasyon, hişyariyên krîtîk, PACS (DICOMweb/DIMSE), CD ya nexweş, bêşexsiyetkirin, parvekirin, kohort, nirxandina hevkar, doz û FHIR bi denetimê KVKK. Li ser Docker, Windows, Linux û macOS dixebite.",
+    "ar": "محطة عمل أشعة لأغراض البحث والعرض (ليست للاستخدام السريري): عرض DICOM، MPR/MIP، بروتوكولات التعليق، 3D STL، التجزئة، RECIST، ذكاء MONAI المحلي لعقيدات الرئة، درجة الكالسيوم، تروية السكتة، PET SUV، الدمج، المقارنة مع الصور السابقة، التقارير والاعتماد، الإملاء، التنبيهات الحرجة، PACS (DICOMweb/DIMSE)، قرص المريض، إزالة الهوية، المشاركة، الأفواج، مراجعة الأقران، الجرعة وFHIR مع تدقيق KVKK. يعمل على Docker وWindows وLinux وmacOS.",
+    "fa": "ایستگاه کاری رادیولوژی برای تحقیق و نمایش (نه برای استفاده بالینی): مشاهده DICOM، MPR/MIP، پروتکل‌های آویزان، 3D STL، قطعه‌بندی، RECIST، هوش مصنوعی محلی MONAI برای ندول‌های ریوی، امتیاز کلسیم، پرفیوژن سکته، PET SUV، فیوژن، مقایسه با تصاویر قبلی، گزارش و تأیید، دیکته، هشدارهای بحرانی، PACS (DICOMweb/DIMSE)، CD بیمار، ناشناس‌سازی، اشتراک‌گذاری، کوهورت‌ها، داوری همتا، دوز و FHIR با حسابرسی KVKK. روی Docker، Windows، Linux و macOS اجرا می‌شود.",
+    "ur": "تحقیق اور مظاہرے کے لیے ریڈیولوجی ورک اسٹیشن (کلینیکل استعمال کے لیے نہیں): DICOM دیکھنا، MPR/MIP، ہینگنگ پروٹوکولز، 3D STL، سیگمنٹیشن، RECIST، لوکل MONAI پھیپھڑوں کے نوڈول AI، کیلشیم اسکور، اسٹروک پرفیوژن، PET SUV، فیوژن، پچھلی تصاویر سے موازنہ، رپورٹنگ اور منظوری، ڈکٹیشن، اہم الرٹس، PACS (DICOMweb/DIMSE)، مریض CD، ڈی آئیڈنٹیفیکیشن، شیئرنگ، کوہورٹس، پیر ریویو، خوراک اور FHIR، KVKK آڈٹ کے ساتھ۔ Docker، Windows، Linux اور macOS پر چلتا ہے۔",
+    "he": "תחנת עבודה לרדיולוגיה למחקר והדגמה (לא לשימוש קליני): צפייה ב-DICOM, MPR/MIP, פרוטוקולי תלייה, 3D STL, סגמנטציה, RECIST, בינה מלאכותית מקומית MONAI לגושי ריאה, ציון סידן, פרפוזיה של שבץ, PET SUV, פיוז'ן, השוואה לתמונות קודמות, דיווח ואישור, הכתבה, התראות קריטיות, PACS (DICOMweb/DIMSE), תקליטור מטופל, הסרת זיהוי, שיתוף, קבוצות, ביקורת עמיתים, מינון ו-FHIR עם ביקורת KVKK. פועל ב-Docker, Windows, Linux ו-macOS."
    }
   },
   {

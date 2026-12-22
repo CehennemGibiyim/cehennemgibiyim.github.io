@@ -4,14 +4,21 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-22T20:21:02.000Z</updated>
+  <updated>2026-12-22T20:55:46.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-22T20:21:02Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-22T20:55:46Z</id>
     <title>HisseBildirimSistemi güncellendi</title>
-    <updated>2026-12-22T20:21:02.000Z</updated>
+    <updated>2026-12-22T20:55:46.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>Tüm ABD borsalarını (NASDAQ, NYSE, AMEX, OTC, CBOE) tarayıp %10–%50 hareket eşiğini aşan hisseleri sinyal olarak listeleyen ve haber manşetlerini duygu analizinden geçiren Türkçe, koyu 'trading terminal' temalı statik web paneli. Sunucusuz mimari: GitHub Actions 2 dakikada bir tarama yapıp data dalına market.json yazar, panel bu dosyayı okur.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-22T20:39:35Z</id>
+    <title>BabelOS güncellendi</title>
+    <updated>2026-12-22T20:39:35.000Z</updated>
+    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
+    <summary>Tarayıcıda çalışan, çok dilli (70+) ve açık kaynaklı yapay zekâ masaüstü ortamı: pencere yöneticisi, süreç tablosu, kalıcı sanal disk (babel-vfs), sandbox, 40'tan fazla komutlu terminal, tek cümleyle uygulama üreten Uygulama Fabrikası, .bapp uygulama paketleri, .bext tarayıcı eklentileri, imzalı eklenti mağazası (.bcatalog), ağ servisleri ve güvenlik duvarı (nftables), mağaza proxy'si, akışlı sohbetli Babel Zeka (Ollama, Puter, Groq, Nucleus) ve test merkezi. Web demosu, ISO, Windows .exe ve Linux .deb paketleri ile Wayland (Hyprland) kiosk kabuğu içerir.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-22T20:13:39Z</id>
@@ -19,13 +26,6 @@
     <updated>2026-12-22T20:13:39.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
     <summary>Araştırma ve gösterim amaçlı radyoloji iş istasyonu (klinik kullanım için değil): DICOM görüntüleme, MPR/MIP, asma protokolleri, 3D STL, segmentasyon, RECIST, yerel MONAI akciğer nodülü yapay zekâsı, kalsiyum skoru, inme perfüzyonu, PET SUV, füzyon, önceki görüntüyle karşılaştırma, raporlama ve onay, sesli yazdırma, kritik uyarılar, PACS (DICOMweb/DIMSE), hasta CD'si, kimliksizleştirme, paylaşım, kohortlar, akran incelemesi, doz ve FHIR ile KVKK denetimi. Docker, Windows, Linux ve macOS'ta çalışır.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-22T20:00:13Z</id>
-    <title>BabelOS güncellendi</title>
-    <updated>2026-12-22T20:00:13.000Z</updated>
-    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
-    <summary>Tarayıcıda çalışan, çok dilli (70+) ve açık kaynaklı yapay zekâ masaüstü ortamı: pencere yöneticisi, süreç tablosu, kalıcı sanal disk (babel-vfs), sandbox, 40'tan fazla komutlu terminal, tek cümleyle uygulama üreten Uygulama Fabrikası, .bapp uygulama paketleri, .bext tarayıcı eklentileri, imzalı eklenti mağazası (.bcatalog), ağ servisleri ve güvenlik duvarı (nftables), mağaza proxy'si, akışlı sohbetli Babel Zeka (Ollama, Puter, Groq, Nucleus) ve test merkezi. Web demosu, ISO, Windows .exe ve Linux .deb paketleri ile Wayland (Hyprland) kiosk kabuğu içerir.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-22T19:34:45Z</id>
