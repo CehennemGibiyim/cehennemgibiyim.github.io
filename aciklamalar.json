@@ -238,23 +238,6 @@
     "he": "זו מערכת Next.js מבוססת זיהוי פנים ביומטרי לניהול כניסה ורישום נוכחות."
    }
   },
-  "sms": {
-   "k": "86912b9a1bfa",
-   "at": "2026-12-22T15:11:40.799Z",
-   "d": {
-    "tr": "sms adlı Python deposu için mevcut bilgilere göre yalnızca test veya deneme altyapısı olduğu söylenebilir.",
-    "en": "sms is a Python repository whose available files provide too little information to describe beyond a test or sample project.",
-    "ru": "sms — репозиторий на Python, для которого имеющихся данных недостаточно для описания сверх тестового проекта.",
-    "az": "sms, mövcud məlumatların onu test və ya nümunə layihəsindən artıq təsvir etməyə imkan vermədiyi Python deposudur.",
-    "kk": "sms — бар деректер тестілік немесе үлгілік жобадан басқа сипаттауға мүмкіндік бермейтін Python репозитарийі.",
-    "uz": "sms — mavjud maʼlumotlar uni test yoki namuna loyihasidan tashqari tavsiflashga yetmaydigan Python repozitoriysi.",
-    "ku": "sms depoyeke Python e ku agahiyên berdest ji bo danasîna wê ji proje-testê zêdetir têr nake.",
-    "ar": "sms مستودع Python لا تتوفر بشأنه معلومات كافية لوصفه بما يتجاوز كونه مشروعًا تجريبيًا.",
-    "fa": "sms یک مخزن Python است که اطلاعات موجود برای توصیف آن فراتر از یک پروژه آزمایشی کافی نیست.",
-    "ur": "sms ایک Python ریپوزٹری ہے جس کے موجودہ مواد سے اسے صرف ٹیسٹ یا نمونہ منصوبے سے آگے بیان کرنا ممکن نہیں۔",
-    "he": "sms הוא מאגר Python שאין במידע הזמין עליו כדי לתארו מעבר לפרויקט בדיקה."
-   }
-  },
   "test2": {
    "k": "a554261346da",
    "at": "2026-12-22T15:11:40.799Z",
@@ -372,40 +355,6 @@
     "fa": "پروژه TEST یک مخزن آزمایش شامل HTML و آرشیوهای فشرده TikTok و Radar است.",
     "ur": "TEST ایک ٹیسٹ ریپوزٹری ہے جس میں HTML اور TikTok اور Radar نامی کمپریسڈ فائلیں شامل ہیں۔",
     "he": "TEST הוא מאגר ניסיון המכיל HTML וקבצים דחוסים בשם TikTok ו-Radar."
-   }
-  },
-  "PatientSelection": {
-   "k": "d0fbf5f4dc43",
-   "at": "2026-12-22T15:11:40.799Z",
-   "d": {
-    "tr": "Hasta Seçimi.",
-    "en": "PatientSelection is an HTML patient selection interface for the HBYS data collection panel.",
-    "ru": "PatientSelection — HTML-интерфейс выбора пациента для панели сбора данных HBYS.",
-    "az": "PatientSelection, HBYS məlumat toplama paneli üçün HTML hasta seçim interfeysidir.",
-    "kk": "PatientSelection — HBYS деректерін жинау панелі үшін HTML пациент таңдау интерфейсі.",
-    "uz": "PatientSelection — HBYS ma'lumotlar yig'ish paneli uchun HTML bemorni tanlash interfeysi.",
-    "ku": "PatientSelection navrûyek hilbijartina nexweşan a HTML ye ji bo panela berhevkirina daneya HBYS.",
-    "ar": "مشروع PatientSelection واجهة HTML لاختيار المرضى ضمن لوحة جمع بيانات HBYS.",
-    "fa": "پروژه PatientSelection یک رابط HTML برای انتخاب بیمار در پنل جمع‌آوری داده HBYS است.",
-    "ur": "PatientSelection HBYS ڈیٹا اکٹھا کرنے والے پینل کے لیے HTML مریض انتخاب انٹرفیس ہے۔",
-    "he": "PatientSelection הוא ממשק HTML לבחירת מטופלים עבור לוח איסוף הנתונים HBYS."
-   }
-  },
-  "AtikRemoteManager": {
-   "k": "2ee10990cf0d",
-   "at": "2026-12-22T15:11:40.799Z",
-   "d": {
-    "tr": "Atik Remote Manager adını taşıyan bir proje.",
-    "en": "AtikRemoteManager is a project named Atik Remote Manager.",
-    "ru": "AtikRemoteManager — проект с названием Atik Remote Manager.",
-    "az": "AtikRemoteManager, Atik Remote Manager adlı bir layihədir.",
-    "kk": "AtikRemoteManager — Atik Remote Manager деп аталатын жоба.",
-    "uz": "AtikRemoteManager — Atik Remote Manager nomli loyiha.",
-    "ku": "AtikRemoteManager projeyek bi navê Atik Remote Manager e.",
-    "ar": "مشروع AtikRemoteManager يحمل اسم Atik Remote Manager.",
-    "fa": "پروژه AtikRemoteManager با نام Atik Remote Manager شناخته می‌شود.",
-    "ur": "AtikRemoteManager ایک پروجیکٹ ہے جس کا نام Atik Remote Manager ہے۔",
-    "he": "AtikRemoteManager הוא פרויקט בשם Atik Remote Manager."
    }
   },
   "taksi-bremerhaven": {
