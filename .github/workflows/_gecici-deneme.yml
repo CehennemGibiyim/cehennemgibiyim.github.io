@@ -1,0 +1,25 @@
+name: Gecici deneme (silinecek)
+on:
+  push:
+    branches: ['arena/67bb5fcc-cehennemgibiyim-github-io']
+    paths: ['.github/workflows/_gecici-deneme.yml']
+permissions:
+  contents: read
+  copilot-requests: write
+jobs:
+  dene:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Copilot CLI
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          note() { printf '%s' "$2" | sed -z 's/%/%25/g;s/\r//g;s/\n/%0A/g' | head -c 3500 | { printf '::notice title=%s::' "$1"; cat; echo; }; }
+          npm install -g @github/copilot > /tmp/npm.log 2>&1 || { note npm "$(tail -5 /tmp/npm.log)"; exit 0; }
+          note surum "$(copilot --version 2>&1 | head -3)"
+          out=$(timeout 180 copilot -s --no-ask-user -p 'Translate this Turkish sentence into Hebrew and Urdu. Reply with only a JSON object with keys "he" and "ur". Sentence: "TikTok LIVE ajansları için sürekli çalışan radar, canlı yayın ağı ve Windows bildirim uygulaması."' 2>&1); note "copilot cikis=$?" "$out"
+      - name: Anahtarsiz ceviri servisleri (yedek secenek)
+        run: |
+          g=$(curl -s -m 20 'https://translate.googleapis.com/translate_a/single?client=gtx&sl=tr&tl=he&dt=t&q=Stok%20takip%20uygulamas%C4%B1' | head -c 300); echo "::notice title=gtx::$g"
+          m=$(curl -s -m 20 'https://api.mymemory.translated.net/get?q=Stok%20takip%20uygulamas%C4%B1&langpair=tr|he' | head -c 300); echo "::notice title=mymemory::$m"
