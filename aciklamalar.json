@@ -1,0 +1,429 @@
+{
+ "repos": {
+  "HisseBildirimSistemi": {
+   "k": "1ef802a76ae9",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "Hisse Bildirim Sistemi, ABD borsalarındaki hisse sinyallerini ve haber başlıklarını takip eden Türkçe bir TypeScript projesidir.",
+    "en": "Hisse Bildirim Sistemi is a Turkish TypeScript project that tracks stock signals and news headlines across US exchanges.",
+    "ru": "Hisse Bildirim Sistemi — турецкий проект на TypeScript для отслеживания биржевых сигналов и новостных заголовков на американских биржах.",
+    "az": "Hisse Bildirim Sistemi, ABŞ birjalarında səhm siqnallarını və xəbər başlıqlarını izləyən türkdilli TypeScript layihəsidir.",
+    "kk": "Hisse Bildirim Sistemi — АҚШ биржаларындағы акция сигналдары мен жаңалық тақырыптарын бақылауға арналған түрік тіліндегі TypeScript жобасы.",
+    "uz": "Hisse Bildirim Sistemi — AQSh birjalaridagi aksiya signallari va yangilik sarlavhalarini kuzatuvchi turk tilli TypeScript loyihasi.",
+    "ku": "Hisse Bildirim Sistemi projeyeke TypeScript ya bi tirkî ye ku sînyalên parve û sernavên nûçeyan li borsayên Dewletên Yekbûyî dişopîne.",
+    "ar": "مشروع Hisse Bildirim Sistemi مكتوب بـ TypeScript ويتتبع إشارات الأسهم وعناوين الأخبار في البورصات الأمريكية.",
+    "fa": "پروژه Hisse Bildirim Sistemi ترکی یک پروژه TypeScript است که سیگنال‌های سهام و تیترهای خبری بورس‌های آمریکا را پیگیری می‌کند.",
+    "ur": "Hisse Bildirim Sistemi ایک ترکی TypeScript منصوبہ ہے جو امریکی بورسوں میں حصص کی نشان دہی اور خبروں کے عنوانات ٹریک کرتا ہے۔",
+    "he": "פרויקט Hisse Bildirim Sistemi הוא פרויקט TypeScript טורקי למעקב אחר אותות מניות וכותרות חדשות בבורסות בארצות הברית."
+   }
+  },
+  "ArenaViewer": {
+   "k": "de065311ddae",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "ATIKVIEWER, DICOM görüntüleme ve yapay zekâ destekli inceleme için Next.js ve PostgreSQL kullanan radyoloji iş istasyonudur.",
+    "en": "ATIKVIEWER is a Next.js and PostgreSQL radiology workstation for DICOM imaging and AI-assisted review.",
+    "ru": "ATIKVIEWER — станция радиологии на Next.js и PostgreSQL для DICOM-визуализации и ИИ-поддерживаемого анализа.",
+    "az": "ATIKVIEWER, DICOM görüntüləmə və süni intellektlə dəstəklənən müayinə üçün Next.js və PostgreSQL əsaslı radiologiya iş stansiyasıdır.",
+    "kk": "ATIKVIEWER — DICOM кескіндері мен AI көмегімен тексеруге арналған Next.js және PostgreSQL негізіндегі радиология жұмыс станциясы.",
+    "uz": "ATIKVIEWER — DICOM tasvirlash va sun'iy intellekt yordamidagi ko'rib chiqish uchun Next.js va PostgreSQL asosidagi radiologiya ish stansiyasi.",
+    "ku": "ATIKVIEWER stasyonek xebatê ya radyolojiyê ye ku ji bo DICOM û vekolîna bi alîkariya AI Next.js û PostgreSQL bikar tîne.",
+    "ar": "ATIKVIEWER محطة عمل للأشعة تستخدم Next.js و PostgreSQL لتصوير DICOM والمراجعة المدعومة بالذكاء الاصطناعي.",
+    "fa": "ATIKVIEWER یک ایستگاه کاری رادیولوژی مبتنی بر Next.js و PostgreSQL برای تصویربرداری DICOM و بررسی مبتنی بر هوش مصنوعی است.",
+    "ur": "ATIKVIEWER DICOM امیجنگ اور AI سے معاون معائنہ کے لیے Next.js اور PostgreSQL پر مبنی ایک ریڈیوولوجی ورک اسٹیشن ہے۔",
+    "he": "ATIKVIEWER היא תחנת עבודה לרדיולוגיה המבוססת על Next.js ו-PostgreSQL לצילום DICOM ולסקירה בעזרת AI."
+   }
+  },
+  "TikTokV1": {
+   "k": "dbbbc0661451",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "Sandık Radarı, TikTok LIVE'da düşen sandık, zarf ve portal kutularını yakalayan JavaScript uygulamasıdır.",
+    "en": "Sandık Radarı is a JavaScript application that detects dropped box, envelope, and portal items on TikTok LIVE.",
+    "ru": "Sandık Radarı — приложение на JavaScript для обнаружения падающих ящиков, конвертов и порталов в TikTok LIVE.",
+    "az": "Sandık Radarı, TikTok LIVE-da düşən sandıq, zərf və portal qutularını aşkar edən JavaScript tətbiqidir.",
+    "kk": "Sandık Radarı — TikTok LIVE желісіндегі құлаған сандық, конверт және портал заттарын анықтайтын JavaScript қолданбасы.",
+    "uz": "Sandık Radarı — TikTok LIVE'dagi tushayotgan sandiq, konvert va portal buyumlarini aniqlaydigan JavaScript ilovasi.",
+    "ku": "Sandık Radarı sepaneke JavaScript e ku qutiyên sandık, zerf û portal ên li TikTok LIVE dikevin dibîne.",
+    "ar": "Sandık Radarı تطبيق JavaScript يكتشف الصناديق والمظاريف والبوابات المتساقطة في TikTok LIVE.",
+    "fa": "Sandık Radarı یک برنامه JavaScript است که صندوق‌ها، پاکت‌ها و پورتال‌های افتاده در TikTok LIVE را شناسایی می‌کند.",
+    "ur": "Sandık Radarı ایک JavaScript ایپلیکیشن ہے جو TikTok LIVE پر گرتے ہوئے صندوق، لفافہ اور پورٹل آئٹمز کو پکڑتی ہے۔",
+    "he": "Sandık Radarı היא אפליקציית JavaScript שמזהה קופסאות, מעטפות ופריטים נופלים בפורטל ב-TikTok LIVE."
+   }
+  },
+  "BabelOS": {
+   "k": "1c93d8c6337a",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "BabelOS, tarayıcıda çalışan açık kaynaklı, çok dilli ve yapay zekâ destekli bir masaüstü işletim sistemidir.",
+    "en": "BabelOS is an open-source, multilingual AI desktop operating system that runs in the browser.",
+    "ru": "BabelOS — открытая многоязычная операционная система рабочего стола с ИИ, работающая в браузере.",
+    "az": "BabelOS, brauzerdə işləyən açıq mənbəli, çoxdilli və süni intellektlə dəstəklənən masaüstü əməliyyat sistemidir.",
+    "kk": "BabelOS — браузерде жұмыс істейтін ашық бастапқы кодты, көп тілді және AI үстел операциялық жүйесі.",
+    "uz": "BabelOS — brauzerda ishlaydigan ochiq kodli, ko'p tilli va sun'iy intellektli ish stoli operatsion tizimi.",
+    "ku": "BabelOS pergaleke xebatê ya sermaseyê ye ku di gerokê de dixebite, çavkaniya wê vekirî û pirzimanî ye.",
+    "ar": "BabelOS نظام تشغيل مكتبي مفتوح المصدر ومتعدد اللغات ومدعوم بالذكاء الاصطناعي ويعمل في المتصفح.",
+    "fa": "BabelOS یک سیستم عامل دسکتاپ متن‌باز و چندزبانه مبتنی بر هوش مصنوعی است که در مرورگر اجرا می‌شود.",
+    "ur": "BabelOS ایک اوپن سورس، کثیراللسانی AI ڈیسک ٹاپ آپریٹنگ سسٹم ہے جو براؤزر میں چلتا ہے۔",
+    "he": "BabelOS היא מערכת הפעלה שולחנית רב-לשונית בקוד פתוח עם AI שפועלת בדפדפן."
+   }
+  },
+  "AtikViewer0": {
+   "k": "0eb37dcab1cc",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "ATIKVIEWER0, DICOM görüntüleme ve yapay zekâ destekli inceleme özelliklerine sahip radyoloji iş istasyonudur.",
+    "en": "ATIKVIEWER0 is a radiology workstation with DICOM imaging and AI-assisted review features.",
+    "ru": "ATIKVIEWER0 — станция радиологии с функциями DICOM-визуализации и ИИ-поддерживаемого анализа.",
+    "az": "ATIKVIEWER0, DICOM görüntüləmə və süni intellektlə dəstəklənən müayinə xüsusiyyətlərinə malik radiologiya iş stansiyasıdır.",
+    "kk": "ATIKVIEWER0 — DICOM кескіні мен AI көмегімен тексеру мүмкіндіктері бар радиология жұмыс станциясы.",
+    "uz": "ATIKVIEWER0 — DICOM tasvirlash va sun'iy intellekt yordamidagi ko'rib chiqish imkoniyatlariga ega radiologiya ish stansiyasi.",
+    "ku": "ATIKVIEWER0 stasyonek xebatê ya radyolojiyê ye ku taybetiyên DICOM û vekolîna bi alîkariya AI tê de hene.",
+    "ar": "ATIKVIEWER0 محطة عمل للأشعة تتضمن تصوير DICOM ومراجعة مدعومة بالذكاء الاصطناعي.",
+    "fa": "ATIKVIEWER0 یک ایستگاه کاری رادیولوژی با قابلیت‌های تصویربرداری DICOM و بررسی مبتنی بر هوش مصنوعی است.",
+    "ur": "ATIKVIEWER0 ایک ریڈیوولوجی ورک اسٹیشن ہے جس میں DICOM امیجنگ اور AI سے معاون معائنہ کی خصوصیات ہیں۔",
+    "he": "ATIKVIEWER0 היא תחנת עבודה לרדיולוגיה עם יכולות צילום DICOM וסקירה בעזרת AI."
+   }
+  },
+  "AoT-PNASF": {
+   "k": "4df9db3e1b86",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "AoT-PNASF, Albion Online oyuncuları için TypeScript ile geliştirilmiş kapsamlı bir araç platformudur.",
+    "en": "AoT-PNASF is a TypeScript-based tool platform for Albion Online players.",
+    "ru": "AoT-PNASF — платформа инструментов для игроков Albion Online, написанная на TypeScript.",
+    "az": "AoT-PNASF, Albion Online oyunçuları üçün TypeScript ilə hazırlanmış alətlər platformasıdır.",
+    "kk": "AoT-PNASF — TypeScript тілінде жазылған Albion Online ойыншыларына арналған құралдар платформасы.",
+    "uz": "AoT-PNASF — Albion Online o‘yinchilari uchun TypeScript asosidagi vositalar platformasi.",
+    "ku": "AoT-PNASF platformeke amûran a bi TypeScript e ji bo lîstikvanên Albion Online.",
+    "ar": "AoT-PNASF منصة أدوات مبنية بـTypeScript للاعبين في Albion Online.",
+    "fa": "AoT-PNASF پلتفرمی برای ابزارهای Albion Online و بر پایه TypeScript است.",
+    "ur": "AoT-PNASF Albion Online کھلاڑیوں کے لیے TypeScript پر مبنی ٹولز کا پلیٹ فارم ہے۔",
+    "he": "AoT-PNASF היא פלטפורמת כלי TypeScript לשחקני Albion Online."
+   }
+  },
+  "TikTok": {
+   "k": "b23916b81cbc",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "TikTok, GitHub Pages üzerinde çalışan JavaScript tabanlı bir canlı yayın ve fırsat radar panelidir.",
+    "en": "TikTok is a JavaScript-based live-stream and opportunity radar panel that runs on GitHub Pages.",
+    "ru": "TikTok — панель радаров трансляций и возможностей на JavaScript для GitHub Pages.",
+    "az": "TikTok, GitHub Pages-də işləyən JavaScript əsaslı canlı yayım və imkanlar radar panelidir.",
+    "kk": "TikTok — GitHub Pages жүйесінде жұмыс істейтін JavaScript-негізді трансляция және мүмкіндік радар панелі.",
+    "uz": "TikTok — GitHub Pages’da ishlaydigan JavaScript asosidagi jonli efir va imkoniyatlar radar paneli.",
+    "ku": "TikTok paneleke radarê ya weşanên zindî û derfetên JavaScript e ku li ser GitHub Pages dixebite.",
+    "ar": "TikTok لوحة رادار JavaScript للبث المباشر والفرص تعمل على GitHub Pages.",
+    "fa": "TikTok یک پنل راداری JavaScript برای پخش زنده و فرصت‌هاست که روی GitHub Pages اجرا می‌شود.",
+    "ur": "TikTok GitHub Pages پر چلنے والا JavaScript پر مبنی لائیو اسٹریم اور مواقع کا ردار پینل ہے۔",
+    "he": "TikTok הוא פאנל רדאר JavaScript לשידורים ולזדמנויות הפועל ב-GitHub Pages."
+   }
+  },
+  "ArenaSag": {
+   "k": "f23e1f2ddd49",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "ArenaSag, TikTok LIVE ajansları için canlı yayın ağı ve Windows bildirim uygulaması içeren radar sistemidir.",
+    "en": "ArenaSag is a radar system with a live-stream network and Windows notification app for TikTok LIVE agencies.",
+    "ru": "ArenaSag — радарная система с сетью прямых эфиров и Windows-приложением для агентств TikTok LIVE.",
+    "az": "ArenaSag, TikTok LIVE agentlikləri üçün canlı yayım şəbəkəsi və Windows bildiriş tətbiqi olan radar sistemidir.",
+    "kk": "ArenaSag — TikTok LIVE агенттіктеріне арналған тікелей эфир желісі мен Windows хабарландыру қолданбасын қамтитын радар жүйесі.",
+    "uz": "ArenaSag — TikTok LIVE agentliklari uchun jonli efir tarmog‘i va Windows bildirishnoma ilovasiga ega radar tizimi.",
+    "ku": "ArenaSag pergaleke radarê ye ku tora weşana zindî û sepana agahdarkirinê ya Windows ji bo ajansên TikTok LIVE digire.",
+    "ar": "ArenaSag نظام رادار لشركات TikTok LIVE يتضمن شبكة للبث المباشر وتطبيق إشعارات على Windows.",
+    "fa": "ArenaSag یک سامانه راداری برای آژانس‌های TikTok LIVE با شبکه پخش زنده و اپلیکیشن اعلان‌های Windows است.",
+    "ur": "ArenaSag TikTok LIVE ایجنسیوں کے لیے لائیو اسٹریمنگ نیٹ ورک اور Windows اطلاعی ایپ والا ردار نظام ہے۔",
+    "he": "ArenaSag היא מערכת רדאר עם רשת שידור חי ואפליקציית התראות ל-Windows עבור סוכנויות TikTok LIVE."
+   }
+  },
+  "ArenaSol": {
+   "k": "18e4d6f2eb81",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "ArenaSol, TikTok LIVE ajansları için canlı stüdyo ve sandık radarı içeren bir işletim panelidir.",
+    "en": "ArenaSol is an operations panel for TikTok LIVE agencies with a live studio and chest radar.",
+    "ru": "ArenaSol — панель управления для агентств TikTok LIVE с живой студией и радаром сундуков.",
+    "az": "ArenaSol, TikTok LIVE agentlikləri üçün canlı studiya və sandıq radarı olan əməliyyat panelidir.",
+    "kk": "ArenaSol — TikTok LIVE агенттіктеріне арналған тікелей студия мен сандық радарынан тұратын басқару панелі.",
+    "uz": "ArenaSol — TikTok LIVE agentliklari uchun jonli studiya va sandiq radarli operatsion panel.",
+    "ku": "ArenaSol panêleke xebitandinê ye ji bo ajansên TikTok LIVE ku stûdyoyeke zindî û radara sandikan pêk tîne.",
+    "ar": "ArenaSol لوحة تشغيل لوكالات TikTok LIVE تتضمن استوديو بث مباشر ورادار لصناديق.",
+    "fa": "ArenaSol یک پنل عملیاتی برای آژانس‌های TikTok LIVE با استودیوی زنده و رادار صندوق است.",
+    "ur": "ArenaSol TikTok LIVE ایجنسیوں کے لیے لائیو اسٹوڈیو اور چیسٹ ردار والا آپریشنز پینل ہے۔",
+    "he": "ArenaSol הוא פאנל ניהול לסוכנויות TikTok LIVE הכולל סטודיו חי ורדאר תיבות."
+   }
+  },
+  "Personel26": {
+   "k": "f78a8ab00798",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "Personel26, sağlık kuruluşları için personel, nöbet, puantaj, izin ve raporlama süreçlerini yöneten web uygulamasıdır.",
+    "en": "Personel26 is a web application for managing personnel, shifts, attendance, leave, and reporting in healthcare organizations.",
+    "ru": "Personel26 — веб-приложение для управления персоналом, сменами, учётом и отпусками в медицинских организациях.",
+    "az": "Personel26, səhiyyə müəssisələrində heyət, növbət, cədvəllər, məzuniyyət və hesabat proseslərini idarə edən veb tətbiqidir.",
+    "kk": "Personel26 — денсаулық сақтау ұйымдарындағы кадр, кезек, есебі, демалыс және есеп процесстерін басқаратын веб-қосымша.",
+    "uz": "Personel26 — sog‘liqni saqlash tashkilotlarida xodimlar, navbatchilik, davomat, ta’til va hisobot jarayonlarini boshqaruvchi veb-ilova.",
+    "ku": "Personel26 serîlêdaneke malperê ye ku di saziyên tenduristiyê de personel, nobet, puantaj, betlan û raporkan birêve dibe.",
+    "ar": "Personel26 تطبيق ويب لإدارة الموظفين والنوبات والحضور والإجازات والتقارير في مؤسسات الرعاية الصحية.",
+    "fa": "Personel26 یک وب‌اپلیکیشن برای مدیریت کارکنان، شیفت‌ها، حضور و غیاب، مرخصی و گزارش‌ها در مراکز درمانی است.",
+    "ur": "Personel26 صحت کی تنظیموں میں عملہ، شفٹ، حاضری، رخصت اور رپورٹس کے عمل کو چلانے والی ویب ایپلیکیشن ہے۔",
+    "he": "Personel26 היא אפליקציית אינטרנט לניהול כוח אדם, משמרות, נוכחות, חופשות ודוחות במוסדות בריאות."
+   }
+  },
+  "DeepLearning": {
+   "k": "27de158b27bc",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "Derin öğrenme görevleri için yerel JavaScript web arayüzü prototipidir.",
+    "en": "It is a JavaScript web interface prototype for deep learning tasks.",
+    "ru": "Это прототип веб-интерфейса на JavaScript для задач глубокого обучения.",
+    "az": "Bu, dərin öyrənmə tapşırıqları üçün JavaScript web interfeys prototipidir.",
+    "kk": "Бұл терең оқыту тапсырмаларына арналған JavaScript веб-интерфейс прототипі.",
+    "uz": "Bu chuqur o‘rganish vazifalari uchun JavaScript veb-interfeys prototipi.",
+    "ku": "Ev prototîpek navrûya webê ya JavaScript e ji bo karên fêrbûna kûr.",
+    "ar": "إنه نموذج واجهة ويب بلغة JavaScript لمهام التعلم العميق.",
+    "fa": "این یک نمونه اولیه رابط وب JavaScript برای وظایف یادگیری عمیق است.",
+    "ur": "یہ گہرے سیکھنے کے کاموں کے لیے JavaScript ویب انٹرفیس کا پروٹوٹائپ ہے۔",
+    "he": "זה אב טיפוס לממשק אינטרנט ב-JavaScript למשימות למידה עמוקה."
+   }
+  },
+  "AtikViewer": {
+   "k": "0eb37dcab1cc",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "ATIKVIEWER, DICOM görüntüleme ve yapay zekâ destekli radyoloji incelemesi için TypeScript tabanlı bir istasyondur.",
+    "en": "ATIKVIEWER is a TypeScript-based station for DICOM imaging and AI-assisted radiology review.",
+    "ru": "ATIKVIEWER — это TypeScript-станция для просмотра DICOM и анализа радиологии с ИИ.",
+    "az": "ATIKVIEWER, DICOM görüntüləmə və süni intellektlə dəstəklənən radioloji analiz üçün TypeScript əsaslı stansiyadır.",
+    "kk": "ATIKVIEWER — DICOM кескіндерін көру және ЖИ көмегімен радиологияны тексеруге арналған TypeScript станциясы.",
+    "uz": "ATIKVIEWER — DICOM tasvirini ko‘rish va sunʼiy intellekt yordamidagi radiologik tahlil uchun TypeScript stansiyasi.",
+    "ku": "ATIKVIEWER stasyonek TypeScript e ji bo DICOM û vekolîna radyolojiyê bi alîkariya zîrekîya çêkirî.",
+    "ar": "ATIKVIEWER محطة مبنية على TypeScript لعرض صور DICOM ومراجعة الأشعة بمساعدة الذكاء الاصطناعي.",
+    "fa": "ATIKVIEWER یک ایستگاه مبتنی بر TypeScript برای تصویربرداری DICOM و بازبینی رادیولوژی با هوش مصنوعی است.",
+    "ur": "ATIKVIEWER DICOM امیجنگ اور AI سے معاون ریڈیولوجی جائزے کے لیے TypeScript پر مبنی اسٹیشن ہے۔",
+    "he": "ATIKVIEWER היא תחנת TypeScript לצילום DICOM ולבדיקה רדיולוגית בעזרת בינה מלאכותית."
+   }
+  },
+  "StockManager": {
+   "k": "e5032d84c3a4",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "JavaScript ve TypeScript ile geliştirilmiş, yerel ürün ve stok yönetimi için operasyon panelidir.",
+    "en": "It is an operations panel for local product and inventory management built with JavaScript and TypeScript.",
+    "ru": "Это панель управления локальным учетом товаров и складских запасов на JavaScript и TypeScript.",
+    "az": "JavaScript və TypeScript ilə yerli məhsul və anbar idarəetməsi üçün əməliyyat panelidir.",
+    "kk": "Бұл JavaScript және TypeScript көмегімен жасалған жергілікті өнім және қойма басқару панелі.",
+    "uz": "Bu JavaScript va TypeScript yordamida yaratilgan mahalliy mahsulot va ombor boshqaruvi paneli.",
+    "ku": "Ev panela rêveberiyê ye ji bo birêvebirina hilber û stokê ya herêmî bi JavaScript û TypeScript.",
+    "ar": "إنها لوحة تشغيل مبنية بـ JavaScript وTypeScript لإدارة المنتجات والمخزون محليًا.",
+    "fa": "این یک پنل عملیات برای مدیریت محلی محصولات و موجودی، ساخته‌شده با JavaScript و TypeScript است.",
+    "ur": "یہ JavaScript اور TypeScript کے ساتھ مقامی مصنوعات اور انوینٹری کے انتظام کے لیے آپریشنز پینل ہے۔",
+    "he": "זהו לוח תפעול לניהול מקומי של מוצרים ומלאי, שנבנה ב-JavaScript וב-TypeScript."
+   }
+  },
+  "SecurityPoint": {
+   "k": "1b6c70f3e937",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "Kapı geçişi ve puantaj için Next.js tabanlı biyometrik yüz tanıma ve çalışma takip sistemidir.",
+    "en": "It is a Next.js-based biometric face recognition and attendance system for access control and timekeeping.",
+    "ru": "Это система распознавания лиц и учета рабочего времени на базе Next.js для проходной и табеля.",
+    "az": "Bu, giriş nəzarəti və iş vaxtı izləmə üçün Next.js əsaslı biometrik üz tanıma və puantaj sistemidir.",
+    "kk": "Бұл кіру бақылауы және жұмыс уақыты есебі үшін Next.js негізіндегі биометриялық бет тану және есепке алу жүйесі.",
+    "uz": "Bu kirishni nazorat qilish va ish vaqtini hisobga olish uchun Next.js asosidagi biometrik yuzni tanish tizimi.",
+    "ku": "Ev sîstemeke naskirina rûyê biyometrîk û deqejên xebatê ye li ser Next.js ji bo derbasbûnê.",
+    "ar": "إنه نظام Next.js للتعرف البيومتري على الوجه وتسجيل الحضور وإدارة الدخول.",
+    "fa": "این یک سامانه Next.js برای تشخیص چهره بیومتریک و ثبت حضور و مدیریت عبور است.",
+    "ur": "یہ داخلی کنٹرول اور حاضری کے لیے Next.js پر مبنی بایومیٹرک چہرہ شناخت اور ٹائم کیپنگ نظام ہے۔",
+    "he": "זו מערכת Next.js מבוססת זיהוי פנים ביומטרי לניהול כניסה ורישום נוכחות."
+   }
+  },
+  "sms": {
+   "k": "86912b9a1bfa",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "sms adlı Python deposu için mevcut bilgilere göre yalnızca test veya deneme altyapısı olduğu söylenebilir.",
+    "en": "sms is a Python repository whose available files provide too little information to describe beyond a test or sample project.",
+    "ru": "sms — репозиторий на Python, для которого имеющихся данных недостаточно для описания сверх тестового проекта.",
+    "az": "sms, mövcud məlumatların onu test və ya nümunə layihəsindən artıq təsvir etməyə imkan vermədiyi Python deposudur.",
+    "kk": "sms — бар деректер тестілік немесе үлгілік жобадан басқа сипаттауға мүмкіндік бермейтін Python репозитарийі.",
+    "uz": "sms — mavjud maʼlumotlar uni test yoki namuna loyihasidan tashqari tavsiflashga yetmaydigan Python repozitoriysi.",
+    "ku": "sms depoyeke Python e ku agahiyên berdest ji bo danasîna wê ji proje-testê zêdetir têr nake.",
+    "ar": "sms مستودع Python لا تتوفر بشأنه معلومات كافية لوصفه بما يتجاوز كونه مشروعًا تجريبيًا.",
+    "fa": "sms یک مخزن Python است که اطلاعات موجود برای توصیف آن فراتر از یک پروژه آزمایشی کافی نیست.",
+    "ur": "sms ایک Python ریپوزٹری ہے جس کے موجودہ مواد سے اسے صرف ٹیسٹ یا نمونہ منصوبے سے آگے بیان کرنا ممکن نہیں۔",
+    "he": "sms הוא מאגר Python שאין במידע הזמין עליו כדי לתארו מעבר לפרויקט בדיקה."
+   }
+  },
+  "test2": {
+   "k": "a554261346da",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "test2, JavaScript dosyaları ve Electron odaklı bir test deposudur.",
+    "en": "test2 is a JavaScript test repository with Electron and web server files.",
+    "ru": "test2 — тестовый репозиторий JavaScript с файлами Electron и веб-сервера.",
+    "az": "test2, Electron və Java server fayllarını ehtiva edən JavaScript test deposudur.",
+    "kk": "test2 — Electron және веб-сервер файлдары бар JavaScript сынақ репозиториі.",
+    "uz": "test2 — Electron va web server fayllarini o'z ichiga olgan JavaScript sinov repozitoriysi.",
+    "ku": "test2 embarek ceribandinê ya JavaScript e ku dosyeyên Electron û servera webê tê de hene.",
+    "ar": "مشروع test2 اختبار JavaScript يحتوي ملفات Electron وملفات خادم الويب.",
+    "fa": "پروژه test2 یک مخزن آزمایشی JavaScript با فایل‌های Electron و سرور وب است.",
+    "ur": "test2 ایک JavaScript ٹیسٹ ریپوزٹری ہے جس میں Electron اور ویب سرور کی فائلیں ہیں۔",
+    "he": "פרויקט test2 הוא מאגר בדיקות JavaScript המכיל קבצי Electron ושרת אינטרנט."
+   }
+  },
+  "HastanePYD": {
+   "k": "811591f8699a",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "HastanePYD, GitHub Pages üzerinde çalışan çevrimdışı bir hastane yönetim panelidir.",
+    "en": "HastanePYD is an offline hospital management panel hosted on GitHub Pages.",
+    "ru": "HastanePYD — офлайн-панель управления больницей, размещённая на GitHub Pages.",
+    "az": "HastanePYD, GitHub Pages-də işləyən çevrimdışı xəstəxana idarəetmə panelidir.",
+    "kk": "HastanePYD — GitHub Pages қызметінде жұмыс істейтін офлайн аурухана басқару панелі.",
+    "uz": "HastanePYD — GitHub Pagesda ishlaydigan oflayn kasalxona boshqaruv paneli.",
+    "ku": "HastanePYD panêleke îdarê nexweşxaneyê ya offline ye ku li ser GitHub Pages dixebite.",
+    "ar": "لوحة HastanePYD لإدارة المستشفى تعمل دون اتصال ويتم نشرها على GitHub Pages.",
+    "fa": "HastanePYD یک پنل مدیریت بیمارستان آفلاین است که روی GitHub Pages اجرا می‌شود.",
+    "ur": "HastanePYD GitHub Pages پر چلنے والا آف لائن ہسپتال انتظامی پینل ہے۔",
+    "he": "HastanePYD הוא לוח ניהול בתי חולים בלתי מקוון הפועל ב-GitHub Pages."
+   }
+  },
+  "PersonelPuantajSistemi": {
+   "k": "731280c8181a",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "PersonelPuantajSistemi, personel puantaj ve nöbet sistemini içeren JavaScript uygulamasıdır.",
+    "en": "PersonelPuantajSistemi is a JavaScript personnel attendance and shift system application.",
+    "ru": "PersonelPuantajSistemi — приложение на JavaScript для учета рабочего времени персонала и смен.",
+    "az": "PersonelPuantajSistemi, əməkdaşların puantaj və növbət sistemini əhatə edən JavaScript tətbiqidir.",
+    "kk": "PersonelPuantajSistemi — қызметкерлердің есеп-қисап және кезекшілік жүйесі JavaScript қолданбасы.",
+    "uz": "PersonelPuantajSistemi — xodimlarning hisob va navbatchilik tizimini o'z ichiga olgan JavaScript ilovasi.",
+    "ku": "PersonelPuantajSistemi serîlêdaneke JavaScript e ji bo puantaj û pergala nobetê ya personelan.",
+    "ar": "تطبيق PersonelPuantajSistemi بلغة JavaScript لإدارة الحضور ونظام المناوبات للموظفين.",
+    "fa": "PersonelPuantajSistemi یک برنامه JavaScript برای مدیریت حضور و غیاب و شیفت کارکنان است.",
+    "ur": "PersonelPuantajSistemi ایک JavaScript ایپ ہے جو عملے کی حاضری اور شفٹ سسٹم کا انتظام کرتی ہے۔",
+    "he": "PersonelPuantajSistemi הוא יישום JavaScript לניהול נוכחות וניהול משמרות של עובדים."
+   }
+  },
+  "08Analiz": {
+   "k": "7ff778ed449c",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "08Analiz, çoklu borsalarda teknik analiz, sinyal ve sanal işlem takibi sunan bir uygulamadır.",
+    "en": "08Analiz is an application for technical analysis, signals, and paper trading across multiple markets.",
+    "ru": "08Analiz — приложение для технического анализа, сигналов и виртуальных сделок на нескольких биржах.",
+    "az": "08Analiz çoxsaylı birjalarda texniki analiz, siqnallar və virtual əməliyyat izləməsini təqdim edir.",
+    "kk": "08Analiz — бірнеше биржада техникалық талдау, сигналдар және виртуалды сауда көрсететін қолданба.",
+    "uz": "08Analiz — bir nechta bozorda texnik tahlil, signallar va virtual savdo kuzatuvini taqdim etuvchi ilova.",
+    "ku": "08Analiz serîlêdanek e ji bo analîza teknîkî, sînyalan û şopandina bazirganiya virtual li gelek borsayan.",
+    "ar": "تطبيق 08Analiz يقدم التحليل الفني والإشارات وتتبع التداول الافتراضي عبر عدة بورصات.",
+    "fa": "08Analiz کاربردی برای تحلیل فنی، سیگنال‌ها و رصد معاملات آزمایشی در چندین بازار است.",
+    "ur": "08Analiz متعدد مارکیٹس میں تکنیکی تجزیہ، سگنلز اور ورچوئل ٹریڈنگ ٹریکنگ فراہم کرنے والی ایپ ہے۔",
+    "he": "08Analiz הוא יישום לניתוח טכני, אותות ומעקב אחר מסחר מדומה במספר שווקים."
+   }
+  },
+  "AtikAnaliz": {
+   "k": "1a9333d06567",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "AtikAnaliz, kripto para sinyalleri ve teknik analizi için Web, Mobil ve Desktop destekli bir uygulamadır.",
+    "en": "AtikAnaliz is a Web, Mobile, and Desktop crypto signal and technical analysis application.",
+    "ru": "AtikAnaliz — приложение для криптовалютных сигналов и технического анализа для Web, Mobile и Desktop.",
+    "az": "AtikAnaliz, kripto siqnalları və texniki analiz üçün Web, Mobil və Desktop platformalarını dəstəkləyən tətbiqdir.",
+    "kk": "AtikAnaliz — криптовалюта сигналдары мен техникалық талдауға арналған Web, Mobile және Desktop қолданбасы.",
+    "uz": "AtikAnaliz — kripto signallari va texnik tahlil uchun Web, Mobile va Desktop platformalarini qo'llab-quvvatlovchi ilova.",
+    "ku": "AtikAnaliz serîlêdanek bi piştgiriyên Web, Mobile û Desktop ji bo sînyalên krîpto û analîza teknîkî ye.",
+    "ar": "منصة AtikAnaliz تدعم تطبيقات الويب والجوال وسطح المكتب لتحليل العملات المشفرة وإشاراتها.",
+    "fa": "پلتفرم AtikAnaliz برای سیگنال‌ها و تحلیل فنی رمزارزها از وب، موبایل و دسکتاپ پشتیبانی می‌کند.",
+    "ur": "AtikAnaliz ویب، موبائل اور ڈیسک ٹاپ پر کریپٹو سگنلز اور تکنیکی تجزیے کی ایپ ہے۔",
+    "he": "פלטפורמת AtikAnaliz תומכת באינטרנט, במכשירים ניידים ובמחשב לניתוח מטבעות קריפטו ולסיגנלים."
+   }
+  },
+  "test1": {
+   "k": "a554261346da",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "test1, JavaScript ve Electron dosyaları içeren bir test deposudur.",
+    "en": "test1 is a JavaScript test repository containing Electron project files.",
+    "ru": "test1 — тестовый репозиторий JavaScript с файлами Electron.",
+    "az": "test1, JavaScript və Electron faylları olan test deposudur.",
+    "kk": "test1 — JavaScript және Electron файлдары бар сынақ репозиторийі.",
+    "uz": "test1 — JavaScript va Electron fayllarini o'z ichiga olgan test repozitoriysi.",
+    "ku": "test1 depoyek ceribandinê ye ku pelên JavaScript û Electron tê de hene.",
+    "ar": "مشروع test1 مستودع اختبار يحتوي على ملفات JavaScript وElectron.",
+    "fa": "پروژه test1 یک مخزن آزمایش است که فایل‌های JavaScript و Electron دارد.",
+    "ur": "test1 ایک ٹیسٹ ریپوزٹری ہے جس میں JavaScript اور Electron فائلیں شامل ہیں۔",
+    "he": "test1 הוא מאגר ניסיון המכיל קובצי JavaScript ו-Electron."
+   }
+  },
+  "TEST": {
+   "k": "e5f6cea70bfd",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "TEST, HTML ve TikTok ile Radar adlı sıkıştırılmış dosyalar içeren bir test deposudur.",
+    "en": "TEST is a test repository with HTML and compressed TikTok and Radar named archives.",
+    "ru": "TEST — тестовый репозиторий с HTML и архивами с названиями TikTok и Radar.",
+    "az": "TEST, HTML və TikTok, Radar adlı sıxılmış faylları olan test deposudur.",
+    "kk": "TEST — HTML және TikTok, Radar деп аталған мұрағаттары бар сынақ репозиторийі.",
+    "uz": "TEST — HTML va TikTok, Radar nomli arxiv fayllarini o'z ichiga olgan test repozitoriysi.",
+    "ku": "TEST depoyek ceribandinê ye ku HTML û pelên pêçandî yên bi navên TikTok û Radar tê de hene.",
+    "ar": "مشروع TEST مستودع اختبار يتضمن HTML وأرشيفات مضغوطة بأسماء TikTok وRadar.",
+    "fa": "پروژه TEST یک مخزن آزمایش شامل HTML و آرشیوهای فشرده TikTok و Radar است.",
+    "ur": "TEST ایک ٹیسٹ ریپوزٹری ہے جس میں HTML اور TikTok اور Radar نامی کمپریسڈ فائلیں شامل ہیں۔",
+    "he": "TEST הוא מאגר ניסיון המכיל HTML וקבצים דחוסים בשם TikTok ו-Radar."
+   }
+  },
+  "PatientSelection": {
+   "k": "d0fbf5f4dc43",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "Hasta Seçimi.",
+    "en": "PatientSelection is an HTML patient selection interface for the HBYS data collection panel.",
+    "ru": "PatientSelection — HTML-интерфейс выбора пациента для панели сбора данных HBYS.",
+    "az": "PatientSelection, HBYS məlumat toplama paneli üçün HTML hasta seçim interfeysidir.",
+    "kk": "PatientSelection — HBYS деректерін жинау панелі үшін HTML пациент таңдау интерфейсі.",
+    "uz": "PatientSelection — HBYS ma'lumotlar yig'ish paneli uchun HTML bemorni tanlash interfeysi.",
+    "ku": "PatientSelection navrûyek hilbijartina nexweşan a HTML ye ji bo panela berhevkirina daneya HBYS.",
+    "ar": "مشروع PatientSelection واجهة HTML لاختيار المرضى ضمن لوحة جمع بيانات HBYS.",
+    "fa": "پروژه PatientSelection یک رابط HTML برای انتخاب بیمار در پنل جمع‌آوری داده HBYS است.",
+    "ur": "PatientSelection HBYS ڈیٹا اکٹھا کرنے والے پینل کے لیے HTML مریض انتخاب انٹرفیس ہے۔",
+    "he": "PatientSelection הוא ממשק HTML לבחירת מטופלים עבור לוח איסוף הנתונים HBYS."
+   }
+  },
+  "AtikRemoteManager": {
+   "k": "2ee10990cf0d",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "Atik Remote Manager adını taşıyan bir proje.",
+    "en": "AtikRemoteManager is a project named Atik Remote Manager.",
+    "ru": "AtikRemoteManager — проект с названием Atik Remote Manager.",
+    "az": "AtikRemoteManager, Atik Remote Manager adlı bir layihədir.",
+    "kk": "AtikRemoteManager — Atik Remote Manager деп аталатын жоба.",
+    "uz": "AtikRemoteManager — Atik Remote Manager nomli loyiha.",
+    "ku": "AtikRemoteManager projeyek bi navê Atik Remote Manager e.",
+    "ar": "مشروع AtikRemoteManager يحمل اسم Atik Remote Manager.",
+    "fa": "پروژه AtikRemoteManager با نام Atik Remote Manager شناخته می‌شود.",
+    "ur": "AtikRemoteManager ایک پروجیکٹ ہے جس کا نام Atik Remote Manager ہے۔",
+    "he": "AtikRemoteManager הוא פרויקט בשם Atik Remote Manager."
+   }
+  },
+  "taksi-bremerhaven": {
+   "k": "cdc232c612cc",
+   "at": "2026-12-22T15:11:40.799Z",
+   "d": {
+    "tr": "taksi-bremerhaven, Bremerhaven taksi bağlantısını gösteren bir HTML deposudur.",
+    "en": "taksi-bremerhaven is an HTML repository for a Bremerhaven taxi web page.",
+    "ru": "taksi-bremerhaven — HTML-репозиторий веб-страницы о такси Бремерхафена.",
+    "az": "taksi-bremerhaven, Bremerhaven taksi veb səhifəsi üçün HTML deposudur.",
+    "kk": "taksi-bremerhaven — Bremerhaven такси веб-беті үшін HTML репозиторийі.",
+    "uz": "taksi-bremerhaven — Bremerhaven taksi veb-sahifasi uchun HTML repozitoriysi.",
+    "ku": "taksi-bremerhaven depoyek HTML ye ji bo rûpelekê webê ya taksiyên Bremerhaven.",
+    "ar": "مشروع taksi-bremerhaven مستودع HTML لصفحة ويب تخص تاكسي Bremerhaven.",
+    "fa": "پروژه taksi-bremerhaven مخزن HTML برای صفحه وب تاکسی Bremerhaven است.",
+    "ur": "taksi-bremerhaven Bremerhaven ٹیکسی ویب صفحہ کے لیے ایک HTML ریپوزٹری ہے۔",
+    "he": "taksi-bremerhaven הוא מאגר HTML לדף אינטרנט על מוניות ב-Bremerhaven."
+   }
+  }
+ }
+}
