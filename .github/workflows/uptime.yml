@@ -1,0 +1,29 @@
+name: Canlı site uptime kontrolü
+
+# Yayınlanan GitHub Pages sitesini ve tüm dil akışlarını harici servis olmadan denetler.
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+    inputs:
+      site:
+        description: Kontrol edilecek site adresi (boşsa varsayılan veya repository variable)
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
+        with:
+          node-version: 22
+      - name: Yayınlanan siteyi ve RSS akışlarını kontrol et
+        run: node scripts/check-live-site.mjs
+        env:
+          SITE_URL: ${{ inputs.site || vars.SITE_URL || 'https://cehennemgibiyim.github.io/' }}

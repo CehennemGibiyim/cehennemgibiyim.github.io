@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "repos": ["TikTok", "TikTokV1", "ArenaSag", "ArenaSol"],
+      "languages": {
+        "tr": {
+          "required": ["sandık"],
+          "forbidden": ["göğüs"]
+        },
+        "en": {
+          "required": ["loot box"],
+          "forbidden": ["chest"]
+        },
+        "ur": {
+          "required": ["صندوق"],
+          "forbidden": ["سینے"]
+        }
+      }
+    }
+  ]
+}

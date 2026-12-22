@@ -242,3 +242,29 @@ sitemap.xml, data.json ve stats.json
   ArenaSag'daki sürumsuz kurulum dosyası sürümlü dosyanın kopyasıdır; kaynak sürüm değiştirilmemiştir.
 - Urduca TikTok metinlerindeki "sandık" ifadesindeki açık göğüs anlamına gelen yanlışlık düzeltildi.
   Native dil incelemesi ve gerçek telefon testi yine önerilir; otomatik test bunların yerine geçmez.
+
+AŞAMA 10 (bu sürüm): otomatik site, tarayıcı, erişilebilirlik ve bağımlılık kontrolleri
+Değişen/yeni dosyalar: index.html, KURULUM.txt, aciklama-glossary.json (yeni),
+scripts/browser-smoke.mjs ve scripts/check-live-site.mjs (yeni),
+.github/workflows/site-check.yml, .github/workflows/uptime.yml (yeni),
+.github/dependabot.yml (yeni), package.json ve package-lock.json (yeni)
+
+- index.html içinde JavaScript çalışmadan önce 11 dilin RSS alternate bağlantıları ve x-default kaydı bulunur.
+  Seçilen dilde mevcut RSS bağlantısı yine güncellenir; site davranışı değişmez.
+- aciklama-glossary.json, projeye özel zorunlu/yasak terminoloji kurallarını tanımlar.
+  scripts/validate-aciklamalar.mjs bu kuralları ve statik RSS bağlantılarını otomatik denetler.
+- Yerel tüm kontroller:
+  npm ci
+  npm run test:static
+  npm run audit
+  npx playwright install --with-deps chromium
+  npm run test:browser
+- Tarayıcı testi mobil menü, yatay taşma, arama, klavye kısayolu/ok tuşları/odak, dialog ve ESC,
+  11 dilde dil/RTL/RSS değişimini ve masaüstü ile açık mobil menüde axe-core kontrollerini çalıştırır.
+- Yayınlanan siteyi elle kontrol etmek için:
+  node scripts/check-live-site.mjs
+  Başka adres için: SITE_URL=https://siteadresi/ node scripts/check-live-site.mjs
+- "Canlı site uptime kontrolü" Actions iş akışı saatte bir ana sayfa, data.json, sitemap ve 11 RSS dosyasını denetler.
+  İsteğe bağlı vars.SITE_URL repository variable ile başka adres seçilebilir; elle de başlatılabilir.
+- site-check.yml kilitli npm bağımlılıklarını, audit, statik kontrolleri ve Chromium/axe testlerini çalıştırır.
+- GitHub Actions kullanımı commit SHA'sına sabitlendi; Dependabot Actions ve npm güncellemelerini haftalık önerir.
