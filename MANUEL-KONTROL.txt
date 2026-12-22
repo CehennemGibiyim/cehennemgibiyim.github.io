@@ -23,4 +23,11 @@ Bu liste native dil incelemesi, screen reader ve gerçek cihaz testleri için ku
 - En az bir RTL dilinde dokunma hedeflerini, metin kırılmasını ve yakınlaştırma davranışını kontrol et.
 - Gerçek cihazda ekran okuyucu kullanılıyorsa yukarıdaki odak ve etiket kontrollerini tekrarla.
 
+4) PWA / ANA EKRANA EKLEME
+- Android Chrome'da site menüsünden "Ana ekrana ekle"/ "Uygulamayı yükle" seçeneğini kullan;
+  simge, standalone açılış ve çevrimdışıyken ana sayfanın/proje listesinin çalışmasını doğrula.
+- iOS Safari'de Paylaş menüsünden "Ana Ekrana Ekle" seçeneğini kullan; simge ve çevrimdışı açılışı kontrol et.
+- Otomatik PWA testi installability hatalarını ve offline reload'u denetler; gerçek işletim sistemi
+  kurulum davranışı ve ana ekran simgesi yine insan tarafından doğrulanmalıdır.
+
 KONTROL TARİHİ / KİŞİ / NOT:

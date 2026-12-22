@@ -1,7 +1,8 @@
 // Açıklama kaynakları, çeviriler ve üretilen site dosyaları arasındaki tutarlılığı kontrol eder.
-// Harici bağımlılık gerektirmez; Actions ve yerel kontrollerde aynı kuralları kullanır.
+// Actions ve yerel kontrollerde aynı XML parser ve kuralları kullanılır.
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { anahtar, dogrula } from './aciklama.mjs';
+import { parseFeedXml, parseSitemapXml, xmlText } from './xml-utils.mjs';
 
 const readJson = (file) => JSON.parse(readFileSync(file, 'utf8'));
 const kaynak = readJson('aciklama-kaynak.json');
@@ -13,7 +14,6 @@ const errors = [];
 const kayitlar = aciklamalar.repos || {};
 const diller = ['tr', 'en', 'ru', 'az', 'kk', 'uz', 'ku', 'ar', 'fa', 'ur', 'he'];
 const feedFile = (lang) => lang === 'tr' ? 'feed.xml' : `feed-${lang}.xml`;
-const xmlDecode = (value) => String(value || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, '&');
 
 for (const [name, metin] of Object.entries(kaynak)) {
   const kayit = kayitlar[name];
@@ -108,9 +108,16 @@ if (data) {
       continue;
     }
     const xml = readFileSync(file, 'utf8');
-    if (!xml.includes(`xml:lang="${lang}"`)) errors.push(`${file}: xml:lang=${lang} eksik`);
-    if (!xml.includes(`<link href="${site}${file}" rel="self"/>`)) errors.push(`${file}: self bağlantısı yanlış`);
-    const actualIds = [...xml.matchAll(/<entry>[\s\S]*?<id>([\s\S]*?)<\/id>[\s\S]*?<\/entry>/g)].map((m) => xmlDecode(m[1]));
+    let parsed;
+    try {
+      parsed = parseFeedXml(xml, lang, file);
+    } catch (error) {
+      errors.push(error.message.startsWith(file) ? error.message : `${file}: ${error.message}`);
+      continue;
+    }
+    const self = parsed.links.find((link) => link['@_rel'] === 'self');
+    if (xmlText(self?.['@_href']) !== `${site}${file}`) errors.push(`${file}: self bağlantısı yanlış`);
+    const actualIds = parsed.entries.map((entry) => xmlText(entry.id));
     if (JSON.stringify(actualIds) !== JSON.stringify(wantedIds)) errors.push(`${file}: proje etkinlikleri data.json ile aynı değil`);
   }
 
@@ -121,8 +128,17 @@ if (data) {
     const sitemap = readFileSync(sitemapFile, 'utf8');
     const latest = repos.reduce((value, repo) => !value || repo.pushed_at > value ? repo.pushed_at : value, '');
     const expectedDate = (latest || new Date().toISOString()).slice(0, 10);
-    if (!sitemap.includes(`<loc>${site}</loc>`)) errors.push('sitemap.xml: site adresi yanlış');
-    if (!sitemap.includes(`<lastmod>${expectedDate}</lastmod>`)) errors.push(`sitemap.xml: lastmod ${expectedDate} olmalı`);
+    let parsed;
+    try {
+      parsed = parseSitemapXml(sitemap);
+    } catch (error) {
+      errors.push(error.message);
+    }
+    if (parsed) {
+      const home = parsed.urls.find((entry) => xmlText(entry.loc) === site);
+      if (!home) errors.push('sitemap.xml: site adresi yanlış');
+      else if (xmlText(home.lastmod) !== expectedDate) errors.push(`sitemap.xml: lastmod ${expectedDate} olmalı`);
+    }
   }
 
   // GitHub gelmeden gösterilen sabit projelere ve KNOWN sözlüğündeki eski kayıtlara dikkat.

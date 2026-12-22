@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 22
+          node-version: '22.19'
           cache: npm
       - name: Kilitli bağımlılıkları kur
         run: npm ci
@@ -28,13 +28,42 @@ jobs:
         run: |
           node --check scripts/check-github-api.mjs
           node --check scripts/check-live-site.mjs
+          node --check scripts/xml-utils.mjs
+          node --check scripts/validate-xml.mjs
+          node --check scripts/test-xml.mjs
+          node --check scripts/qa-server.mjs
+          node --check scripts/github-fixture.mjs
+          node --check scripts/pwa-smoke.mjs
+          node --check scripts/lighthouse-check.mjs
+          node --check scripts/visual-regression.mjs
       - name: Yerel bağlantılar ve JavaScript
         run: node scripts/validate-site.mjs
       - name: Açıklama, glossary, RSS ve sitemap tutarlılığı
         run: node scripts/validate-aciklamalar.mjs
-      - name: Sürüm hash metadata'sı
-        run: node scripts/validate-release-assets.mjs
+      - name: XML parser unit testleri
+        run: node scripts/test-xml.mjs
+      - name: Atom RSS ve sitemap XML doğrulaması
+        run: node scripts/validate-xml.mjs
+      - name: Sürüm hash metadata'sı ve release allowlist'i
+        run: |
+          node scripts/validate-release-assets.mjs
+          node scripts/validate-release-assets.mjs --allowlist release-assets.allowlist.json --validate-allowlist
       - name: Chromium kurulumu
         run: npx playwright install --with-deps chromium
       - name: Tarayıcı, mobil ve erişilebilirlik testleri
         run: npm run test:browser
+      - name: PWA ve offline testleri
+        run: npm run test:pwa
+      - name: Lighthouse mobil/masaüstü bütçeleri
+        run: npm run test:lighthouse
+      - name: Screenshot ve RTL regression testleri
+        run: npm run test:visual
+      - name: Başarısız QA çıktılarını yükle
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: qa-results-${{ github.run_id }}
+          path: |
+            test-results/visual/
+            test-results/lighthouse-results.json
+          if-no-files-found: ignore

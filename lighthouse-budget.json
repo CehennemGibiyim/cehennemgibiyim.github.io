@@ -1,0 +1,25 @@
+{
+  "mobile": {
+    "categories": {
+      "performance": 0.5,
+      "accessibility": 0.9,
+      "best-practices": 0.9,
+      "seo": 0.9
+    }
+  },
+  "desktop": {
+    "categories": {
+      "performance": 0.6,
+      "accessibility": 0.9,
+      "best-practices": 0.9,
+      "seo": 0.9
+    }
+  },
+  "metrics": {
+    "totalByteWeight": 3000000,
+    "domSize": 1500,
+    "largestContentfulPaintMs": 7000
+  },
+  "regressionThreshold": 0.05,
+  "baselineFile": "lighthouse-baseline.json"
+}

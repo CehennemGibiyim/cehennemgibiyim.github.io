@@ -4,13 +4,29 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test:static": "node scripts/validate-site.mjs && node scripts/validate-aciklamalar.mjs && node scripts/validate-release-assets.mjs",
+    "test:static": "node scripts/test-xml.mjs && node scripts/validate-site.mjs && node scripts/validate-aciklamalar.mjs && node scripts/validate-xml.mjs && node scripts/validate-release-assets.mjs && node scripts/validate-release-assets.mjs --allowlist release-assets.allowlist.json --validate-allowlist",
+    "test:xml": "node scripts/test-xml.mjs",
     "test:browser": "node scripts/browser-smoke.mjs",
+    "test:pwa": "node scripts/pwa-smoke.mjs",
+    "test:lighthouse": "node scripts/lighthouse-check.mjs",
+    "test:visual": "node scripts/visual-regression.mjs",
     "test:api": "node scripts/check-github-api.mjs",
-    "audit": "npm audit --audit-level=high"
+    "audit": "npm audit --audit-level=low"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
-    "playwright": "1.66.1"
+    "@fontsource/bricolage-grotesque": "5.3.2",
+    "@fontsource/ibm-plex-sans": "5.3.1",
+    "@fontsource/noto-nastaliq-urdu": "5.3.1",
+    "@fontsource/noto-sans-arabic": "5.3.1",
+    "@fontsource/noto-sans-hebrew": "5.3.1",
+    "fast-xml-parser": "5.12.1",
+    "lighthouse": "13.9.1",
+    "pixelmatch": "8.0.0",
+    "playwright": "1.65.0",
+    "playwright-core": "1.65.0",
+    "pngjs": "7.0.0",
+    "puppeteer-core": "26.3.0",
+    "saxes": "6.0.0"
   }
 }
