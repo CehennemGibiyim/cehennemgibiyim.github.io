@@ -262,7 +262,7 @@
   .work .info { padding: 14px 16px 16px; gap: 4px; }
   .work h4 { font-size: 18px; }
   .work .kind { font-size: 13px; }
-  .work p { font-size: 14px; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; flex: 0 0 auto; }
+  .work p { font-size: 14px; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; flex: 0 0 auto; }
   .work .info p + * { margin-top: auto; }   /* tarih ve düğmeler kartın altında kalsın (p esnerse kırpma bozuluyor) */
   .work .date { font-size: 12px; }
   .work .links { gap: 6px; margin-top: 4px; }
@@ -1417,7 +1417,7 @@
     var key = r.name.toLowerCase(), k = KNOWN[key], site = siteOf(r), x = extras[r.name] || {};
     return {
       name: r.name, url: r.html_url, site: site,
-      desc: pickLang(descMap[key]) || (k && (pickLang(k.i18n) || k.desc)) || pickLang(x.i18n) || r.description || x.readme || (key.indexOf('albion') > -1 ? (pickLang(ALBION_I18N) || ALBION_DESC) : ''),
+      desc: pickLang(descMap[key]) || pickLang(x.i18n) || (k && (pickLang(k.i18n) || k.desc)) || r.description || x.readme || (key.indexOf('albion') > -1 ? (pickLang(ALBION_I18N) || ALBION_DESC) : ''),
       types: k ? k.types : typesOf(r, site),
       lang: r.language || '',
       d: new Date(r.pushed_at || r.updated_at),

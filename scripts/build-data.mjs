@@ -237,12 +237,15 @@ const old = existsSync('data.json') ? JSON.parse(readFileSync('data.json', 'utf8
 const prevActivity = Object.fromEntries(((old && old.repos) || []).map((x) => [x.name, x.activity]));
 for (const x of repos) if (!x.activity) x.activity = prevActivity[x.name] || [];
 
-// Çok dilli açıklamalar: yeni/değişen projeler için Copilot yazar (yalnızca Actions'ta, ACIKLAMA=1 iken)
+// Çok dilli açıklamalar: kaynak metin aciklama-kaynak.json içindeki ayrıntılı Türkçe açıklamadır;
+// Copilot bu metni diğer 10 dile çevirir (yalnızca Actions'ta, ACIKLAMA=1 iken)
+let kaynakMetin = {};
+try { if (existsSync('aciklama-kaynak.json')) kaynakMetin = JSON.parse(readFileSync('aciklama-kaynak.json', 'utf8')); } catch { console.error('aciklama-kaynak.json okunamadı; açıklamalar çevrilemeyecek.'); }
 let onbellek = { repos: {} };
 try { if (existsSync('aciklamalar.json')) onbellek = JSON.parse(readFileSync('aciklamalar.json', 'utf8')); } catch { console.error('aciklamalar.json okunamadı; yeniden oluşturulacak.'); }
 const onceki = JSON.stringify(onbellek);
 if (process.env.ACIKLAMA === '1') {
-  await aciklamalariYaz(repos.map((x) => ({ name: x.name, description: x.description, ozet: x.readme, language: x.language, topics: x.topics, ...kaynak.get(x.name) })), onbellek);
+  await aciklamalariYaz(repos.map((x) => ({ name: x.name, kaynak: kaynakMetin[x.name] || '', description: x.description, ozet: x.readme, language: x.language, topics: x.topics, ...kaynak.get(x.name) })), onbellek);
 }
 if (JSON.stringify(onbellek) !== onceki) writeFileSync('aciklamalar.json', JSON.stringify(onbellek, null, 1) + '\n');
 for (const x of repos) { const d = onbellek.repos && onbellek.repos[x.name] && onbellek.repos[x.name].d; if (d) x.i18n = d; }

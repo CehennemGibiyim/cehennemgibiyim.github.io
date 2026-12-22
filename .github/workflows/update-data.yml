@@ -21,6 +21,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/**'
+      - 'aciklama-kaynak.json'
       - 'config.json'
       - '.github/workflows/update-data.yml'
 
