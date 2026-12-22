@@ -58,3 +58,12 @@ jobs:
         run: npm run test:lighthouse
       - name: Screenshot ve RTL regression testleri
         run: npm run test:visual
+      - name: Başarısız QA çıktılarını yükle
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: qa-results-${{ github.run_id }}
+          path: |
+            test-results/visual/
+            test-results/lighthouse-results.json
+          if-no-files-found: ignore

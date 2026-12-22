@@ -55,6 +55,7 @@ try {
   });
   mkdirSync(outputDir, { recursive: true });
   mkdirSync(baselineDir, { recursive: true });
+  try {
   for (const scenario of scenarios) {
     const context = await browser.newContext({
       viewport: { width: scenario.width, height: scenario.height },
@@ -103,6 +104,11 @@ try {
       console.log(`OK ${scenario.name}: görsel fark ${ratio.toFixed(4)}`);
     }
     await context.close();
+  }
+  } catch (error) {
+    mkdirSync(outputDir, { recursive: true });
+    writeFileSync(join(outputDir, 'error.txt'), error.stack || error.message);
+    throw error;
   }
   console.log(`OK görsel regression ve yerleşim/metin taşması kontrolleri (${scenarios.length} senaryo)`);
 } finally {
