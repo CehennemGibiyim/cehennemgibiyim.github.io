@@ -64,11 +64,11 @@ jobs:
       group: update-data
       cancel-in-progress: false
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: ${{ github.ref_name }}   # bekleme sırasında gelen commit'ler de alınsın
           fetch-depth: 0
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
       - name: data.json ve açıklamaları üret

@@ -9,11 +9,19 @@ const API = process.env.GH_API || 'https://api.github.com';
 const H = { 'User-Agent': 'portfolio-data', Accept: 'application/vnd.github+json', ...(TOKEN ? { Authorization: `Bearer ${TOKEN}` } : {}) };
 
 async function get(path, accept) {
-  let r;
-  try { r = await fetch(API + path, { headers: accept ? { ...H, Accept: accept } : H }); } catch { return null; }
-  if (r.status === 403 || r.status === 429) { console.error('GitHub istek sınırına takıldı; data.json değiştirilmedi.'); process.exit(1); }
-  if (!r.ok) return null;
-  try { return accept ? await r.text() : await r.json(); } catch { return null; }
+  for (let deneme = 1; ; deneme++) {
+    let r = null;
+    try { r = await fetch(API + path, { headers: accept ? { ...H, Accept: accept } : H }); } catch { /* ağ hatası */ }
+    if (r && (r.status === 403 || r.status === 429)) { console.error('GitHub istek sınırına takıldı; data.json değiştirilmedi.'); process.exit(1); }
+    // Geçici sunucu hatası "bu bilgi yok" sayılmasın (sürüm/README boş görünür, sonraki turda bildirim tekrar gider)
+    if (!r || r.status >= 500) {
+      if (deneme >= 4) { console.error(`GitHub yanıt vermiyor (${path}); data.json değiştirilmedi.`); process.exit(1); }
+      await new Promise((ok) => setTimeout(ok, deneme * 2000));
+      continue;
+    }
+    if (!r.ok) return null;
+    try { return accept ? await r.text() : await r.json(); } catch { return null; }
+  }
 }
 
 // GitHub istatistikleri arka planda hesaplar ve ilk istekte 202 + boş yanıt döner; biraz bekleyip yeniden dener.
@@ -140,7 +148,9 @@ async function releaseOf(name) {
     history: sorted.slice(0, 5).map((x) => ({ tag: x.tag_name || x.name || '', date: x.published_at || '', url: x.html_url, pre: !!x.prerelease, notes: cleanNotes(x.body) })) };
 }
 
-const kaynak = new Map();   // otomatik açıklama için README metni ve kök dosya adları (data.json'a yazılmaz)
+const kaynak = new Map();   // otomatik açıklama için README metni ve dosya yolları (data.json'a yazılmaz)
+const dosyaYollari = (tree) => (tree || []).filter((f) => f.type === 'blob' && !/(^|\/)(node_modules|vendor|dist|build|__pycache__)\//.test(f.path))
+  .map((f) => f.path).sort((a, b) => a.split('/').length - b.split('/').length || a.localeCompare(b)).slice(0, 40);
 async function build(r) {
   const [langs, release, readme, tree, weeks] = await Promise.all([
     get(`/repos/${USER}/${r.name}/languages`),
@@ -163,7 +173,7 @@ async function build(r) {
       : `https://raw.githubusercontent.com/${USER}/${r.name}/${r.default_branch}/${enc}`;
   } else if (site) icon = await siteIcon(site);
 
-  kaynak.set(r.name, { readme: metin(readme), files: ((tree && tree.tree) || []).filter((f) => !f.path.includes('/')).map((f) => f.path).slice(0, 40) });
+  kaynak.set(r.name, { readme: metin(readme), files: dosyaYollari(tree && tree.tree) });
 
   return {
     name: r.name, url: r.html_url, description: r.description || '', readme: readmeSummary(readme),

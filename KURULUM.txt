@@ -10,7 +10,7 @@ SİTE KURULUMU (bir kez yapılır)
    - .github/workflows/update-data.yml
 4) Settings > Actions > General > Workflow permissions bölümünde "Read and write permissions" seçili olsun.
 5) Actions sekmesi > "Proje verilerini güncelle" > Run workflow. Birkaç dakika sonra depoda data.json oluşur.
-   Bundan sonra her 30 dakikada bir kendiliğinden güncellenir.
+   Sonrasında kendiliğinden güncellenir; 10 dakikada bir olması için en alttaki AŞAMA 7'ye bak.
 
 İSTEĞE BAĞLI
 - Ziyaret sayacı: goatcounter.com'da ücretsiz hesap aç, kodunu index.html içindeki
@@ -179,3 +179,27 @@ Değişen dosyalar: index.html, KURULUM.txt, scripts/build-data.mjs, .github/wor
   hata e-postası gönderiyordu: GitHub 10 dakikalık zamanlamayı pratikte birkaç saatte bir çalıştırıyor.
 - "Son 12 hafta" etkinlik grafiği artık görünecek (scripts/build-data.mjs). GitHub bu istatistiği ilk istekte boş
   döndürüyordu; betik artık bekleyip yeniden deniyor, alınamazsa son bilinen değeri koruyor.
+
+AŞAMA 7 (bu sürüm): otomatik çok dilli açıklamalar + 10 dakikada bir güncelleme
+Değişen dosyalar: index.html, KURULUM.txt, scripts/build-data.mjs, scripts/aciklama.mjs (yeni),
+.github/workflows/update-data.yml, .github/workflows/watchdog.yml, aciklamalar.json (yeni, kendiliğinden güncellenir)
+
+10 DAKİKADA BİR GÜNCELLEME (bir kez ayarlanır)
+1) Depoda Settings > Environments > "zamanlayici" ortamını aç (listede yoksa "New environment" ile bu adla oluştur).
+2) "Wait timer" kutusunu işaretle, 10 yaz, "Save protection rules" düğmesine bas.
+3) Actions > "Proje verilerini güncelle" > Run workflow ile bir kez başlat. Gerisi kendiliğinden sürer.
+- Bekleme sırasında sunucu çalışmaz; herkese açık depoda ücretsizdir.
+- Ayarlanmazsa site yine güncellenir ama GitHub'ın zamanlaması saatlerce gecikebilir.
+- Durdurmak için Wait timer işaretini kaldırman yeter.
+- Ayrıca ziyaretçinin açık sayfası depo listesini 5 dakikada bir GitHub'dan canlı yeniler.
+- Bekçi iş akışı, zamanlayıcı ayarlıysa 3 saat, değilse 30 saat gecikmede uyarır.
+
+OTOMATİK AÇIKLAMALAR
+- Her projeye 11 dilde tek cümlelik açıklamayı GitHub Copilot yazar (depo açıklaması, README, programlama dili
+  ve dosya adlarına bakarak). Yalnızca yeni projeler ve açıklaması ya da README girişi değişenler yeniden yazılır
+  (aynı proje en sık 12 saatte bir).
+- Kendi yazdığın açıklama her zaman önceliklidir: config.json içindeki "descriptions" (bkz. AŞAMA 4).
+- Kullanım senin GitHub Copilot hakkından (AI kredisi) düşer. Hak biterse eski açıklamalar kalır, yeni projede
+  GitHub açıklaması görünür; 6 saat sonra yeniden denenir.
+- Yazılanlar aciklamalar.json dosyasındadır. Düzeltmek için o dosyayı değil config.json'ı kullan.
+- Metinler yapay zekâ ürünüdür; arada yanlış ya da abartılı olanı config.json ile düzelt.
