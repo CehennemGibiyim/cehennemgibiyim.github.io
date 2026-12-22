@@ -108,6 +108,8 @@ try {
   } catch (error) {
     mkdirSync(outputDir, { recursive: true });
     writeFileSync(join(outputDir, 'error.txt'), error.stack || error.message);
+    const message = String(error.message || error).replace(/%/g, '%25').replace(/\r/g, '%0D').replace(/\n/g, '%0A');
+    console.error(`::error title=Görsel regression::${message}`);
     throw error;
   }
   console.log(`OK görsel regression ve yerleşim/metin taşması kontrolleri (${scenarios.length} senaryo)`);
