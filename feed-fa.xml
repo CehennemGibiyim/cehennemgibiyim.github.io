@@ -4,28 +4,35 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-fa.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-22T19:09:26.000Z</updated>
+  <updated>2026-12-22T20:09:02.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-22T19:09:26Z</id>
-    <title>BabelOS به‌روزرسانی شد</title>
-    <updated>2026-12-22T19:09:26.000Z</updated>
-    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
-    <summary>محیط دسکتاپ هوش مصنوعی چندزبانه (۷۰+) و متن‌باز که در مرورگر اجرا می‌شود: مدیر پنجره، جدول فرایندها، دیسک مجازی دائمی (babel-vfs)، سندباکس، ترمینال با بیش از ۴۰ دستور، کارخانه برنامه که از یک جمله برنامه می‌سازد، بسته‌های برنامه .bapp، افزونه‌های مرورگر .bext، فروشگاه افزونه امضاشده (.bcatalog)، خدمات شبکه و دیوار آتش (nftables)، پروکسی فروشگاه، Babel Intelligence با چت جریانی (Ollama، Puter، Groq، Nucleus) و مرکز آزمایش. شامل دمو وب، ISO، بسته‌های Windows .exe و Linux .deb و پوسته کیوسک Wayland (Hyprland) است.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-22T19:09:02Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-22T20:09:02Z</id>
     <title>HisseBildirimSistemi به‌روزرسانی شد</title>
-    <updated>2026-12-22T19:09:02.000Z</updated>
+    <updated>2026-12-22T20:09:02.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>پنل وب استاتیک ترکی با تم تیره «ترمینال معاملاتی» که همه بورس‌های آمریکا (NASDAQ، NYSE، AMEX، OTC، CBOE) را اسکن می‌کند، سهام‌هایی را که از آستانه حرکت ۱۰ تا ۵۰ درصد می‌گذرند به‌عنوان سیگنال فهرست می‌کند و تیترهای خبری را از تحلیل احساسات می‌گذراند. معماری بدون سرور: GitHub Actions هر ۲ دقیقه اسکن می‌کند و market.json را در شاخه data می‌نویسد که پنل آن را می‌خواند.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-22T19:07:42Z</id>
+    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-22T20:00:13Z</id>
+    <title>BabelOS به‌روزرسانی شد</title>
+    <updated>2026-12-22T20:00:13.000Z</updated>
+    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
+    <summary>محیط دسکتاپ هوش مصنوعی چندزبانه (۷۰+) و متن‌باز که در مرورگر اجرا می‌شود: مدیر پنجره، جدول فرایندها، دیسک مجازی دائمی (babel-vfs)، سندباکس، ترمینال با بیش از ۴۰ دستور، کارخانه برنامه که از یک جمله برنامه می‌سازد، بسته‌های برنامه .bapp، افزونه‌های مرورگر .bext، فروشگاه افزونه امضاشده (.bcatalog)، خدمات شبکه و دیوار آتش (nftables)، پروکسی فروشگاه، Babel Intelligence با چت جریانی (Ollama، Puter، Groq، Nucleus) و مرکز آزمایش. شامل دمو وب، ISO، بسته‌های Windows .exe و Linux .deb و پوسته کیوسک Wayland (Hyprland) است.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-22T19:34:45Z</id>
     <title>TikTok به‌روزرسانی شد</title>
-    <updated>2026-12-22T19:07:42.000Z</updated>
+    <updated>2026-12-22T19:34:45.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTok"/>
     <summary>پنل ردیابی صندوق و درآمد «Sandık Radarı PRO» برای پخش‌کنندگان TikTok LIVE (GitHub Pages؛ زیرصفحه‌های /firsat/ و /live/): رادار، ماشین‌حساب درآمد (سکه → کسر → لیر خالص)، حساب‌ها، آژانس‌ها، ردیابی صندوق/پاکت/پورتال (شمارش معکوس، QR، افزودن گروهی، پشتیبان‌گیری)، اسکنر Actions (tiktok-live-connector)، اعلان‌های ntfy، پشته Docker محلی، ورود از تلفن و برنامه Electron.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-22T19:10:20Z</id>
+    <title>TikTokV1 به‌روزرسانی شد</title>
+    <updated>2026-12-22T19:10:20.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
+    <summary>رادار صندوق ساده‌تر: اسکنر، پنل ثابت، سرور محلی Windows، نسبت سکه به نفر و اسکن Actions هر ۴ ساعت.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-22T18:43:08Z</id>
@@ -61,13 +68,6 @@
     <updated>2026-12-22T15:10:16.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
     <summary>ایستگاه کاری رادیولوژی برای تحقیق و نمایش (نه برای استفاده بالینی): مشاهده DICOM، MPR/MIP، پروتکل‌های آویزان، 3D STL، قطعه‌بندی، RECIST، هوش مصنوعی محلی MONAI برای ندول‌های ریوی، امتیاز کلسیم، پرفیوژن سکته، PET SUV، فیوژن، مقایسه با تصاویر قبلی، گزارش و تأیید، دیکته، هشدارهای بحرانی، PACS (DICOMweb/DIMSE)، CD بیمار، ناشناس‌سازی، اشتراک‌گذاری، کوهورت‌ها، داوری همتا، دوز و FHIR با حسابرسی KVKK. روی Docker، Windows، Linux و macOS اجرا می‌شود.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-22T15:07:11Z</id>
-    <title>TikTokV1 به‌روزرسانی شد</title>
-    <updated>2026-12-22T15:07:11.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
-    <summary>رادار صندوق ساده‌تر: اسکنر، پنل ثابت، سرور محلی Windows، نسبت سکه به نفر و اسکن Actions هر ۴ ساعت.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0</id>
