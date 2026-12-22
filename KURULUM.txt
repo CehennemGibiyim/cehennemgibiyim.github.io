@@ -260,7 +260,9 @@ scripts/browser-smoke.mjs ve scripts/check-live-site.mjs (yeni),
   npx playwright install --with-deps chromium
   npm run test:browser
 - Tarayıcı testi mobil menü, yatay taşma, arama, klavye kısayolu/ok tuşları/odak, dialog ve ESC,
-  11 dilde dil/RTL/RSS değişimini ve masaüstü ile açık mobil menüde axe-core kontrollerini çalıştırır.
+  11 dilde dil/RTL/RSS değişimini; masaüstü, hızlı arama dialogu ve açık mobil menüde 33 axe-core
+  kontrolünü çalıştırır. Hızlı arama sonuç listesi klavyeyle odaklanabilir; ok tuşları, Enter ve Escape
+  listede de çalışır. Otomatik axe taraması screen reader ve gerçek cihaz kontrollerinin yerine geçmez.
 - Yayınlanan siteyi elle kontrol etmek için:
   node scripts/check-live-site.mjs
   Başka adres için: SITE_URL=https://siteadresi/ node scripts/check-live-site.mjs
@@ -316,7 +318,9 @@ package.json/package-lock.json, sw.js ve KURULUM.txt
   Playwright ve playwright-core 1.65.0 (Chromium 158) ile CI/lokal tarayıcı hattı eşleştirilir. Görsel test,
   sistem fontlarından bağımsız kalmak için @fontsource IBM Plex Sans, Bricolage Grotesque, Noto Sans Arabic,
   Noto Sans Hebrew ve Noto Nastaliq Urdu dosyalarını data URI ile gömer; üretim sitesinin font istekleri değişmez.
-  CI hatasında failing senaryo annotation'a, actual/diff görüntüleri ise QA artifact'ına yazılır.
+  scripts/visual-fixture.json ve scripts/visual-stats.json, üretim data.json/stats.json değişimlerinden bağımsız
+  sabit test verisidir; baseline güncellemesi için kullanılmaz. CI hatasında failing senaryo annotation'a,
+  actual/diff görüntüleri ise QA artifact'ına yazılır.
 - npm run audit artık low dahil tüm severity'leri denetler. PR'larda Dependency Review de low ve üzeri
   severity ile runtime, development ve unknown kapsamlarını kontrol eder. Dependency Review için repository
   Settings > Advanced Security > Dependency Graph etkin olmalıdır; API 403/404 ise graph ayarı veya token izni

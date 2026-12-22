@@ -116,7 +116,6 @@ try {
   await page.click('#burger');
   assert.equal(await page.locator('#burger').getAttribute('aria-expanded'), 'true');
   assert.equal(await page.locator('#menu').evaluate((element) => element.classList.contains('open')), true);
-  await axeCheck(page, 'mobil menü açık');
   await page.click('#menu a[href="#portfolio"]');
   assert.equal(await page.locator('#burger').getAttribute('aria-expanded'), 'false');
   assert.equal(await page.locator('#menu').evaluate((element) => element.classList.contains('open')), false);
@@ -124,18 +123,36 @@ try {
   assert(overflow <= 1, `mobil yatay taşma: ${overflow}px`);
   console.log('OK mobil menü ve yatay taşma');
 
-  await page.setViewportSize({ width: 1280, height: 900 });
-  await axeCheck(page, 'masaüstü');
-
   const rtlLanguages = new Set(['ar', 'fa', 'ur', 'he']);
   for (const lang of languages) {
+    await page.setViewportSize({ width: 1280, height: 900 });
     await selectLanguage(page, lang);
     const feed = feedFile(lang);
     assert.equal(await page.locator('#rssLink').getAttribute('href'), feed);
     assert.equal(await page.locator(`link[hreflang="${lang}"]`).getAttribute('href'), feed);
     assert.equal(await page.evaluate(() => document.documentElement.dir || 'ltr'), rtlLanguages.has(lang) ? 'rtl' : 'ltr');
+    await axeCheck(page, `${lang} masaüstü`);
+
+    await page.click('#cmdBtn');
+    assert.equal(await page.locator('#cmd').evaluate((element) => element.open), true);
+    await axeCheck(page, `${lang} hızlı arama dialogu`);
+    await page.locator('#cmdList').focus();
+    await page.keyboard.press('ArrowDown');
+    assert.equal(await page.evaluate(() => document.activeElement?.id), 'cmdList');
+    assert.equal(await page.locator('#cmdList li.sel').evaluate((element) => Array.from(element.parentNode.children).indexOf(element)), 1);
+    await page.keyboard.press('Escape');
+    assert.equal(await page.locator('#cmd').evaluate((element) => element.open), false);
+
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.click('#burger');
+    assert.equal(await page.locator('#burger').getAttribute('aria-expanded'), 'true');
+    assert.equal(await page.locator('#menu').evaluate((element) => element.classList.contains('open')), true);
+    await axeCheck(page, `${lang} mobil menü açık`);
+    await page.click('#burger');
+    assert.equal(await page.locator('#burger').getAttribute('aria-expanded'), 'false');
+    assert.equal(await page.locator('#menu').evaluate((element) => element.classList.contains('open')), false);
   }
-  console.log('OK 11 dilde değişim, RTL ve dil bazlı RSS');
+  console.log('OK 11 dilde değişim, RTL, dil bazlı RSS ve 33 axe taraması');
 
   assert.deepEqual(pageErrors, [], `sayfa JavaScript hataları: ${pageErrors.join(' | ')}`);
   await context.close();

@@ -686,7 +686,7 @@
 </div>
 <dialog id="cmd" class="priv cmdk" aria-label="Hızlı arama">
   <input id="cmdInput" type="search" placeholder="Proje veya bölüm ara…" aria-label="Hızlı arama" autocomplete="off">
-  <ul id="cmdList"></ul>
+  <ul id="cmdList" tabindex="0" aria-label="Hızlı arama sonuçları"></ul>
   <p class="hint">↑ ↓ ile seç · Enter ile aç · Esc ile kapat</p>
 </dialog>
 <dialog id="privacy" class="priv">
@@ -2202,12 +2202,14 @@
   }
   function cmdRun(i) { var r = cmdRes[i]; if (!r) return; cmdClose(); setTimeout(r.go, 30); }
   cmdInput.addEventListener('input', function () { cmdBuild(cmdInput.value); });
-  cmdInput.addEventListener('keydown', function (e) {
+  function cmdKeydown(e) {
     if (e.key === 'ArrowDown') { e.preventDefault(); cmdSel = Math.min(cmdRes.length - 1, cmdSel + 1); cmdDraw(); }
     else if (e.key === 'ArrowUp') { e.preventDefault(); cmdSel = Math.max(0, cmdSel - 1); cmdDraw(); }
     else if (e.key === 'Enter') { e.preventDefault(); cmdRun(cmdSel); }
     else if (e.key === 'Escape') { e.preventDefault(); cmdClose(); }
-  });
+  }
+  cmdInput.addEventListener('keydown', cmdKeydown);
+  cmdList.addEventListener('keydown', cmdKeydown);
   cmd.addEventListener('click', function (e) { if (e.target === cmd) cmdClose(); });
   document.getElementById('cmdBtn').addEventListener('click', cmdOpen);
   document.addEventListener('keydown', function (e) {
