@@ -78,11 +78,13 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           GH_USER: ${{ github.repository_owner }}
           ACIKLAMA: '1'
+      - name: Açıklama ve veri bütünlüğünü doğrula
+        run: node scripts/validate-aciklamalar.mjs
       - name: Değişiklik varsa kaydet
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in data.json profile-readme.md feed.xml stats.json aciklamalar.json; do
+          for f in data.json profile-readme.md feed.xml feed-*.xml sitemap.xml stats.json aciklamalar.json; do
             if [ -f "$f" ]; then git add "$f"; fi
           done
           if git diff --cached --quiet; then exit 0; fi

@@ -1,7 +1,12 @@
 {
- "generated": "2026-12-22T18:56:57.620Z",
+ "generated": "2026-12-22T19:57:43.236Z",
  "user": "CehennemGibiyim",
- "hide": [],
+ "hide": [
+  "test",
+  "test1",
+  "test2",
+  "atikremotemanager"
+ ],
  "descriptions": {},
  "repos": [
   {
@@ -64,7 +69,7 @@
    "activity": [],
    "i18n": {
     "tr": "TikTok LIVE yayıncıları için sandık ve gelir takip paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ ve /live/ alt sayfaları): radar, gelir hesaplayıcı (jeton → kesinti → net TL), hesaplar, ajanslar, sandık/zarf/portal takibi (geri sayım, QR, toplu ekleme, yedekleme), Actions tarayıcı (tiktok-live-connector), ntfy bildirimleri, yerel Docker yığını, telefon girişi ve Electron uygulaması.",
-    "en": "Chest and revenue tracking panel 'Sandık Radarı PRO' for TikTok LIVE creators (GitHub Pages; /firsat/ and /live/ sub-pages): radar, revenue calculator (coins → cuts → net TL), accounts, agencies, chest/envelope/portal tracking (countdown, QR, bulk add, backup), Actions scanner (tiktok-live-connector), ntfy notifications, local Docker stack, phone ingest and an Electron app.",
+    "en": "Loot box and revenue tracking panel 'Sandık Radarı PRO' for TikTok LIVE creators (GitHub Pages; /firsat/ and /live/ sub-pages): radar, revenue calculator (coins → cuts → net TL), accounts, agencies, loot box/envelope/portal tracking (countdown, QR, bulk add, backup), Actions scanner (tiktok-live-connector), ntfy notifications, local Docker stack, phone ingest and an Electron app.",
     "ru": "Панель отслеживания сундуков и дохода «Sandık Radarı PRO» для авторов TikTok LIVE (GitHub Pages; подстраницы /firsat/ и /live/): радар, калькулятор дохода (монеты → удержания → чистые лиры), аккаунты, агентства, отслеживание сундуков/конвертов/порталов (обратный отсчёт, QR, массовое добавление, резервные копии), сканер Actions (tiktok-live-connector), уведомления ntfy, локальный стек Docker, ввод с телефона и приложение Electron.",
     "az": "TikTok LIVE yayımçıları üçün sandıq və gəlir izləmə paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ və /live/ alt səhifələri): radar, gəlir kalkulyatoru (jeton → kəsmə → xalis TL), hesablar, agentliklər, sandıq/zərf/portal izləmə (geri sayım, QR, toplu əlavə, ehtiyat nüsxə), Actions skaneri (tiktok-live-connector), ntfy bildirişləri, yerli Docker yığını, telefon girişi və Electron tətbiqi.",
     "kk": "TikTok LIVE авторларына арналған сандық және кірісті бақылау панелі «Sandık Radarı PRO» (GitHub Pages; /firsat/ және /live/ ішкі беттері): радар, кіріс калькуляторы (монета → ұсталым → таза TL), шоттар, агенттіктер, сандық/конверт/портал бақылау (кері санақ, QR, жаппай қосу, сақтық көшірме), Actions сканері (tiktok-live-connector), ntfy хабарландырулары, жергілікті Docker стегі, телефоннан енгізу және Electron қосымшасы.",
@@ -72,7 +77,7 @@
     "ku": "Panela şopandina sandiq û dahatê 'Sandık Radarı PRO' ji bo weşanerên TikTok LIVE (GitHub Pages; rûpelên /firsat/ û /live/): radar, hesabkerê dahatê (coin → birrîn → TL ya saf), hesab, ajans, şopandina sandiq/zarf/portal (hejmarina berevajî, QR, zêdekirina komî, kopiya yedek), skanera Actions (tiktok-live-connector), agahdariyên ntfy, steka Docker a herêmî, têxistina telefonê û sepana Electron.",
     "ar": "لوحة تتبع الصناديق والإيرادات 'Sandık Radarı PRO' لناشري TikTok LIVE (GitHub Pages؛ صفحتا /firsat/ و/live/ الفرعيتان): رادار، حاسبة إيرادات (عملات → خصومات → صافي ليرة)، حسابات، وكالات، تتبع الصناديق/الأظرف/البوابات (عد تنازلي، QR، إضافة جماعية، نسخ احتياطي)، ماسح Actions (tiktok-live-connector)، إشعارات ntfy، حزمة Docker محلية، إدخال من الهاتف وتطبيق Electron.",
     "fa": "پنل ردیابی صندوق و درآمد «Sandık Radarı PRO» برای پخش‌کنندگان TikTok LIVE (GitHub Pages؛ زیرصفحه‌های /firsat/ و /live/): رادار، ماشین‌حساب درآمد (سکه → کسر → لیر خالص)، حساب‌ها، آژانس‌ها، ردیابی صندوق/پاکت/پورتال (شمارش معکوس، QR، افزودن گروهی، پشتیبان‌گیری)، اسکنر Actions (tiktok-live-connector)، اعلان‌های ntfy، پشته Docker محلی، ورود از تلفن و برنامه Electron.",
-    "ur": "TikTok LIVE تخلیق کاروں کے لیے سینے اور آمدنی ٹریکنگ پینل 'Sandık Radarı PRO' (GitHub Pages؛ /firsat/ اور /live/ ذیلی صفحات): ریڈار، آمدنی کیلکولیٹر (سکے → کٹوتیاں → خالص TL)، اکاؤنٹس، ایجنسیاں، سینے/لفافہ/پورٹل ٹریکنگ (الٹی گنتی، QR، بلک شامل، بیک اپ)، Actions اسکینر (tiktok-live-connector)، ntfy اطلاعات، مقامی Docker اسٹیک، فون سے ان پٹ اور Electron ایپ۔",
+    "ur": "TikTok LIVE تخلیق کاروں کے لیے صندوق اور آمدنی ٹریکنگ پینل 'Sandık Radarı PRO' (GitHub Pages؛ /firsat/ اور /live/ ذیلی صفحات): ریڈار، آمدنی کیلکولیٹر (سکے → کٹوتیاں → خالص TL)، اکاؤنٹس، ایجنسیاں، صندوق/لفافہ/پورٹل ٹریکنگ (الٹی گنتی، QR، بلک شامل، بیک اپ)، Actions اسکینر (tiktok-live-connector)، ntfy اطلاعات، مقامی Docker اسٹیک، فون سے ان پٹ اور Electron ایپ۔",
     "he": "פאנל מעקב אחר תיבות והכנסות 'Sandık Radarı PRO' ליוצרי TikTok LIVE (GitHub Pages; דפי משנה /firsat/ ו-/live/): רדאר, מחשבון הכנסות (מטבעות → ניכויים → לירות נטו), חשבונות, סוכנויות, מעקב אחר תיבות/מעטפות/פורטלים (ספירה לאחור, QR, הוספה מרובה, גיבוי), סורק Actions (tiktok-live-connector), התראות ntfy, מחסנית Docker מקומית, הזנה מהטלפון ואפליקציית Electron."
    }
   },
@@ -137,7 +142,7 @@
    "activity": [],
    "i18n": {
     "tr": "Daha sade sandık radarı: tarayıcı, statik panel, Windows yerel sunucusu, jeton/kişi oranı ve 4 saatte bir Actions taraması.",
-    "en": "A simpler chest radar: scanner, static panel, Windows local server, coin-per-person ratio and an Actions scan every 4 hours.",
+    "en": "A simpler loot box radar: scanner, static panel, Windows local server, coin-per-person ratio and an Actions scan every 4 hours.",
     "ru": "Упрощённый радар сундуков: сканер, статическая панель, локальный сервер для Windows, соотношение монет на человека и сканирование Actions каждые 4 часа.",
     "az": "Daha sadə sandıq radarı: skaner, statik panel, Windows yerli serveri, jeton/şəxs nisbəti və 4 saatda bir Actions skanı.",
     "kk": "Ықшамдалған сандық радар: сканер, статикалық панель, Windows жергілікті сервері, адам басына монета қатынасы және 4 сағат сайын Actions сканері.",
@@ -145,7 +150,7 @@
     "ku": "Radara sandiqê ya sade: skaner, panela statîk, serverê herêmî yê Windows, rêjeya coin/kes û skaneke Actions her 4 saetan.",
     "ar": "رادار صناديق أبسط: ماسح، لوحة ثابتة، خادم محلي لـ Windows، نسبة العملات لكل شخص ومسح Actions كل 4 ساعات.",
     "fa": "رادار صندوق ساده‌تر: اسکنر، پنل ثابت، سرور محلی Windows، نسبت سکه به نفر و اسکن Actions هر ۴ ساعت.",
-    "ur": "آسان سینے ریڈار: اسکینر، اسٹیٹک پینل، Windows مقامی سرور، فی شخص سکے کا تناسب اور ہر 4 گھنٹے میں Actions اسکین۔",
+    "ur": "آسان صندوق ریڈار: اسکینر، اسٹیٹک پینل، Windows مقامی سرور، فی شخص سکے کا تناسب اور ہر 4 گھنٹے میں Actions اسکین۔",
     "he": "רדאר תיבות פשוט יותר: סורק, פאנל סטטי, שרת מקומי ל-Windows, יחס מטבעות לאדם וסריקת Actions כל 4 שעות."
    }
   },
@@ -197,14 +202,6 @@
       "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
      },
      {
-      "name": "ArenaRadar-Setup.exe",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup.exe",
-      "size": 24415325,
-      "downloads": 0,
-      "os": "windows",
-      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
-     },
-     {
       "name": "ArenaRadar-windows.zip",
       "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-windows.zip",
       "size": 36393139,
@@ -239,7 +236,7 @@
    "activity": [],
    "i18n": {
     "tr": "TikTok LIVE ajans radarı 'Arena Live OS': 10 dakikada bir Actions taraması GitHub Pages'e (yayınlar, sandık radarı, OBS overlay) yazar; otomatik güncellemeli Windows bildirici. Tam panel: canlı stüdyo, hesap/ajans/gelir CSV, sohbet botu ve uyarılar, yapay zekâ koçu (isteğe bağlı OpenAI) ve yerel ajan.",
-    "en": "TikTok LIVE agency radar 'Arena Live OS': an Actions scan every 10 minutes writes to GitHub Pages (streams, chest radar, OBS overlay); Windows notifier with auto-update. Full panel: live studio, accounts/agencies/income CSV, chat bot and alerts, AI coach (optional OpenAI) and a local agent.",
+    "en": "TikTok LIVE agency radar 'Arena Live OS': an Actions scan every 10 minutes writes to GitHub Pages (streams, loot box radar, OBS overlay); Windows notifier with auto-update. Full panel: live studio, accounts/agencies/income CSV, chat bot and alerts, AI coach (optional OpenAI) and a local agent.",
     "ru": "Радар агентств TikTok LIVE «Arena Live OS»: сканирование Actions каждые 10 минут записывает данные на GitHub Pages (трансляции, радар сундуков, OBS overlay); уведомления для Windows с автообновлением. Полная панель: живая студия, CSV аккаунтов/агентств/дохода, чат-бот и оповещения, ИИ-тренер (опционально OpenAI) и локальный агент.",
     "az": "TikTok LIVE agentlik radarı 'Arena Live OS': 10 dəqiqədən bir Actions skanı GitHub Pages-ə (yayımlar, sandıq radarı, OBS overlay) yazır; avtomatik yeniləməli Windows bildiricisi. Tam panel: canlı studiya, hesab/agentlik/gəlir CSV, çat botu və xəbərdarlıqlar, süni intellekt məşqçisi (isteğe bağlı OpenAI) və yerli agent.",
     "kk": "TikTok LIVE агенттік радар «Arena Live OS»: 10 минут сайын Actions сканері GitHub Pages-ке (трансляциялар, сандық радар, OBS overlay) жазады; автожаңартылатын Windows хабарландыруы. Толық панель: тікелей студия, шот/агенттік/кіріс CSV, чат-бот және ескертулер, жасанды интеллект жаттықтырушысы (міндетті емес OpenAI) және жергілікті агент.",
@@ -247,7 +244,7 @@
     "ku": "Radara ajansa TikTok LIVE 'Arena Live OS': skaneke Actions her 10 deqîqan li GitHub Pages dinivîse (weşan, radara sandiqê, OBS overlay); agahdarkera Windows bi nûkirina otomatîk. Panela tam: stûdyoya zindî, CSV ya hesab/ajans/dahatê, botê sohbetê û hişyarî, rahênerê AI (OpenAI ya bijartî) û ajanekî herêmî.",
     "ar": "رادار وكالات TikTok LIVE 'Arena Live OS': مسح Actions كل 10 دقائق يكتب إلى GitHub Pages (البثوث، رادار الصناديق، OBS overlay)؛ منبّه Windows بتحديث تلقائي. لوحة كاملة: استوديو مباشر، CSV للحسابات/الوكالات/الإيرادات، بوت محادثة وتنبيهات، مدرب ذكاء اصطناعي (OpenAI اختياري) ووكيل محلي.",
     "fa": "رادار آژانس‌های TikTok LIVE «Arena Live OS»: اسکن Actions هر ۱۰ دقیقه در GitHub Pages می‌نویسد (پخش‌ها، رادار صندوق، OBS overlay)؛ اعلان‌گر Windows با به‌روزرسانی خودکار. پنل کامل: استودیوی زنده، CSV حساب‌ها/آژانس‌ها/درآمد، ربات چت و هشدارها، مربی هوش مصنوعی (OpenAI اختیاری) و عامل محلی.",
-    "ur": "TikTok LIVE ایجنسی ریڈار 'Arena Live OS': ہر 10 منٹ میں Actions اسکین GitHub Pages پر لکھتا ہے (اسٹریمز، سینے ریڈار، OBS overlay)؛ خودکار اپ ڈیٹ کے ساتھ Windows نوٹیفائر۔ مکمل پینل: لائیو اسٹوڈیو، اکاؤنٹس/ایجنسیاں/آمدنی CSV، چیٹ بوٹ اور الرٹس، AI کوچ (اختیاری OpenAI) اور مقامی ایجنٹ۔",
+    "ur": "TikTok LIVE ایجنسی ریڈار 'Arena Live OS': ہر 10 منٹ میں Actions اسکین GitHub Pages پر لکھتا ہے (اسٹریمز، صندوق ریڈار، OBS overlay)؛ خودکار اپ ڈیٹ کے ساتھ Windows نوٹیفائر۔ مکمل پینل: لائیو اسٹوڈیو، اکاؤنٹس/ایجنسیاں/آمدنی CSV، چیٹ بوٹ اور الرٹس، AI کوچ (اختیاری OpenAI) اور مقامی ایجنٹ۔",
     "he": "רדאר סוכנויות TikTok LIVE 'Arena Live OS': סריקת Actions כל 10 דקות כותבת ל-GitHub Pages (שידורים, רדאר תיבות, OBS overlay); מתריע Windows עם עדכון אוטומטי. פאנל מלא: אולפן חי, CSV של חשבונות/סוכנויות/הכנסות, בוט צ'אט והתראות, מאמן בינה מלאכותית (OpenAI אופציונלי) וסוכן מקומי."
    }
   },
@@ -479,7 +476,7 @@
    "activity": [],
    "i18n": {
     "tr": "TikTok LIVE ajans radarı 'Arena Live OS': canlı stüdyo, radar, sandık radarı (16 sekme, QR), 123 bölge taraması (anahtar gerekir), yayın açıp bildiren ajan (jeton toplamaz), overlay kütüphanesi, Windows kurulumu ve yardım.",
-    "en": "TikTok LIVE agency radar 'Arena Live OS': live studio, radar, chest radar (16 tabs, QR), 123-region scan (needs a key), an agent that opens the stream and notifies (never collects coins), overlay library, Windows installer and help.",
+    "en": "TikTok LIVE agency radar 'Arena Live OS': live studio, radar, loot box radar (16 tabs, QR), 123-region scan (needs a key), an agent that opens the stream and notifies (never collects coins), overlay library, Windows installer and help.",
     "ru": "Радар агентств TikTok LIVE «Arena Live OS»: живая студия, радар, радар сундуков (16 вкладок, QR), сканирование 123 регионов (нужен ключ), агент, открывающий трансляцию и уведомляющий (монеты не собирает), библиотека оверлеев, установщик для Windows и справка.",
     "az": "TikTok LIVE agentlik radarı 'Arena Live OS': canlı studiya, radar, sandıq radarı (16 sekme, QR), 123 region skanı (açar lazımdır), yayımı açıb xəbərdar edən agent (jeton toplamır), overlay kitabxanası, Windows quraşdırıcısı və kömək.",
     "kk": "TikTok LIVE агенттік радар «Arena Live OS»: тікелей студия, радар, сандық радар (16 қойынды, QR), 123 өңір сканері (кілт қажет), трансляцияны ашып хабарлайтын агент (монета жинамайды), оверлей кітапханасы, Windows орнатушысы және көмек.",
@@ -487,7 +484,7 @@
     "ku": "Radara ajansa TikTok LIVE 'Arena Live OS': stûdyoya zindî, radar, radara sandiqê (16 tab, QR), skana 123 herêmî (kilît lazim e), ajanê weşanê vedike û agahdar dike (coin nagire), pirtûkxaneya overlay, sazkerê Windows û alîkarî.",
     "ar": "رادار وكالات TikTok LIVE 'Arena Live OS': استوديو مباشر، رادار، رادار صناديق (16 علامة تبويب، QR)، مسح 123 منطقة (يتطلب مفتاحًا)، وكيل يفتح البث وينبّه (لا يجمع العملات أبدًا)، مكتبة overlays، منصّب Windows ومساعدة.",
     "fa": "رادار آژانس‌های TikTok LIVE «Arena Live OS»: استودیوی زنده، رادار، رادار صندوق (۱۶ زبانه، QR)، اسکن ۱۲۳ منطقه (نیازمند کلید)، عاملی که پخش را باز می‌کند و اطلاع می‌دهد (هرگز سکه جمع نمی‌کند)، کتابخانه overlay، نصب‌کننده Windows و راهنما.",
-    "ur": "TikTok LIVE ایجنسی ریڈار 'Arena Live OS': لائیو اسٹوڈیو، ریڈار، سینے ریڈار (16 ٹیبز، QR)، 123 علاقوں کا اسکین (کلید چاہیے)، اسٹریم کھولنے اور اطلاع دینے والا ایجنٹ (سکے کبھی نہیں جمع کرتا)، overlay لائبریری، Windows انسٹالر اور مدد۔",
+    "ur": "TikTok LIVE ایجنسی ریڈار 'Arena Live OS': لائیو اسٹوڈیو، ریڈار، صندوق ریڈار (16 ٹیبز، QR)، 123 علاقوں کا اسکین (کلید چاہیے)، اسٹریم کھولنے اور اطلاع دینے والا ایجنٹ (سکے کبھی نہیں جمع کرتا)، overlay لائبریری، Windows انسٹالر اور مدد۔",
     "he": "רדאר סוכנויות TikTok LIVE 'Arena Live OS': אולפן חי, רדאר, רדאר תיבות (16 לשוניות, QR), סריקת 123 אזורים (נדרש מפתח), סוכן שפותח את השידור ומתריע (לעולם לא אוסף מטבעות), ספריית overlay, מתקין Windows ועזרה."
    }
   },
@@ -1108,43 +1105,6 @@
    }
   },
   {
-   "name": "test2",
-   "url": "https://github.com/CehennemGibiyim/test2",
-   "description": "",
-   "readme": "",
-   "language": "JavaScript",
-   "langs": {
-    "JavaScript": 220088,
-    "HTML": 80162,
-    "CSS": 1538,
-    "Batchfile": 1322
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-14T22:30:53Z",
-   "pushed_at": "2026-11-14T22:32:04Z",
-   "homepage": "",
-   "site": "",
-   "icon": "",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [],
-   "i18n": {
-    "tr": "test1'in kardeş sürümü: aynı TikTok Sandık Radarı PRO bot otomasyonu; otomatik yayıncı keşfi, CDN (HLS/M3U8) akış bağlantısı ve yerel veri dosyaları (hesaplar, tarama, kullanıcılar) içerir.",
-    "en": "Sibling of test1: the same TikTok Sandık Radarı PRO bot automation; includes automatic creator discovery, CDN (HLS/M3U8) stream connection and local data files (accounts, scan, users).",
-    "ru": "Парный проект test1: та же бот-автоматизация TikTok Sandık Radarı PRO; включает автоматическое обнаружение авторов, подключение к CDN-потоку (HLS/M3U8) и локальные файлы данных (аккаунты, сканирование, пользователи).",
-    "az": "test1-in qardaş sürümü: eyni TikTok Sandık Radarı PRO bot avtomatlaşdırması; avtomatik yayımçı kəşfi, CDN (HLS/M3U8) axın bağlantısı və yerli məlumat faylları (hesablar, skan, istifadəçilər) daxildir.",
-    "kk": "test1-дің бауырлас нұсқасы: дәл сол TikTok Sandık Radarı PRO бот автоматтандыруы; автоматты авторларды табу, CDN (HLS/M3U8) ағын қосылымы және жергілікті дерек файлдары (шоттар, сканер, пайдаланушылар) қамтылған.",
-    "uz": "test1 ning qardosh versiyasi: xuddi shu TikTok Sandık Radarı PRO bot avtomatlashtirishi; avtomatik mualliflarni topish, CDN (HLS/M3U8) oqim ulanishi va lokal ma'lumot fayllari (hisoblar, skaner, foydalanuvchilar) o'z ichiga oladi.",
-    "ku": "Xwişkê test1: heman otomasyona botê TikTok Sandık Radarı PRO; keşfkirina otomatîk a weşaneran, girêdana herika CDN (HLS/M3U8) û dosyayên daneyan ên herêmî (hesab, skan, bikarhêner) dihewîne.",
-    "ar": "شقيق test1: نفس أتمتة بوت TikTok Sandık Radarı PRO؛ يشمل اكتشافًا تلقائيًا للناشرين، اتصال بث CDN (HLS/M3U8) وملفات بيانات محلية (حسابات، مسح، مستخدمون).",
-    "fa": "خواهر test1: همان اتوماسیون ربات TikTok Sandık Radarı PRO؛ شامل کشف خودکار پخش‌کنندگان، اتصال پخش CDN (HLS/M3U8) و فایل‌های داده محلی (حساب‌ها، اسکن، کاربران) است.",
-    "ur": "test1 کا بھائی ورژن: وہی TikTok Sandık Radarı PRO بوٹ آٹومیشن؛ خودکار تخلیق کار دریافت، CDN (HLS/M3U8) اسٹریم کنکشن اور مقامی ڈیٹا فائلیں (اکاؤنٹس، اسکین، صارفین) شامل ہے۔",
-    "he": "גרסת האחות של test1: אותה אוטומציית הבוט של TikTok Sandık Radarı PRO; כולל גילוי אוטומטי של יוצרים, חיבור זרם CDN (HLS/M3U8) וקבצי נתונים מקומיים (חשבונות, סריקה, משתמשים)."
-   }
-  },
-  {
    "name": "HastanePYD",
    "url": "https://github.com/CehennemGibiyim/HastanePYD",
    "description": "",
@@ -1312,77 +1272,6 @@
    }
   },
   {
-   "name": "test1",
-   "url": "https://github.com/CehennemGibiyim/test1",
-   "description": "",
-   "readme": "",
-   "language": "JavaScript",
-   "langs": {
-    "JavaScript": 202102,
-    "HTML": 77094,
-    "CSS": 1538,
-    "Batchfile": 1322
-   },
-   "topics": [],
-   "stars": 1,
-   "created_at": "2026-05-03T19:42:28Z",
-   "pushed_at": "2026-05-10T03:38:12Z",
-   "homepage": "",
-   "site": "",
-   "icon": "",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [],
-   "i18n": {
-    "tr": "TikTok Sandık Radarı PRO v2.0.0 (Electron masaüstü): Puppeteer ve stealth eklentisiyle TikTok hesapları açan bot otomasyonu, sandık radarı, gelir analizi, ajans komisyonu, jeton transferi, proxy desteği ve anti-ban modu.",
-    "en": "TikTok Sandık Radarı PRO v2.0.0 (Electron desktop): bot automation that creates TikTok accounts with Puppeteer and a stealth plugin, chest radar, revenue analysis, agency commission, coin transfer, proxy support and anti-ban mode.",
-    "ru": "TikTok Sandık Radarı PRO v2.0.0 (Electron для рабочего стола): бот-автоматизация, создающая аккаунты TikTok с Puppeteer и stealth-плагином, радар сундуков, анализ дохода, комиссия агентства, перевод монет, поддержка прокси и режим антибана.",
-    "az": "TikTok Sandık Radarı PRO v2.0.0 (Electron masaüstü): Puppeteer və stealth əlavəsi ilə TikTok hesabları açan bot avtomatlaşdırması, sandıq radarı, gəlir analizi, agentlik komissiyası, jeton köçürmə, proxy dəstəyi və anti-ban rejimi.",
-    "kk": "TikTok Sandık Radarı PRO v2.0.0 (Electron жұмыс үстелі): Puppeteer және stealth плагині арқылы TikTok шоттарын ашатын бот автоматтандыруы, сандық радар, кіріс талдауы, агенттік комиссиясы, монета аударымы, прокси қолдауы және анти-бан режимі.",
-    "uz": "TikTok Sandık Radarı PRO v2.0.0 (Electron ish stoli): Puppeteer va stealth plagin bilan TikTok hisoblarini ochadigan bot avtomatlashtirishi, sandiq radari, daromad tahlili, agentlik komissiyasi, tanga o'tkazish, proksi qo'llab-quvvatlovi va anti-ban rejimi.",
-    "ku": "TikTok Sandık Radarı PRO v2.0.0 (Electron masaüstü): otomasyona botê ku bi Puppeteer û pêvekera stealth hesabên TikTok vedike, radara sandiqê, analîza dahatê, komîsyona ajansê, veguheztina coin, piştgiriya proxy û moda anti-ban.",
-    "ar": "TikTok Sandık Radarı PRO v2.0.0 (Electron لسطح المكتب): أتمتة بوت تنشئ حسابات TikTok باستخدام Puppeteer وإضافة stealth، رادار صناديق، تحليل الإيرادات، عمولة الوكالة، تحويل العملات، دعم البروكسي ووضع مكافحة الحظر.",
-    "fa": "TikTok Sandık Radarı PRO نسخه ۲٫۰٫۰ (Electron دسکتاپ): اتوماسیون ربات که با Puppeteer و افزونه stealth حساب‌های TikTok می‌سازد، رادار صندوق، تحلیل درآمد، کمیسیون آژانس، انتقال سکه، پشتیبانی از پروکسی و حالت ضد بن.",
-    "ur": "TikTok Sandık Radarı PRO v2.0.0 (Electron ڈیسک ٹاپ): Puppeteer اور اسٹیلتھ پلگن کے ساتھ TikTok اکاؤنٹس بنانے والی بوٹ آٹومیشن، سینے ریڈار، آمدنی کا تجزیہ، ایجنسی کمیشن، سکے کی منتقلی، پروکسی سپورٹ اور اینٹی بین موڈ۔",
-    "he": "TikTok Sandık Radarı PRO v2.0.0 (Electron לשולחן עבודה): אוטומציית בוט היוצרת חשבונות TikTok עם Puppeteer ותוסף stealth, רדאר תיבות, ניתוח הכנסות, עמלת סוכנות, העברת מטבעות, תמיכה בפרוקסי ומצב אנטי-באן."
-   }
-  },
-  {
-   "name": "TEST",
-   "url": "https://github.com/CehennemGibiyim/TEST",
-   "description": "",
-   "readme": "\"# TEST\" \"# TEST\"",
-   "language": "HTML",
-   "langs": {
-    "HTML": 49255
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-03-26T18:13:23Z",
-   "pushed_at": "2026-05-03T19:37:42Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/TEST/",
-   "icon": "",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [],
-   "i18n": {
-    "tr": "TikTok Sandık Radarı PRO'nun arşiv deposu: ZIP ve RAR dosyaları ile bir index.html. package.json eski 'albion-tools' adını taşır.",
-    "en": "Archive repository of TikTok Sandık Radarı PRO: ZIP and RAR files plus an index.html. The package.json still carries the old 'albion-tools' name.",
-    "ru": "Архивный репозиторий TikTok Sandık Radarı PRO: файлы ZIP и RAR и один index.html. В package.json осталось старое имя «albion-tools».",
-    "az": "TikTok Sandık Radarı PRO-nun arxiv deposu: ZIP və RAR faylları və bir index.html. package.json köhnə 'albion-tools' adını daşıyır.",
-    "kk": "TikTok Sandık Radarı PRO мұрағат репозиторийі: ZIP және RAR файлдары және бір index.html. package.json-да ескі «albion-tools» атауы қалған.",
-    "uz": "TikTok Sandık Radarı PRO arxiv repozitoriysi: ZIP va RAR fayllari va bitta index.html. package.json eski «albion-tools» nomini saqlaydi.",
-    "ku": "Depoya arşîva TikTok Sandık Radarı PRO: dosyayên ZIP û RAR û index.html-ek. package.json navê kevn 'albion-tools' hildigire.",
-    "ar": "مستودع أرشيف TikTok Sandık Radarı PRO: ملفات ZIP وRAR وملف index.html واحد. ما يزال package.json يحمل الاسم القديم 'albion-tools'.",
-    "fa": "مخزن بایگانی TikTok Sandık Radarı PRO: فایل‌های ZIP و RAR و یک index.html. فایل package.json هنوز نام قدیمی «albion-tools» را دارد.",
-    "ur": "TikTok Sandık Radarı PRO کا آرکائیو ریپوزٹری: ZIP اور RAR فائلیں اور ایک index.html۔ package.json میں پرانا 'albion-tools' نام ہے۔",
-    "he": "מאגר הארכיון של TikTok Sandık Radarı PRO: קבצי ZIP ו-RAR וקובץ index.html אחד. קובץ package.json עדיין נושא את השם הישן 'albion-tools'."
-   }
-  },
-  {
    "name": "PatientSelection",
    "url": "https://github.com/CehennemGibiyim/PatientSelection",
    "description": "Hasta Seçimi",
@@ -1416,38 +1305,6 @@
     "fa": "پنل جمع خودکار داده با پشتیبانی OCR برای سیستم مدیریت اطلاعات بیمارستان: پردازش اسناد PDF/JPG/PNG، OCR ترکی و انگلیسی با Tesseract.js، PDF.js، تشخیص گزارش‌های آزمایشگاهی (Hb، D-Dimer، INR و غیره) و رادیولوژی، راستی‌آزمایی نام بیمار (Levenshtein)، خروجی Excel و آمار DVT. کاملاً سمت کاربر اجرا می‌شود و سرور لازم ندارد.",
     "ur": "اسپتال انفارمیشن مینجمنٹ سسٹم کے لیے OCR کی مدد سے خودکار ڈیٹا جمع کرنے والا پینل: PDF/JPG/PNG دستاویز پروسیسنگ، Tesseract.js کے ساتھ ترک اور انگریزی OCR، PDF.js، لیبارٹری (Hb، D-Dimer، INR وغیرہ) اور ریڈیولوجی رپورٹ کی شناخت، مریض کے نام کی تصدیق (Levenshtein)، Excel ایکسپورٹ اور DVT شماریات۔ مکمل طور پر کلائنٹ سائیڈ پر چلتا ہے، سرور کی ضرورت نہیں۔",
     "he": "פאנל איסוף נתונים אוטומטי עם OCR למערכת ניהול מידע בית חולים: עיבוד מסמכי PDF/JPG/PNG, OCR בטורקית ובאנגלית עם Tesseract.js, PDF.js, זיהוי דוחות מעבדה (Hb, D-Dimer, INR ועוד) ורדיולוגיה, אימות שמות מטופלים (Levenshtein), ייצוא ל-Excel וסטטיסטיקות DVT. פועל כולו בצד הלקוח, ללא צורך בשרת."
-   }
-  },
-  {
-   "name": "AtikRemoteManager",
-   "url": "https://github.com/CehennemGibiyim/AtikRemoteManager",
-   "description": "Atik Remote Manager ",
-   "readme": "AtikRemoteManager",
-   "language": "",
-   "langs": {},
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-03-16T01:00:44Z",
-   "pushed_at": "2026-03-16T01:00:45Z",
-   "homepage": "",
-   "site": "",
-   "icon": "",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [],
-   "i18n": {
-    "tr": "Henüz yalnızca bir README içeren, kod eklenmemiş depo.",
-    "en": "A repository that so far contains only a README, with no code added yet.",
-    "ru": "Репозиторий, пока содержащий только README, без добавленного кода.",
-    "az": "Hələ yalnız README ehtiva edən, kod əlavə olunmamış depo.",
-    "kk": "Әзірге тек README қамтитын, код қосылмаған репозиторий.",
-    "uz": "Hozircha faqat README o'z ichiga olgan, kod qo'shilmagan repozitoriy.",
-    "ku": "Repozitoryek ku heta niha tenê README tê de ye, kod nehatiye zêdekirin.",
-    "ar": "مستودع يحتوي حتى الآن على README فقط، دون أي كود مضاف.",
-    "fa": "مخزنی که تاکنون فقط یک README دارد و هنوز کدی به آن اضافه نشده است.",
-    "ur": "ایک ریپوزٹری جس میں ابھی صرف README ہے، کوئی کوڈ شامل نہیں کیا گیا۔",
-    "he": "מאגר המכיל עד כה רק README, ללא קוד שנוסף."
    }
   },
   {

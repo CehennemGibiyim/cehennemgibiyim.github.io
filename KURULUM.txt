@@ -209,3 +209,36 @@ OTOMATİK AÇIKLAMALAR
   aciklama-kaynak.json'ı, tek projeye özel geçici düzeltme için config.json'ı kullan.
 - Metinler yapay zekâ ürünüdür; arada yanlış ya da abartılı olanı kaynağında veya config.json ile düzelt.
 - Kartlarda açıklama en fazla 4 satır gösterilir; önizleme panelinde ve açıklama ipucunda metin tam görünür.
+
+AŞAMA 9 (bu sürüm): veri tutarlılığı, çok dilli RSS, sitemap ve liste düzeni
+Değişen dosyalar: index.html, KURULUM.txt, config.json, scripts/build-data.mjs,
+scripts/validate-aciklamalar.mjs ve scripts/validate-site.mjs (yeni),
+scripts/validate-release-assets.mjs (yeni), .github/workflows/update-data.yml ve
+.github/workflows/site-check.yml (yeni), profile-readme.md, feed.xml, feed-*.xml,
+sitemap.xml, data.json ve stats.json
+
+- Profil README'si ve RSS özetleri artık GitHub'ın kısa açıklaması yerine ayrıntılı Türkçe çok dilli metni
+  önceliklendirir; profil özetleri kelimeyi bölmeden 160 karaktere kadar kısaltılır.
+- RSS artık 11 dilde üretilir: varsayılan feed.xml Türkçe; diğer diller feed-en.xml, feed-ru.xml, feed-az.xml,
+  feed-kk.xml, feed-uz.xml, feed-ku.xml, feed-ar.xml, feed-fa.xml, feed-ur.xml ve feed-he.xml dosyalarıdır.
+  Sayfadaki hem RSS bağlantısı hem de RSS başlığı seçilen dile göre dosya ve başlığı günceller.
+  Sürüm girişlerinde de tekrarlayan otomatik changelog satırları yerine proje özeti kullanılır;
+  ArenaSag'ın upstream sürüm notları bu çalışmada değiştirilmemiştir.
+- sitemap.xml içindeki lastmod, listelenen projelerin en son güncelleme tarihinden otomatik türetilir.
+- config.json içinde test, test1, test2 ve atikremotemanager gizlidir. Fork'lar kendi proje listesinde
+  gösterilmez; bu mevcut listeleme kuralı korunmuştur.
+- Aynı SHA-256 değerine sahip sürüm dosyaları (ör. ArenaSag'dakiler) site listesinde tek kez gösterilir.
+- scripts/validate-aciklamalar.mjs, kaynak metinler, 11 dil, anahtarlar, data.json i18n eşleşmesi,
+  RSS kayıtları, sitemap tarihi ve sabit kalan eski proje adlarını kontrol eder. Betik hem yerel olarak
+  hem de update-data iş akışında çalıştırılır:
+  node scripts/validate-aciklamalar.mjs
+- scripts/validate-site.mjs yerel bağlantıları, manifest'i, JSON-LD'yi ve JavaScript sözdizimini;
+  site-check.yml iş akışı da bu kontrolleri PR ve main'de çalıştırır:
+  node scripts/validate-site.mjs
+- scripts/validate-release-assets.mjs varsayılan olarak sürüm dosyalarının SHA-256 metadata'sını
+  offline denetler. Canlı sürümün SHA256SUMS.txt dosyasını ve istenirse gerçek baytları kontrol etmek için:
+  node scripts/validate-release-assets.mjs --repo ArenaSag
+  node scripts/validate-release-assets.mjs --repo ArenaSag --bytes
+  ArenaSag'daki sürumsuz kurulum dosyası sürümlü dosyanın kopyasıdır; kaynak sürüm değiştirilmemiştir.
+- Urduca TikTok metinlerindeki "sandık" ifadesindeki açık göğüs anlamına gelen yanlışlık düzeltildi.
+  Native dil incelemesi ve gerçek telefon testi yine önerilir; otomatik test bunların yerine geçmez.
