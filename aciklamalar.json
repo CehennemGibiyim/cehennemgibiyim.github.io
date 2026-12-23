@@ -441,6 +441,23 @@
     "ur": "TouchPortal کے لیے TikTok LIVE ایونٹس پلگن (gitagogaming/TikTok-Live-Events--TouchPortal کا فورک): اسٹریم چیٹ، تحائف، فالوورز، لائکس، شیئرز، لفافے اور سوالات کو TouchPortal میں لاتا ہے؛ ویب ڈیش بورڈ، SSE، OBS overlay، Docker اور GitHub Pages سپورٹ شامل ہے۔",
     "he": "תוסף אירועי TikTok LIVE עבור TouchPortal (פורק של gitagogaming/TikTok-Live-Events--TouchPortal): מעביר אירועי צ'אט שידור, מתנות, עוקבים, לייקים, שיתופים, מעטפות ושאלות אל TouchPortal; כולל לוח web, SSE, OBS overlay, Docker ותמיכה ב-GitHub Pages."
    }
+  },
+  "TreasureBox": {
+   "k": "3638a8b9c0d7",
+   "at": "2026-12-23T19:19:46.314Z",
+   "d": {
+    "tr": "TokTik Panel, canlı yayınlardaki sandıkları listeleyen HTML tabanlı bir web panelidir.",
+    "en": "TokTik Panel is an HTML-based web panel that lists treasure boxes in live streams.",
+    "ru": "TokTik Panel — веб-панель на HTML, которая показывает сундуки в прямых трансляциях.",
+    "az": "TokTik Panel, canlı yayımlardakı sandıqları siyahıya alan HTML əsaslı bir veb panelidir.",
+    "kk": "TokTik Panel — canlı трансляциядағы сандықтарды тізімдейтін HTML негізіндегі веб-панель.",
+    "uz": "TokTik Panel — jonli efirlardagi sandiqchalarni ro'yxatga oluvchi HTML asosidagi veb panel.",
+    "ku": "TokTik Panel panilek webê ye ku li ser HTML-ê hatî avakirin û sandikên di weşanên zindî de rêz dike.",
+    "ar": "لوحة TokTik هي لوحة ويب مبنية على HTML تعرض الصناديق الموجودة في البث المباشر.",
+    "fa": "توکی‌تیک Panel یک پنل وب مبتنی بر HTML است که صندوق‌های موجود در پخش زنده را فهرست می‌کند.",
+    "ur": "TokTik Panel ایک HTML پر مبنی ویب پینل ہے جو لائیو اسٹریمز میں ٹریژر باکسز کی فہرست دکھاتا ہے۔",
+    "he": "לוח TokTik הוא פאנל אינטרנט מבוסס HTML המציג תיבות בשידורים חיים."
+   }
   }
  }
 }

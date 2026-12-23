@@ -4,47 +4,54 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-23T12:37:29.000Z</updated>
+  <updated>2026-12-23T19:18:15.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-23T12:37:29Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-23T19:18:15Z</id>
     <title>HisseBildirimSistemi güncellendi</title>
-    <updated>2026-12-23T12:37:29.000Z</updated>
+    <updated>2026-12-23T19:18:15.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>Tüm ABD borsalarını (NASDAQ, NYSE, AMEX, OTC, CBOE) tarayıp %10–%50 hareket eşiğini aşan hisseleri sinyal olarak listeleyen ve haber manşetlerini duygu analizinden geçiren Türkçe, koyu 'trading terminal' temalı statik web paneli. Sunucusuz mimari: GitHub Actions 2 dakikada bir tarama yapıp data dalına market.json yazar, panel bu dosyayı okur.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-23T12:36:45Z</id>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-23T19:17:26Z</id>
     <title>TikTok güncellendi</title>
-    <updated>2026-12-23T12:36:45.000Z</updated>
+    <updated>2026-12-23T19:17:26.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTok"/>
     <summary>TikTok LIVE yayıncıları için sandık ve gelir takip paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ ve /live/ alt sayfaları): radar, gelir hesaplayıcı (jeton → kesinti → net TL), hesaplar, ajanslar, sandık/zarf/portal takibi (geri sayım, QR, toplu ekleme, yedekleme), Actions tarayıcı (tiktok-live-connector), ntfy bildirimleri, yerel Docker yığını, telefon girişi ve Electron uygulaması.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-23T12:21:08Z</id>
-    <title>AoT-PNASF güncellendi</title>
-    <updated>2026-12-23T12:21:08.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
-    <summary>Albion Online oyunu için Türkçe araç seti ve yapay zekâ akışı: gerçek zamanlı pazar fiyatları (AODP; EU/US/Asia, 11 lokasyon), fiyat geçmişi grafikleri, flip ve arbitraj, üretim/rafine/çiftlik kâr hesaplayıcıları, build kütüphanesi ve yapıcı, oyuncu ve lonca profilleri, kill feed, savaş arşivi, PvP akışı, zon haritaları, 9 dil desteği, 8 tema ve Gemini yapay zekâ rehberi. GitHub Pages ve masaüstü (Electron/Tauri) sürümleri vardır.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-23T11:25:25Z</id>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-23T19:14:51Z</id>
     <title>TikTokV1 güncellendi</title>
-    <updated>2026-12-23T11:25:25.000Z</updated>
+    <updated>2026-12-23T19:14:51.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
     <summary>Daha sade sandık radarı: tarayıcı, statik panel, Windows yerel sunucusu, jeton/kişi oranı ve 4 saatte bir Actions taraması.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-23T11:02:17Z</id>
+    <id>https://github.com/CehennemGibiyim/TreasureBox#guncelleme-2026-12-23T19:06:44Z</id>
+    <title>TreasureBox güncellendi</title>
+    <updated>2026-12-23T19:06:44.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TreasureBox/"/>
+    <summary>TokTik Panel, canlı yayınlardaki sandıkları listeleyen HTML tabanlı bir web panelidir.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-23T17:55:18Z</id>
     <title>ArenaSag güncellendi</title>
-    <updated>2026-12-23T11:02:17.000Z</updated>
+    <updated>2026-12-23T17:55:18.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
     <summary>TikTok LIVE ajans radarı 'Arena Live OS': 10 dakikada bir Actions taraması GitHub Pages'e (yayınlar, sandık radarı, OBS overlay) yazar; otomatik güncellemeli Windows bildirici. Tam panel: canlı stüdyo, hesap/ajans/gelir CSV, sohbet botu ve uyarılar, yapay zekâ koçu (isteğe bağlı OpenAI) ve yerel ajan.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-23T09:15:14Z</id>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-23T17:50:19Z</id>
+    <title>AoT-PNASF güncellendi</title>
+    <updated>2026-12-23T17:50:19.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
+    <summary>Albion Online oyunu için Türkçe araç seti ve yapay zekâ akışı: gerçek zamanlı pazar fiyatları (AODP; EU/US/Asia, 11 lokasyon), fiyat geçmişi grafikleri, flip ve arbitraj, üretim/rafine/çiftlik kâr hesaplayıcıları, build kütüphanesi ve yapıcı, oyuncu ve lonca profilleri, kill feed, savaş arşivi, PvP akışı, zon haritaları, 9 dil desteği, 8 tema ve Gemini yapay zekâ rehberi. GitHub Pages ve masaüstü (Electron/Tauri) sürümleri vardır.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-23T16:45:22Z</id>
     <title>ArenaSol güncellendi</title>
-    <updated>2026-12-23T09:15:14.000Z</updated>
+    <updated>2026-12-23T16:45:22.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
     <summary>TikTok LIVE ajans radarı 'Arena Live OS': canlı stüdyo, radar, sandık radarı (16 sekme, QR), 123 bölge taraması (anahtar gerekir), yayın açıp bildiren ajan (jeton toplamaz), overlay kütüphanesi, Windows kurulumu ve yardım.</summary>
   </entry>
@@ -208,12 +215,5 @@
     <updated>2026-05-17T04:29:33.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/AtikAnaliz/"/>
     <summary>Binance vadeli işlemler için kripto sinyal ve otomatik işlem platformu (web, Android ve masaüstü): RSI, MACD, Bollinger, EMA ve KDJ göstergeleri, canlı WebSocket verisi, sinyal üretimi, otopilot (kâr-al/zarar-kes ile pozisyon kapatma), kaldıraç ve risk yönetimi, Telegram/WhatsApp bildirimleri. API anahtarıyla gerçek emir verebilir.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/PatientSelection#guncelleme-2026-04-17T18:18:32Z</id>
-    <title>PatientSelection güncellendi</title>
-    <updated>2026-04-17T18:18:32.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/PatientSelection/"/>
-    <summary>Hastane Bilgi Yönetim Sistemi için OCR destekli otomatik veri toplama paneli: PDF/JPG/PNG belge işleme, Tesseract.js ile Türkçe ve İngilizce OCR, PDF.js, laboratuvar (Hb, D-Dimer, INR vb.) ve radyoloji raporu tanıma, hasta adı doğrulama (Levenshtein), Excel aktarma ve DVT istatistikleri. Tamamen istemci tarafında çalışır, sunucu gerektirmez.</summary>
   </entry>
 </feed>

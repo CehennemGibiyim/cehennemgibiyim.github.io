@@ -4,47 +4,54 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-fa.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-23T12:37:29.000Z</updated>
+  <updated>2026-12-23T19:18:15.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-23T12:37:29Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-23T19:18:15Z</id>
     <title>HisseBildirimSistemi به‌روزرسانی شد</title>
-    <updated>2026-12-23T12:37:29.000Z</updated>
+    <updated>2026-12-23T19:18:15.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>پنل وب استاتیک ترکی با تم تیره «ترمینال معاملاتی» که همه بورس‌های آمریکا (NASDAQ، NYSE، AMEX، OTC، CBOE) را اسکن می‌کند، سهام‌هایی را که از آستانه حرکت ۱۰ تا ۵۰ درصد می‌گذرند به‌عنوان سیگنال فهرست می‌کند و تیترهای خبری را از تحلیل احساسات می‌گذراند. معماری بدون سرور: GitHub Actions هر ۲ دقیقه اسکن می‌کند و market.json را در شاخه data می‌نویسد که پنل آن را می‌خواند.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-23T12:36:45Z</id>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-23T19:17:26Z</id>
     <title>TikTok به‌روزرسانی شد</title>
-    <updated>2026-12-23T12:36:45.000Z</updated>
+    <updated>2026-12-23T19:17:26.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTok"/>
     <summary>پنل ردیابی صندوق و درآمد «Sandık Radarı PRO» برای پخش‌کنندگان TikTok LIVE (GitHub Pages؛ زیرصفحه‌های /firsat/ و /live/): رادار، ماشین‌حساب درآمد (سکه → کسر → لیر خالص)، حساب‌ها، آژانس‌ها، ردیابی صندوق/پاکت/پورتال (شمارش معکوس، QR، افزودن گروهی، پشتیبان‌گیری)، اسکنر Actions (tiktok-live-connector)، اعلان‌های ntfy، پشته Docker محلی، ورود از تلفن و برنامه Electron.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-23T12:21:08Z</id>
-    <title>AoT-PNASF به‌روزرسانی شد</title>
-    <updated>2026-12-23T12:21:08.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
-    <summary>مجموعه ابزار ترکی و فید هوش مصنوعی برای بازی Albion Online: قیمت‌های لحظه‌ای بازار (AODP؛ EU/US/Asia، ۱۱ مکان)، نمودارهای تاریخچه قیمت، فلیپ و آربیتراژ، ماشین‌حساب‌های سود ساخت/پالایش/کشاورزی، کتابخانه و سازنده بیلد، پروفایل بازیکنان و گیلدها، فید کشته‌ها، بایگانی نبردها، فید PvP، نقشه‌های زون، پشتیبانی از ۹ زبان، ۸ تم و راهنمای هوش مصنوعی Gemini. نسخه‌های GitHub Pages و دسکتاپ (Electron/Tauri) دارد.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-23T11:25:25Z</id>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-23T19:14:51Z</id>
     <title>TikTokV1 به‌روزرسانی شد</title>
-    <updated>2026-12-23T11:25:25.000Z</updated>
+    <updated>2026-12-23T19:14:51.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
     <summary>رادار صندوق ساده‌تر: اسکنر، پنل ثابت، سرور محلی Windows، نسبت سکه به نفر و اسکن Actions هر ۴ ساعت.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-23T11:02:17Z</id>
+    <id>https://github.com/CehennemGibiyim/TreasureBox#guncelleme-2026-12-23T19:06:44Z</id>
+    <title>TreasureBox به‌روزرسانی شد</title>
+    <updated>2026-12-23T19:06:44.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TreasureBox/"/>
+    <summary>توکی‌تیک Panel یک پنل وب مبتنی بر HTML است که صندوق‌های موجود در پخش زنده را فهرست می‌کند.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-23T17:55:18Z</id>
     <title>ArenaSag به‌روزرسانی شد</title>
-    <updated>2026-12-23T11:02:17.000Z</updated>
+    <updated>2026-12-23T17:55:18.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
     <summary>رادار آژانس‌های TikTok LIVE «Arena Live OS»: اسکن Actions هر ۱۰ دقیقه در GitHub Pages می‌نویسد (پخش‌ها، رادار صندوق، OBS overlay)؛ اعلان‌گر Windows با به‌روزرسانی خودکار. پنل کامل: استودیوی زنده، CSV حساب‌ها/آژانس‌ها/درآمد، ربات چت و هشدارها، مربی هوش مصنوعی (OpenAI اختیاری) و عامل محلی.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-23T09:15:14Z</id>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-23T17:50:19Z</id>
+    <title>AoT-PNASF به‌روزرسانی شد</title>
+    <updated>2026-12-23T17:50:19.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
+    <summary>مجموعه ابزار ترکی و فید هوش مصنوعی برای بازی Albion Online: قیمت‌های لحظه‌ای بازار (AODP؛ EU/US/Asia، ۱۱ مکان)، نمودارهای تاریخچه قیمت، فلیپ و آربیتراژ، ماشین‌حساب‌های سود ساخت/پالایش/کشاورزی، کتابخانه و سازنده بیلد، پروفایل بازیکنان و گیلدها، فید کشته‌ها، بایگانی نبردها، فید PvP، نقشه‌های زون، پشتیبانی از ۹ زبان، ۸ تم و راهنمای هوش مصنوعی Gemini. نسخه‌های GitHub Pages و دسکتاپ (Electron/Tauri) دارد.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-23T16:45:22Z</id>
     <title>ArenaSol به‌روزرسانی شد</title>
-    <updated>2026-12-23T09:15:14.000Z</updated>
+    <updated>2026-12-23T16:45:22.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
     <summary>رادار آژانس‌های TikTok LIVE «Arena Live OS»: استودیوی زنده، رادار، رادار صندوق (۱۶ زبانه، QR)، اسکن ۱۲۳ منطقه (نیازمند کلید)، عاملی که پخش را باز می‌کند و اطلاع می‌دهد (هرگز سکه جمع نمی‌کند)، کتابخانه overlay، نصب‌کننده Windows و راهنما.</summary>
   </entry>
@@ -208,12 +215,5 @@
     <updated>2026-05-17T04:29:33.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/AtikAnaliz/"/>
     <summary>پلتفرم سیگنال کریپتو و معامله خودکار برای فیوچرز Binance (وب، Android و دسکتاپ): اندیکاتورهای RSI، MACD، Bollinger، EMA و KDJ، داده‌های زنده WebSocket، تولید سیگنال، خلبان خودکار (بستن پوزیشن با حد سود/حد ضرر)، مدیریت لوریج و ریسک، اعلان‌های Telegram/WhatsApp. با کلید API می‌تواند سفارش واقعی ثبت کند.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/PatientSelection#guncelleme-2026-04-17T18:18:32Z</id>
-    <title>PatientSelection به‌روزرسانی شد</title>
-    <updated>2026-04-17T18:18:32.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/PatientSelection/"/>
-    <summary>پنل جمع خودکار داده با پشتیبانی OCR برای سیستم مدیریت اطلاعات بیمارستان: پردازش اسناد PDF/JPG/PNG، OCR ترکی و انگلیسی با Tesseract.js، PDF.js، تشخیص گزارش‌های آزمایشگاهی (Hb، D-Dimer، INR و غیره) و رادیولوژی، راستی‌آزمایی نام بیمار (Levenshtein)، خروجی Excel و آمار DVT. کاملاً سمت کاربر اجرا می‌شود و سرور لازم ندارد.</summary>
   </entry>
 </feed>
