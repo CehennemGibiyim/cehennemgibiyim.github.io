@@ -4,28 +4,42 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-en.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-22T23:49:47.000Z</updated>
+  <updated>2026-12-23T03:00:14.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-22T23:49:47Z</id>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-23T03:00:14Z</id>
+    <title>TikTokV1 updated</title>
+    <updated>2026-12-23T03:00:14.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
+    <summary>A simpler loot box radar: scanner, static panel, Windows local server, coin-per-person ratio and an Actions scan every 4 hours.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-23T03:00:11Z</id>
     <title>HisseBildirimSistemi updated</title>
-    <updated>2026-12-22T23:49:47.000Z</updated>
+    <updated>2026-12-23T03:00:11.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>Turkish, dark 'trading terminal'-themed static web panel that scans all US exchanges (NASDAQ, NYSE, AMEX, OTC, CBOE), lists stocks crossing the 10–50% move threshold as signals and runs news headlines through sentiment analysis. Serverless architecture: GitHub Actions scans every 2 minutes and writes market.json to the data branch, which the panel reads.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-22T23:49:20Z</id>
-    <title>TikTok updated</title>
-    <updated>2026-12-22T23:49:20.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTok"/>
-    <summary>Loot box and revenue tracking panel 'Sandık Radarı PRO' for TikTok LIVE creators (GitHub Pages; /firsat/ and /live/ sub-pages): radar, revenue calculator (coins → cuts → net TL), accounts, agencies, loot box/envelope/portal tracking (countdown, QR, bulk add, backup), Actions scanner (tiktok-live-connector), ntfy notifications, local Docker stack, phone ingest and an Electron app.</summary>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-23T02:47:31Z</id>
+    <title>ArenaSol updated</title>
+    <updated>2026-12-23T02:47:31.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
+    <summary>TikTok LIVE agency radar 'Arena Live OS': live studio, radar, loot box radar (16 tabs, QR), 123-region scan (needs a key), an agent that opens the stream and notifies (never collects coins), overlay library, Windows installer and help.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-22T23:38:05Z</id>
+    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-23T02:41:11Z</id>
     <title>BabelOS updated</title>
-    <updated>2026-12-22T23:38:05.000Z</updated>
+    <updated>2026-12-23T02:41:11.000Z</updated>
     <link href="https://CehennemGibiyim.github.io/BabelOS"/>
     <summary>A multilingual (70+) open-source AI desktop environment that runs in the browser: window manager, process table, persistent virtual disk (babel-vfs), sandbox, terminal with 40+ commands, App Factory that builds an app from a single sentence, .bapp app packages, .bext browser extensions, signed extension store (.bcatalog), network services and firewall (nftables), store proxy, streaming-chat Babel Intelligence (Ollama, Puter, Groq, Nucleus) and a test centre. Includes a web demo, ISO, Windows .exe and Linux .deb packages and a Wayland (Hyprland) kiosk shell.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-23T01:05:25Z</id>
+    <title>TikTok updated</title>
+    <updated>2026-12-23T01:05:25.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTok"/>
+    <summary>Loot box and revenue tracking panel 'Sandık Radarı PRO' for TikTok LIVE creators (GitHub Pages; /firsat/ and /live/ sub-pages): radar, revenue calculator (coins → cuts → net TL), accounts, agencies, loot box/envelope/portal tracking (countdown, QR, bulk add, backup), Actions scanner (tiktok-live-connector), ntfy notifications, local Docker stack, phone ingest and an Electron app.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-22T23:37:27Z</id>
@@ -40,20 +54,6 @@
     <updated>2026-12-22T23:35:55.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
     <summary>Turkish toolset and AI feed for Albion Online: real-time market prices (AODP; EU/US/Asia, 11 locations), price-history charts, flip and arbitrage, crafting/refining/farming profit calculators, build library and maker, player and guild profiles, kill feed, battle archive, PvP feed, zone maps, 9-language support, 8 themes and a Gemini AI guide. Has GitHub Pages and desktop (Electron/Tauri) versions.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-22T22:55:20Z</id>
-    <title>TikTokV1 updated</title>
-    <updated>2026-12-22T22:55:20.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
-    <summary>A simpler loot box radar: scanner, static panel, Windows local server, coin-per-person ratio and an Actions scan every 4 hours.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-22T22:25:35Z</id>
-    <title>ArenaSol updated</title>
-    <updated>2026-12-22T22:25:35.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
-    <summary>TikTok LIVE agency radar 'Arena Live OS': live studio, radar, loot box radar (16 tabs, QR), 123-region scan (needs a key), an agent that opens the stream and notifies (never collects coins), overlay library, Windows installer and help.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-22T21:42:58Z</id>
