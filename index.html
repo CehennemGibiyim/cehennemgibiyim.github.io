@@ -667,7 +667,7 @@
 
 <div class="pv" id="pv" hidden>
   <div class="pv-back" id="pvBack"></div>
-  <div class="pv-card" id="pvCard" role="dialog" aria-modal="true" aria-label="Proje önizlemesi">
+  <div class="pv-card" id="pvCard" role="dialog" aria-modal="true" aria-label="Proje önizlemesi" tabindex="-1">
     <button class="pv-x" id="pvClose" type="button" aria-label="Kapat">&times;</button>
     <div class="pv-inner" id="pvInner">
       <svg class="pv-wires" id="pvWires" aria-hidden="true"></svg>
@@ -686,7 +686,7 @@
 </div>
 <dialog id="cmd" class="priv cmdk" aria-label="Hızlı arama">
   <input id="cmdInput" type="search" placeholder="Proje veya bölüm ara…" aria-label="Hızlı arama" autocomplete="off">
-  <ul id="cmdList"></ul>
+  <ul id="cmdList" tabindex="0" aria-label="Hızlı arama sonuçları"></ul>
   <p class="hint">↑ ↓ ile seç · Enter ile aç · Esc ile kapat</p>
 </dialog>
 <dialog id="privacy" class="priv">
@@ -733,13 +733,33 @@
 
   document.getElementById('year').textContent = new Date().getFullYear();
 
-  /* Mobil menü */
+  /* Mobil menü: modal olmayan disclosure; Escape ve bağlantı sonrası odak yönetimi */
   var burger = document.getElementById('burger'), menu = document.getElementById('menu');
+  function setMenu(open, returnFocus) {
+    menu.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
+    if (!open && returnFocus) burger.focus();
+  }
   burger.addEventListener('click', function () {
-    var o = menu.classList.toggle('open');
-    burger.setAttribute('aria-expanded', o);
+    setMenu(!menu.classList.contains('open'), false);
   });
-  menu.addEventListener('click', function (e) { if (e.target.tagName === 'A') { menu.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); } });
+  menu.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a');
+    if (!a) return;
+    var href = a.getAttribute('href') || '', target = href.length > 1 && href.charAt(0) === '#' ? document.getElementById(href.slice(1)) : null;
+    setMenu(false, !target);
+    if (target) {
+      target.setAttribute('tabindex', '-1');
+      target.focus();
+    }
+  });
+  function menuEscape(e) {
+    if (e.key !== 'Escape' || !menu.classList.contains('open')) return;
+    e.preventDefault();
+    setMenu(false, true);
+  }
+  burger.addEventListener('keydown', menuEscape);
+  menu.addEventListener('keydown', menuEscape);
 
   /* Menüde aktif bölüm */
   var links = document.querySelectorAll('nav a'), map = {};
@@ -1607,7 +1627,8 @@
   /* ---------- Önizleme: devre hatlarıyla bağlanan cam paneller ---------- */
   var pv = document.getElementById('pv'), pvCard = document.getElementById('pvCard'), pvInner = document.getElementById('pvInner'),
       pvWires = document.getElementById('pvWires'), pvChip = document.getElementById('pvChip');
-  var pvTimer = null, pvCloseT = null, pvPinned = false, pvIdx = -1, pvHash = false;
+  var pvTimer = null, pvCloseT = null, pvPinned = false, pvIdx = -1, pvHash = false, pvReturnFocus = null;
+  var pvCloseButton = document.getElementById('pvClose');
   var hoverCap = !!(window.matchMedia && window.matchMedia('(hover: hover)').matches);
 
   function T(parent, tag, cls, text) { var n = el(tag, cls, text); parent.appendChild(n); return n; }
@@ -1839,25 +1860,65 @@
     pvWires.innerHTML = out;
   }
 
+  function focusableElements(container) {
+    return Array.prototype.slice.call(container.querySelectorAll(
+      'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), summary, [tabindex]:not([tabindex="-1"])'
+    )).filter(function (element) {
+      return !element.hidden && element.getClientRects().length > 0 && window.getComputedStyle(element).visibility !== 'hidden';
+    });
+  }
+  function trapFocus(container, e, enabled) {
+    if (e.key !== 'Tab' || !enabled) return;
+    var items = focusableElements(container);
+    if (!items.length) {
+      e.preventDefault();
+      if (!container.hasAttribute('tabindex')) container.setAttribute('tabindex', '-1');
+      container.focus();
+      return;
+    }
+    var first = items[0], last = items[items.length - 1], active = document.activeElement;
+    if (!container.contains(active)) {
+      e.preventDefault();
+      (e.shiftKey ? last : first).focus();
+    } else if (e.shiftKey && (active === first || active === container)) {
+      e.preventDefault(); last.focus();
+    } else if (!e.shiftKey && (active === last || active === container)) {
+      e.preventDefault(); first.focus();
+    }
+  }
   function openPreview(i, pin) {
     var it = currentItems[i];
     if (!it) return;
+    var wasHidden = pv.hidden;
+    if (pin && wasHidden) {
+      var active = document.activeElement;
+      pvReturnFocus = active && active !== document.body && !pv.contains(active) ? active : null;
+      if (!pvReturnFocus) pvReturnFocus = worksEl.querySelector('.ptitle[data-i="' + i + '"]');
+    }
+    if (pin) setMenu(false, false);
     clearTimeout(pvCloseT); clearTimeout(pvTimer);
     pvIdx = i; pvPinned = !!pin;
     pv.classList.toggle('hover', !pin);
     pv.hidden = false;
+    if (pin) pvCard.setAttribute('aria-modal', 'true'); else pvCard.removeAttribute('aria-modal');
     fillPreview(it);
     requestAnimationFrame(drawWires);
-    if (pin) { try { history.replaceState(null, '', '#' + encodeURIComponent(it.name)); pvHash = true; } catch (e) {} }
+    if (pin) {
+      try { history.replaceState(null, '', '#' + encodeURIComponent(it.name)); pvHash = true; } catch (e) {}
+      pvCloseButton.focus();
+    }
     track('onizleme/' + it.name, 'Önizleme: ' + it.name);
   }
   function closePreview() {
+    var wasPinned = pvPinned, returnFocus = pvReturnFocus;
     clearTimeout(pvTimer); clearTimeout(pvCloseT);
-    pv.hidden = true; pvPinned = false; pvIdx = -1;
+    pv.hidden = true; pvPinned = false; pvIdx = -1; pvReturnFocus = null;
+    pvCard.removeAttribute('aria-modal');
     if (pvHash) { try { history.replaceState(null, '', '#portfolio'); } catch (e) {} pvHash = false; }
     pvTok++;
     document.getElementById('pvSite').innerHTML = '';   // site önizlemelerini durdur
     document.getElementById('pvPages').innerHTML = '';
+    if (wasPinned && returnFocus && document.contains(returnFocus) && typeof returnFocus.focus === 'function') returnFocus.focus();
   }
   function scheduleClose() { if (pvPinned) return; clearTimeout(pvCloseT); pvCloseT = setTimeout(closePreview, 350); }
 
@@ -1883,7 +1944,12 @@
   pvCard.addEventListener('mouseleave', scheduleClose);
   document.getElementById('pvBack').addEventListener('click', closePreview);
   document.getElementById('pvClose').addEventListener('click', closePreview);
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pv.hidden) closePreview(); });
+  document.addEventListener('keydown', function (e) {
+    var dialog = cmd && cmd.open ? cmd : (priv && priv.open ? priv : null);
+    if (dialog) trapFocus(dialog, e, true);
+    else trapFocus(pvCard, e, !pv.hidden && pvPinned);
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pv.hidden) { e.preventDefault(); closePreview(); } });
   window.addEventListener('resize', function () { if (!pv.hidden) drawWires(); });
   if ('ResizeObserver' in window) new ResizeObserver(function () { if (!pv.hidden) drawWires(); }).observe(pvInner);
 
@@ -2202,12 +2268,14 @@
   }
   function cmdRun(i) { var r = cmdRes[i]; if (!r) return; cmdClose(); setTimeout(r.go, 30); }
   cmdInput.addEventListener('input', function () { cmdBuild(cmdInput.value); });
-  cmdInput.addEventListener('keydown', function (e) {
+  function cmdKeydown(e) {
     if (e.key === 'ArrowDown') { e.preventDefault(); cmdSel = Math.min(cmdRes.length - 1, cmdSel + 1); cmdDraw(); }
     else if (e.key === 'ArrowUp') { e.preventDefault(); cmdSel = Math.max(0, cmdSel - 1); cmdDraw(); }
     else if (e.key === 'Enter') { e.preventDefault(); cmdRun(cmdSel); }
     else if (e.key === 'Escape') { e.preventDefault(); cmdClose(); }
-  });
+  }
+  cmdInput.addEventListener('keydown', cmdKeydown);
+  cmdList.addEventListener('keydown', cmdKeydown);
   cmd.addEventListener('click', function (e) { if (e.target === cmd) cmdClose(); });
   document.getElementById('cmdBtn').addEventListener('click', cmdOpen);
   document.addEventListener('keydown', function (e) {

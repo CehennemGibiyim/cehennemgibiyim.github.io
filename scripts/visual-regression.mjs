@@ -9,7 +9,10 @@ import { PNG } from 'pngjs';
 import { startStaticServer } from './qa-server.mjs';
 import { createGithubFixture, mockPlaywrightGithub } from './github-fixture.mjs';
 
-const data = JSON.parse(await readFile('data.json', 'utf8'));
+// Görüntüleri production data.json değişikliklerinden bağımsız, sabit bir fixture besler.
+// Böylece otomatik veri güncellemeleri görsel baseline'ı sessizce değiştirmez.
+const data = JSON.parse(await readFile('scripts/visual-fixture.json', 'utf8'));
+const stats = JSON.parse(await readFile('scripts/visual-stats.json', 'utf8'));
 const site = await startStaticServer();
 const fixture = createGithubFixture(data);
 const baselineDir = 'visual-baseline';
@@ -100,6 +103,8 @@ try {
       try { localStorage.setItem('lang', lang); } catch { /* storage kapalı olabilir */ }
     }, scenario.lang);
     await page.route('**/*', (route) => mockPlaywrightGithub(route, fixture, site.origin));
+    await page.route('**/data.json*', (route) => route.fulfill({ json: data }));
+    await page.route('**/stats.json*', (route) => route.fulfill({ json: stats }));
     await page.goto(site.base, { waitUntil: 'domcontentloaded' });
     await page.waitForFunction((expected) => document.querySelectorAll('#works .work').length === expected, data.repos.length, { timeout: 20000 });
     await page.addStyleTag({ content: visualFontCss });

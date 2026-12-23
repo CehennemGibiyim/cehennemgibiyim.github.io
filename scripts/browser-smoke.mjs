@@ -90,6 +90,11 @@ try {
   assert.equal(await page.evaluate(() => document.activeElement?.id), 'cmdInput');
   await page.keyboard.press('Tab');
   assert.equal(await page.locator('#cmd').evaluate((dialog) => dialog.contains(document.activeElement)), true, 'dialog odak tuzağı');
+  await page.locator('#cmdList').focus();
+  await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'cmdInput', 'dialog Tab turu başa dönmeli');
+  await page.keyboard.press('Shift+Tab');
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'cmdList', 'dialog Shift+Tab turu sona dönmeli');
   await page.locator('#cmdInput').focus();
   await page.keyboard.press('ArrowDown');
   assert.equal(await page.locator('#cmdList li.sel').count(), 1);
@@ -106,36 +111,89 @@ try {
   assert.equal(await page.locator('#cmd').evaluate((element) => element.open), false);
   console.log('OK hızlı arama ve ESC');
 
-  await page.locator('#works .work .ptitle').first().click();
+  await page.locator('#cmdBtn').click();
+  await page.fill('#cmdInput', 'HisseBildirimSistemi');
+  await page.keyboard.press('Enter');
   await page.waitForFunction(() => !document.querySelector('#pv').hidden);
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'pvClose');
   await page.keyboard.press('Escape');
   await page.waitForFunction(() => document.querySelector('#pv').hidden);
-  console.log('OK proje önizlemesi ve ESC');
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'cmdBtn', 'hızlı arama önizlemesi kapatılınca odak cmdBtn’e dönmeli');
+  console.log('OK hızlı arama → önizleme odak geri dönüşü');
+
+  const previewTrigger = page.locator('#works .work .ptitle').first();
+  await previewTrigger.focus();
+  await page.keyboard.press('Enter');
+  await page.waitForFunction(() => !document.querySelector('#pv').hidden);
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'pvClose', 'önizleme açılışta odağı almalı');
+  await page.keyboard.press('Shift+Tab');
+  assert.equal(await page.locator('#pvCard').evaluate((element) => element.contains(document.activeElement)), true, 'önizleme odak tuzağı');
+  await page.keyboard.press('Escape');
+  await page.waitForFunction(() => document.querySelector('#pv').hidden);
+  assert.equal(await page.evaluate(() => document.activeElement?.classList.contains('ptitle')), true, 'önizleme kapatılınca odak tetikleyiciye dönmeli');
+  console.log('OK proje önizlemesi, odak tuzağı/geri dönüşü ve ESC');
+
+  await page.locator('#privBtn').focus();
+  await page.keyboard.press('Enter');
+  assert.equal(await page.locator('#privacy').evaluate((element) => element.open), true);
+  assert.equal(await page.locator('#privacy').evaluate((element) => element.contains(document.activeElement)), true, 'gizlilik dialogu odak tuzağı');
+  await page.keyboard.press('Tab');
+  assert.equal(await page.locator('#privacy').evaluate((element) => element.contains(document.activeElement)), true);
+  await page.keyboard.press('Escape');
+  assert.equal(await page.locator('#privacy').evaluate((element) => element.open), false);
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'privBtn', 'gizlilik kapatılınca odak geri dönmeli');
+  console.log('OK gizlilik dialogu odak tuzağı ve geri dönüşü');
 
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.click('#burger');
+  await page.locator('#burger').focus();
+  await page.keyboard.press('Enter');
   assert.equal(await page.locator('#burger').getAttribute('aria-expanded'), 'true');
   assert.equal(await page.locator('#menu').evaluate((element) => element.classList.contains('open')), true);
-  await axeCheck(page, 'mobil menü açık');
+  await page.locator('#menu a[href="#portfolio"]').focus();
+  await page.keyboard.press('Escape');
+  assert.equal(await page.locator('#burger').getAttribute('aria-expanded'), 'false');
+  assert.equal(await page.locator('#menu').evaluate((element) => element.classList.contains('open')), false);
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'burger', 'mobil menü Escape sonrası odak burger’a dönmeli');
+  await page.locator('#burger').click();
+  assert.equal(await page.locator('#burger').getAttribute('aria-expanded'), 'true');
   await page.click('#menu a[href="#portfolio"]');
   assert.equal(await page.locator('#burger').getAttribute('aria-expanded'), 'false');
   assert.equal(await page.locator('#menu').evaluate((element) => element.classList.contains('open')), false);
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'portfolio', 'menü bağlantısı hedef bölüme odak taşımalı');
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
   assert(overflow <= 1, `mobil yatay taşma: ${overflow}px`);
   console.log('OK mobil menü ve yatay taşma');
 
-  await page.setViewportSize({ width: 1280, height: 900 });
-  await axeCheck(page, 'masaüstü');
-
   const rtlLanguages = new Set(['ar', 'fa', 'ur', 'he']);
   for (const lang of languages) {
+    await page.setViewportSize({ width: 1280, height: 900 });
     await selectLanguage(page, lang);
     const feed = feedFile(lang);
     assert.equal(await page.locator('#rssLink').getAttribute('href'), feed);
     assert.equal(await page.locator(`link[hreflang="${lang}"]`).getAttribute('href'), feed);
     assert.equal(await page.evaluate(() => document.documentElement.dir || 'ltr'), rtlLanguages.has(lang) ? 'rtl' : 'ltr');
+    await axeCheck(page, `${lang} masaüstü`);
+
+    await page.click('#cmdBtn');
+    assert.equal(await page.locator('#cmd').evaluate((element) => element.open), true);
+    await axeCheck(page, `${lang} hızlı arama dialogu`);
+    await page.locator('#cmdList').focus();
+    await page.keyboard.press('ArrowDown');
+    assert.equal(await page.evaluate(() => document.activeElement?.id), 'cmdList');
+    assert.equal(await page.locator('#cmdList li.sel').evaluate((element) => Array.from(element.parentNode.children).indexOf(element)), 1);
+    await page.keyboard.press('Escape');
+    assert.equal(await page.locator('#cmd').evaluate((element) => element.open), false);
+
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.click('#burger');
+    assert.equal(await page.locator('#burger').getAttribute('aria-expanded'), 'true');
+    assert.equal(await page.locator('#menu').evaluate((element) => element.classList.contains('open')), true);
+    await axeCheck(page, `${lang} mobil menü açık`);
+    await page.click('#burger');
+    assert.equal(await page.locator('#burger').getAttribute('aria-expanded'), 'false');
+    assert.equal(await page.locator('#menu').evaluate((element) => element.classList.contains('open')), false);
   }
-  console.log('OK 11 dilde değişim, RTL ve dil bazlı RSS');
+  console.log('OK 11 dilde değişim, RTL, dil bazlı RSS ve 33 axe taraması');
 
   assert.deepEqual(pageErrors, [], `sayfa JavaScript hataları: ${pageErrors.join(' | ')}`);
   await context.close();
