@@ -4,54 +4,54 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-uz.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-23T19:18:15.000Z</updated>
+  <updated>2026-12-23T23:46:22.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-23T19:18:15Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-23T23:46:22Z</id>
     <title>HisseBildirimSistemi yangilandi</title>
-    <updated>2026-12-23T19:18:15.000Z</updated>
+    <updated>2026-12-23T23:46:22.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>Barcha AQSh birjalarini (NASDAQ, NYSE, AMEX, OTC, CBOE) skanerlab, 10–50% harakat chegarasidan o'tgan aksiyalarni signal sifatida ro'yxatlaydigan va yangilik sarlavhalarini kayfiyat tahlilidan o'tkazadigan turk, to'q «treyding terminal» mavzuli statik veb panel. Serverless arxitektura: GitHub Actions har 2 daqiqada skanerlab, data tarmog'iga market.json yozadi, panel bu faylni o'qiydi.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-23T19:17:26Z</id>
-    <title>TikTok yangilandi</title>
-    <updated>2026-12-23T19:17:26.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTok"/>
-    <summary>TikTok LIVE mualliflari uchun sandiq va daromad kuzatuvi paneli «Sandık Radarı PRO» (GitHub Pages; /firsat/ va /live/ sahifalari): radar, daromad kalkulyatori (tangalar → chegirmalar → sof TL), hisoblar, agentliklar, sandiq/konvert/portal kuzatuvi (ortga hisob, QR, ommaviy qo'shish, zaxira nusxa), Actions skaneri (tiktok-live-connector), ntfy bildirishnomalari, lokal Docker stegi, telefondan kiritish va Electron ilovasi.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-23T19:14:51Z</id>
-    <title>TikTokV1 yangilandi</title>
-    <updated>2026-12-23T19:14:51.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
-    <summary>Soddalashtirilgan sandiq radari: skaner, statik panel, Windows lokal serveri, kishi boshiga tanga nisbati va har 4 soatda Actions skaneri.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TreasureBox#guncelleme-2026-12-23T19:06:44Z</id>
+    <id>https://github.com/CehennemGibiyim/TreasureBox#guncelleme-2026-12-23T23:13:46Z</id>
     <title>TreasureBox yangilandi</title>
-    <updated>2026-12-23T19:06:44.000Z</updated>
+    <updated>2026-12-23T23:13:46.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TreasureBox/"/>
     <summary>TokTik Panel — jonli efirlardagi sandiqchalarni ro'yxatga oluvchi HTML asosidagi veb panel.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-23T17:55:18Z</id>
-    <title>ArenaSag yangilandi</title>
-    <updated>2026-12-23T17:55:18.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
-    <summary>TikTok LIVE agentlik radari «Arena Live OS»: har 10 daqiqada Actions skaneri GitHub Pages'ga (jonli efirlar, sandiq radari, OBS overlay) yozadi; avtomatik yangilanadigan Windows bildirishnomasi. To'liq panel: jonli studiya, hisob/agentlik/daromad CSV, chat bot va ogohlantirishlar, sun'iy intellekt murabbiyi (ixtiyoriy OpenAI) va lokal agent.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-23T17:50:19Z</id>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-23T22:51:45Z</id>
     <title>AoT-PNASF yangilandi</title>
-    <updated>2026-12-23T17:50:19.000Z</updated>
+    <updated>2026-12-23T22:51:45.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
     <summary>Albion Online o'yini uchun turk asboblar to'plami va sun'iy intellekt oqimi: real vaqt bozor narxlari (AODP; EU/US/Asia, 11 manzil), narxlar tarixi grafiklari, flip va arbitraj, ishlab chiqarish/qayta ishlash/ferma foyda kalkulyatorlari, build kutubxonasi va konstruktori, o'yinchi va gildiya profillari, kill feed, jang arxivi, PvP oqimi, zona xaritasi, 9 tilli qo'llab-quvvatlash, 8 tema va Gemini sun'iy intellekt qo'llanmasi. GitHub Pages va ish stoli (Electron/Tauri) versiyalari mavjud.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-23T16:45:22Z</id>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-23T22:44:47Z</id>
+    <title>TikTokV1 yangilandi</title>
+    <updated>2026-12-23T22:44:47.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
+    <summary>Soddalashtirilgan sandiq radari: skaner, statik panel, Windows lokal serveri, kishi boshiga tanga nisbati va har 4 soatda Actions skaneri.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-23T22:27:34Z</id>
+    <title>ArenaSag yangilandi</title>
+    <updated>2026-12-23T22:27:34.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
+    <summary>TikTok LIVE agentlik radari «Arena Live OS»: har 10 daqiqada Actions skaneri GitHub Pages'ga (jonli efirlar, sandiq radari, OBS overlay) yozadi; avtomatik yangilanadigan Windows bildirishnomasi. To'liq panel: jonli studiya, hisob/agentlik/daromad CSV, chat bot va ogohlantirishlar, sun'iy intellekt murabbiyi (ixtiyoriy OpenAI) va lokal agent.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-23T22:04:31Z</id>
+    <title>TikTok yangilandi</title>
+    <updated>2026-12-23T22:04:31.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTok"/>
+    <summary>TikTok LIVE mualliflari uchun sandiq va daromad kuzatuvi paneli «Sandık Radarı PRO» (GitHub Pages; /firsat/ va /live/ sahifalari): radar, daromad kalkulyatori (tangalar → chegirmalar → sof TL), hisoblar, agentliklar, sandiq/konvert/portal kuzatuvi (ortga hisob, QR, ommaviy qo'shish, zaxira nusxa), Actions skaneri (tiktok-live-connector), ntfy bildirishnomalari, lokal Docker stegi, telefondan kiritish va Electron ilovasi.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-23T21:40:54Z</id>
     <title>ArenaSol yangilandi</title>
-    <updated>2026-12-23T16:45:22.000Z</updated>
+    <updated>2026-12-23T21:40:54.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
     <summary>TikTok LIVE agentlik radari «Arena Live OS»: jonli studiya, radar, sandiq radari (16 tab, QR), 123 mintaqa skaneri (kalit kerak), efirni ochib xabar beradigan agent (tanga yig'maydi), overlay kutubxonasi, Windows o'rnatuvchisi va yordam.</summary>
   </entry>
