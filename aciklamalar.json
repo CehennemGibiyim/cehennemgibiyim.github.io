@@ -458,6 +458,23 @@
     "ur": "TokTik Panel ایک HTML پر مبنی ویب پینل ہے جو لائیو اسٹریمز میں ٹریژر باکسز کی فہرست دکھاتا ہے۔",
     "he": "לוח TokTik הוא פאנל אינטרנט מבוסס HTML המציג תיבות בשידורים חיים."
    }
+  },
+  "TiniOS": {
+   "k": "cfb3c89fa682",
+   "at": "2026-12-24T03:45:07.826Z",
+   "d": {
+    "tr": "TiniOS, canlıların frekanslarını keşfetmek ve biyolojik verileri incelemek için TypeScript ile geliştirilmiş bir masaüstü benzeri web arayüzüdür.",
+    "en": "TiniOS is a TypeScript project with a desktop-style web interface for exploring biological frequencies and data.",
+    "ru": "TiniOS — проект на TypeScript с интерфейсом в стиле настольной системы для изучения биологических частот и данных.",
+    "az": "TiniOS, bioloji tezlikləri və məlumatları araşdırmaq üçün masaüstü üslublu interfeysi olan TypeScript layihəsidir.",
+    "kk": "TiniOS — биологиялық жиіліктер мен деректерді зерттеуге арналған үстел стиліндегі интерфейсі бар TypeScript жобасы.",
+    "uz": "TiniOS — biologik chastotalar va maʼlumotlarni o‘rganish uchun ish stoli uslubidagi interfeysga ega TypeScript loyihasi.",
+    "ku": "TiniOS projeyeke TypeScript e ku ji bo vekolîna frekans û daneyên biyolojîk têkiliyek wek maseyê peyda dike.",
+    "ar": "مشروع TiniOS مبني باستخدام TypeScript ويعرض واجهة تشبه أنظمة سطح المكتب لاستكشاف الترددات والبيانات البيولوجية.",
+    "fa": "پروژه TiniOS با TypeScript ساخته شده و رابطی شبیه دسکتاپ برای کاوش در فرکانس‌ها و داده‌های زیستی ارائه می‌دهد.",
+    "ur": "TiniOS ایک TypeScript پروجیکٹ ہے جس میں حیاتیاتی فریکوئنسیوں اور ڈیٹا کو دریافت کرنے کے لیے ڈیسک ٹاپ جیسا انٹرفیس شامل ہے۔",
+    "he": "פרויקט TiniOS נבנה ב-TypeScript ומציע ממשק בסגנון שולחני לחקר תדרים ומידע ביולוגי."
+   }
   }
  }
 }

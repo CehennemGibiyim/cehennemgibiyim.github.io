@@ -4,14 +4,56 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-ru.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-23T23:46:22.000Z</updated>
+  <updated>2026-12-24T03:44:45.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-23T23:46:22Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-24T03:44:45Z</id>
     <title>HisseBildirimSistemi обновлён</title>
-    <updated>2026-12-23T23:46:22.000Z</updated>
+    <updated>2026-12-24T03:44:45.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>Турецкая статическая веб-панель в тёмной теме «торгового терминала», сканирующая все биржи США (NASDAQ, NYSE, AMEX, OTC, CBOE), выводящая акции, преодолевшие порог движения 10–50%, как сигналы, и прогоняющая новостные заголовки через анализ настроений. Бессерверная архитектура: GitHub Actions сканирует каждые 2 минуты и записывает market.json в ветку data, которую читает панель.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-24T03:39:41Z</id>
+    <title>TikTok обновлён</title>
+    <updated>2026-12-24T03:39:41.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTok"/>
+    <summary>Панель отслеживания сундуков и дохода «Sandık Radarı PRO» для авторов TikTok LIVE (GitHub Pages; подстраницы /firsat/ и /live/): радар, калькулятор дохода (монеты → удержания → чистые лиры), аккаунты, агентства, отслеживание сундуков/конвертов/порталов (обратный отсчёт, QR, массовое добавление, резервные копии), сканер Actions (tiktok-live-connector), уведомления ntfy, локальный стек Docker, ввод с телефона и приложение Electron.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-24T02:56:44Z</id>
+    <title>ArenaSag обновлён</title>
+    <updated>2026-12-24T02:56:44.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
+    <summary>Радар агентств TikTok LIVE «Arena Live OS»: сканирование Actions каждые 10 минут записывает данные на GitHub Pages (трансляции, радар сундуков, OBS overlay); уведомления для Windows с автообновлением. Полная панель: живая студия, CSV аккаунтов/агентств/дохода, чат-бот и оповещения, ИИ-тренер (опционально OpenAI) и локальный агент.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-24T02:53:58Z</id>
+    <title>AoT-PNASF обновлён</title>
+    <updated>2026-12-24T02:53:58.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
+    <summary>Турецкий набор инструментов и ИИ-лента для Albion Online: цены рынка в реальном времени (AODP; EU/US/Asia, 11 локаций), графики истории цен, флип и арбитраж, калькуляторы прибыли крафта/переработки/фермерства, библиотека и конструктор билдов, профили игроков и гильдий, kill feed, архив боёв, PvP-лента, карты зон, поддержка 9 языков, 8 тем и ИИ-гид Gemini. Есть версии для GitHub Pages и рабочего стола (Electron/Tauri).</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TiniOS#guncelleme-2026-12-24T02:20:13Z</id>
+    <title>TiniOS обновлён</title>
+    <updated>2026-12-24T02:20:13.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TiniOS"/>
+    <summary>TiniOS — проект на TypeScript с интерфейсом в стиле настольной системы для изучения биологических частот и данных.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-24T01:58:35Z</id>
+    <title>ArenaSol обновлён</title>
+    <updated>2026-12-24T01:58:35.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
+    <summary>Радар агентств TikTok LIVE «Arena Live OS»: живая студия, радар, радар сундуков (16 вкладок, QR), сканирование 123 регионов (нужен ключ), агент, открывающий трансляцию и уведомляющий (монеты не собирает), библиотека оверлеев, установщик для Windows и справка.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-24T00:13:33Z</id>
+    <title>TikTokV1 обновлён</title>
+    <updated>2026-12-24T00:13:33.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
+    <summary>Упрощённый радар сундуков: сканер, статическая панель, локальный сервер для Windows, соотношение монет на человека и сканирование Actions каждые 4 часа.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/TreasureBox#guncelleme-2026-12-23T23:13:46Z</id>
@@ -19,41 +61,6 @@
     <updated>2026-12-23T23:13:46.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TreasureBox/"/>
     <summary>TokTik Panel — веб-панель на HTML, которая показывает сундуки в прямых трансляциях.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-23T22:51:45Z</id>
-    <title>AoT-PNASF обновлён</title>
-    <updated>2026-12-23T22:51:45.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
-    <summary>Турецкий набор инструментов и ИИ-лента для Albion Online: цены рынка в реальном времени (AODP; EU/US/Asia, 11 локаций), графики истории цен, флип и арбитраж, калькуляторы прибыли крафта/переработки/фермерства, библиотека и конструктор билдов, профили игроков и гильдий, kill feed, архив боёв, PvP-лента, карты зон, поддержка 9 языков, 8 тем и ИИ-гид Gemini. Есть версии для GitHub Pages и рабочего стола (Electron/Tauri).</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-23T22:44:47Z</id>
-    <title>TikTokV1 обновлён</title>
-    <updated>2026-12-23T22:44:47.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
-    <summary>Упрощённый радар сундуков: сканер, статическая панель, локальный сервер для Windows, соотношение монет на человека и сканирование Actions каждые 4 часа.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-23T22:27:34Z</id>
-    <title>ArenaSag обновлён</title>
-    <updated>2026-12-23T22:27:34.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
-    <summary>Радар агентств TikTok LIVE «Arena Live OS»: сканирование Actions каждые 10 минут записывает данные на GitHub Pages (трансляции, радар сундуков, OBS overlay); уведомления для Windows с автообновлением. Полная панель: живая студия, CSV аккаунтов/агентств/дохода, чат-бот и оповещения, ИИ-тренер (опционально OpenAI) и локальный агент.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-23T22:04:31Z</id>
-    <title>TikTok обновлён</title>
-    <updated>2026-12-23T22:04:31.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTok"/>
-    <summary>Панель отслеживания сундуков и дохода «Sandık Radarı PRO» для авторов TikTok LIVE (GitHub Pages; подстраницы /firsat/ и /live/): радар, калькулятор дохода (монеты → удержания → чистые лиры), аккаунты, агентства, отслеживание сундуков/конвертов/порталов (обратный отсчёт, QR, массовое добавление, резервные копии), сканер Actions (tiktok-live-connector), уведомления ntfy, локальный стек Docker, ввод с телефона и приложение Electron.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-23T21:40:54Z</id>
-    <title>ArenaSol обновлён</title>
-    <updated>2026-12-23T21:40:54.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
-    <summary>Радар агентств TikTok LIVE «Arena Live OS»: живая студия, радар, радар сундуков (16 вкладок, QR), сканирование 123 регионов (нужен ключ), агент, открывающий трансляцию и уведомляющий (монеты не собирает), библиотека оверлеев, установщик для Windows и справка.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-23T06:58:43Z</id>
@@ -208,12 +215,5 @@
     <updated>2026-08-19T22:03:13.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/08Analiz"/>
     <summary>Платформа технического анализа и сигналов для нескольких бирж (Binance, Bitget, Bybit, Gate.io, Kraken, KuCoin, OKX): индикаторы RSI, MACD, EMA, Bollinger, ATR, ADX, CCI, OBV, Supertrend и VWAP, 12 таймфреймов, доска сигналов, бумажная торговля, бэктест, портфель, риск, оповещения и выгрузка CSV/JSON. Работает на GitHub Pages с входом/администрированием Supabase и IndexedDB.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AtikAnaliz#guncelleme-2026-05-17T04:29:33Z</id>
-    <title>AtikAnaliz обновлён</title>
-    <updated>2026-05-17T04:29:33.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AtikAnaliz/"/>
-    <summary>Платформа криптосигналов и автоматической торговли для фьючерсов Binance (веб, Android и рабочий стол): индикаторы RSI, MACD, Bollinger, EMA и KDJ, живые данные WebSocket, генерация сигналов, автопилот (закрытие позиций по тейку/стопу), управление плечом и рисками, уведомления Telegram/WhatsApp. Может размещать реальные ордера по API-ключу.</summary>
   </entry>
 </feed>

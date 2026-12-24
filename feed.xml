@@ -4,14 +4,56 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-23T23:46:22.000Z</updated>
+  <updated>2026-12-24T03:44:45.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-23T23:46:22Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-24T03:44:45Z</id>
     <title>HisseBildirimSistemi güncellendi</title>
-    <updated>2026-12-23T23:46:22.000Z</updated>
+    <updated>2026-12-24T03:44:45.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>Tüm ABD borsalarını (NASDAQ, NYSE, AMEX, OTC, CBOE) tarayıp %10–%50 hareket eşiğini aşan hisseleri sinyal olarak listeleyen ve haber manşetlerini duygu analizinden geçiren Türkçe, koyu 'trading terminal' temalı statik web paneli. Sunucusuz mimari: GitHub Actions 2 dakikada bir tarama yapıp data dalına market.json yazar, panel bu dosyayı okur.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-24T03:39:41Z</id>
+    <title>TikTok güncellendi</title>
+    <updated>2026-12-24T03:39:41.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTok"/>
+    <summary>TikTok LIVE yayıncıları için sandık ve gelir takip paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ ve /live/ alt sayfaları): radar, gelir hesaplayıcı (jeton → kesinti → net TL), hesaplar, ajanslar, sandık/zarf/portal takibi (geri sayım, QR, toplu ekleme, yedekleme), Actions tarayıcı (tiktok-live-connector), ntfy bildirimleri, yerel Docker yığını, telefon girişi ve Electron uygulaması.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-24T02:56:44Z</id>
+    <title>ArenaSag güncellendi</title>
+    <updated>2026-12-24T02:56:44.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
+    <summary>TikTok LIVE ajans radarı 'Arena Live OS': 10 dakikada bir Actions taraması GitHub Pages'e (yayınlar, sandık radarı, OBS overlay) yazar; otomatik güncellemeli Windows bildirici. Tam panel: canlı stüdyo, hesap/ajans/gelir CSV, sohbet botu ve uyarılar, yapay zekâ koçu (isteğe bağlı OpenAI) ve yerel ajan.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-24T02:53:58Z</id>
+    <title>AoT-PNASF güncellendi</title>
+    <updated>2026-12-24T02:53:58.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
+    <summary>Albion Online oyunu için Türkçe araç seti ve yapay zekâ akışı: gerçek zamanlı pazar fiyatları (AODP; EU/US/Asia, 11 lokasyon), fiyat geçmişi grafikleri, flip ve arbitraj, üretim/rafine/çiftlik kâr hesaplayıcıları, build kütüphanesi ve yapıcı, oyuncu ve lonca profilleri, kill feed, savaş arşivi, PvP akışı, zon haritaları, 9 dil desteği, 8 tema ve Gemini yapay zekâ rehberi. GitHub Pages ve masaüstü (Electron/Tauri) sürümleri vardır.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TiniOS#guncelleme-2026-12-24T02:20:13Z</id>
+    <title>TiniOS güncellendi</title>
+    <updated>2026-12-24T02:20:13.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TiniOS"/>
+    <summary>TiniOS, canlıların frekanslarını keşfetmek ve biyolojik verileri incelemek için TypeScript ile geliştirilmiş bir masaüstü benzeri web arayüzüdür.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-24T01:58:35Z</id>
+    <title>ArenaSol güncellendi</title>
+    <updated>2026-12-24T01:58:35.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
+    <summary>TikTok LIVE ajans radarı 'Arena Live OS': canlı stüdyo, radar, sandık radarı (16 sekme, QR), 123 bölge taraması (anahtar gerekir), yayın açıp bildiren ajan (jeton toplamaz), overlay kütüphanesi, Windows kurulumu ve yardım.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-24T00:13:33Z</id>
+    <title>TikTokV1 güncellendi</title>
+    <updated>2026-12-24T00:13:33.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
+    <summary>Daha sade sandık radarı: tarayıcı, statik panel, Windows yerel sunucusu, jeton/kişi oranı ve 4 saatte bir Actions taraması.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/TreasureBox#guncelleme-2026-12-23T23:13:46Z</id>
@@ -19,41 +61,6 @@
     <updated>2026-12-23T23:13:46.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TreasureBox/"/>
     <summary>TokTik Panel, canlı yayınlardaki sandıkları listeleyen HTML tabanlı bir web panelidir.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-23T22:51:45Z</id>
-    <title>AoT-PNASF güncellendi</title>
-    <updated>2026-12-23T22:51:45.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
-    <summary>Albion Online oyunu için Türkçe araç seti ve yapay zekâ akışı: gerçek zamanlı pazar fiyatları (AODP; EU/US/Asia, 11 lokasyon), fiyat geçmişi grafikleri, flip ve arbitraj, üretim/rafine/çiftlik kâr hesaplayıcıları, build kütüphanesi ve yapıcı, oyuncu ve lonca profilleri, kill feed, savaş arşivi, PvP akışı, zon haritaları, 9 dil desteği, 8 tema ve Gemini yapay zekâ rehberi. GitHub Pages ve masaüstü (Electron/Tauri) sürümleri vardır.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-23T22:44:47Z</id>
-    <title>TikTokV1 güncellendi</title>
-    <updated>2026-12-23T22:44:47.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
-    <summary>Daha sade sandık radarı: tarayıcı, statik panel, Windows yerel sunucusu, jeton/kişi oranı ve 4 saatte bir Actions taraması.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-23T22:27:34Z</id>
-    <title>ArenaSag güncellendi</title>
-    <updated>2026-12-23T22:27:34.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
-    <summary>TikTok LIVE ajans radarı 'Arena Live OS': 10 dakikada bir Actions taraması GitHub Pages'e (yayınlar, sandık radarı, OBS overlay) yazar; otomatik güncellemeli Windows bildirici. Tam panel: canlı stüdyo, hesap/ajans/gelir CSV, sohbet botu ve uyarılar, yapay zekâ koçu (isteğe bağlı OpenAI) ve yerel ajan.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-23T22:04:31Z</id>
-    <title>TikTok güncellendi</title>
-    <updated>2026-12-23T22:04:31.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTok"/>
-    <summary>TikTok LIVE yayıncıları için sandık ve gelir takip paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ ve /live/ alt sayfaları): radar, gelir hesaplayıcı (jeton → kesinti → net TL), hesaplar, ajanslar, sandık/zarf/portal takibi (geri sayım, QR, toplu ekleme, yedekleme), Actions tarayıcı (tiktok-live-connector), ntfy bildirimleri, yerel Docker yığını, telefon girişi ve Electron uygulaması.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-23T21:40:54Z</id>
-    <title>ArenaSol güncellendi</title>
-    <updated>2026-12-23T21:40:54.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
-    <summary>TikTok LIVE ajans radarı 'Arena Live OS': canlı stüdyo, radar, sandık radarı (16 sekme, QR), 123 bölge taraması (anahtar gerekir), yayın açıp bildiren ajan (jeton toplamaz), overlay kütüphanesi, Windows kurulumu ve yardım.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-23T06:58:43Z</id>
@@ -208,12 +215,5 @@
     <updated>2026-08-19T22:03:13.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/08Analiz"/>
     <summary>Çok borsalı (Binance, Bitget, Bybit, Gate.io, Kraken, KuCoin, OKX) teknik analiz ve sinyal platformu: RSI, MACD, EMA, Bollinger, ATR, ADX, CCI, OBV, Supertrend ve VWAP göstergeleri, 12 zaman dilimi, sinyal panosu, sanal (paper) işlem, backtest, portföy, risk, uyarılar ve CSV/JSON indirme. GitHub Pages üzerinde Supabase giriş/yönetim ve IndexedDB ile çalışır.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AtikAnaliz#guncelleme-2026-05-17T04:29:33Z</id>
-    <title>AtikAnaliz güncellendi</title>
-    <updated>2026-05-17T04:29:33.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AtikAnaliz/"/>
-    <summary>Binance vadeli işlemler için kripto sinyal ve otomatik işlem platformu (web, Android ve masaüstü): RSI, MACD, Bollinger, EMA ve KDJ göstergeleri, canlı WebSocket verisi, sinyal üretimi, otopilot (kâr-al/zarar-kes ile pozisyon kapatma), kaldıraç ve risk yönetimi, Telegram/WhatsApp bildirimleri. API anahtarıyla gerçek emir verebilir.</summary>
   </entry>
 </feed>

@@ -4,14 +4,56 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-ku.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-23T23:46:22.000Z</updated>
+  <updated>2026-12-24T03:44:45.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-23T23:46:22Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-24T03:44:45Z</id>
     <title>HisseBildirimSistemi nûkirin</title>
-    <updated>2026-12-23T23:46:22.000Z</updated>
+    <updated>2026-12-24T03:44:45.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>Panela web a statîk a bi tirkî û temaya tarî ya 'termînala bazirganiyê' ku hemû borsayên DYA (NASDAQ, NYSE, AMEX, OTC, CBOE) dişopîne, parveyên astara tevgera %10–%50 derbas dikin wekî sînyal lîste dike û sernavên nûçeyan di analîza hestê re derbas dike. Mîmariya bêserver: GitHub Actions her 2 deqîqan dişopîne û market.json li ser şaxê data dinivîse, panel vê dosyayê dixwîne.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-24T03:39:41Z</id>
+    <title>TikTok nûkirin</title>
+    <updated>2026-12-24T03:39:41.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTok"/>
+    <summary>Panela şopandina sandiq û dahatê 'Sandık Radarı PRO' ji bo weşanerên TikTok LIVE (GitHub Pages; rûpelên /firsat/ û /live/): radar, hesabkerê dahatê (coin → birrîn → TL ya saf), hesab, ajans, şopandina sandiq/zarf/portal (hejmarina berevajî, QR, zêdekirina komî, kopiya yedek), skanera Actions (tiktok-live-connector), agahdariyên ntfy, steka Docker a herêmî, têxistina telefonê û sepana Electron.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-24T02:56:44Z</id>
+    <title>ArenaSag nûkirin</title>
+    <updated>2026-12-24T02:56:44.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
+    <summary>Radara ajansa TikTok LIVE 'Arena Live OS': skaneke Actions her 10 deqîqan li GitHub Pages dinivîse (weşan, radara sandiqê, OBS overlay); agahdarkera Windows bi nûkirina otomatîk. Panela tam: stûdyoya zindî, CSV ya hesab/ajans/dahatê, botê sohbetê û hişyarî, rahênerê AI (OpenAI ya bijartî) û ajanekî herêmî.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-24T02:53:58Z</id>
+    <title>AoT-PNASF nûkirin</title>
+    <updated>2026-12-24T02:53:58.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
+    <summary>Komeka amûrên tirkî û herika AI ji bo lîstika Albion Online: bihayên bazarê yên dem-rast (AODP; EU/US/Asia, 11 cih), grafîkên dîroka bihayê, flip û arbitraj, hesabkerên qezenca çêkirin/rafîne/çandiniyê, pirtûkxaneya build û çêker, profîlên lîstikvan û lonca, kill feed, arşîva şer, herika PvP, nexşeyên zonê, piştgiriya 9 zimanan, 8 tema û rêberek AI ya Gemini. Guhertoyên GitHub Pages û masaüstü (Electron/Tauri) hene.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TiniOS#guncelleme-2026-12-24T02:20:13Z</id>
+    <title>TiniOS nûkirin</title>
+    <updated>2026-12-24T02:20:13.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TiniOS"/>
+    <summary>TiniOS projeyeke TypeScript e ku ji bo vekolîna frekans û daneyên biyolojîk têkiliyek wek maseyê peyda dike.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-24T01:58:35Z</id>
+    <title>ArenaSol nûkirin</title>
+    <updated>2026-12-24T01:58:35.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
+    <summary>Radara ajansa TikTok LIVE 'Arena Live OS': stûdyoya zindî, radar, radara sandiqê (16 tab, QR), skana 123 herêmî (kilît lazim e), ajanê weşanê vedike û agahdar dike (coin nagire), pirtûkxaneya overlay, sazkerê Windows û alîkarî.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-24T00:13:33Z</id>
+    <title>TikTokV1 nûkirin</title>
+    <updated>2026-12-24T00:13:33.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
+    <summary>Radara sandiqê ya sade: skaner, panela statîk, serverê herêmî yê Windows, rêjeya coin/kes û skaneke Actions her 4 saetan.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/TreasureBox#guncelleme-2026-12-23T23:13:46Z</id>
@@ -19,41 +61,6 @@
     <updated>2026-12-23T23:13:46.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TreasureBox/"/>
     <summary>TokTik Panel panilek webê ye ku li ser HTML-ê hatî avakirin û sandikên di weşanên zindî de rêz dike.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-23T22:51:45Z</id>
-    <title>AoT-PNASF nûkirin</title>
-    <updated>2026-12-23T22:51:45.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
-    <summary>Komeka amûrên tirkî û herika AI ji bo lîstika Albion Online: bihayên bazarê yên dem-rast (AODP; EU/US/Asia, 11 cih), grafîkên dîroka bihayê, flip û arbitraj, hesabkerên qezenca çêkirin/rafîne/çandiniyê, pirtûkxaneya build û çêker, profîlên lîstikvan û lonca, kill feed, arşîva şer, herika PvP, nexşeyên zonê, piştgiriya 9 zimanan, 8 tema û rêberek AI ya Gemini. Guhertoyên GitHub Pages û masaüstü (Electron/Tauri) hene.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-23T22:44:47Z</id>
-    <title>TikTokV1 nûkirin</title>
-    <updated>2026-12-23T22:44:47.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
-    <summary>Radara sandiqê ya sade: skaner, panela statîk, serverê herêmî yê Windows, rêjeya coin/kes û skaneke Actions her 4 saetan.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-23T22:27:34Z</id>
-    <title>ArenaSag nûkirin</title>
-    <updated>2026-12-23T22:27:34.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
-    <summary>Radara ajansa TikTok LIVE 'Arena Live OS': skaneke Actions her 10 deqîqan li GitHub Pages dinivîse (weşan, radara sandiqê, OBS overlay); agahdarkera Windows bi nûkirina otomatîk. Panela tam: stûdyoya zindî, CSV ya hesab/ajans/dahatê, botê sohbetê û hişyarî, rahênerê AI (OpenAI ya bijartî) û ajanekî herêmî.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-23T22:04:31Z</id>
-    <title>TikTok nûkirin</title>
-    <updated>2026-12-23T22:04:31.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTok"/>
-    <summary>Panela şopandina sandiq û dahatê 'Sandık Radarı PRO' ji bo weşanerên TikTok LIVE (GitHub Pages; rûpelên /firsat/ û /live/): radar, hesabkerê dahatê (coin → birrîn → TL ya saf), hesab, ajans, şopandina sandiq/zarf/portal (hejmarina berevajî, QR, zêdekirina komî, kopiya yedek), skanera Actions (tiktok-live-connector), agahdariyên ntfy, steka Docker a herêmî, têxistina telefonê û sepana Electron.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-23T21:40:54Z</id>
-    <title>ArenaSol nûkirin</title>
-    <updated>2026-12-23T21:40:54.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
-    <summary>Radara ajansa TikTok LIVE 'Arena Live OS': stûdyoya zindî, radar, radara sandiqê (16 tab, QR), skana 123 herêmî (kilît lazim e), ajanê weşanê vedike û agahdar dike (coin nagire), pirtûkxaneya overlay, sazkerê Windows û alîkarî.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-23T06:58:43Z</id>
@@ -208,12 +215,5 @@
     <updated>2026-08-19T22:03:13.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/08Analiz"/>
     <summary>Platforma analîza teknîkî û sînyalê ya pir borsayî (Binance, Bitget, Bybit, Gate.io, Kraken, KuCoin, OKX): nîşanderên RSI, MACD, EMA, Bollinger, ATR, ADX, CCI, OBV, Supertrend û VWAP, 12 çarçoveyên demê, panela sînyalê, bazirganiya virtual (paper), backtest, portfolyo, risk, hişyarî û dakêşana CSV/JSON. Li ser GitHub Pages bi têketin/rêveberiya Supabase û IndexedDB dixebite.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AtikAnaliz#guncelleme-2026-05-17T04:29:33Z</id>
-    <title>AtikAnaliz nûkirin</title>
-    <updated>2026-05-17T04:29:33.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AtikAnaliz/"/>
-    <summary>Platforma sînyalên krîpto û bazirganiya otomatîk ji bo Binance futures (web, Android û masaüstü): nîşanderên RSI, MACD, Bollinger, EMA û KDJ, daneyên WebSocket ên zindî, çêkirina sînyalê, otopilot (girtina pozîsyonê bi take-profit/stop-loss), rêveberiya leveraj û riskê, agahdariyên Telegram/WhatsApp. Bi kilîla API dikare fermanên rast bişîne.</summary>
   </entry>
 </feed>
