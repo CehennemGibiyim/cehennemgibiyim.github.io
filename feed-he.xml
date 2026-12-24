@@ -4,56 +4,63 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-he.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-24T17:37:37.000Z</updated>
+  <updated>2026-12-24T22:11:59.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-24T17:37:37Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-24T22:11:59Z</id>
     <title>HisseBildirimSistemi עודכן</title>
-    <updated>2026-12-24T17:37:37.000Z</updated>
+    <updated>2026-12-24T22:11:59.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>פאנל web סטטי טורקי בערכת נושא כהה של 'טרמינל מסחר', הסורק את כל הבורסות בארה&quot;ב (NASDAQ, NYSE, AMEX, OTC, CBOE), מציג מניות שחצו את סף התנועה של 10–50% כאותות ומעביר כותרות חדשות בניתוח סנטימנט. ארכיטקטורה ללא שרת: GitHub Actions סורק כל 2 דקות וכותב את market.json לענף data, שהפאנל קורא.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-24T17:09:42Z</id>
-    <title>AoT-PNASF עודכן</title>
-    <updated>2026-12-24T17:09:42.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
-    <summary>ערכת כלים טורקית ופיד בינה מלאכותית למשחק Albion Online: מחירי שוק בזמן אמת (AODP; EU/US/Asia, 11 מיקומים), גרפי היסטוריית מחירים, פליפ וארביטראז', מחשבוני רווח ליצירה/זיקוק/חקלאות, ספריית בילדים ובונה, פרופילי שחקנים וגילדות, פיד הריגות, ארכיון קרבות, פיד PvP, מפות אזורים, תמיכה ב-9 שפות, 8 ערכות נושא ומדריך בינה מלאכותית Gemini. קיימות גרסאות GitHub Pages ושולחן עבודה (Electron/Tauri).</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-24T16:59:00Z</id>
-    <title>ArenaSag עודכן</title>
-    <updated>2026-12-24T16:59:00.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
-    <summary>רדאר סוכנויות TikTok LIVE 'Arena Live OS': סריקת Actions כל 10 דקות כותבת ל-GitHub Pages (שידורים, רדאר תיבות, OBS overlay); מתריע Windows עם עדכון אוטומטי. פאנל מלא: אולפן חי, CSV של חשבונות/סוכנויות/הכנסות, בוט צ'אט והתראות, מאמן בינה מלאכותית (OpenAI אופציונלי) וסוכן מקומי.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-24T15:58:28Z</id>
-    <title>ArenaSol עודכן</title>
-    <updated>2026-12-24T15:58:28.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
-    <summary>רדאר סוכנויות TikTok LIVE 'Arena Live OS': אולפן חי, רדאר, רדאר תיבות (16 לשוניות, QR), סריקת 123 אזורים (נדרש מפתח), סוכן שפותח את השידור ומתריע (לעולם לא אוסף מטבעות), ספריית overlay, מתקין Windows ועזרה.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/NasaFTPOS#guncelleme-2026-12-24T15:51:02Z</id>
-    <title>NasaFTPOS עודכן</title>
-    <updated>2026-12-24T15:51:02.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/NasaFTPOS"/>
-    <summary>NasaFTPOS</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-24T15:09:40Z</id>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-24T22:08:04Z</id>
     <title>TikTokV1 עודכן</title>
-    <updated>2026-12-24T15:09:40.000Z</updated>
+    <updated>2026-12-24T22:08:04.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
     <summary>רדאר תיבות פשוט יותר: סורק, פאנל סטטי, שרת מקומי ל-Windows, יחס מטבעות לאדם וסריקת Actions כל 4 שעות.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-24T14:51:34Z</id>
+    <id>https://github.com/CehennemGibiyim/TiniOS#guncelleme-2026-12-24T22:00:17Z</id>
+    <title>TiniOS עודכן</title>
+    <updated>2026-12-24T22:00:17.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TiniOS"/>
+    <summary>פרויקט TiniOS נבנה ב-TypeScript ומציע ממשק בסגנון שולחני לחקר תדרים ומידע ביולוגי.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-24T22:00:04Z</id>
+    <title>AoT-PNASF עודכן</title>
+    <updated>2026-12-24T22:00:04.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
+    <summary>ערכת כלים טורקית ופיד בינה מלאכותית למשחק Albion Online: מחירי שוק בזמן אמת (AODP; EU/US/Asia, 11 מיקומים), גרפי היסטוריית מחירים, פליפ וארביטראז', מחשבוני רווח ליצירה/זיקוק/חקלאות, ספריית בילדים ובונה, פרופילי שחקנים וגילדות, פיד הריגות, ארכיון קרבות, פיד PvP, מפות אזורים, תמיכה ב-9 שפות, 8 ערכות נושא ומדריך בינה מלאכותית Gemini. קיימות גרסאות GitHub Pages ושולחן עבודה (Electron/Tauri).</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-24T21:51:10Z</id>
+    <title>ArenaSag עודכן</title>
+    <updated>2026-12-24T21:51:10.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
+    <summary>רדאר סוכנויות TikTok LIVE 'Arena Live OS': סריקת Actions כל 10 דקות כותבת ל-GitHub Pages (שידורים, רדאר תיבות, OBS overlay); מתריע Windows עם עדכון אוטומטי. פאנל מלא: אולפן חי, CSV של חשבונות/סוכנויות/הכנסות, בוט צ'אט והתראות, מאמן בינה מלאכותית (OpenAI אופציונלי) וסוכן מקומי.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-24T21:45:54Z</id>
     <title>TikTok עודכן</title>
-    <updated>2026-12-24T14:51:34.000Z</updated>
+    <updated>2026-12-24T21:45:54.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTok"/>
     <summary>פאנל מעקב אחר תיבות והכנסות 'Sandık Radarı PRO' ליוצרי TikTok LIVE (GitHub Pages; דפי משנה /firsat/ ו-/live/): רדאר, מחשבון הכנסות (מטבעות → ניכויים → לירות נטו), חשבונות, סוכנויות, מעקב אחר תיבות/מעטפות/פורטלים (ספירה לאחור, QR, הוספה מרובה, גיבוי), סורק Actions (tiktok-live-connector), התראות ntfy, מחסנית Docker מקומית, הזנה מהטלפון ואפליקציית Electron.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-24T21:15:22Z</id>
+    <title>ArenaSol עודכן</title>
+    <updated>2026-12-24T21:15:22.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
+    <summary>רדאר סוכנויות TikTok LIVE 'Arena Live OS': אולפן חי, רדאר, רדאר תיבות (16 לשוניות, QR), סריקת 123 אזורים (נדרש מפתח), סוכן שפותח את השידור ומתריע (לעולם לא אוסף מטבעות), ספריית overlay, מתקין Windows ועזרה.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/NasaFTPOS#guncelleme-2026-12-24T20:42:47Z</id>
+    <title>NasaFTPOS עודכן</title>
+    <updated>2026-12-24T20:42:47.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/NasaFTPOS"/>
+    <summary>NasaFTPOS</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/NasaFTPWeb#guncelleme-2026-12-24T10:17:07Z</id>
@@ -61,13 +68,6 @@
     <updated>2026-12-24T10:17:07.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/NasaFTPWeb/"/>
     <summary>זהו לוח בקרה אינטראקטיבי בעמוד יחיד שאינו דורש שרת, עבור ארכיון קרני הרנטגן והגמא HEASARC של מרכז טיסות החלל NASA Goddard; הקרנת שמיים, חישובי FPS/ספקטרום/תזמון ועץ FTP וירטואלי פועלים בדפדפן.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TiniOS#guncelleme-2026-12-24T09:59:16Z</id>
-    <title>TiniOS עודכן</title>
-    <updated>2026-12-24T09:59:16.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TiniOS"/>
-    <summary>פרויקט TiniOS נבנה ב-TypeScript ומציע ממשק בסגנון שולחני לחקר תדרים ומידע ביולוגי.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/TreasureBox#guncelleme-2026-12-23T23:13:46Z</id>
