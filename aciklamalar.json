@@ -443,20 +443,20 @@
    }
   },
   "TreasureBox": {
-   "k": "3638a8b9c0d7",
-   "at": "2026-12-23T19:19:46.314Z",
+   "k": "2169f34468e2",
+   "at": "2026-12-24T10:59:28.800Z",
    "d": {
-    "tr": "TokTik Panel, canlı yayınlardaki sandıkları listeleyen HTML tabanlı bir web panelidir.",
-    "en": "TokTik Panel is an HTML-based web panel that lists treasure boxes in live streams.",
-    "ru": "TokTik Panel — веб-панель на HTML, которая показывает сундуки в прямых трансляциях.",
-    "az": "TokTik Panel, canlı yayımlardakı sandıqları siyahıya alan HTML əsaslı bir veb panelidir.",
-    "kk": "TokTik Panel — canlı трансляциядағы сандықтарды тізімдейтін HTML негізіндегі веб-панель.",
-    "uz": "TokTik Panel — jonli efirlardagi sandiqchalarni ro'yxatga oluvchi HTML asosidagi veb panel.",
-    "ku": "TokTik Panel panilek webê ye ku li ser HTML-ê hatî avakirin û sandikên di weşanên zindî de rêz dike.",
-    "ar": "لوحة TokTik هي لوحة ويب مبنية على HTML تعرض الصناديق الموجودة في البث المباشر.",
-    "fa": "توکی‌تیک Panel یک پنل وب مبتنی بر HTML است که صندوق‌های موجود در پخش زنده را فهرست می‌کند.",
-    "ur": "TokTik Panel ایک HTML پر مبنی ویب پینل ہے جو لائیو اسٹریمز میں ٹریژر باکسز کی فہرست دکھاتا ہے۔",
-    "he": "לוח TokTik הוא פאנל אינטרנט מבוסס HTML המציג תיבות בשידורים חיים."
+    "tr": "TikTok canlı yayınlarındaki sandıkları listeleyen ve yayına erişmek için QR düğmesi sunan bir web panelidir; README ayrıca yerel veya Codespaces üzerinden çalıştırmayı ve şifrelenmiş çoklu hesap kasasını açıklar.",
+    "en": "A web panel that lists chests in TikTok live streams and provides a QR button to access a stream; the README also describes local or Codespaces setup and an encrypted multi-account vault.",
+    "ru": "Веб-панель, которая показывает сундуки в прямых эфирах TikTok и предоставляет QR-кнопку для перехода к трансляции; в README также описаны запуск локально или в Codespaces и зашифрованное хранилище нескольких аккаунтов.",
+    "az": "TikTok canlı yayımlarındakı sandıqları siyahıya alan və yayıma keçmək üçün QR düyməsi təqdim edən veb paneldir; README-də həmçinin yerli və ya Codespaces üzərindən işə salınma və şifrələnmiş çoxhesablı seyf təsvir olunur.",
+    "kk": "TikTok тікелей эфирлеріндегі сандықтарды тізімдейтін және эфирге өтуге арналған QR түймесі бар веб-панель; README файлында жергілікті ортада не Codespaces арқылы іске қосу және бірнеше аккаунтқа арналған шифрланған қойма да сипатталған.",
+    "uz": "TikTok jonli efirlaridagi sandiqlarni ro‘yxatlaydigan va efirga o‘tish uchun QR tugmasini taqdim etadigan veb-panel; README’da uni mahalliy muhitda yoki Codespaces orqali ishga tushirish hamda bir nechta hisob uchun shifrlangan ombor ham tasvirlangan.",
+    "ku": "Panelekek webê ye ku sindoqên di weşanên zindî yên TikTok de rêz dike û ji bo gihîştina weşanê bişkojkek QR pêşkêş dike; README her weha destpêkirina wê li ser makîneyê an bi Codespaces û depoyek şîfrekirî ya ji bo gelek hesab tê ravekirin.",
+    "ar": "هذه لوحة ويب تعرض الصناديق في البثوث المباشرة على TikTok وتوفر زر QR للوصول إلى البث؛ ويشرح README أيضًا تشغيلها محليًا أو عبر Codespaces وخزنة مشفرة لعدة حسابات.",
+    "fa": "این یک پنل وب است که صندوق‌های پخش زندهٔ TikTok را فهرست می‌کند و برای رفتن به پخش دکمهٔ QR دارد؛ README همچنین راه‌اندازی محلی یا از طریق Codespaces و صندوق رمزگذاری‌شدهٔ چندحسابی را توضیح می‌دهد.",
+    "ur": "یہ ایک ویب پینل ہے جو TikTok لائیو اسٹریمز کے چیسٹ دکھاتا ہے اور اسٹریم تک رسائی کے لیے QR بٹن فراہم کرتا ہے؛ README میں مقامی یا Codespaces پر چلانے اور متعدد اکاؤنٹس کے لیے خفیہ کردہ والٹ کی وضاحت بھی ہے۔",
+    "he": "זהו לוח אינטרנט המציג תיבות בשידורים חיים של TikTok ומציע כפתור QR למעבר לשידור; README מתאר גם הפעלה מקומית או דרך Codespaces וכספת מוצפנת למספר חשבונות."
    }
   },
   "TiniOS": {
@@ -475,6 +475,26 @@
     "ur": "TiniOS ایک TypeScript پروجیکٹ ہے جس میں حیاتیاتی فریکوئنسیوں اور ڈیٹا کو دریافت کرنے کے لیے ڈیسک ٹاپ جیسا انٹرفیس شامل ہے۔",
     "he": "פרויקט TiniOS נבנה ב-TypeScript ומציע ממשק בסגנון שולחני לחקר תדרים ומידע ביולוגי."
    }
+  },
+  "NasaFTPWeb": {
+   "k": "9a0d3c540779",
+   "at": "2026-12-24T10:59:28.800Z",
+   "d": {
+    "tr": "NASA Goddard Uzay Uçuş Merkezi'nin HEASARC X-ışını ve gama ışını arşivi için hazırlanmış, sunucu gerektirmeyen tek sayfalık interaktif bir kontrol panelidir; gökyüzü projeksiyonu, FPS/spektrum/zamanlama hesaplamaları ve sanal FTP ağacı tarayıcıda çalışır.",
+    "en": "A serverless, single-page interactive dashboard for NASA Goddard Space Flight Center’s HEASARC X-ray and gamma-ray archive, with a sky projection, FPS/spectrum/timing calculations, and a virtual FTP tree that run in the browser.",
+    "ru": "Одностраничная интерактивная панель без необходимости в сервере для рентгеновского и гамма-архива HEASARC Центра космических полётов NASA Goddard; проекция неба, расчёты FPS, спектров и времени, а также виртуальное FTP-дерево работают в браузере.",
+    "az": "NASA Goddard Kosmik Uçuş Mərkəzinin HEASARC rentgen və qamma arxivi üçün server tələb etməyən, birsəhifəli interaktiv paneldir; səma proyeksiyası, FPS/spektr/zaman hesablamaları və virtual FTP ağacı brauzerdə işləyir.",
+    "kk": "NASA Goddard ғарыштық ұшу орталығының HEASARC рентген және гамма мұрағатына арналған серверді қажет етпейтін бір беттік интерактивті панель; аспан проекциясы, FPS/спектр/уақыт есептеулері және виртуалды FTP ағашы браузерде жұмыс істейді.",
+    "uz": "NASA Goddard kosmik parvozlar markazining HEASARC rentgen va gamma arxivi uchun server talab qilmaydigan bir sahifali interaktiv panel; osmon proyeksiyasi, FPS/spektr/vaqt hisob-kitoblari va virtual FTP daraxti brauzerda ishlaydi.",
+    "ku": "Panelek interaktîf a yek-rûpelî ye ku ji bo arşîva tîrêjên X û gamma ya HEASARC a NASA Goddard Space Flight Center hatiye çêkirin û serverê naxwaze; projeksiyona ezmanê, hesabên FPS/spektrum/demê û dara FTP ya xeyalî di gerokê de dixebitin.",
+    "ar": "هذه لوحة تفاعلية من صفحة واحدة لا تحتاج إلى خادم، ومخصصة لأرشيف الأشعة السينية وغاما HEASARC التابع لمركز NASA Goddard لرحلات الفضاء؛ وتعمل في المتصفح إسقاطات السماء وحسابات FPS والطيف والتوقيت وشجرة FTP افتراضية.",
+    "fa": "این یک داشبورد تعاملی تک‌صفحه‌ای و بدون نیاز به سرور برای آرشیو پرتو ایکس و گامای HEASARC در مرکز پروازهای فضایی NASA Goddard است؛ تصویرسازی آسمان، محاسبات FPS/طیف/زمان‌بندی و درخت FTP مجازی در مرورگر اجرا می‌شوند.",
+    "ur": "یہ NASA Goddard خلائی پرواز مرکز کے HEASARC ایکس رے اور گاما آرکائیو کے لیے سرور کے بغیر ایک صفحے کا انٹرایکٹو ڈیش بورڈ ہے؛ آسمان کا پروجیکشن، FPS/طیف/وقت کے حسابات اور مجازی FTP درخت براؤزر میں چلتے ہیں۔",
+    "he": "זהו לוח בקרה אינטראקטיבי בעמוד יחיד שאינו דורש שרת, עבור ארכיון קרני הרנטגן והגמא HEASARC של מרכז טיסות החלל NASA Goddard; הקרנת שמיים, חישובי FPS/ספקטרום/תזמון ועץ FTP וירטואלי פועלים בדפדפן."
+   }
+  },
+  "NasaFTPOS": {
+   "at": "2026-12-24T10:59:28.800Z"
   }
  }
 }

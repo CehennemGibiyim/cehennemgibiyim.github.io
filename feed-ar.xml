@@ -4,54 +4,68 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-ar.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-24T03:44:45.000Z</updated>
+  <updated>2026-12-24T10:57:07.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-24T03:44:45Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-24T10:57:07Z</id>
     <title>HisseBildirimSistemi حُدّث</title>
-    <updated>2026-12-24T03:44:45.000Z</updated>
+    <updated>2026-12-24T10:57:07.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>لوحة ويب ثابتة تركية داكنة السمة على طراز 'محطة التداول' تمسح جميع البورصات الأمريكية (NASDAQ وNYSE وAMEX وOTC وCBOE)، وتدرج الأسهم التي تتجاوز عتبة حركة 10–50% كإشارات، وتمرر عناوين الأخبار عبر تحليل المشاعر. بنية بلا خادم: يمسح GitHub Actions كل دقيقتين ويكتب market.json في فرع data الذي تقرأه اللوحة.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-24T03:39:41Z</id>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-24T10:50:34Z</id>
     <title>TikTok حُدّث</title>
-    <updated>2026-12-24T03:39:41.000Z</updated>
+    <updated>2026-12-24T10:50:34.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTok"/>
     <summary>لوحة تتبع الصناديق والإيرادات 'Sandık Radarı PRO' لناشري TikTok LIVE (GitHub Pages؛ صفحتا /firsat/ و/live/ الفرعيتان): رادار، حاسبة إيرادات (عملات → خصومات → صافي ليرة)، حسابات، وكالات، تتبع الصناديق/الأظرف/البوابات (عد تنازلي، QR، إضافة جماعية، نسخ احتياطي)، ماسح Actions (tiktok-live-connector)، إشعارات ntfy، حزمة Docker محلية، إدخال من الهاتف وتطبيق Electron.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-24T02:56:44Z</id>
-    <title>ArenaSag حُدّث</title>
-    <updated>2026-12-24T02:56:44.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
-    <summary>رادار وكالات TikTok LIVE 'Arena Live OS': مسح Actions كل 10 دقائق يكتب إلى GitHub Pages (البثوث، رادار الصناديق، OBS overlay)؛ منبّه Windows بتحديث تلقائي. لوحة كاملة: استوديو مباشر، CSV للحسابات/الوكالات/الإيرادات، بوت محادثة وتنبيهات، مدرب ذكاء اصطناعي (OpenAI اختياري) ووكيل محلي.</summary>
+    <id>https://github.com/CehennemGibiyim/NasaFTPWeb#guncelleme-2026-12-24T10:17:07Z</id>
+    <title>NasaFTPWeb حُدّث</title>
+    <updated>2026-12-24T10:17:07.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/NasaFTPWeb/"/>
+    <summary>هذه لوحة تفاعلية من صفحة واحدة لا تحتاج إلى خادم، ومخصصة لأرشيف الأشعة السينية وغاما HEASARC التابع لمركز NASA Goddard لرحلات الفضاء؛ وتعمل في المتصفح إسقاطات السماء وحسابات FPS والطيف والتوقيت وشجرة FTP افتراضية.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-24T02:53:58Z</id>
-    <title>AoT-PNASF حُدّث</title>
-    <updated>2026-12-24T02:53:58.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
-    <summary>مجموعة أدوات تركية وخلاصة ذكاء اصطناعي للعبة Albion Online: أسعار سوق فورية (AODP؛ EU/US/Asia، 11 موقعًا)، رسوم تاريخ الأسعار، المضاربة والمراجحة، حاسبات ربح التصنيع/التكرير/المزرعة، مكتبة البناء وصانعه، ملفات اللاعبين والنقابات، خلاصة القتلى، أرشيف المعارك، خلاصة PvP، خرائط المناطق، دعم 9 لغات، 8 سمات ودليل ذكاء اصطناعي Gemini. توجد إصدارات GitHub Pages وسطح المكتب (Electron/Tauri).</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TiniOS#guncelleme-2026-12-24T02:20:13Z</id>
+    <id>https://github.com/CehennemGibiyim/TiniOS#guncelleme-2026-12-24T09:59:16Z</id>
     <title>TiniOS حُدّث</title>
-    <updated>2026-12-24T02:20:13.000Z</updated>
+    <updated>2026-12-24T09:59:16.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TiniOS"/>
     <summary>مشروع TiniOS مبني باستخدام TypeScript ويعرض واجهة تشبه أنظمة سطح المكتب لاستكشاف الترددات والبيانات البيولوجية.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-24T01:58:35Z</id>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-24T09:56:46Z</id>
+    <title>AoT-PNASF حُدّث</title>
+    <updated>2026-12-24T09:56:46.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
+    <summary>مجموعة أدوات تركية وخلاصة ذكاء اصطناعي للعبة Albion Online: أسعار سوق فورية (AODP؛ EU/US/Asia، 11 موقعًا)، رسوم تاريخ الأسعار، المضاربة والمراجحة، حاسبات ربح التصنيع/التكرير/المزرعة، مكتبة البناء وصانعه، ملفات اللاعبين والنقابات، خلاصة القتلى، أرشيف المعارك، خلاصة PvP، خرائط المناطق، دعم 9 لغات، 8 سمات ودليل ذكاء اصطناعي Gemini. توجد إصدارات GitHub Pages وسطح المكتب (Electron/Tauri).</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-24T09:40:09Z</id>
+    <title>ArenaSag حُدّث</title>
+    <updated>2026-12-24T09:40:09.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
+    <summary>رادار وكالات TikTok LIVE 'Arena Live OS': مسح Actions كل 10 دقائق يكتب إلى GitHub Pages (البثوث، رادار الصناديق، OBS overlay)؛ منبّه Windows بتحديث تلقائي. لوحة كاملة: استوديو مباشر، CSV للحسابات/الوكالات/الإيرادات، بوت محادثة وتنبيهات، مدرب ذكاء اصطناعي (OpenAI اختياري) ووكيل محلي.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/NasaFTPOS#guncelleme-2026-12-24T09:39:34Z</id>
+    <title>NasaFTPOS حُدّث</title>
+    <updated>2026-12-24T09:39:34.000Z</updated>
+    <link href="https://github.com/CehennemGibiyim/NasaFTPOS"/>
+    <summary></summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-24T08:42:08Z</id>
     <title>ArenaSol حُدّث</title>
-    <updated>2026-12-24T01:58:35.000Z</updated>
+    <updated>2026-12-24T08:42:08.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
     <summary>رادار وكالات TikTok LIVE 'Arena Live OS': استوديو مباشر، رادار، رادار صناديق (16 علامة تبويب، QR)، مسح 123 منطقة (يتطلب مفتاحًا)، وكيل يفتح البث وينبّه (لا يجمع العملات أبدًا)، مكتبة overlays، منصّب Windows ومساعدة.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-24T00:13:33Z</id>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-24T03:58:33Z</id>
     <title>TikTokV1 حُدّث</title>
-    <updated>2026-12-24T00:13:33.000Z</updated>
+    <updated>2026-12-24T03:58:33.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
     <summary>رادار صناديق أبسط: ماسح، لوحة ثابتة، خادم محلي لـ Windows، نسبة العملات لكل شخص ومسح Actions كل 4 ساعات.</summary>
   </entry>
@@ -60,7 +74,7 @@
     <title>TreasureBox حُدّث</title>
     <updated>2026-12-23T23:13:46.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TreasureBox/"/>
-    <summary>لوحة TokTik هي لوحة ويب مبنية على HTML تعرض الصناديق الموجودة في البث المباشر.</summary>
+    <summary>هذه لوحة ويب تعرض الصناديق في البثوث المباشرة على TikTok وتوفر زر QR للوصول إلى البث؛ ويشرح README أيضًا تشغيلها محليًا أو عبر Codespaces وخزنة مشفرة لعدة حسابات.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-23T06:58:43Z</id>
@@ -201,19 +215,5 @@
     <updated>2026-10-02T17:39:58.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HastanePYD/"/>
     <summary>لوحة إدارة مستشفى ثابتة تعمل على GitHub Pages، بتوجيه hash واستخدام دون اتصال: 242 صفحة (الموظفون، المناوبات، الدوام، تدفق المرضى، الجودة السريرية، العدوى، غرفة العمليات، العناية المركزة، بنك الدم، المختبر، سلامة الأدوية، KVKK، التدقيق والتقارير). تُحفظ البيانات في المتصفح؛ تشمل أدوات تنزيل ZIP والنسخ الاحتياطي.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/PersonelPuantajSistemi#guncelleme-2026-09-20T01:41:03Z</id>
-    <title>PersonelPuantajSistemi حُدّث</title>
-    <updated>2026-09-20T01:41:03.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/PersonelPuantajSistemi/"/>
-    <summary>تطبيق تتبع المناوبات والدوام (Electron لسطح المكتب والويب؛ تركي/إنجليزي). قوائم المناوبات (بما فيها عمال النظافة)، ساعات صافية وليلية وإضافية ورسمية تلقائية، تعريفات الوحدات والأدوار، دليل موظفين بالصور، جهات اتصال الطوارئ، استيراد Excel، الإجازات والتوفر، التبادل، الشهادات، ملاحظات الأداء، القوالب، اعتماد الفترة وقفلها، سجل التدقيق، التنبيهات، المقارنات، أرشيف PDF، Excel الرواتب والنسخ الاحتياطي.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/08Analiz#guncelleme-2026-08-19T22:03:13Z</id>
-    <title>08Analiz حُدّث</title>
-    <updated>2026-08-19T22:03:13.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/08Analiz"/>
-    <summary>منصة تحليل فني وإشارات متعددة البورصات (Binance وBitget وBybit وGate.io وKraken وKuCoin وOKX): مؤشرات RSI وMACD وEMA وBollinger وATR وADX وCCI وOBV وSupertrend وVWAP، 12 إطارًا زمنيًا، لوحة إشارات، تداول تجريبي، اختبار رجعي، محفظة، مخاطر، تنبيهات وتصدير CSV/JSON. يعمل على GitHub Pages مع دخول/إدارة Supabase وIndexedDB.</summary>
   </entry>
 </feed>
