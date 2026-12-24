@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T10:59:55.267Z",
+ "generated": "2026-12-24T17:39:19.239Z",
  "user": "CehennemGibiyim",
  "hide": [
   "test",
@@ -23,7 +23,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-06T04:26:08Z",
-   "pushed_at": "2026-12-24T10:57:07Z",
+   "pushed_at": "2026-12-24T17:37:37Z",
    "homepage": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
    "site": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
    "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/HisseBildirimSistemi@main/app/icon.svg",
@@ -59,6 +59,470 @@
    }
   },
   {
+   "name": "AoT-PNASF",
+   "url": "https://github.com/CehennemGibiyim/AoT-PNASF",
+   "description": "Albion Online Tools · Powered Nexus & AI Smart Feed",
+   "readme": "Türkiye'nin #1 AI Destekli Albion Online Platformu",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 961321,
+    "JavaScript": 355937,
+    "CSS": 98214,
+    "HTML": 83328,
+    "Python": 13397,
+    "PowerShell": 2696,
+    "Shell": 937,
+    "Rust": 659
+   },
+   "topics": [
+    "ai-assistants",
+    "albion-online",
+    "albion-online-market",
+    "albion-online-tools",
+    "crafting",
+    "electron",
+    "game-tools",
+    "github-pages",
+    "killboard",
+    "pathfinding",
+    "pvp-tools",
+    "tauri",
+    "typescript",
+    "vite"
+   ],
+   "stars": 5,
+   "created_at": "2026-03-21T00:10:55Z",
+   "pushed_at": "2026-12-24T17:09:42Z",
+   "homepage": "https://cehennemgibiyim.github.io/AoT-PNASF/",
+   "site": "https://cehennemgibiyim.github.io/AoT-PNASF/",
+   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/AoT-PNASF/main/desktop/electron/build/icon.png",
+   "release": {
+    "tag": "v1.1.3",
+    "name": "AoT PNASF v1.1.3",
+    "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.3",
+    "pre": false,
+    "date": "2026-12-20T18:16:48Z",
+    "notes": "AoT PNASF v1.1.3\nHaber feed'i onarımı, CI'ın Node22'ye tam geçişi, bot dayanıklılığı ve topluluk/güvenlik dosyaları.\nYenilikler\n- Resmî haber akışı onarıldı: Steam RSS yedeği (HTTP403) + CDATA link temizliği; feed-health denetçisi sorunda kırmızı sinyal veriyor.\n- Issue/PR şablonları (hata, özellik, soru) + CONTRIBUTING, SECURITY ve CODEOFCONDUCT eklendi; topluluk profili %100.\n- Dependabot haf…",
+    "downloadsTotal": 63,
+    "assets": [
+     {
+      "name": "AoT-PNASF-1.1.3-x64-portable.exe",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.3/AoT-PNASF-1.1.3-x64-portable.exe",
+      "size": 82767174,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "7ebac9a37a19261eba037f08b312706bee63ba4a9c5a151640328d0972afc27d"
+     },
+     {
+      "name": "AoT-PNASF-1.1.3-x64-setup.exe",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.3/AoT-PNASF-1.1.3-x64-setup.exe",
+      "size": 83014648,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "1ed443ec40865a184b80b2a4bb7f082e801b92c60a302f296a3a9d82090a6afd"
+     },
+     {
+      "name": "AoT-PNASF-Windows-1.1.3.zip",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.3/AoT-PNASF-Windows-1.1.3.zip",
+      "size": 171570269,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "e052af3f9c8812baeb7250f8e57d1e9e616686767158b00eecf9c6cfed7d02f9"
+     },
+     {
+      "name": "AoT-PNASF_1.1.3_x64-setup.exe",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.3/AoT-PNASF_1.1.3_x64-setup.exe",
+      "size": 2743095,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "590ea6541c57cf9eaa200c2184303d05df50c901bbbe84ab45b5fa4462d5fc4f"
+     },
+     {
+      "name": "AoT-PNASF_1.1.3_x64_en-US.msi",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.3/AoT-PNASF_1.1.3_x64_en-US.msi",
+      "size": 3252224,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "d2539f0ae588f50f894525321ac2200bb6afbd050b113713b98664f407190bc9"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v1.1.3",
+      "date": "2026-12-20T18:16:48Z",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.3",
+      "pre": false,
+      "notes": "AoT PNASF v1.1.3\nHaber feed'i onarımı, CI'ın Node22'ye tam geçişi, bot dayanıklılığı ve topluluk/güvenlik dosyaları.\nYenilikler\n- Resmî haber akışı onarıldı: Steam RSS yedeği (HTTP403) + CDATA link temizliği; feed-health denetçisi sorunda kırmızı sinyal veriyor.\n- Issue/PR şablonları (hata, özellik, soru) + CONTRIBUTING, SECURITY ve CODEOFCONDUCT eklendi; topluluk profili %100.\n- Dependabot haf…"
+     },
+     {
+      "tag": "v1.1.2",
+      "date": "2026-12-12T09:20:22Z",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.2",
+      "pre": false,
+      "notes": "AoT PNASF v1.1.2\nPiyasa verisi, sunucu bağlantısı ve önbellek hataları düzeltildi.\nYenilikler\n- Amerika (Amerika sunucusu) seçildiğinde doğru veri adresi kullanılıyor: west.albion-online-data.com.\nDüzeltmeler\n- Aktif oyuncu sayısı artık uydurulmuyor; kaynak veri yoksa \"—\" ve açıklama gösteriliyor.\n- Altın fiyatı ve fiyat grafiği uydurulmuyor; veri yoksa alanlar boş kalıyor.\n- Servis çalışanı ya…"
+     },
+     {
+      "tag": "v1.1.1",
+      "date": "2026-11-12T10:15:24Z",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.1",
+      "pre": false,
+      "notes": "AoT PNASF v1.1.1\nMasaüstü paket adları güncelleyiciyle uyumlu hale getirildi.\nDüzeltmeler\n- Tauri paketlerindeki boşluklar dosya adlarında tireye çevriliyor; SHA256SUMS.txt ve zip içeriği yayımdaki adlarla birebir eşleşiyor.\n- Güncelleyici, indiricinin kabul etmeyeceği dosya adlarını artık seçmiyor.\n- Paket toplama sırasında aynı ada sahip iki dosya varsa sessizce üzerine yazmak yerine hata ver…"
+     },
+     {
+      "tag": "v1.1.0",
+      "date": "2026-11-12T09:42:27Z",
+      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.0",
+      "pre": false,
+      "notes": "AoT PNASF v1.1.0\nYardım/Hakkında bölümünden güncelleme denetimi ve sürüm takibi eklendi.\nYenilikler\n- Hakkında bölümüne \"Güncellemeleri denetle\" düğmesi, durum satırı ve sürüm notları alanı eklendi.\n- Web: yayımdaki version.json okunarak yeni sürüm algılanıyor; güncelleme önbelleği temizleyip sayfayı yeniliyor.\n- Masaüstü: GitHub sürümleri okunuyor, kurulum dosyası indirilip SHA-256 özeti doğru…"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [
+    "https://render.albiononline.com/v1/item/T8_2H_CLAYMORE.png"
+   ],
+   "activity": [
+    51,
+    62,
+    60,
+    61,
+    94,
+    75,
+    65,
+    60,
+    43,
+    49,
+    83,
+    81
+   ],
+   "i18n": {
+    "tr": "Albion Online oyunu için Türkçe araç seti ve yapay zekâ akışı: gerçek zamanlı pazar fiyatları (AODP; EU/US/Asia, 11 lokasyon), fiyat geçmişi grafikleri, flip ve arbitraj, üretim/rafine/çiftlik kâr hesaplayıcıları, build kütüphanesi ve yapıcı, oyuncu ve lonca profilleri, kill feed, savaş arşivi, PvP akışı, zon haritaları, 9 dil desteği, 8 tema ve Gemini yapay zekâ rehberi. GitHub Pages ve masaüstü (Electron/Tauri) sürümleri vardır.",
+    "en": "Turkish toolset and AI feed for Albion Online: real-time market prices (AODP; EU/US/Asia, 11 locations), price-history charts, flip and arbitrage, crafting/refining/farming profit calculators, build library and maker, player and guild profiles, kill feed, battle archive, PvP feed, zone maps, 9-language support, 8 themes and a Gemini AI guide. Has GitHub Pages and desktop (Electron/Tauri) versions.",
+    "ru": "Турецкий набор инструментов и ИИ-лента для Albion Online: цены рынка в реальном времени (AODP; EU/US/Asia, 11 локаций), графики истории цен, флип и арбитраж, калькуляторы прибыли крафта/переработки/фермерства, библиотека и конструктор билдов, профили игроков и гильдий, kill feed, архив боёв, PvP-лента, карты зон, поддержка 9 языков, 8 тем и ИИ-гид Gemini. Есть версии для GitHub Pages и рабочего стола (Electron/Tauri).",
+    "az": "Albion Online oyunu üçün türk alətlər dəsti və süni intellekt axını: real vaxt bazar qiymətləri (AODP; EU/US/Asia, 11 məkan), qiymət tarixçəsi qrafikləri, flip və arbitraj, istehsal/emal/ferma mənfəət kalkulyatorları, build kitabxanası və konstruktoru, oyunçu və lonca profilləri, kill feed, döyüş arxivi, PvP axını, zona xəritələri, 9 dil dəstəyi, 8 tema və Gemini süni intellekt bələdçisi. GitHub Pages və masaüstü (Electron/Tauri) versiyaları var.",
+    "kk": "Albion Online ойынына арналған түрік құралдар жиынтығы және жасанды интеллект ағыны: нақты уақыттағы нарық бағалары (AODP; EU/US/Asia, 11 орын), бағалар тарихы графиктері, флип және арбитраж, өндіріс/өңдеу/ферма пайда калькуляторлары, билд кітапханасы және конструкторы, ойыншы және гильдия профильдері, kill feed, шайқас мұрағаты, PvP ағыны, аймақ карталары, 9 тілді қолдау, 8 тақырып және Gemini жасанды интеллект нұсқаулығы. GitHub Pages және жұмыс үстелі (Electron/Tauri) нұсқалары бар.",
+    "uz": "Albion Online o'yini uchun turk asboblar to'plami va sun'iy intellekt oqimi: real vaqt bozor narxlari (AODP; EU/US/Asia, 11 manzil), narxlar tarixi grafiklari, flip va arbitraj, ishlab chiqarish/qayta ishlash/ferma foyda kalkulyatorlari, build kutubxonasi va konstruktori, o'yinchi va gildiya profillari, kill feed, jang arxivi, PvP oqimi, zona xaritasi, 9 tilli qo'llab-quvvatlash, 8 tema va Gemini sun'iy intellekt qo'llanmasi. GitHub Pages va ish stoli (Electron/Tauri) versiyalari mavjud.",
+    "ku": "Komeka amûrên tirkî û herika AI ji bo lîstika Albion Online: bihayên bazarê yên dem-rast (AODP; EU/US/Asia, 11 cih), grafîkên dîroka bihayê, flip û arbitraj, hesabkerên qezenca çêkirin/rafîne/çandiniyê, pirtûkxaneya build û çêker, profîlên lîstikvan û lonca, kill feed, arşîva şer, herika PvP, nexşeyên zonê, piştgiriya 9 zimanan, 8 tema û rêberek AI ya Gemini. Guhertoyên GitHub Pages û masaüstü (Electron/Tauri) hene.",
+    "ar": "مجموعة أدوات تركية وخلاصة ذكاء اصطناعي للعبة Albion Online: أسعار سوق فورية (AODP؛ EU/US/Asia، 11 موقعًا)، رسوم تاريخ الأسعار، المضاربة والمراجحة، حاسبات ربح التصنيع/التكرير/المزرعة، مكتبة البناء وصانعه، ملفات اللاعبين والنقابات، خلاصة القتلى، أرشيف المعارك، خلاصة PvP، خرائط المناطق، دعم 9 لغات، 8 سمات ودليل ذكاء اصطناعي Gemini. توجد إصدارات GitHub Pages وسطح المكتب (Electron/Tauri).",
+    "fa": "مجموعه ابزار ترکی و فید هوش مصنوعی برای بازی Albion Online: قیمت‌های لحظه‌ای بازار (AODP؛ EU/US/Asia، ۱۱ مکان)، نمودارهای تاریخچه قیمت، فلیپ و آربیتراژ، ماشین‌حساب‌های سود ساخت/پالایش/کشاورزی، کتابخانه و سازنده بیلد، پروفایل بازیکنان و گیلدها، فید کشته‌ها، بایگانی نبردها، فید PvP، نقشه‌های زون، پشتیبانی از ۹ زبان، ۸ تم و راهنمای هوش مصنوعی Gemini. نسخه‌های GitHub Pages و دسکتاپ (Electron/Tauri) دارد.",
+    "ur": "Albion Online گیم کے لیے ترک ٹول سیٹ اور AI فیڈ: ریئل ٹائم مارکیٹ قیمتیں (AODP؛ EU/US/Asia، 11 مقامات)، قیمت کی تاریخ کے چارٹس، فلپ اور آربیٹریج، کرافٹنگ/ریفائننگ/فارمنگ منافع کیلکولیٹرز، بلڈ لائبریری اور میکر، کھلاڑی اور گلڈ پروفائلز، کل فیڈ، جنگی آرکائیو، PvP فیڈ، زون میپس، 9 زبانوں کی سپورٹ، 8 تھیمز اور Gemini AI گائیڈ۔ GitHub Pages اور ڈیسک ٹاپ (Electron/Tauri) ورژنز موجود ہیں۔",
+    "he": "ערכת כלים טורקית ופיד בינה מלאכותית למשחק Albion Online: מחירי שוק בזמן אמת (AODP; EU/US/Asia, 11 מיקומים), גרפי היסטוריית מחירים, פליפ וארביטראז', מחשבוני רווח ליצירה/זיקוק/חקלאות, ספריית בילדים ובונה, פרופילי שחקנים וגילדות, פיד הריגות, ארכיון קרבות, פיד PvP, מפות אזורים, תמיכה ב-9 שפות, 8 ערכות נושא ומדריך בינה מלאכותית Gemini. קיימות גרסאות GitHub Pages ושולחן עבודה (Electron/Tauri)."
+   }
+  },
+  {
+   "name": "ArenaSag",
+   "url": "https://github.com/CehennemGibiyim/ArenaSag",
+   "description": "",
+   "readme": "TikTok LIVE ajansları için sürekli çalışan radar, canlı yayın ağı ve Windows bildirim uygulaması.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 708261,
+    "JavaScript": 300632,
+    "HTML": 102175,
+    "CSS": 32014,
+    "PowerShell": 7885,
+    "NSIS": 4027,
+    "Batchfile": 1668
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-18T18:48:43Z",
+   "pushed_at": "2026-12-24T16:59:00Z",
+   "homepage": "",
+   "site": "https://cehennemgibiyim.github.io/ArenaSag/",
+   "icon": "",
+   "release": {
+    "tag": "v1.4.0",
+    "name": "Arena Radar v1.4.0",
+    "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
+    "pre": false,
+    "date": "2026-11-18T22:31:38Z",
+    "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…",
+    "downloadsTotal": 13,
+    "assets": [
+     {
+      "name": "Arena-Live-OS-windows.zip",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/Arena-Live-OS-windows.zip",
+      "size": 4222473,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "53d8a6c921b4ff639d0ace677dea60325a2a6c7fd680ecc456d299ce6e6d13fc"
+     },
+     {
+      "name": "ArenaRadar-Setup-1.4.0.exe",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup-1.4.0.exe",
+      "size": 24415325,
+      "downloads": 2,
+      "os": "windows",
+      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
+     },
+     {
+      "name": "ArenaRadar-windows.zip",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-windows.zip",
+      "size": 36393139,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "983e91c817a5697cbe6157ad4e9446d67e26f7c50e99712a1ef51390debab196"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v1.4.0",
+      "date": "2026-11-18T22:31:38Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
+      "pre": false,
+      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…"
+     },
+     {
+      "tag": "v1.3.0",
+      "date": "2026-11-18T21:45:16Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.3.0",
+      "pre": false,
+      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [
+    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/panel.png",
+    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/yayinlar.png",
+    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/sandik.png"
+   ],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    40,
+    4,
+    0,
+    0,
+    0,
+    0
+   ],
+   "i18n": {
+    "tr": "TikTok LIVE ajans radarı 'Arena Live OS': 10 dakikada bir Actions taraması GitHub Pages'e (yayınlar, sandık radarı, OBS overlay) yazar; otomatik güncellemeli Windows bildirici. Tam panel: canlı stüdyo, hesap/ajans/gelir CSV, sohbet botu ve uyarılar, yapay zekâ koçu (isteğe bağlı OpenAI) ve yerel ajan.",
+    "en": "TikTok LIVE agency radar 'Arena Live OS': an Actions scan every 10 minutes writes to GitHub Pages (streams, loot box radar, OBS overlay); Windows notifier with auto-update. Full panel: live studio, accounts/agencies/income CSV, chat bot and alerts, AI coach (optional OpenAI) and a local agent.",
+    "ru": "Радар агентств TikTok LIVE «Arena Live OS»: сканирование Actions каждые 10 минут записывает данные на GitHub Pages (трансляции, радар сундуков, OBS overlay); уведомления для Windows с автообновлением. Полная панель: живая студия, CSV аккаунтов/агентств/дохода, чат-бот и оповещения, ИИ-тренер (опционально OpenAI) и локальный агент.",
+    "az": "TikTok LIVE agentlik radarı 'Arena Live OS': 10 dəqiqədən bir Actions skanı GitHub Pages-ə (yayımlar, sandıq radarı, OBS overlay) yazır; avtomatik yeniləməli Windows bildiricisi. Tam panel: canlı studiya, hesab/agentlik/gəlir CSV, çat botu və xəbərdarlıqlar, süni intellekt məşqçisi (isteğe bağlı OpenAI) və yerli agent.",
+    "kk": "TikTok LIVE агенттік радар «Arena Live OS»: 10 минут сайын Actions сканері GitHub Pages-ке (трансляциялар, сандық радар, OBS overlay) жазады; автожаңартылатын Windows хабарландыруы. Толық панель: тікелей студия, шот/агенттік/кіріс CSV, чат-бот және ескертулер, жасанды интеллект жаттықтырушысы (міндетті емес OpenAI) және жергілікті агент.",
+    "uz": "TikTok LIVE agentlik radari «Arena Live OS»: har 10 daqiqada Actions skaneri GitHub Pages'ga (jonli efirlar, sandiq radari, OBS overlay) yozadi; avtomatik yangilanadigan Windows bildirishnomasi. To'liq panel: jonli studiya, hisob/agentlik/daromad CSV, chat bot va ogohlantirishlar, sun'iy intellekt murabbiyi (ixtiyoriy OpenAI) va lokal agent.",
+    "ku": "Radara ajansa TikTok LIVE 'Arena Live OS': skaneke Actions her 10 deqîqan li GitHub Pages dinivîse (weşan, radara sandiqê, OBS overlay); agahdarkera Windows bi nûkirina otomatîk. Panela tam: stûdyoya zindî, CSV ya hesab/ajans/dahatê, botê sohbetê û hişyarî, rahênerê AI (OpenAI ya bijartî) û ajanekî herêmî.",
+    "ar": "رادار وكالات TikTok LIVE 'Arena Live OS': مسح Actions كل 10 دقائق يكتب إلى GitHub Pages (البثوث، رادار الصناديق، OBS overlay)؛ منبّه Windows بتحديث تلقائي. لوحة كاملة: استوديو مباشر، CSV للحسابات/الوكالات/الإيرادات، بوت محادثة وتنبيهات، مدرب ذكاء اصطناعي (OpenAI اختياري) ووكيل محلي.",
+    "fa": "رادار آژانس‌های TikTok LIVE «Arena Live OS»: اسکن Actions هر ۱۰ دقیقه در GitHub Pages می‌نویسد (پخش‌ها، رادار صندوق، OBS overlay)؛ اعلان‌گر Windows با به‌روزرسانی خودکار. پنل کامل: استودیوی زنده، CSV حساب‌ها/آژانس‌ها/درآمد، ربات چت و هشدارها، مربی هوش مصنوعی (OpenAI اختیاری) و عامل محلی.",
+    "ur": "TikTok LIVE ایجنسی ریڈار 'Arena Live OS': ہر 10 منٹ میں Actions اسکین GitHub Pages پر لکھتا ہے (اسٹریمز، صندوق ریڈار، OBS overlay)؛ خودکار اپ ڈیٹ کے ساتھ Windows نوٹیفائر۔ مکمل پینل: لائیو اسٹوڈیو، اکاؤنٹس/ایجنسیاں/آمدنی CSV، چیٹ بوٹ اور الرٹس، AI کوچ (اختیاری OpenAI) اور مقامی ایجنٹ۔",
+    "he": "רדאר סוכנויות TikTok LIVE 'Arena Live OS': סריקת Actions כל 10 דקות כותבת ל-GitHub Pages (שידורים, רדאר תיבות, OBS overlay); מתריע Windows עם עדכון אוטומטי. פאנל מלא: אולפן חי, CSV של חשבונות/סוכנויות/הכנסות, בוט צ'אט והתראות, מאמן בינה מלאכותית (OpenAI אופציונלי) וסוכן מקומי."
+   }
+  },
+  {
+   "name": "ArenaSol",
+   "url": "https://github.com/CehennemGibiyim/ArenaSol",
+   "description": "",
+   "readme": "TikTok LIVE ajansları için uçtan uca işletim paneli: canlı stüdyo, sandık radarı, otomatik keşif, overlay kütüphanesi ve Windows kurulum paketi.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 607672,
+    "JavaScript": 60859,
+    "PowerShell": 6688,
+    "CSS": 6480,
+    "Batchfile": 5708,
+    "NSIS": 3985
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-18T19:13:49Z",
+   "pushed_at": "2026-12-24T15:58:28Z",
+   "homepage": "",
+   "site": "https://cehennemgibiyim.github.io/ArenaSol/",
+   "icon": "data:image/svg+xml,<svg xmlns=",
+   "release": {
+    "tag": "windows-v10",
+    "name": "Arena Live OS — Windows v10",
+    "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10",
+    "pre": false,
+    "date": "2026-11-27T19:47:45Z",
+    "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…",
+    "downloadsTotal": 21,
+    "assets": [
+     {
+      "name": "Arena-Live-OS-1.2.0-windows.zip",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/download/windows-v10/Arena-Live-OS-1.2.0-windows.zip",
+      "size": 172417314,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "4981ef86faa41190b74fce2344a80856a9cdd46702e7a2cb6783e12bc7858757"
+     },
+     {
+      "name": "ArenaLiveOS-Setup-1.2.0.exe",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/download/windows-v10/ArenaLiveOS-Setup-1.2.0.exe",
+      "size": 105143778,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "56fe905e42265bbc60c2b398eb4f9b84ee0cd7368eae30a1cf591fb6bbb0e531"
+     }
+    ],
+    "history": [
+     {
+      "tag": "windows-v10",
+      "date": "2026-11-27T19:47:45Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     },
+     {
+      "tag": "windows-v9",
+      "date": "2026-11-22T23:20:59Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v9",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     },
+     {
+      "tag": "windows-v8",
+      "date": "2026-11-19T23:01:18Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v8",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     },
+     {
+      "tag": "windows-v7",
+      "date": "2026-11-19T22:40:54Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v7",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     },
+     {
+      "tag": "windows-v6",
+      "date": "2026-11-19T03:44:10Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v6",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    31,
+    25,
+    14,
+    15,
+    22,
+    20
+   ],
+   "i18n": {
+    "tr": "TikTok LIVE ajans radarı 'Arena Live OS': canlı stüdyo, radar, sandık radarı (16 sekme, QR), 123 bölge taraması (anahtar gerekir), yayın açıp bildiren ajan (jeton toplamaz), overlay kütüphanesi, Windows kurulumu ve yardım.",
+    "en": "TikTok LIVE agency radar 'Arena Live OS': live studio, radar, loot box radar (16 tabs, QR), 123-region scan (needs a key), an agent that opens the stream and notifies (never collects coins), overlay library, Windows installer and help.",
+    "ru": "Радар агентств TikTok LIVE «Arena Live OS»: живая студия, радар, радар сундуков (16 вкладок, QR), сканирование 123 регионов (нужен ключ), агент, открывающий трансляцию и уведомляющий (монеты не собирает), библиотека оверлеев, установщик для Windows и справка.",
+    "az": "TikTok LIVE agentlik radarı 'Arena Live OS': canlı studiya, radar, sandıq radarı (16 sekme, QR), 123 region skanı (açar lazımdır), yayımı açıb xəbərdar edən agent (jeton toplamır), overlay kitabxanası, Windows quraşdırıcısı və kömək.",
+    "kk": "TikTok LIVE агенттік радар «Arena Live OS»: тікелей студия, радар, сандық радар (16 қойынды, QR), 123 өңір сканері (кілт қажет), трансляцияны ашып хабарлайтын агент (монета жинамайды), оверлей кітапханасы, Windows орнатушысы және көмек.",
+    "uz": "TikTok LIVE agentlik radari «Arena Live OS»: jonli studiya, radar, sandiq radari (16 tab, QR), 123 mintaqa skaneri (kalit kerak), efirni ochib xabar beradigan agent (tanga yig'maydi), overlay kutubxonasi, Windows o'rnatuvchisi va yordam.",
+    "ku": "Radara ajansa TikTok LIVE 'Arena Live OS': stûdyoya zindî, radar, radara sandiqê (16 tab, QR), skana 123 herêmî (kilît lazim e), ajanê weşanê vedike û agahdar dike (coin nagire), pirtûkxaneya overlay, sazkerê Windows û alîkarî.",
+    "ar": "رادار وكالات TikTok LIVE 'Arena Live OS': استوديو مباشر، رادار، رادار صناديق (16 علامة تبويب، QR)، مسح 123 منطقة (يتطلب مفتاحًا)، وكيل يفتح البث وينبّه (لا يجمع العملات أبدًا)، مكتبة overlays، منصّب Windows ومساعدة.",
+    "fa": "رادار آژانس‌های TikTok LIVE «Arena Live OS»: استودیوی زنده، رادار، رادار صندوق (۱۶ زبانه، QR)، اسکن ۱۲۳ منطقه (نیازمند کلید)، عاملی که پخش را باز می‌کند و اطلاع می‌دهد (هرگز سکه جمع نمی‌کند)، کتابخانه overlay، نصب‌کننده Windows و راهنما.",
+    "ur": "TikTok LIVE ایجنسی ریڈار 'Arena Live OS': لائیو اسٹوڈیو، ریڈار، صندوق ریڈار (16 ٹیبز، QR)، 123 علاقوں کا اسکین (کلید چاہیے)، اسٹریم کھولنے اور اطلاع دینے والا ایجنٹ (سکے کبھی نہیں جمع کرتا)، overlay لائبریری، Windows انسٹالر اور مدد۔",
+    "he": "רדאר סוכנויות TikTok LIVE 'Arena Live OS': אולפן חי, רדאר, רדאר תיבות (16 לשוניות, QR), סריקת 123 אזורים (נדרש מפתח), סוכן שפותח את השידור ומתריע (לעולם לא אוסף מטבעות), ספריית overlay, מתקין Windows ועזרה."
+   }
+  },
+  {
+   "name": "NasaFTPOS",
+   "url": "https://github.com/CehennemGibiyim/NasaFTPOS",
+   "description": "NasaFTPOS",
+   "readme": "NasaFTPOS, NASA HEASARC FTP arşivini tarayıcıda gezen; FITS dosyalarını inceleyen, düzenleyen ve seçili NASA araçlarını yerel olarak çalıştıran statik bir masaüstü…",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 548981,
+    "HTML": 297154,
+    "Python": 100275,
+    "C": 7129,
+    "Shell": 7122,
+    "JavaScript": 2342,
+    "CSS": 2321,
+    "Forth": 909
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-24T09:36:25Z",
+   "pushed_at": "2026-12-24T15:51:02Z",
+   "homepage": "https://cehennemgibiyim.github.io/NasaFTPOS",
+   "site": "https://cehennemgibiyim.github.io/NasaFTPOS",
+   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/NasaFTPOS@main/public/favicon.svg",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7
+   ]
+  },
+  {
+   "name": "TikTokV1",
+   "url": "https://github.com/CehennemGibiyim/TikTokV1",
+   "description": "",
+   "readme": "TikTok LIVE'da düşen sandık / zarf / portal kutularını yakalar, filtreler ve geri sayımla listeler. Üç parça:",
+   "language": "JavaScript",
+   "langs": {
+    "JavaScript": 22324,
+    "CSS": 1796,
+    "HTML": 1237,
+    "Batchfile": 278
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-16T23:05:38Z",
+   "pushed_at": "2026-12-24T15:09:40Z",
+   "homepage": "",
+   "site": "https://cehennemgibiyim.github.io/TikTokV1/",
+   "icon": "",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    397,
+    478,
+    423,
+    243,
+    502,
+    315
+   ],
+   "i18n": {
+    "tr": "Daha sade sandık radarı: tarayıcı, statik panel, Windows yerel sunucusu, jeton/kişi oranı ve 4 saatte bir Actions taraması.",
+    "en": "A simpler loot box radar: scanner, static panel, Windows local server, coin-per-person ratio and an Actions scan every 4 hours.",
+    "ru": "Упрощённый радар сундуков: сканер, статическая панель, локальный сервер для Windows, соотношение монет на человека и сканирование Actions каждые 4 часа.",
+    "az": "Daha sadə sandıq radarı: skaner, statik panel, Windows yerli serveri, jeton/şəxs nisbəti və 4 saatda bir Actions skanı.",
+    "kk": "Ықшамдалған сандық радар: сканер, статикалық панель, Windows жергілікті сервері, адам басына монета қатынасы және 4 сағат сайын Actions сканері.",
+    "uz": "Soddalashtirilgan sandiq radari: skaner, statik panel, Windows lokal serveri, kishi boshiga tanga nisbati va har 4 soatda Actions skaneri.",
+    "ku": "Radara sandiqê ya sade: skaner, panela statîk, serverê herêmî yê Windows, rêjeya coin/kes û skaneke Actions her 4 saetan.",
+    "ar": "رادار صناديق أبسط: ماسح، لوحة ثابتة، خادم محلي لـ Windows، نسبة العملات لكل شخص ومسح Actions كل 4 ساعات.",
+    "fa": "رادار صندوق ساده‌تر: اسکنر، پنل ثابت، سرور محلی Windows، نسبت سکه به نفر و اسکن Actions هر ۴ ساعت.",
+    "ur": "آسان صندوق ریڈار: اسکینر، اسٹیٹک پینل، Windows مقامی سرور، فی شخص سکے کا تناسب اور ہر 4 گھنٹے میں Actions اسکین۔",
+    "he": "רדאר תיבות פשוט יותר: סורק, פאנל סטטי, שרת מקומי ל-Windows, יחס מטבעות לאדם וסריקת Actions כל 4 שעות."
+   }
+  },
+  {
    "name": "TikTok",
    "url": "https://github.com/CehennemGibiyim/TikTok",
    "description": "cehennemgibiyim.github.io/TikTok",
@@ -74,7 +538,7 @@
    "topics": [],
    "stars": 1,
    "created_at": "2026-02-14T20:53:52Z",
-   "pushed_at": "2026-12-24T10:50:34Z",
+   "pushed_at": "2026-12-24T14:51:34Z",
    "homepage": "https://cehennemgibiyim.github.io/TikTok",
    "site": "https://cehennemgibiyim.github.io/TikTok",
    "icon": "",
@@ -127,7 +591,7 @@
     590,
     599,
     730,
-    742
+    789
    ],
    "i18n": {
     "tr": "TikTok LIVE yayıncıları için sandık ve gelir takip paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ ve /live/ alt sayfaları): radar, gelir hesaplayıcı (jeton → kesinti → net TL), hesaplar, ajanslar, sandık/zarf/portal takibi (geri sayım, QR, toplu ekleme, yedekleme), Actions tarayıcı (tiktok-live-connector), ntfy bildirimleri, yerel Docker yığını, telefon girişi ve Electron uygulaması.",
@@ -245,469 +709,6 @@
     "fa": "پروژه TiniOS با TypeScript ساخته شده و رابطی شبیه دسکتاپ برای کاوش در فرکانس‌ها و داده‌های زیستی ارائه می‌دهد.",
     "ur": "TiniOS ایک TypeScript پروجیکٹ ہے جس میں حیاتیاتی فریکوئنسیوں اور ڈیٹا کو دریافت کرنے کے لیے ڈیسک ٹاپ جیسا انٹرفیس شامل ہے۔",
     "he": "פרויקט TiniOS נבנה ב-TypeScript ומציע ממשק בסגנון שולחני לחקר תדרים ומידע ביולוגי."
-   }
-  },
-  {
-   "name": "AoT-PNASF",
-   "url": "https://github.com/CehennemGibiyim/AoT-PNASF",
-   "description": "Albion Online Tools · Powered Nexus & AI Smart Feed",
-   "readme": "Türkiye'nin #1 AI Destekli Albion Online Platformu",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 961321,
-    "JavaScript": 355937,
-    "CSS": 98214,
-    "HTML": 83328,
-    "Python": 13397,
-    "PowerShell": 2696,
-    "Shell": 937,
-    "Rust": 659
-   },
-   "topics": [
-    "ai-assistants",
-    "albion-online",
-    "albion-online-market",
-    "albion-online-tools",
-    "crafting",
-    "electron",
-    "game-tools",
-    "github-pages",
-    "killboard",
-    "pathfinding",
-    "pvp-tools",
-    "tauri",
-    "typescript",
-    "vite"
-   ],
-   "stars": 5,
-   "created_at": "2026-03-21T00:10:55Z",
-   "pushed_at": "2026-12-24T09:56:46Z",
-   "homepage": "https://cehennemgibiyim.github.io/AoT-PNASF/",
-   "site": "https://cehennemgibiyim.github.io/AoT-PNASF/",
-   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/AoT-PNASF/main/desktop/electron/build/icon.png",
-   "release": {
-    "tag": "v1.1.3",
-    "name": "AoT PNASF v1.1.3",
-    "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.3",
-    "pre": false,
-    "date": "2026-12-20T18:16:48Z",
-    "notes": "AoT PNASF v1.1.3\nHaber feed'i onarımı, CI'ın Node22'ye tam geçişi, bot dayanıklılığı ve topluluk/güvenlik dosyaları.\nYenilikler\n- Resmî haber akışı onarıldı: Steam RSS yedeği (HTTP403) + CDATA link temizliği; feed-health denetçisi sorunda kırmızı sinyal veriyor.\n- Issue/PR şablonları (hata, özellik, soru) + CONTRIBUTING, SECURITY ve CODEOFCONDUCT eklendi; topluluk profili %100.\n- Dependabot haf…",
-    "downloadsTotal": 63,
-    "assets": [
-     {
-      "name": "AoT-PNASF-1.1.3-x64-portable.exe",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.3/AoT-PNASF-1.1.3-x64-portable.exe",
-      "size": 82767174,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "7ebac9a37a19261eba037f08b312706bee63ba4a9c5a151640328d0972afc27d"
-     },
-     {
-      "name": "AoT-PNASF-1.1.3-x64-setup.exe",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.3/AoT-PNASF-1.1.3-x64-setup.exe",
-      "size": 83014648,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "1ed443ec40865a184b80b2a4bb7f082e801b92c60a302f296a3a9d82090a6afd"
-     },
-     {
-      "name": "AoT-PNASF-Windows-1.1.3.zip",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.3/AoT-PNASF-Windows-1.1.3.zip",
-      "size": 171570269,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "e052af3f9c8812baeb7250f8e57d1e9e616686767158b00eecf9c6cfed7d02f9"
-     },
-     {
-      "name": "AoT-PNASF_1.1.3_x64-setup.exe",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.3/AoT-PNASF_1.1.3_x64-setup.exe",
-      "size": 2743095,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "590ea6541c57cf9eaa200c2184303d05df50c901bbbe84ab45b5fa4462d5fc4f"
-     },
-     {
-      "name": "AoT-PNASF_1.1.3_x64_en-US.msi",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/download/v1.1.3/AoT-PNASF_1.1.3_x64_en-US.msi",
-      "size": 3252224,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "d2539f0ae588f50f894525321ac2200bb6afbd050b113713b98664f407190bc9"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v1.1.3",
-      "date": "2026-12-20T18:16:48Z",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.3",
-      "pre": false,
-      "notes": "AoT PNASF v1.1.3\nHaber feed'i onarımı, CI'ın Node22'ye tam geçişi, bot dayanıklılığı ve topluluk/güvenlik dosyaları.\nYenilikler\n- Resmî haber akışı onarıldı: Steam RSS yedeği (HTTP403) + CDATA link temizliği; feed-health denetçisi sorunda kırmızı sinyal veriyor.\n- Issue/PR şablonları (hata, özellik, soru) + CONTRIBUTING, SECURITY ve CODEOFCONDUCT eklendi; topluluk profili %100.\n- Dependabot haf…"
-     },
-     {
-      "tag": "v1.1.2",
-      "date": "2026-12-12T09:20:22Z",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.2",
-      "pre": false,
-      "notes": "AoT PNASF v1.1.2\nPiyasa verisi, sunucu bağlantısı ve önbellek hataları düzeltildi.\nYenilikler\n- Amerika (Amerika sunucusu) seçildiğinde doğru veri adresi kullanılıyor: west.albion-online-data.com.\nDüzeltmeler\n- Aktif oyuncu sayısı artık uydurulmuyor; kaynak veri yoksa \"—\" ve açıklama gösteriliyor.\n- Altın fiyatı ve fiyat grafiği uydurulmuyor; veri yoksa alanlar boş kalıyor.\n- Servis çalışanı ya…"
-     },
-     {
-      "tag": "v1.1.1",
-      "date": "2026-11-12T10:15:24Z",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.1",
-      "pre": false,
-      "notes": "AoT PNASF v1.1.1\nMasaüstü paket adları güncelleyiciyle uyumlu hale getirildi.\nDüzeltmeler\n- Tauri paketlerindeki boşluklar dosya adlarında tireye çevriliyor; SHA256SUMS.txt ve zip içeriği yayımdaki adlarla birebir eşleşiyor.\n- Güncelleyici, indiricinin kabul etmeyeceği dosya adlarını artık seçmiyor.\n- Paket toplama sırasında aynı ada sahip iki dosya varsa sessizce üzerine yazmak yerine hata ver…"
-     },
-     {
-      "tag": "v1.1.0",
-      "date": "2026-11-12T09:42:27Z",
-      "url": "https://github.com/CehennemGibiyim/AoT-PNASF/releases/tag/v1.1.0",
-      "pre": false,
-      "notes": "AoT PNASF v1.1.0\nYardım/Hakkında bölümünden güncelleme denetimi ve sürüm takibi eklendi.\nYenilikler\n- Hakkında bölümüne \"Güncellemeleri denetle\" düğmesi, durum satırı ve sürüm notları alanı eklendi.\n- Web: yayımdaki version.json okunarak yeni sürüm algılanıyor; güncelleme önbelleği temizleyip sayfayı yeniliyor.\n- Masaüstü: GitHub sürümleri okunuyor, kurulum dosyası indirilip SHA-256 özeti doğru…"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [
-    "https://render.albiononline.com/v1/item/T8_2H_CLAYMORE.png"
-   ],
-   "activity": [
-    51,
-    62,
-    60,
-    61,
-    94,
-    75,
-    65,
-    60,
-    43,
-    49,
-    83,
-    77
-   ],
-   "i18n": {
-    "tr": "Albion Online oyunu için Türkçe araç seti ve yapay zekâ akışı: gerçek zamanlı pazar fiyatları (AODP; EU/US/Asia, 11 lokasyon), fiyat geçmişi grafikleri, flip ve arbitraj, üretim/rafine/çiftlik kâr hesaplayıcıları, build kütüphanesi ve yapıcı, oyuncu ve lonca profilleri, kill feed, savaş arşivi, PvP akışı, zon haritaları, 9 dil desteği, 8 tema ve Gemini yapay zekâ rehberi. GitHub Pages ve masaüstü (Electron/Tauri) sürümleri vardır.",
-    "en": "Turkish toolset and AI feed for Albion Online: real-time market prices (AODP; EU/US/Asia, 11 locations), price-history charts, flip and arbitrage, crafting/refining/farming profit calculators, build library and maker, player and guild profiles, kill feed, battle archive, PvP feed, zone maps, 9-language support, 8 themes and a Gemini AI guide. Has GitHub Pages and desktop (Electron/Tauri) versions.",
-    "ru": "Турецкий набор инструментов и ИИ-лента для Albion Online: цены рынка в реальном времени (AODP; EU/US/Asia, 11 локаций), графики истории цен, флип и арбитраж, калькуляторы прибыли крафта/переработки/фермерства, библиотека и конструктор билдов, профили игроков и гильдий, kill feed, архив боёв, PvP-лента, карты зон, поддержка 9 языков, 8 тем и ИИ-гид Gemini. Есть версии для GitHub Pages и рабочего стола (Electron/Tauri).",
-    "az": "Albion Online oyunu üçün türk alətlər dəsti və süni intellekt axını: real vaxt bazar qiymətləri (AODP; EU/US/Asia, 11 məkan), qiymət tarixçəsi qrafikləri, flip və arbitraj, istehsal/emal/ferma mənfəət kalkulyatorları, build kitabxanası və konstruktoru, oyunçu və lonca profilləri, kill feed, döyüş arxivi, PvP axını, zona xəritələri, 9 dil dəstəyi, 8 tema və Gemini süni intellekt bələdçisi. GitHub Pages və masaüstü (Electron/Tauri) versiyaları var.",
-    "kk": "Albion Online ойынына арналған түрік құралдар жиынтығы және жасанды интеллект ағыны: нақты уақыттағы нарық бағалары (AODP; EU/US/Asia, 11 орын), бағалар тарихы графиктері, флип және арбитраж, өндіріс/өңдеу/ферма пайда калькуляторлары, билд кітапханасы және конструкторы, ойыншы және гильдия профильдері, kill feed, шайқас мұрағаты, PvP ағыны, аймақ карталары, 9 тілді қолдау, 8 тақырып және Gemini жасанды интеллект нұсқаулығы. GitHub Pages және жұмыс үстелі (Electron/Tauri) нұсқалары бар.",
-    "uz": "Albion Online o'yini uchun turk asboblar to'plami va sun'iy intellekt oqimi: real vaqt bozor narxlari (AODP; EU/US/Asia, 11 manzil), narxlar tarixi grafiklari, flip va arbitraj, ishlab chiqarish/qayta ishlash/ferma foyda kalkulyatorlari, build kutubxonasi va konstruktori, o'yinchi va gildiya profillari, kill feed, jang arxivi, PvP oqimi, zona xaritasi, 9 tilli qo'llab-quvvatlash, 8 tema va Gemini sun'iy intellekt qo'llanmasi. GitHub Pages va ish stoli (Electron/Tauri) versiyalari mavjud.",
-    "ku": "Komeka amûrên tirkî û herika AI ji bo lîstika Albion Online: bihayên bazarê yên dem-rast (AODP; EU/US/Asia, 11 cih), grafîkên dîroka bihayê, flip û arbitraj, hesabkerên qezenca çêkirin/rafîne/çandiniyê, pirtûkxaneya build û çêker, profîlên lîstikvan û lonca, kill feed, arşîva şer, herika PvP, nexşeyên zonê, piştgiriya 9 zimanan, 8 tema û rêberek AI ya Gemini. Guhertoyên GitHub Pages û masaüstü (Electron/Tauri) hene.",
-    "ar": "مجموعة أدوات تركية وخلاصة ذكاء اصطناعي للعبة Albion Online: أسعار سوق فورية (AODP؛ EU/US/Asia، 11 موقعًا)، رسوم تاريخ الأسعار، المضاربة والمراجحة، حاسبات ربح التصنيع/التكرير/المزرعة، مكتبة البناء وصانعه، ملفات اللاعبين والنقابات، خلاصة القتلى، أرشيف المعارك، خلاصة PvP، خرائط المناطق، دعم 9 لغات، 8 سمات ودليل ذكاء اصطناعي Gemini. توجد إصدارات GitHub Pages وسطح المكتب (Electron/Tauri).",
-    "fa": "مجموعه ابزار ترکی و فید هوش مصنوعی برای بازی Albion Online: قیمت‌های لحظه‌ای بازار (AODP؛ EU/US/Asia، ۱۱ مکان)، نمودارهای تاریخچه قیمت، فلیپ و آربیتراژ، ماشین‌حساب‌های سود ساخت/پالایش/کشاورزی، کتابخانه و سازنده بیلد، پروفایل بازیکنان و گیلدها، فید کشته‌ها، بایگانی نبردها، فید PvP، نقشه‌های زون، پشتیبانی از ۹ زبان، ۸ تم و راهنمای هوش مصنوعی Gemini. نسخه‌های GitHub Pages و دسکتاپ (Electron/Tauri) دارد.",
-    "ur": "Albion Online گیم کے لیے ترک ٹول سیٹ اور AI فیڈ: ریئل ٹائم مارکیٹ قیمتیں (AODP؛ EU/US/Asia، 11 مقامات)، قیمت کی تاریخ کے چارٹس، فلپ اور آربیٹریج، کرافٹنگ/ریفائننگ/فارمنگ منافع کیلکولیٹرز، بلڈ لائبریری اور میکر، کھلاڑی اور گلڈ پروفائلز، کل فیڈ، جنگی آرکائیو، PvP فیڈ، زون میپس، 9 زبانوں کی سپورٹ، 8 تھیمز اور Gemini AI گائیڈ۔ GitHub Pages اور ڈیسک ٹاپ (Electron/Tauri) ورژنز موجود ہیں۔",
-    "he": "ערכת כלים טורקית ופיד בינה מלאכותית למשחק Albion Online: מחירי שוק בזמן אמת (AODP; EU/US/Asia, 11 מיקומים), גרפי היסטוריית מחירים, פליפ וארביטראז', מחשבוני רווח ליצירה/זיקוק/חקלאות, ספריית בילדים ובונה, פרופילי שחקנים וגילדות, פיד הריגות, ארכיון קרבות, פיד PvP, מפות אזורים, תמיכה ב-9 שפות, 8 ערכות נושא ומדריך בינה מלאכותית Gemini. קיימות גרסאות GitHub Pages ושולחן עבודה (Electron/Tauri)."
-   }
-  },
-  {
-   "name": "ArenaSag",
-   "url": "https://github.com/CehennemGibiyim/ArenaSag",
-   "description": "",
-   "readme": "TikTok LIVE ajansları için sürekli çalışan radar, canlı yayın ağı ve Windows bildirim uygulaması.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 708261,
-    "JavaScript": 300632,
-    "HTML": 102175,
-    "CSS": 32014,
-    "PowerShell": 7885,
-    "NSIS": 4027,
-    "Batchfile": 1668
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-18T18:48:43Z",
-   "pushed_at": "2026-12-24T09:40:09Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/ArenaSag/",
-   "icon": "",
-   "release": {
-    "tag": "v1.4.0",
-    "name": "Arena Radar v1.4.0",
-    "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
-    "pre": false,
-    "date": "2026-11-18T22:31:38Z",
-    "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…",
-    "downloadsTotal": 13,
-    "assets": [
-     {
-      "name": "Arena-Live-OS-windows.zip",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/Arena-Live-OS-windows.zip",
-      "size": 4222473,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "53d8a6c921b4ff639d0ace677dea60325a2a6c7fd680ecc456d299ce6e6d13fc"
-     },
-     {
-      "name": "ArenaRadar-Setup-1.4.0.exe",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-Setup-1.4.0.exe",
-      "size": 24415325,
-      "downloads": 2,
-      "os": "windows",
-      "sha256": "f4cb1168e05872dd206205845cb90eeb6ce8fd69a587c171119775d9c63a98e4"
-     },
-     {
-      "name": "ArenaRadar-windows.zip",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/download/v1.4.0/ArenaRadar-windows.zip",
-      "size": 36393139,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "983e91c817a5697cbe6157ad4e9446d67e26f7c50e99712a1ef51390debab196"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v1.4.0",
-      "date": "2026-11-18T22:31:38Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.4.0",
-      "pre": false,
-      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/compare/v1.3.0...v1.4.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/c…"
-     },
-     {
-      "tag": "v1.3.0",
-      "date": "2026-11-18T21:45:16Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSag/releases/tag/v1.3.0",
-      "pre": false,
-      "notes": "Full Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0\nFull Changelog: https://github.com/CehennemGibiyim/ArenaSag/commits/v1.3.0"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [
-    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/panel.png",
-    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/yayinlar.png",
-    "https://raw.githubusercontent.com/CehennemGibiyim/ArenaSag/main/docs/images/sandik.png"
-   ],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    40,
-    4,
-    0,
-    0,
-    0,
-    0
-   ],
-   "i18n": {
-    "tr": "TikTok LIVE ajans radarı 'Arena Live OS': 10 dakikada bir Actions taraması GitHub Pages'e (yayınlar, sandık radarı, OBS overlay) yazar; otomatik güncellemeli Windows bildirici. Tam panel: canlı stüdyo, hesap/ajans/gelir CSV, sohbet botu ve uyarılar, yapay zekâ koçu (isteğe bağlı OpenAI) ve yerel ajan.",
-    "en": "TikTok LIVE agency radar 'Arena Live OS': an Actions scan every 10 minutes writes to GitHub Pages (streams, loot box radar, OBS overlay); Windows notifier with auto-update. Full panel: live studio, accounts/agencies/income CSV, chat bot and alerts, AI coach (optional OpenAI) and a local agent.",
-    "ru": "Радар агентств TikTok LIVE «Arena Live OS»: сканирование Actions каждые 10 минут записывает данные на GitHub Pages (трансляции, радар сундуков, OBS overlay); уведомления для Windows с автообновлением. Полная панель: живая студия, CSV аккаунтов/агентств/дохода, чат-бот и оповещения, ИИ-тренер (опционально OpenAI) и локальный агент.",
-    "az": "TikTok LIVE agentlik radarı 'Arena Live OS': 10 dəqiqədən bir Actions skanı GitHub Pages-ə (yayımlar, sandıq radarı, OBS overlay) yazır; avtomatik yeniləməli Windows bildiricisi. Tam panel: canlı studiya, hesab/agentlik/gəlir CSV, çat botu və xəbərdarlıqlar, süni intellekt məşqçisi (isteğe bağlı OpenAI) və yerli agent.",
-    "kk": "TikTok LIVE агенттік радар «Arena Live OS»: 10 минут сайын Actions сканері GitHub Pages-ке (трансляциялар, сандық радар, OBS overlay) жазады; автожаңартылатын Windows хабарландыруы. Толық панель: тікелей студия, шот/агенттік/кіріс CSV, чат-бот және ескертулер, жасанды интеллект жаттықтырушысы (міндетті емес OpenAI) және жергілікті агент.",
-    "uz": "TikTok LIVE agentlik radari «Arena Live OS»: har 10 daqiqada Actions skaneri GitHub Pages'ga (jonli efirlar, sandiq radari, OBS overlay) yozadi; avtomatik yangilanadigan Windows bildirishnomasi. To'liq panel: jonli studiya, hisob/agentlik/daromad CSV, chat bot va ogohlantirishlar, sun'iy intellekt murabbiyi (ixtiyoriy OpenAI) va lokal agent.",
-    "ku": "Radara ajansa TikTok LIVE 'Arena Live OS': skaneke Actions her 10 deqîqan li GitHub Pages dinivîse (weşan, radara sandiqê, OBS overlay); agahdarkera Windows bi nûkirina otomatîk. Panela tam: stûdyoya zindî, CSV ya hesab/ajans/dahatê, botê sohbetê û hişyarî, rahênerê AI (OpenAI ya bijartî) û ajanekî herêmî.",
-    "ar": "رادار وكالات TikTok LIVE 'Arena Live OS': مسح Actions كل 10 دقائق يكتب إلى GitHub Pages (البثوث، رادار الصناديق، OBS overlay)؛ منبّه Windows بتحديث تلقائي. لوحة كاملة: استوديو مباشر، CSV للحسابات/الوكالات/الإيرادات، بوت محادثة وتنبيهات، مدرب ذكاء اصطناعي (OpenAI اختياري) ووكيل محلي.",
-    "fa": "رادار آژانس‌های TikTok LIVE «Arena Live OS»: اسکن Actions هر ۱۰ دقیقه در GitHub Pages می‌نویسد (پخش‌ها، رادار صندوق، OBS overlay)؛ اعلان‌گر Windows با به‌روزرسانی خودکار. پنل کامل: استودیوی زنده، CSV حساب‌ها/آژانس‌ها/درآمد، ربات چت و هشدارها، مربی هوش مصنوعی (OpenAI اختیاری) و عامل محلی.",
-    "ur": "TikTok LIVE ایجنسی ریڈار 'Arena Live OS': ہر 10 منٹ میں Actions اسکین GitHub Pages پر لکھتا ہے (اسٹریمز، صندوق ریڈار، OBS overlay)؛ خودکار اپ ڈیٹ کے ساتھ Windows نوٹیفائر۔ مکمل پینل: لائیو اسٹوڈیو، اکاؤنٹس/ایجنسیاں/آمدنی CSV، چیٹ بوٹ اور الرٹس، AI کوچ (اختیاری OpenAI) اور مقامی ایجنٹ۔",
-    "he": "רדאר סוכנויות TikTok LIVE 'Arena Live OS': סריקת Actions כל 10 דקות כותבת ל-GitHub Pages (שידורים, רדאר תיבות, OBS overlay); מתריע Windows עם עדכון אוטומטי. פאנל מלא: אולפן חי, CSV של חשבונות/סוכנויות/הכנסות, בוט צ'אט והתראות, מאמן בינה מלאכותית (OpenAI אופציונלי) וסוכן מקומי."
-   }
-  },
-  {
-   "name": "NasaFTPOS",
-   "url": "https://github.com/CehennemGibiyim/NasaFTPOS",
-   "description": "",
-   "readme": "",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 283198,
-    "HTML": 280823,
-    "JavaScript": 7718,
-    "C": 7129,
-    "Shell": 7122,
-    "Python": 2420,
-    "CSS": 2357
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-24T09:36:25Z",
-   "pushed_at": "2026-12-24T09:39:34Z",
-   "homepage": "",
-   "site": "",
-   "icon": "",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2
-   ]
-  },
-  {
-   "name": "ArenaSol",
-   "url": "https://github.com/CehennemGibiyim/ArenaSol",
-   "description": "",
-   "readme": "TikTok LIVE ajansları için uçtan uca işletim paneli: canlı stüdyo, sandık radarı, otomatik keşif, overlay kütüphanesi ve Windows kurulum paketi.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 607672,
-    "JavaScript": 60859,
-    "PowerShell": 6688,
-    "CSS": 6480,
-    "Batchfile": 5708,
-    "NSIS": 3985
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-18T19:13:49Z",
-   "pushed_at": "2026-12-24T08:42:08Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/ArenaSol/",
-   "icon": "data:image/svg+xml,<svg xmlns=",
-   "release": {
-    "tag": "windows-v10",
-    "name": "Arena Live OS — Windows v10",
-    "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10",
-    "pre": false,
-    "date": "2026-11-27T19:47:45Z",
-    "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…",
-    "downloadsTotal": 21,
-    "assets": [
-     {
-      "name": "Arena-Live-OS-1.2.0-windows.zip",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/download/windows-v10/Arena-Live-OS-1.2.0-windows.zip",
-      "size": 172417314,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "4981ef86faa41190b74fce2344a80856a9cdd46702e7a2cb6783e12bc7858757"
-     },
-     {
-      "name": "ArenaLiveOS-Setup-1.2.0.exe",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/download/windows-v10/ArenaLiveOS-Setup-1.2.0.exe",
-      "size": 105143778,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "56fe905e42265bbc60c2b398eb4f9b84ee0cd7368eae30a1cf591fb6bbb0e531"
-     }
-    ],
-    "history": [
-     {
-      "tag": "windows-v10",
-      "date": "2026-11-27T19:47:45Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     },
-     {
-      "tag": "windows-v9",
-      "date": "2026-11-22T23:20:59Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v9",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     },
-     {
-      "tag": "windows-v8",
-      "date": "2026-11-19T23:01:18Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v8",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     },
-     {
-      "tag": "windows-v7",
-      "date": "2026-11-19T22:40:54Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v7",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     },
-     {
-      "tag": "windows-v6",
-      "date": "2026-11-19T03:44:10Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v6",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    31,
-    25,
-    14,
-    15,
-    22,
-    19
-   ],
-   "i18n": {
-    "tr": "TikTok LIVE ajans radarı 'Arena Live OS': canlı stüdyo, radar, sandık radarı (16 sekme, QR), 123 bölge taraması (anahtar gerekir), yayın açıp bildiren ajan (jeton toplamaz), overlay kütüphanesi, Windows kurulumu ve yardım.",
-    "en": "TikTok LIVE agency radar 'Arena Live OS': live studio, radar, loot box radar (16 tabs, QR), 123-region scan (needs a key), an agent that opens the stream and notifies (never collects coins), overlay library, Windows installer and help.",
-    "ru": "Радар агентств TikTok LIVE «Arena Live OS»: живая студия, радар, радар сундуков (16 вкладок, QR), сканирование 123 регионов (нужен ключ), агент, открывающий трансляцию и уведомляющий (монеты не собирает), библиотека оверлеев, установщик для Windows и справка.",
-    "az": "TikTok LIVE agentlik radarı 'Arena Live OS': canlı studiya, radar, sandıq radarı (16 sekme, QR), 123 region skanı (açar lazımdır), yayımı açıb xəbərdar edən agent (jeton toplamır), overlay kitabxanası, Windows quraşdırıcısı və kömək.",
-    "kk": "TikTok LIVE агенттік радар «Arena Live OS»: тікелей студия, радар, сандық радар (16 қойынды, QR), 123 өңір сканері (кілт қажет), трансляцияны ашып хабарлайтын агент (монета жинамайды), оверлей кітапханасы, Windows орнатушысы және көмек.",
-    "uz": "TikTok LIVE agentlik radari «Arena Live OS»: jonli studiya, radar, sandiq radari (16 tab, QR), 123 mintaqa skaneri (kalit kerak), efirni ochib xabar beradigan agent (tanga yig'maydi), overlay kutubxonasi, Windows o'rnatuvchisi va yordam.",
-    "ku": "Radara ajansa TikTok LIVE 'Arena Live OS': stûdyoya zindî, radar, radara sandiqê (16 tab, QR), skana 123 herêmî (kilît lazim e), ajanê weşanê vedike û agahdar dike (coin nagire), pirtûkxaneya overlay, sazkerê Windows û alîkarî.",
-    "ar": "رادار وكالات TikTok LIVE 'Arena Live OS': استوديو مباشر، رادار، رادار صناديق (16 علامة تبويب، QR)، مسح 123 منطقة (يتطلب مفتاحًا)، وكيل يفتح البث وينبّه (لا يجمع العملات أبدًا)، مكتبة overlays، منصّب Windows ومساعدة.",
-    "fa": "رادار آژانس‌های TikTok LIVE «Arena Live OS»: استودیوی زنده، رادار، رادار صندوق (۱۶ زبانه، QR)، اسکن ۱۲۳ منطقه (نیازمند کلید)، عاملی که پخش را باز می‌کند و اطلاع می‌دهد (هرگز سکه جمع نمی‌کند)، کتابخانه overlay، نصب‌کننده Windows و راهنما.",
-    "ur": "TikTok LIVE ایجنسی ریڈار 'Arena Live OS': لائیو اسٹوڈیو، ریڈار، صندوق ریڈار (16 ٹیبز، QR)، 123 علاقوں کا اسکین (کلید چاہیے)، اسٹریم کھولنے اور اطلاع دینے والا ایجنٹ (سکے کبھی نہیں جمع کرتا)، overlay لائبریری، Windows انسٹالر اور مدد۔",
-    "he": "רדאר סוכנויות TikTok LIVE 'Arena Live OS': אולפן חי, רדאר, רדאר תיבות (16 לשוניות, QR), סריקת 123 אזורים (נדרש מפתח), סוכן שפותח את השידור ומתריע (לעולם לא אוסף מטבעות), ספריית overlay, מתקין Windows ועזרה."
-   }
-  },
-  {
-   "name": "TikTokV1",
-   "url": "https://github.com/CehennemGibiyim/TikTokV1",
-   "description": "",
-   "readme": "TikTok LIVE'da düşen sandık / zarf / portal kutularını yakalar, filtreler ve geri sayımla listeler. Üç parça:",
-   "language": "JavaScript",
-   "langs": {
-    "JavaScript": 22324,
-    "CSS": 1796,
-    "HTML": 1237,
-    "Batchfile": 278
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-16T23:05:38Z",
-   "pushed_at": "2026-12-24T03:58:33Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/TikTokV1/",
-   "icon": "",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    397,
-    478,
-    423,
-    243,
-    502,
-    312
-   ],
-   "i18n": {
-    "tr": "Daha sade sandık radarı: tarayıcı, statik panel, Windows yerel sunucusu, jeton/kişi oranı ve 4 saatte bir Actions taraması.",
-    "en": "A simpler loot box radar: scanner, static panel, Windows local server, coin-per-person ratio and an Actions scan every 4 hours.",
-    "ru": "Упрощённый радар сундуков: сканер, статическая панель, локальный сервер для Windows, соотношение монет на человека и сканирование Actions каждые 4 часа.",
-    "az": "Daha sadə sandıq radarı: skaner, statik panel, Windows yerli serveri, jeton/şəxs nisbəti və 4 saatda bir Actions skanı.",
-    "kk": "Ықшамдалған сандық радар: сканер, статикалық панель, Windows жергілікті сервері, адам басына монета қатынасы және 4 сағат сайын Actions сканері.",
-    "uz": "Soddalashtirilgan sandiq radari: skaner, statik panel, Windows lokal serveri, kishi boshiga tanga nisbati va har 4 soatda Actions skaneri.",
-    "ku": "Radara sandiqê ya sade: skaner, panela statîk, serverê herêmî yê Windows, rêjeya coin/kes û skaneke Actions her 4 saetan.",
-    "ar": "رادار صناديق أبسط: ماسح، لوحة ثابتة، خادم محلي لـ Windows، نسبة العملات لكل شخص ومسح Actions كل 4 ساعات.",
-    "fa": "رادار صندوق ساده‌تر: اسکنر، پنل ثابت، سرور محلی Windows، نسبت سکه به نفر و اسکن Actions هر ۴ ساعت.",
-    "ur": "آسان صندوق ریڈار: اسکینر، اسٹیٹک پینل، Windows مقامی سرور، فی شخص سکے کا تناسب اور ہر 4 گھنٹے میں Actions اسکین۔",
-    "he": "רדאר תיבות פשוט יותר: סורק, פאנל סטטי, שרת מקומי ל-Windows, יחס מטבעות לאדם וסריקת Actions כל 4 שעות."
    }
   },
   {

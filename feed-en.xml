@@ -4,19 +4,54 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-en.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-24T10:57:07.000Z</updated>
+  <updated>2026-12-24T17:37:37.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-24T10:57:07Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-24T17:37:37Z</id>
     <title>HisseBildirimSistemi updated</title>
-    <updated>2026-12-24T10:57:07.000Z</updated>
+    <updated>2026-12-24T17:37:37.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>Turkish, dark 'trading terminal'-themed static web panel that scans all US exchanges (NASDAQ, NYSE, AMEX, OTC, CBOE), lists stocks crossing the 10–50% move threshold as signals and runs news headlines through sentiment analysis. Serverless architecture: GitHub Actions scans every 2 minutes and writes market.json to the data branch, which the panel reads.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-24T10:50:34Z</id>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-24T17:09:42Z</id>
+    <title>AoT-PNASF updated</title>
+    <updated>2026-12-24T17:09:42.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
+    <summary>Turkish toolset and AI feed for Albion Online: real-time market prices (AODP; EU/US/Asia, 11 locations), price-history charts, flip and arbitrage, crafting/refining/farming profit calculators, build library and maker, player and guild profiles, kill feed, battle archive, PvP feed, zone maps, 9-language support, 8 themes and a Gemini AI guide. Has GitHub Pages and desktop (Electron/Tauri) versions.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-24T16:59:00Z</id>
+    <title>ArenaSag updated</title>
+    <updated>2026-12-24T16:59:00.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
+    <summary>TikTok LIVE agency radar 'Arena Live OS': an Actions scan every 10 minutes writes to GitHub Pages (streams, loot box radar, OBS overlay); Windows notifier with auto-update. Full panel: live studio, accounts/agencies/income CSV, chat bot and alerts, AI coach (optional OpenAI) and a local agent.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-24T15:58:28Z</id>
+    <title>ArenaSol updated</title>
+    <updated>2026-12-24T15:58:28.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
+    <summary>TikTok LIVE agency radar 'Arena Live OS': live studio, radar, loot box radar (16 tabs, QR), 123-region scan (needs a key), an agent that opens the stream and notifies (never collects coins), overlay library, Windows installer and help.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/NasaFTPOS#guncelleme-2026-12-24T15:51:02Z</id>
+    <title>NasaFTPOS updated</title>
+    <updated>2026-12-24T15:51:02.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/NasaFTPOS"/>
+    <summary>NasaFTPOS</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-24T15:09:40Z</id>
+    <title>TikTokV1 updated</title>
+    <updated>2026-12-24T15:09:40.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
+    <summary>A simpler loot box radar: scanner, static panel, Windows local server, coin-per-person ratio and an Actions scan every 4 hours.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-24T14:51:34Z</id>
     <title>TikTok updated</title>
-    <updated>2026-12-24T10:50:34.000Z</updated>
+    <updated>2026-12-24T14:51:34.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTok"/>
     <summary>Loot box and revenue tracking panel 'Sandık Radarı PRO' for TikTok LIVE creators (GitHub Pages; /firsat/ and /live/ sub-pages): radar, revenue calculator (coins → cuts → net TL), accounts, agencies, loot box/envelope/portal tracking (countdown, QR, bulk add, backup), Actions scanner (tiktok-live-connector), ntfy notifications, local Docker stack, phone ingest and an Electron app.</summary>
   </entry>
@@ -33,41 +68,6 @@
     <updated>2026-12-24T09:59:16.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TiniOS"/>
     <summary>TiniOS is a TypeScript project with a desktop-style web interface for exploring biological frequencies and data.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-24T09:56:46Z</id>
-    <title>AoT-PNASF updated</title>
-    <updated>2026-12-24T09:56:46.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
-    <summary>Turkish toolset and AI feed for Albion Online: real-time market prices (AODP; EU/US/Asia, 11 locations), price-history charts, flip and arbitrage, crafting/refining/farming profit calculators, build library and maker, player and guild profiles, kill feed, battle archive, PvP feed, zone maps, 9-language support, 8 themes and a Gemini AI guide. Has GitHub Pages and desktop (Electron/Tauri) versions.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-24T09:40:09Z</id>
-    <title>ArenaSag updated</title>
-    <updated>2026-12-24T09:40:09.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
-    <summary>TikTok LIVE agency radar 'Arena Live OS': an Actions scan every 10 minutes writes to GitHub Pages (streams, loot box radar, OBS overlay); Windows notifier with auto-update. Full panel: live studio, accounts/agencies/income CSV, chat bot and alerts, AI coach (optional OpenAI) and a local agent.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/NasaFTPOS#guncelleme-2026-12-24T09:39:34Z</id>
-    <title>NasaFTPOS updated</title>
-    <updated>2026-12-24T09:39:34.000Z</updated>
-    <link href="https://github.com/CehennemGibiyim/NasaFTPOS"/>
-    <summary></summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-24T08:42:08Z</id>
-    <title>ArenaSol updated</title>
-    <updated>2026-12-24T08:42:08.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
-    <summary>TikTok LIVE agency radar 'Arena Live OS': live studio, radar, loot box radar (16 tabs, QR), 123-region scan (needs a key), an agent that opens the stream and notifies (never collects coins), overlay library, Windows installer and help.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-24T03:58:33Z</id>
-    <title>TikTokV1 updated</title>
-    <updated>2026-12-24T03:58:33.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
-    <summary>A simpler loot box radar: scanner, static panel, Windows local server, coin-per-person ratio and an Actions scan every 4 hours.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/TreasureBox#guncelleme-2026-12-23T23:13:46Z</id>

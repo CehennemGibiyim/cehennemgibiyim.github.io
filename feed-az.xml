@@ -4,19 +4,54 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-az.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-24T10:57:07.000Z</updated>
+  <updated>2026-12-24T17:37:37.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-24T10:57:07Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-24T17:37:37Z</id>
     <title>HisseBildirimSistemi yeniləndi</title>
-    <updated>2026-12-24T10:57:07.000Z</updated>
+    <updated>2026-12-24T17:37:37.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>Bütün ABŞ birjalarını (NASDAQ, NYSE, AMEX, OTC, CBOE) skan edib 10–50% hərəkət həddini keçən səhmləri siqnal kimi sadalayan və xəbər manşetlərini əhval-ruhiyyə təhlilindən keçirən türk, tünd 'treydinq terminalı' temalı statik veb panel. Serverless arxitektura: GitHub Actions hər 2 dəqiqədən bir skan edib data qoluna market.json yazır, panel bu faylı oxuyur.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-24T10:50:34Z</id>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-24T17:09:42Z</id>
+    <title>AoT-PNASF yeniləndi</title>
+    <updated>2026-12-24T17:09:42.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
+    <summary>Albion Online oyunu üçün türk alətlər dəsti və süni intellekt axını: real vaxt bazar qiymətləri (AODP; EU/US/Asia, 11 məkan), qiymət tarixçəsi qrafikləri, flip və arbitraj, istehsal/emal/ferma mənfəət kalkulyatorları, build kitabxanası və konstruktoru, oyunçu və lonca profilləri, kill feed, döyüş arxivi, PvP axını, zona xəritələri, 9 dil dəstəyi, 8 tema və Gemini süni intellekt bələdçisi. GitHub Pages və masaüstü (Electron/Tauri) versiyaları var.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-24T16:59:00Z</id>
+    <title>ArenaSag yeniləndi</title>
+    <updated>2026-12-24T16:59:00.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
+    <summary>TikTok LIVE agentlik radarı 'Arena Live OS': 10 dəqiqədən bir Actions skanı GitHub Pages-ə (yayımlar, sandıq radarı, OBS overlay) yazır; avtomatik yeniləməli Windows bildiricisi. Tam panel: canlı studiya, hesab/agentlik/gəlir CSV, çat botu və xəbərdarlıqlar, süni intellekt məşqçisi (isteğe bağlı OpenAI) və yerli agent.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-24T15:58:28Z</id>
+    <title>ArenaSol yeniləndi</title>
+    <updated>2026-12-24T15:58:28.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
+    <summary>TikTok LIVE agentlik radarı 'Arena Live OS': canlı studiya, radar, sandıq radarı (16 sekme, QR), 123 region skanı (açar lazımdır), yayımı açıb xəbərdar edən agent (jeton toplamır), overlay kitabxanası, Windows quraşdırıcısı və kömək.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/NasaFTPOS#guncelleme-2026-12-24T15:51:02Z</id>
+    <title>NasaFTPOS yeniləndi</title>
+    <updated>2026-12-24T15:51:02.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/NasaFTPOS"/>
+    <summary>NasaFTPOS</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-24T15:09:40Z</id>
+    <title>TikTokV1 yeniləndi</title>
+    <updated>2026-12-24T15:09:40.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
+    <summary>Daha sadə sandıq radarı: skaner, statik panel, Windows yerli serveri, jeton/şəxs nisbəti və 4 saatda bir Actions skanı.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-24T14:51:34Z</id>
     <title>TikTok yeniləndi</title>
-    <updated>2026-12-24T10:50:34.000Z</updated>
+    <updated>2026-12-24T14:51:34.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTok"/>
     <summary>TikTok LIVE yayımçıları üçün sandıq və gəlir izləmə paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ və /live/ alt səhifələri): radar, gəlir kalkulyatoru (jeton → kəsmə → xalis TL), hesablar, agentliklər, sandıq/zərf/portal izləmə (geri sayım, QR, toplu əlavə, ehtiyat nüsxə), Actions skaneri (tiktok-live-connector), ntfy bildirişləri, yerli Docker yığını, telefon girişi və Electron tətbiqi.</summary>
   </entry>
@@ -33,41 +68,6 @@
     <updated>2026-12-24T09:59:16.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TiniOS"/>
     <summary>TiniOS, bioloji tezlikləri və məlumatları araşdırmaq üçün masaüstü üslublu interfeysi olan TypeScript layihəsidir.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-24T09:56:46Z</id>
-    <title>AoT-PNASF yeniləndi</title>
-    <updated>2026-12-24T09:56:46.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
-    <summary>Albion Online oyunu üçün türk alətlər dəsti və süni intellekt axını: real vaxt bazar qiymətləri (AODP; EU/US/Asia, 11 məkan), qiymət tarixçəsi qrafikləri, flip və arbitraj, istehsal/emal/ferma mənfəət kalkulyatorları, build kitabxanası və konstruktoru, oyunçu və lonca profilləri, kill feed, döyüş arxivi, PvP axını, zona xəritələri, 9 dil dəstəyi, 8 tema və Gemini süni intellekt bələdçisi. GitHub Pages və masaüstü (Electron/Tauri) versiyaları var.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-24T09:40:09Z</id>
-    <title>ArenaSag yeniləndi</title>
-    <updated>2026-12-24T09:40:09.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
-    <summary>TikTok LIVE agentlik radarı 'Arena Live OS': 10 dəqiqədən bir Actions skanı GitHub Pages-ə (yayımlar, sandıq radarı, OBS overlay) yazır; avtomatik yeniləməli Windows bildiricisi. Tam panel: canlı studiya, hesab/agentlik/gəlir CSV, çat botu və xəbərdarlıqlar, süni intellekt məşqçisi (isteğe bağlı OpenAI) və yerli agent.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/NasaFTPOS#guncelleme-2026-12-24T09:39:34Z</id>
-    <title>NasaFTPOS yeniləndi</title>
-    <updated>2026-12-24T09:39:34.000Z</updated>
-    <link href="https://github.com/CehennemGibiyim/NasaFTPOS"/>
-    <summary></summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-24T08:42:08Z</id>
-    <title>ArenaSol yeniləndi</title>
-    <updated>2026-12-24T08:42:08.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
-    <summary>TikTok LIVE agentlik radarı 'Arena Live OS': canlı studiya, radar, sandıq radarı (16 sekme, QR), 123 region skanı (açar lazımdır), yayımı açıb xəbərdar edən agent (jeton toplamır), overlay kitabxanası, Windows quraşdırıcısı və kömək.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-24T03:58:33Z</id>
-    <title>TikTokV1 yeniləndi</title>
-    <updated>2026-12-24T03:58:33.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
-    <summary>Daha sadə sandıq radarı: skaner, statik panel, Windows yerli serveri, jeton/şəxs nisbəti və 4 saatda bir Actions skanı.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/TreasureBox#guncelleme-2026-12-23T23:13:46Z</id>
