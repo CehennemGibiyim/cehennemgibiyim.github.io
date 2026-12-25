@@ -369,8 +369,65 @@ try {
   assert.equal(await longPage.evaluate(() => document.activeElement === document.querySelector('#pvDl > details.release-notes summary')), true, 'not yüklenirken odak summary’de kalmalı');
   assert((await longPage.locator('#pvDl > .pv-release-summary').first().textContent()).length <= 181, 'uzun notta da özet kısaltılmalı');
   assert.deepEqual(longPageErrors, [], `uzun not smoke JavaScript hataları: ${longPageErrors.join(' | ')}`);
+  const fullNotesKey = `fullNotes:${data.user}`;
+  const storedFullNotes = await longPage.evaluate((key) => localStorage.getItem(key), fullNotesKey);
+  assert(storedFullNotes && storedFullNotes.includes(longMarker), 'açılan tam not kalıcı cache’e yazılmalı');
   await longContext.close();
-  console.log('OK 400+ karakterlik tam sürüm notu');
+  console.log('OK 400+ karakterlik tam sürüm notu ve kalıcı cache');
+
+  // Taze cache ağ isteğini atlamalı; eski cache ise ağ hatasında son bilinen notu vermeli.
+  const cacheContext = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });
+  await cacheContext.clock.install({ time: new Date(data.generated) });
+  const cachePage = await cacheContext.newPage();
+  const cachePageErrors = [];
+  cachePage.on('pageerror', (error) => cachePageErrors.push(error.message));
+  await cachePage.addInitScript(({ notesKey, notesValue, relKey }) => {
+    try {
+      if (!localStorage.getItem(notesKey)) localStorage.setItem(notesKey, notesValue);
+      localStorage.setItem(relKey, '{}');
+    } catch { /* storage kapalı olabilir */ }
+  }, { notesKey: fullNotesKey, notesValue: storedFullNotes, relKey: `rel2:${data.user}` });
+  const cacheFixture = createGithubFixture(longData);
+  let fullNoteRequests = 0;
+  await cachePage.route('**/*', async (route) => {
+    const url = new URL(route.request().url());
+    if (url.origin === baseOrigin && url.pathname === '/data.json') return route.fulfill({ json: longData });
+    if (url.origin === baseOrigin && url.pathname === '/stats.json') return route.fulfill({ json: stats });
+    if (url.hostname === 'api.github.com' && /\/releases$/.test(url.pathname)) {
+      if (url.searchParams.get('per_page') === '5') {
+        fullNoteRequests++;
+        return route.abort();
+      }
+      return route.fulfill({ json: cacheFixture.payload(url.pathname) });
+    }
+    return mockPlaywrightGithub(route, cacheFixture, baseOrigin);
+  });
+  await cachePage.goto(base, { waitUntil: 'domcontentloaded' });
+  await waitForProjects(cachePage);
+  await cachePage.locator('#works .ptitle').filter({ hasText: /^TikTok$/ }).click();
+  await cachePage.waitForFunction(() => !document.querySelector('#pv').hidden && document.querySelector('#pvTitle').textContent === 'TikTok');
+  await cachePage.locator('#pvDl > details.release-notes').first().locator('summary').click();
+  await cachePage.waitForFunction((marker) => document.querySelector('#pvDl > details.release-notes .pv-notes')?.textContent.includes(marker), longMarker);
+  assert.equal(fullNoteRequests, 0, 'taze cache varken tam-not için GitHub isteği yapılmamalı');
+  console.log('OK taze tam-not cache ile ağsız yükleme');
+
+  await cachePage.keyboard.press('Escape');
+  await cachePage.waitForFunction(() => document.querySelector('#pv').hidden);
+  await cachePage.evaluate((key) => {
+    const all = JSON.parse(localStorage.getItem(key) || '{}');
+    Object.keys(all).forEach((name) => { all[name].t = 0; });
+    localStorage.setItem(key, JSON.stringify(all));
+  }, fullNotesKey);
+  await cachePage.reload({ waitUntil: 'domcontentloaded' });
+  await waitForProjects(cachePage);
+  await cachePage.locator('#works .ptitle').filter({ hasText: /^TikTok$/ }).click();
+  await cachePage.waitForFunction(() => !document.querySelector('#pv').hidden && document.querySelector('#pvTitle').textContent === 'TikTok');
+  await cachePage.locator('#pvDl > details.release-notes').first().locator('summary').click();
+  await cachePage.waitForFunction((marker) => document.querySelector('#pvDl > details.release-notes .pv-notes')?.textContent.includes(marker), longMarker);
+  assert.equal(fullNoteRequests, 1, 'eski cache ağ hatasında fallback olarak kullanılmalı');
+  assert.deepEqual(cachePageErrors, [], `tam-not cache JavaScript hataları: ${cachePageErrors.join(' | ')}`);
+  await cacheContext.close();
+  console.log('OK TTL ve ağ hatasında eski tam-not cache fallback');
 
   // Canlı veri için ayrı küçük smoke: GitHub API erişilemezken gerçek data.json fallback'i render edilmeli.
   const liveContext = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });

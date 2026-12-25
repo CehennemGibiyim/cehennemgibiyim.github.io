@@ -1776,6 +1776,7 @@
   }
 
   var pageCache = {}, pvTok = 0, fullNotesCache = {};
+  var FULL_NOTES_KEY = 'fullNotes:' + USER, FULL_NOTES_TTL = 24 * 60 * 60 * 1000;
   var HELP = {
     windows: "Windows 'bilinmeyen yayıncı' uyarısı verirse: Ek bilgi → Yine de çalıştır.",
     macos: 'Mac açmazsa: dosyaya sağ tıkla → Aç.',
@@ -1820,26 +1821,66 @@
       node.textContent = summary; node.hidden = !summary;
     });
   }
+  function fullNotesStore() {
+    try {
+      var value = JSON.parse(localStorage.getItem(FULL_NOTES_KEY) || '{}');
+      return value && typeof value === 'object' && !Array.isArray(value) ? value : {};
+    } catch (e) { return {}; }
+  }
+  function readFullNotes(name) {
+    var entry = fullNotesStore()[encodeURIComponent(name)];
+    return entry && entry.v === 1 && typeof entry.t === 'number' && typeof entry.key === 'string' &&
+      entry.texts && typeof entry.texts === 'object' && !Array.isArray(entry.texts) ? entry : null;
+  }
+  function writeFullNotes(name, key, texts) {
+    try {
+      var all = fullNotesStore();
+      all[encodeURIComponent(name)] = { v: 1, t: Date.now(), key: key, texts: texts };
+      localStorage.setItem(FULL_NOTES_KEY, JSON.stringify(all));
+    } catch (e) { /* depolama dolu/kapalıysa ağ sonucu yine gösterilir */ }
+  }
+  function applyFullNotes(it, texts) {
+    var changed = false;
+    function apply(r) {
+      if (!r || !r.tag || typeof texts[r.tag] !== 'string') return;
+      if (r.notes !== texts[r.tag]) { r.notes = texts[r.tag]; changed = true; }
+    }
+    apply(it.rel); (it.rel.history || []).forEach(apply);
+    if (changed) updatePreviewNotes(it);
+    return changed;
+  }
+  function useCachedFullNotes(it, cached, key) {
+    if (!cached || cached.key !== key) return false;
+    return applyFullNotes(it, cached.texts) || !needsFullNotes(it.rel);
+  }
   function loadFullNotes(it) {
     if (!it || !it.rel || !it.rel.tag || !needsFullNotes(it.rel)) return Promise.resolve(false);
-    var rel = it.rel, key = it.name + '|' + rel.tag + '|' + rel.date;
+    var rel = it.rel, key = it.name + '|' + rel.tag + '|' + rel.date, cached = readFullNotes(it.name);
     if (fullNotesCache[key]) return fullNotesCache[key];
+    // Taze cache varsa GitHub'a gitmeden tam notu kullan; eski cache yalnızca ağ hatasında fallback'tir.
+    if (cached && cached.key === key && Date.now() - cached.t <= FULL_NOTES_TTL && useCachedFullNotes(it, cached, key)) {
+      return Promise.resolve(true);
+    }
     var request = fetch('https://api.github.com/repos/' + USER + '/' + encodeURIComponent(it.name) + '/releases?per_page=5')
       .then(function (response) { if (!response.ok) throw new Error(response.status); return response.json(); })
       .then(function (list) {
-        if (!Array.isArray(list)) { delete fullNotesCache[key]; return false; }
-        var texts = Object.create(null);
+        if (!Array.isArray(list)) throw new Error('Invalid releases response');
+        var texts = Object.create(null), found = false;
         list.forEach(function (r) { var tag = r.tag_name || r.name; if (tag) texts[tag] = cleanNotes(r.body); });
-        var changed = false;
-        if (typeof texts[rel.tag] === 'string') { rel.notes = texts[rel.tag]; changed = true; }
-        (rel.history || []).forEach(function (h) {
-          if (typeof texts[h.tag] === 'string') { h.notes = texts[h.tag]; changed = true; }
+        [rel].concat(rel.history || []).forEach(function (r) {
+          if (r && r.tag && typeof texts[r.tag] === 'string') found = true;
         });
-        if (!changed) { delete fullNotesCache[key]; return false; }
-        updatePreviewNotes(it);
+        if (!found) throw new Error('Release notes not found');
+        writeFullNotes(it.name, key, texts);
+        applyFullNotes(it, texts);
+        delete fullNotesCache[key];
         return true;
       })
-      .catch(function () { delete fullNotesCache[key]; return false; });
+      .catch(function () {
+        delete fullNotesCache[key];
+        // Eski ama kimliği eşleşen cache, çevrimdışı/erişilemez GitHub'da son bilinen notu verir.
+        return cached ? useCachedFullNotes(it, cached, key) : false;
+      });
     fullNotesCache[key] = request;
     return request;
   }
@@ -2355,7 +2396,7 @@
     var a = el('a', '', 'Verileri yenile'); a.href = '#';
     a.onclick = function (e) {
       e.preventDefault();
-      try { localStorage.removeItem(REL_KEY); localStorage.removeItem(LANG_KEY); localStorage.removeItem(CACHE_KEY); } catch (x) {}
+      try { localStorage.removeItem(REL_KEY); localStorage.removeItem(LANG_KEY); localStorage.removeItem(CACHE_KEY); localStorage.removeItem(FULL_NOTES_KEY); } catch (x) {}
       location.reload();
     };
     stampEl.appendChild(a);
