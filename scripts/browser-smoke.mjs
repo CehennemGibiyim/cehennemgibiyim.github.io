@@ -13,13 +13,26 @@ const root = process.cwd();
 const data = JSON.parse(await readFile('scripts/visual-fixture.json', 'utf8'));
 const stats = JSON.parse(await readFile('scripts/visual-stats.json', 'utf8'));
 const languages = ['tr', 'en', 'ru', 'az', 'kk', 'uz', 'ku', 'ar', 'fa', 'ur', 'he'];
+const uxLabels = {
+  tr: { language: 'Kod dili', release: 'Sürüm durumu', share: 'Paylaş' },
+  en: { language: 'Code language', release: 'Release status', share: 'Share' },
+  ru: { language: 'Язык кода', release: 'Состояние релиза', share: 'Поделиться' },
+  az: { language: 'Kod dili', release: 'Buraxılış vəziyyəti', share: 'Paylaş' },
+  kk: { language: 'Код тілі', release: 'Релиз статусы', share: 'Бөлісу' },
+  uz: { language: 'Kod tili', release: 'Reliz holati', share: 'Ulashish' },
+  ku: { language: 'Zimanê kodê', release: 'Rewşa weşanê', share: 'Parvekê' },
+  ar: { language: 'لغة البرمجة', release: 'حالة الإصدار', share: 'مشاركة' },
+  fa: { language: 'زبان برنامه‌نویسی', release: 'وضعیت انتشار', share: 'اشتراک‌گذاری' },
+  ur: { language: 'کوڈ کی زبان', release: 'ریلیز کی حالت', share: 'شیئر کریں' },
+  he: { language: 'שפת קוד', release: 'מצב גרסה', share: 'שיתוף' }
+};
 const feedFile = (lang) => lang === 'tr' ? 'feed.xml' : `feed-${lang}.xml`;
 const site = await startStaticServer(root);
 const base = site.base;
 const baseOrigin = site.origin;
 const fixture = createGithubFixture(data);
 const expectedProjects = data.repos.length;
-async function preparePage(context, lang = 'tr') {
+async function preparePage(context, lang = 'tr', pageData = data, pageFixture = fixture) {
   const page = await context.newPage();
   await page.addInitScript((selected) => {
     try {
@@ -28,10 +41,10 @@ async function preparePage(context, lang = 'tr') {
   }, lang);
   await page.route('**/*', async (route) => {
     const url = new URL(route.request().url());
-    if (url.origin === baseOrigin && url.pathname === '/data.json') return route.fulfill({ json: data });
+    if (url.origin === baseOrigin && url.pathname === '/data.json') return route.fulfill({ json: pageData });
     if (url.origin === baseOrigin && url.pathname === '/stats.json') return route.fulfill({ json: stats });
     // Font, site önizlemesi ve üçüncü taraf istekleri test ağını etkilemesin.
-    await mockPlaywrightGithub(route, fixture, baseOrigin);
+    await mockPlaywrightGithub(route, pageFixture, baseOrigin);
   });
   return page;
 }
@@ -90,6 +103,34 @@ try {
   await page.waitForFunction((expected) => document.querySelectorAll('#works .work:not(.hide)').length === expected, expectedProjects);
   console.log('OK proje araması');
 
+  // Yeni filtreler mevcut arama ve tür filtreleriyle birlikte çalışmalı.
+  assert.equal(await page.locator('#filterCountValue').textContent(), `${expectedProjects} / ${expectedProjects}`);
+  assert((await page.locator('#languageFilter option').allTextContents()).includes('Python'));
+  await page.selectOption('#languageFilter', 'Python');
+  const pythonCount = await page.locator('#works .work:not(.hide)').count();
+  assert(pythonCount > 0 && pythonCount < expectedProjects, 'dil filtresi fixture içinde anlamlı bir alt küme vermeli');
+  assert(await page.locator('#works .work:not(.hide)').evaluateAll((cards) => cards.every((card) => card.dataset.l.split('|').includes('Python'))), 'dil filtresi yabancı kart bırakmamalı');
+  await page.selectOption('#releaseFilter', 'none');
+  const noReleaseCount = await page.locator('#works .work:not(.hide)').count();
+  assert(noReleaseCount > 0 && noReleaseCount < pythonCount, 'sürüm filtresi dil filtresiyle birleşmeli');
+  assert(await page.locator('#works .work:not(.hide)').evaluateAll((cards) => cards.every((card) => card.dataset.release === 'none' && card.dataset.l.split('|').includes('Python'))), 'birleşik filtre yabancı kart bırakmamalı');
+  await page.selectOption('#releaseFilter', 'released');
+  await page.fill('#q', 'TikTok');
+  assert.equal(await page.locator('#works .work:not(.hide)').count(), 1, 'arama, dil ve sürüm birlikte TikTok’u vermeli');
+  await page.click('.filters button[data-f="dl"]');
+  assert.equal(await page.locator('#works .work:not(.hide)').count(), 1, 'indirme türü filtreyle uyumlu kalmalı');
+  await page.click('.filters button[data-f="app"]');
+  assert.equal(await page.locator('#works .work:not(.hide)').count(), 0, 'uygulama türü TikTok ile çakışmalı');
+  await page.click('#filterReset');
+  assert.equal(await page.locator('#works .work:not(.hide)').count(), expectedProjects);
+  assert.equal(await page.locator('#q').inputValue(), '');
+  assert.equal(await page.locator('#languageFilter').inputValue(), 'all');
+  assert.equal(await page.locator('#releaseFilter').inputValue(), 'all');
+  assert.equal(await page.locator('.filters button[data-f="all"]').getAttribute('aria-pressed'), 'true');
+  assert.equal(await page.locator('#filterReset').isHidden(), true);
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'q', 'sıfırlama sonrası odak aramaya dönmeli');
+  console.log('OK birleşik filtreler, sonuç sayacı ve filtre sıfırlama');
+
   await page.locator('#cmdBtn').focus();
   await page.keyboard.press('Control+k');
   assert.equal(await page.locator('#cmd').evaluate((element) => element.open), true);
@@ -139,6 +180,42 @@ try {
   assert.equal(await page.evaluate(() => document.activeElement?.classList.contains('ptitle')), true, 'önizleme kapatılınca odak tetikleyiciye dönmeli');
   console.log('OK proje önizlemesi, odak tuzağı/geri dönüşü ve ESC');
 
+  // Sürüm özeti, katlanabilir tam not ve paylaşılabilir derin bağlantı.
+  const releaseTrigger = page.locator('#works .ptitle').filter({ hasText: /^TikTok$/ });
+  assert.equal(await releaseTrigger.count(), 1);
+  await releaseTrigger.focus();
+  await page.keyboard.press('Enter');
+  await page.waitForFunction(() => !document.querySelector('#pv').hidden && document.querySelector('#pvTitle').textContent === 'TikTok');
+  const releaseSummary = page.locator('#pvDl > .pv-release-summary').first();
+  assert((await releaseSummary.textContent()).length > 0, 'sürüm özeti boş olmamalı');
+  assert((await releaseSummary.textContent()).length <= 181, 'özet çok uzun olmamalı');
+  const releaseNotes = page.locator('#pvDl > details.release-notes').first();
+  assert.equal(await releaseNotes.evaluate((details) => details.open), false, 'tam notlar başta kapalı olmalı');
+  assert((await releaseNotes.locator('.pv-notes').textContent()).includes('Windows uygulaması tam paneli açar'), 'tam not metni korunmalı');
+  await releaseNotes.locator('summary').click();
+  assert.equal(await releaseNotes.evaluate((details) => details.open), true, 'tam notlar açılabilmeli');
+  await page.evaluate(() => {
+    window.__uxShare = null;
+    Object.defineProperty(navigator, 'share', {
+      configurable: true,
+      value: (shareData) => { window.__uxShare = shareData; return Promise.resolve(); }
+    });
+  });
+  await page.click('#pvShare');
+  await page.waitForFunction(() => window.__uxShare);
+  const shared = await page.evaluate(() => window.__uxShare);
+  assert.equal(shared.title, 'TikTok');
+  assert.equal(shared.url, `${base}#TikTok`, 'paylaşım mevcut proje hash derin bağlantısını kullanmalı');
+  await page.keyboard.press('Escape');
+  await page.waitForFunction(() => document.querySelector('#pv').hidden);
+  assert(await releaseTrigger.evaluate((element) => element === document.activeElement), 'paylaşım sonrası odak tetikleyiciye dönmeli');
+  await page.evaluate(() => { location.hash = '#TikTok'; });
+  await page.waitForFunction(() => !document.querySelector('#pv').hidden && document.querySelector('#pvTitle').textContent === 'TikTok');
+  assert.equal(await page.evaluate(() => location.hash), '#TikTok');
+  await page.keyboard.press('Escape');
+  await page.waitForFunction(() => document.querySelector('#pv').hidden);
+  console.log('OK sürüm özeti, katlanabilir tam not, paylaşım ve hash derin bağlantısı');
+
   await page.locator('#privBtn').focus();
   await page.keyboard.press('Enter');
   assert.equal(await page.locator('#privacy').evaluate((element) => element.open), true);
@@ -178,6 +255,9 @@ try {
     assert.equal(await page.locator('#rssLink').getAttribute('href'), feed);
     assert.equal(await page.locator(`link[hreflang="${lang}"]`).getAttribute('href'), feed);
     assert.equal(await page.evaluate(() => document.documentElement.dir || 'ltr'), rtlLanguages.has(lang) ? 'rtl' : 'ltr');
+    assert.equal(await page.locator('#languageFilter').getAttribute('aria-label'), uxLabels[lang].language, `${lang} dil filtresi etiketi`);
+    assert.equal(await page.locator('#releaseFilter').getAttribute('aria-label'), uxLabels[lang].release, `${lang} sürüm filtresi etiketi`);
+    assert.equal(await page.locator('#pvShare').textContent(), uxLabels[lang].share, `${lang} paylaşım etiketi`);
     await axeCheck(page, `${lang} masaüstü`);
 
     await page.click('#cmdBtn');
@@ -203,6 +283,37 @@ try {
 
   assert.deepEqual(pageErrors, [], `sayfa JavaScript hataları: ${pageErrors.join(' | ')}`);
   await context.close();
+
+  // Sabit fixture'ı değiştirmeden, 400 karakterden uzun notun tam metin olarak saklandığını doğrula.
+  const longData = JSON.parse(JSON.stringify(data));
+  const fullApiData = JSON.parse(JSON.stringify(data));
+  const longMarker = 'SON-NOT-BELIRTE-CI';
+  const longNotes = `Kısa sürüm özeti.\n- ${'Uzun sürüm notu satırı. '.repeat(24)}\n${longMarker}`;
+  const longRepo = longData.repos.find((repo) => repo.name === 'TikTok');
+  longRepo.release.notes = `${longNotes.slice(0, 397).trimEnd()}…`;
+  fullApiData.repos.find((repo) => repo.name === 'TikTok').release.notes = longNotes;
+  const longContext = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });
+  await longContext.clock.install({ time: new Date(data.generated) });
+  const longPage = await preparePage(longContext, 'tr', longData, createGithubFixture(fullApiData));
+  const longPageErrors = [];
+  longPage.on('pageerror', (error) => longPageErrors.push(error.message));
+  await longPage.goto(base, { waitUntil: 'domcontentloaded' });
+  await waitForProjects(longPage);
+  await longPage.locator('#works .ptitle').filter({ hasText: /^TikTok$/ }).click();
+  await longPage.waitForFunction(() => !document.querySelector('#pv').hidden && document.querySelector('#pvTitle').textContent === 'TikTok');
+  const longReleaseNotes = longPage.locator('#pvDl > details.release-notes').first();
+  assert(!(await longReleaseNotes.locator('.pv-notes').textContent()).includes(longMarker), 'başlangıç verisi kompakt kalmalı');
+  await longReleaseNotes.locator('summary').click();
+  await longPage.waitForFunction((marker) => document.querySelector('#pvDl > details.release-notes .pv-notes')?.textContent.includes(marker), longMarker);
+  const fullLongNotes = await longReleaseNotes.locator('.pv-notes').textContent();
+  assert(fullLongNotes.length > 400, 'uzun not kısaltılmamalı');
+  assert(fullLongNotes.includes(longMarker), 'uzun notun son satırı korunmalı');
+  assert.equal(await longReleaseNotes.evaluate((details) => details.open), true, 'notlar yüklenirken açık kalmalı');
+  assert.equal(await longPage.evaluate(() => document.activeElement === document.querySelector('#pvDl > details.release-notes summary')), true, 'not yüklenirken odak summary’de kalmalı');
+  assert((await longPage.locator('#pvDl > .pv-release-summary').first().textContent()).length <= 181, 'uzun notta da özet kısaltılmalı');
+  assert.deepEqual(longPageErrors, [], `uzun not smoke JavaScript hataları: ${longPageErrors.join(' | ')}`);
+  await longContext.close();
+  console.log('OK 400+ karakterlik tam sürüm notu');
 
   // Canlı veri için ayrı küçük smoke: GitHub API erişilemezken gerçek data.json fallback'i render edilmeli.
   const liveContext = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });

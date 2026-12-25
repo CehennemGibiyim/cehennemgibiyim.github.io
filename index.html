@@ -187,6 +187,13 @@
   .filters button { background: transparent; color: var(--mute); border: 1px solid var(--line); border-radius: 999px; padding: 8px 20px; font: inherit; font-size: 15px; cursor: pointer; transition: all .15s; }
   .filters button:hover { color: var(--text); border-color: var(--ember); }
   .filters button[aria-pressed="true"] { background: var(--ember); border-color: var(--ember); color: #1a0a05; font-weight: 700; }
+  .filters .filter-select { background: var(--bg2); color: var(--text); border: 1px solid var(--line); border-radius: 999px; padding: 8px 12px; font: inherit; font-size: 14px; cursor: pointer; max-width: 190px; }
+  .filters .filter-select option { background: var(--bg2); color: var(--text); }
+  .filters .filter-select:focus { border-color: var(--ember); }
+  .filters .filter-reset { padding: 8px 14px; }
+  .filter-meta { display: flex; justify-content: flex-end; margin: -16px 0 20px; }
+  .filter-count { color: var(--mute); font-size: 13px; }
+  .filter-count b { color: var(--text); font-variant-numeric: tabular-nums; }
   .work { background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; transition: border-color .2s, transform .2s; }
   .work:hover { border-color: var(--ember); transform: translateY(-4px); }
   .work.hide { display: none; }
@@ -347,6 +354,8 @@
   .pv-shots[hidden] { display: none; }
   .pv-shots img { height: 96px; width: auto; border-radius: 8px; border: 1px solid rgba(255,255,255,.14); display: block; }
   .pv-notes { font-size: 13px; line-height: 1.45; color: #aab0c4; margin: 6px 0 8px; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; white-space: pre-line; overflow-wrap: anywhere; }
+  .pv-release-summary { color: var(--text); font-size: 14px; line-height: 1.5; margin: 8px 0; overflow-wrap: anywhere; }
+  .release-notes .pv-notes { display: block; -webkit-line-clamp: unset; max-height: 240px; overflow: auto; }
   .pv-p .pr span { min-width: 0; overflow-wrap: anywhere; }
   .pv-stack { display: flex; gap: 2px; height: 8px; border-radius: 4px; overflow: hidden; background: rgba(255,255,255,.1); }
   .pv-stack i { display: block; height: 100%; }
@@ -452,6 +461,12 @@
   .contact > *, .c-item > div { min-width: 0; }
   .c-item a { overflow-wrap: anywhere; }
   .logo { white-space: nowrap; }
+  @media (max-width: 600px) {
+    .filters .filter-select { flex: 1 1 140px; max-width: none; }
+    .filters .qbox { min-width: 100%; margin-left: 0; }
+    [dir="rtl"] .filters .qbox { margin-right: 0; }
+    .filter-meta { margin-top: -12px; }
+  }
   @media (max-width: 480px) {
     /* Telefonda "Ara" ve "Menü" ikon olur; uzun çevirilerde düğmeler ekran dışına taşmasın */
     header .wrap { width: calc(100% - 32px); }
@@ -623,7 +638,20 @@
         <button type="button" data-f="app" aria-pressed="false">Uygulama</button>
         <button type="button" data-f="web" aria-pressed="false">Web</button>
         <button type="button" data-f="dl" aria-pressed="false">İndirilebilir</button>
+        <select id="languageFilter" class="filter-select" aria-label="Kod dili">
+          <option value="all">Tüm kod dilleri</option>
+        </select>
+        <select id="releaseFilter" class="filter-select" aria-label="Sürüm durumu">
+          <option value="all">Tüm sürümler</option>
+          <option value="released">Sürümü var</option>
+          <option value="prerelease">Ön sürüm</option>
+          <option value="none">Sürümü yok</option>
+        </select>
         <input type="search" id="q" class="qbox" placeholder="Proje ara…" aria-label="Proje ara">
+        <button type="button" id="filterReset" class="filter-reset" hidden>Filtreleri temizle</button>
+      </div>
+      <div class="filter-meta">
+        <p class="filter-count" id="filterCount" role="status" aria-live="polite"><span>Sonuç:</span> <b id="filterCountValue">0</b></p>
       </div>
       <div class="grid3" id="works"></div>
       <p class="repo-status" id="repo-status">Projeler yükleniyor…</p>
@@ -671,7 +699,7 @@
     <button class="pv-x" id="pvClose" type="button" aria-label="Kapat">&times;</button>
     <div class="pv-inner" id="pvInner">
       <svg class="pv-wires" id="pvWires" aria-hidden="true"></svg>
-      <div class="pv-head"><h3 id="pvTitle"></h3><p id="pvDesc" dir="auto"></p><button type="button" class="lbtn" id="pvCopy">Bağlantıyı kopyala</button></div>
+      <div class="pv-head"><h3 id="pvTitle"></h3><p id="pvDesc" dir="auto"></p><button type="button" class="lbtn" id="pvCopy">Bağlantıyı kopyala</button><button type="button" class="lbtn" id="pvShare">Paylaş</button></div>
       <div class="pv-grid">
         <section class="pv-p" id="pvRepo"></section>
         <div class="pv-chip" id="pvChip"></div>
@@ -1259,7 +1287,7 @@
 
   /* GitHub'daki herkese açık depolar */
   var worksEl = document.getElementById('works'), status = document.getElementById('repo-status'), stat = document.getElementById('statRepos');
-  var currentFilter = 'all', currentItems = [], extras = {};
+  var currentFilter = 'all', currentReleaseFilter = 'all', currentLanguageFilter = 'all', currentItems = [], extras = {};
   var SITE_BASE = 'https://' + USER.toLowerCase() + '.github.io/';
   var TYPE_LABEL = { app: 'Uygulama', web: 'Web' };
   var OS_LABEL = { windows: 'Windows', macos: 'macOS', linux: 'Linux', android: 'Android', other: 'Paket' };
@@ -1337,9 +1365,32 @@
   }
   function cleanNotes(md) {
     if (!md) return '';
+    // Tam notu sakla; yalnızca özet üretirken kısalt. Yıldız madde işaretlerini koru.
     var t = md.replace(/<!--[\s\S]*?-->/g, '').replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
-      .replace(/^#{1,6}\s*/gm, '').replace(/[`*_~>]/g, '').replace(/<[^>]+>/g, '').replace(/\r/g, '').replace(/\n{2,}/g, '\n').trim();
-    return t.length > 400 ? t.slice(0, 397).replace(/\s+$/, '') + '…' : t;
+      .replace(/^(\s*)[*+-]\s+/gm, '$1- ').replace(/^#{1,6}\s*/gm, '').replace(/[`*_~>]/g, '')
+      .replace(/<[^>]+>/g, '').replace(/\r/g, '').replace(/\n{2,}/g, '\n').trim();
+    return t;
+  }
+  // Kısa bir özet: başlık/boilerplate yerine ilk anlamlı cümleyi veya maddeyi seç.
+  function noteSummary(md) {
+    var text = cleanNotes(md), lines = text ? text.split('\n') : [], candidates = [], fallback = [];
+    for (var i = 0; i < lines.length; i++) {
+      var line = lines[i].trim(), bullet = /^[-*+]\s+|^\d+[.)]\s+/.test(line);
+      var clean = line.replace(/^[-*+]\s+/, '').replace(/^\d+[.)]\s+/, '').trim();
+      clean = clean.replace(/\s+by\s+@\S+\s+in\s+https?:\/\/\S+/ig, '').replace(/https?:\/\/\S+/g, '').replace(/\s+/g, ' ').trim();
+      if (!clean || /^(?:full changelog:|https?:\/\/|what['’]s changed$|changes$|yenilikler$|değişiklikler$|eklenen$|güncelleme$|kurulum$|features$|installation$)/i.test(clean)) continue;
+      if (bullet || clean.length >= 40) candidates.push(clean);
+      else fallback.push(clean);
+    }
+    var chosen = candidates[0] || fallback[0] || '';
+    if (!chosen) return '';
+    chosen = chosen.replace(/…$/, '').trim();
+    if (chosen.length > 180) {
+      var cut = chosen.slice(0, 180), space = cut.lastIndexOf(' ');
+      if (space > 80) cut = cut.slice(0, space);
+      chosen = cut.replace(/\s+$/, '') + '…';
+    }
+    return chosen;
   }
   function pickRelease(list) {
     var L = (list || []).filter(function (x) { return !x.draft; }).sort(function (a, b) { return new Date(b.published_at || b.created_at) - new Date(a.published_at || a.created_at); }), r = L[0];
@@ -1466,28 +1517,76 @@
   }
 
   var searchEl = document.getElementById('q');
+  var languageFilterEl = document.getElementById('languageFilter'), releaseFilterEl = document.getElementById('releaseFilter');
+  var filterResetEl = document.getElementById('filterReset'), filterCountValueEl = document.getElementById('filterCountValue');
+  function searchKey(value) { return String(value || '').toLocaleLowerCase(LOC); }
+  function languagesOf(it) {
+    var out = [], seen = {};
+    [it.lang || ''].concat(Object.keys(it.langs || {})).forEach(function (lang) {
+      if (lang && !seen[lang]) { seen[lang] = true; out.push(lang); }
+    });
+    return out;
+  }
+  function releaseState(it) { return !it.rel ? 'none' : (it.rel.pre ? 'prerelease' : 'released'); }
+  function syncLanguageFilter() {
+    if (!languageFilterEl) return;
+    var selected = currentLanguageFilter || 'all', values = {}, list = ['all'];
+    currentItems.forEach(function (it) { languagesOf(it).forEach(function (lang) { values[lang] = true; }); });
+    Object.keys(values).sort(function (a, b) { return a.localeCompare(b, LOC); }).forEach(function (lang) { list.push(lang); });
+    if (list.indexOf(selected) < 0) selected = 'all';
+    languageFilterEl.innerHTML = '';
+    list.forEach(function (value) {
+      var option = document.createElement('option');
+      option.value = value; option.textContent = value === 'all' ? 'Tüm kod dilleri' : value;
+      languageFilterEl.appendChild(option);
+    });
+    languageFilterEl.value = selected; currentLanguageFilter = selected;
+  }
+  function filtersActive() {
+    return currentFilter !== 'all' || currentReleaseFilter !== 'all' || currentLanguageFilter !== 'all' || !!(searchEl && searchEl.value.trim());
+  }
   function applyFilter() {
-    var vis = 0, q = ((searchEl && searchEl.value) || '').trim().toLowerCase();
+    var vis = 0, q = searchKey((searchEl && searchEl.value) || '').trim();
     worksEl.querySelectorAll('.work').forEach(function (w) {
-      var ok = currentFilter === 'all' || (currentFilter === 'dl' ? w.dataset.dl === '1' : (' ' + w.dataset.t + ' ').indexOf(' ' + currentFilter + ' ') > -1);
-      var show = ok && (!q || (w.dataset.q || '').indexOf(q) > -1);
+      var typeOk = currentFilter === 'all' || (currentFilter === 'dl' ? w.dataset.dl === '1' : (' ' + w.dataset.t + ' ').indexOf(' ' + currentFilter + ' ') > -1);
+      var releaseOk = currentReleaseFilter === 'all' || w.dataset.release === currentReleaseFilter;
+      var languageOk = currentLanguageFilter === 'all' || (w.dataset.l || '').split('|').indexOf(currentLanguageFilter) > -1;
+      var show = typeOk && releaseOk && languageOk && (!q || (w.dataset.q || '').indexOf(q) > -1);
       w.classList.toggle('hide', !show);
       if (show) vis++;
     });
+    if (filterCountValueEl) filterCountValueEl.textContent = vis + ' / ' + currentItems.length;
+    if (filterResetEl) filterResetEl.hidden = !filtersActive();
     if (!vis) { status.textContent = 'Bu filtreye uyan proje yok.'; status.hidden = false; }
     else if (status.textContent === 'Bu filtreye uyan proje yok.') status.hidden = true;
   }
   if (searchEl) searchEl.addEventListener('input', applyFilter);
+  if (languageFilterEl) languageFilterEl.addEventListener('change', function () { currentLanguageFilter = languageFilterEl.value; applyFilter(); });
+  if (releaseFilterEl) releaseFilterEl.addEventListener('change', function () { currentReleaseFilter = releaseFilterEl.value; applyFilter(); });
+  if (filterResetEl) filterResetEl.addEventListener('click', function () {
+    currentFilter = 'all'; currentReleaseFilter = 'all'; currentLanguageFilter = 'all';
+    document.querySelectorAll('.filters button[data-f]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.f === 'all')); });
+    if (searchEl) searchEl.value = '';
+    if (languageFilterEl) languageFilterEl.value = 'all';
+    if (releaseFilterEl) releaseFilterEl.value = 'all';
+    applyFilter();
+    if (searchEl) searchEl.focus();
+  });
 
   function renderWorks(items) {
     currentItems = items;
+    syncLanguageFilter();
+    if (releaseFilterEl) releaseFilterEl.value = currentReleaseFilter;
     worksEl.innerHTML = '';
     items.forEach(function (it, i) {
       var card = el('article', 'work'), info = el('div', 'info'), head = el('div', 'head');
       card.dataset.t = it.types.join(' ');
+      card.dataset.release = releaseState(it);
+      card.dataset.l = languagesOf(it).join('|');
+      card.dataset.project = it.name;
       var assets = assetsOf(it);
       card.dataset.dl = assets.length ? '1' : '';
-      card.dataset.q = (it.name + ' ' + (it.desc || '') + ' ' + (it.lang || '')).toLowerCase();
+      card.dataset.q = searchKey([it.name, it.desc || '', it.lang || '', (it.topics || []).join(' '), (it.rel && it.rel.tag) || ''].filter(Boolean).join(' '));
 
       // Simgenin üstüne gelince başlık ve açıklama görünür
       var pw = el('span', 'picowrap'), tip = el('span', 'tip');
@@ -1530,9 +1629,9 @@
     applyFilter();
   }
 
-  document.querySelectorAll('.filters button').forEach(function (b) {
+  document.querySelectorAll('.filters button[data-f]').forEach(function (b) {
     b.addEventListener('click', function () {
-      document.querySelectorAll('.filters button').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+      document.querySelectorAll('.filters button[data-f]').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
       b.setAttribute('aria-pressed', 'true');
       currentFilter = b.dataset.f;
       applyFilter();
@@ -1635,7 +1734,23 @@
   function panel(id, label) { var p = document.getElementById(id); p.innerHTML = ''; T(p, 'div', 'lb', label); return p; }
   function row(p, a, b) { var r = T(p, 'div', 'pr'); T(r, 'span', '', a); if (b) T(r, 'span', 'muted', b); return r; }
 
-  var pageCache = {}, pvTok = 0;
+  function addReleaseSummary(parent, tag, notes) {
+    var summary = noteSummary(notes), node = T(parent, 'div', 'pv-release-summary udata', summary);
+    node.dir = 'auto'; node.dataset.releaseSummary = tag || ''; node.hidden = !summary;
+    return node;
+  }
+  function releaseNotesBox(parent, it, tag, notes) {
+    var box = T(parent, 'details', 'pv-help release-notes');
+    box.dataset.releaseTag = tag || '';
+    T(box, 'summary', '', 'Sürüm notları');
+    T(box, 'div', 'pv-notes udata', uniqLines(notes)).dir = 'auto';
+    box.addEventListener('toggle', function () {
+      if (box.open && needsFullNotes(it.rel)) loadFullNotes(it);
+    });
+    return box;
+  }
+
+  var pageCache = {}, pvTok = 0, fullNotesCache = {};
   var HELP = {
     windows: "Windows 'bilinmeyen yayıncı' uyarısı verirse: Ek bilgi → Yine de çalıştır.",
     macos: 'Mac açmazsa: dosyaya sağ tıkla → Aç.',
@@ -1643,9 +1758,64 @@
     android: 'Android, bilinmeyen kaynaklardan kuruluma izin ister; ayarlardan açman gerekir.',
     other: 'Arşivi (.rar/.zip) bir klasöre çıkarıp içindeki programı çalıştır.'
   };
-  function copyText(t) {
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).catch(function () { prompt(tx('Kopyala:'), t); });
-    else prompt(tx('Kopyala:'), t);
+  function copyText(t, done) {
+    function fallback() { prompt(tx('Kopyala:'), t); if (done) done(false); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(t).then(function () { if (done) done(true); }, fallback);
+    } else fallback();
+  }
+  function copiedFeedback(button) {
+    var previous = button.textContent;
+    button.textContent = 'Kopyalandı ✓';
+    setTimeout(function () { button.textContent = previous; }, 1600);
+  }
+  function projectShareUrl(it) {
+    return location.href.split('#')[0].split('?')[0] + '#' + encodeURIComponent(it.name);
+  }
+  // data.json kompakt kalır; kullanıcı notu açtığında kesik metni GitHub'dan tamamla.
+  function needsFullNotes(rel) {
+    return !!rel && [rel].concat(rel.history || []).some(function (r) { return /(?:…|\.\.\.)$/.test(r.notes || ''); });
+  }
+  function updatePreviewNotes(it) {
+    if (!it.rel || pv.hidden || currentItems[pvIdx] !== it) return;
+    var texts = Object.create(null);
+    if (it.rel.tag) texts[it.rel.tag] = it.rel.notes;
+    (it.rel.history || []).forEach(function (h) { if (h.tag) texts[h.tag] = h.notes; });
+    document.querySelectorAll('#pvDl details.release-notes').forEach(function (box) {
+      var text = texts[box.dataset.releaseTag];
+      if (typeof text !== 'string') return;
+      var note = box.querySelector('.pv-notes');
+      if (note) note.textContent = uniqLines(text);
+    });
+    document.querySelectorAll('#pvDl [data-release-summary]').forEach(function (node) {
+      var text = texts[node.dataset.releaseSummary];
+      if (typeof text !== 'string') return;
+      var summary = noteSummary(text);
+      node.textContent = summary; node.hidden = !summary;
+    });
+  }
+  function loadFullNotes(it) {
+    if (!it || !it.rel || !it.rel.tag || !needsFullNotes(it.rel)) return Promise.resolve(false);
+    var rel = it.rel, key = it.name + '|' + rel.tag + '|' + rel.date;
+    if (fullNotesCache[key]) return fullNotesCache[key];
+    var request = fetch('https://api.github.com/repos/' + USER + '/' + encodeURIComponent(it.name) + '/releases?per_page=5')
+      .then(function (response) { if (!response.ok) throw new Error(response.status); return response.json(); })
+      .then(function (list) {
+        if (!Array.isArray(list)) { delete fullNotesCache[key]; return false; }
+        var texts = Object.create(null);
+        list.forEach(function (r) { var tag = r.tag_name || r.name; if (tag) texts[tag] = cleanNotes(r.body); });
+        var changed = false;
+        if (typeof texts[rel.tag] === 'string') { rel.notes = texts[rel.tag]; changed = true; }
+        (rel.history || []).forEach(function (h) {
+          if (typeof texts[h.tag] === 'string') { h.notes = texts[h.tag]; changed = true; }
+        });
+        if (!changed) { delete fullNotesCache[key]; return false; }
+        updatePreviewNotes(it);
+        return true;
+      })
+      .catch(function () { delete fullNotesCache[key]; return false; });
+    fullNotesCache[key] = request;
+    return request;
   }
   // Sitenin ana sayfasındaki iç bağlantılardan (en çok 4) önizlenecek sayfaları bulur
   function discoverPages(site) {
@@ -1738,14 +1908,20 @@
     var rel = it.rel, list = assetsOf(it);
     if (rel) {
       T(p, 'div', 'muted', iso(rel.tag) + (rel.pre ? ' (ön sürüm)' : '') + (rel.date ? ' · ' + longDate(new Date(rel.date)) : '') + (rel.downloadsTotal ? ' · ' + rel.downloadsTotal + ' indirme' : ''));
-      if (rel.notes) T(p, 'div', 'pv-notes udata', uniqLines(rel.notes)).dir = 'auto';
+      if (rel.notes) {
+        addReleaseSummary(p, rel.tag, rel.notes);
+        releaseNotesBox(p, it, rel.tag, rel.notes);
+      }
       if (rel.history && rel.history.length > 1) {
         var hd = T(p, 'details', 'pv-help');
         T(hd, 'summary', '', 'Sürüm geçmişi');
         rel.history.slice(0, 5).forEach(function (h) {
           var hr = T(hd, 'div', 'pv-hist');
           hr.appendChild(link('', h.url, iso(h.tag) + (h.date ? ' · ' + longDate(new Date(h.date)) : '')));
-          if (h.notes) T(hr, 'div', 'pv-notes udata', uniqLines(h.notes)).dir = 'auto';
+          if (h.notes) {
+            addReleaseSummary(hr, h.tag, h.notes);
+            releaseNotesBox(hr, it, h.tag, h.notes);
+          }
         });
       }
     }
@@ -1956,10 +2132,22 @@
   document.getElementById('pvCopy').addEventListener('click', function () {
     var it = currentItems[pvIdx], b = this;
     if (!it) return;
-    var u = location.href.split('#')[0] + '#' + encodeURIComponent(it.name);
-    function ok() { var t = b.textContent; b.textContent = 'Kopyalandı ✓'; setTimeout(function () { b.textContent = t; }, 1600); }
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(u).then(ok, function () { prompt(tx('Bağlantı:'), u); });
-    else prompt(tx('Bağlantı:'), u);
+    copyText(projectShareUrl(it), function (ok) { if (ok) copiedFeedback(b); });
+  });
+  document.getElementById('pvShare').addEventListener('click', function () {
+    var it = currentItems[pvIdx], b = this;
+    if (!it) return;
+    var u = projectShareUrl(it);
+    function fallback() { copyText(u, function (ok) { if (ok) copiedFeedback(b); }); }
+    if (navigator.share) {
+      try {
+        var shared = navigator.share({ title: it.name, text: it.name, url: u });
+        if (shared && shared.catch) shared.catch(function (error) {
+          if (error && error.name === 'AbortError') return;
+          fallback();
+        });
+      } catch (error) { fallback(); }
+    } else fallback();
   });
 
   // Düğme tıklamalarını say (sayaç tanımlıysa)
@@ -2244,14 +2432,14 @@
   }
   function cmdClose() { if (cmd.close) cmd.close(); else cmd.removeAttribute('open'); }
   function cmdBuild(q) {
-    q = q.trim().toLowerCase(); cmdRes = [];
+    q = searchKey(q).trim(); cmdRes = [];
     currentItems.forEach(function (it, i) {
-      var hay = (it.name + ' ' + (it.desc || '') + ' ' + (it.lang || '')).toLowerCase();
+      var hay = searchKey([it.name, it.desc || '', it.lang || '', (it.topics || []).join(' '), (it.rel && it.rel.tag) || ''].filter(Boolean).join(' '));
       if (!q || hay.indexOf(q) > -1) cmdRes.push({ t: it.name, s: [it.lang, it.rel && it.rel.tag].filter(Boolean).join(' · '), go: function () { openPreview(i, true); } });
     });
     CMD_SECTIONS.forEach(function (id) {
       var a = document.querySelector('nav a[href="#' + id + '"]'), label = a ? a.textContent : id;
-      if (!q || label.toLowerCase().indexOf(q) > -1) cmdRes.push({ t: label, s: '#' + id, go: function () { document.getElementById(id).scrollIntoView({ behavior: 'smooth' }); } });
+      if (!q || searchKey(label).indexOf(q) > -1) cmdRes.push({ t: label, s: '#' + id, go: function () { document.getElementById(id).scrollIntoView({ behavior: 'smooth' }); } });
     });
     cmdRes = cmdRes.slice(0, 14); cmdSel = 0; cmdDraw();
   }
@@ -2617,6 +2805,21 @@
     'çıkarım': { en: 'inference', ru: 'вывод', az: 'nəticə', ar: 'استدلال', fa: 'استنتاج', kk: 'қорытынды', uz: 'xulosa', ku: 'encam', ur: 'استنتاج', he: 'היסק' },
     'E-posta adresi henüz eklenmedi. Şimdilik GitHub üzerinden ulaşabilirsin.': { en: 'No email address yet. For now, you can reach me on GitHub.', ru: 'Адрес эл. почты пока не добавлен. Пока можно связаться через GitHub.', az: 'E-poçt ünvanı hələ əlavə edilməyib. Hələlik GitHub vasitəsilə əlaqə saxlaya bilərsən.', ar: 'لم يُضَف عنوان بريد إلكتروني بعد. يمكنك التواصل معي عبر GitHub حالياً.', fa: 'هنوز نشانی ایمیلی اضافه نشده است. فعلاً می‌توانید از طریق GitHub با من در تماس باشید.', kk: 'Электрондық пошта әлі қосылмаған. Әзірге GitHub арқылы хабарласуға болады.', uz: 'E-pochta manzili hali qo‘shilmagan. Hozircha GitHub orqali bog‘lanishingiz mumkin.', ku: 'Navnîşana e-nameyê hêj nehatiye zêdekirin. Niha tu dikarî bi rêya GitHubê bigihîjî min.', ur: 'ابھی ای میل پتہ شامل نہیں کیا گیا۔ فی الحال آپ GitHub کے ذریعے رابطہ کر سکتے ہیں۔', he: 'כתובת דוא״ל עדיין לא נוספה. בינתיים אפשר ליצור קשר דרך GitHub.' }
   };
+  // Yeni filtre, sürüm özeti ve paylaşım metinleri (Türkçe kaynak metin).
+  var UX = {
+    "Kod dili": { en: "Code language", ru: "Язык кода", az: "Kod dili", kk: "Код тілі", uz: "Kod tili", ku: "Zimanê kodê", ar: "لغة البرمجة", fa: "زبان برنامه‌نویسی", ur: "کوڈ کی زبان", he: "שפת קוד" },
+    "Tüm kod dilleri": { en: "All code languages", ru: "Все языки кода", az: "Bütün kod dilləri", kk: "Барлық код тілдері", uz: "Barcha kod tillari", ku: "Hemî zimanên kodê", ar: "جميع لغات البرمجة", fa: "همه زبان‌های برنامه‌نویسی", ur: "تمام کوڈ کی زبانیں", he: "כל שפות הקוד" },
+    "Sürüm durumu": { en: "Release status", ru: "Состояние релиза", az: "Buraxılış vəziyyəti", kk: "Релиз статусы", uz: "Reliz holati", ku: "Rewşa weşanê", ar: "حالة الإصدار", fa: "وضعیت انتشار", ur: "ریلیز کی حالت", he: "מצב גרסה" },
+    "Tüm sürümler": { en: "All releases", ru: "Все релизы", az: "Bütün buraxılışlar", kk: "Барлық релиздер", uz: "Barcha relizlar", ku: "Hemî weşanê", ar: "جميع الإصدارات", fa: "همه انتشارها", ur: "تمام ریلیز", he: "כל הגרסאות" },
+    "Sürümü var": { en: "Has a release", ru: "Есть релиз", az: "Buraxılışı var", kk: "Релизі бар", uz: "Relizi bor", ku: "Weşanê wê heye", ar: "له إصدار", fa: "انتشار دارد", ur: "ریلیز موجود ہے", he: "יש גרסה" },
+    "Ön sürüm": { en: "Pre-release", ru: "Предварительный релиз", az: "Ön buraxılış", kk: "Алдын ала релиз", uz: "Oldindan reliz", ku: "Weşana pêşîn", ar: "إصدار تجريبي", fa: "نسخه پیش‌انتشار", ur: "پری ریلیز", he: "גרסה מוקדמת" },
+    "Sürümü yok": { en: "No release", ru: "Релиза нет", az: "Buraxılışı yoxdur", kk: "Релизі жоқ", uz: "Relizi yo‘q", ku: "Weşanê wê tune", ar: "لا يوجد إصدار", fa: "انتشار ندارد", ur: "ریلیز نہیں ہے", he: "אין גרסה" },
+    "Filtreleri temizle": { en: "Clear filters", ru: "Сбросить фильтры", az: "Filtrləri təmizlə", kk: "Фильтрлерді тазалау", uz: "Filtrlarni tozalash", ku: "Parzûnan bide paqijkirin", ar: "مسح عوامل التصفية", fa: "پاک کردن فیلترها", ur: "فلٹر صاف کریں", he: "ניקוי מסננים" },
+    "Sonuç:": { en: "Results:", ru: "Результаты:", az: "Nəticə:", kk: "Нәтиже:", uz: "Natija:", ku: "Encam:", ar: "النتائج:", fa: "نتایج:", ur: "نتائج:", he: "תוצאות:" },
+    "Sürüm notları": { en: "Release notes", ru: "Примечания к релизу", az: "Buraxılış qeydləri", kk: "Релиз ескертулері", uz: "Reliz eslatmalari", ku: "Notên weşanê", ar: "ملاحظات الإصدار", fa: "یادداشت‌های انتشار", ur: "ریلیز کے نوٹس", he: "הערות גרסה" },
+    "Paylaş": { en: "Share", ru: "Поделиться", az: "Paylaş", kk: "Бөлісу", uz: "Ulashish", ku: "Parvekê", ar: "مشاركة", fa: "اشتراک‌گذاری", ur: "شیئر کریں", he: "שיתוף" }
+  };
+  Object.keys(UX).forEach(function (k) { Object.keys(UX[k]).forEach(function (l) { if (DICT[l]) DICT[l][k] = UX[k][l]; }); });
   Object.keys(LATE).forEach(function (k) { Object.keys(LATE[k]).forEach(function (l) { DICT[l][k] = LATE[k][l]; }); });
   // "ProjeAdı ekran görüntüsü" ve "ProjeAdı site önizlemesi" kalıpları
   var SHOT = { en: ' screenshot', ru: ' — снимок экрана', az: ' ekran görüntüsü', ar: ' — لقطة شاشة', fa: ' — تصویر صفحه', kk: ' — экран суреті', uz: ' — ekran tasviri', ku: ' — wêneya ekranê', ur: ' — اسکرین شاٹ', he: ' — צילום מסך' };
