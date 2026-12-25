@@ -265,6 +265,9 @@ scripts/browser-smoke.mjs ve scripts/check-live-site.mjs (yeni),
   listede de çalışır. Proje önizlemesi, hızlı arama ve gizlilik dialoglarında Tab/Shift+Tab tuzağı ve odak
   geri dönüşü; mobil menüde Escape ile burger'a dönüş ve bölüm bağlantısında hedef bölüme odak kontrol edilir.
   Otomatik axe taraması screen reader ve gerçek cihaz kontrollerinin yerine geçmez.
+- Browser smoke'unun ana senaryoları `scripts/visual-fixture.json` ve `scripts/visual-stats.json` ile sabit
+  clock'ta çalışır; otomatik data.json/stats.json güncellemeleri CI'ı etkilemez. Ayrı canlı smoke, GitHub API
+  erişilemezken gerçek data.json fallback'ini render eder ve proje adlarını generic olarak doğrular.
 - Yayınlanan siteyi elle kontrol etmek için:
   node scripts/check-live-site.mjs
   Başka adres için: SITE_URL=https://siteadresi/ node scripts/check-live-site.mjs

@@ -9,7 +9,9 @@ import { createGithubFixture, mockPlaywrightGithub } from './github-fixture.mjs'
 
 const AxeBuilder = AxeBuilderImport.default || AxeBuilderImport;
 const root = process.cwd();
-const data = JSON.parse(await readFile('data.json', 'utf8'));
+// Browser ve visual testler aynı sabit veri setini kullanır; production veri güncellemeleri CI'ı etkilemez.
+const data = JSON.parse(await readFile('scripts/visual-fixture.json', 'utf8'));
+const stats = JSON.parse(await readFile('scripts/visual-stats.json', 'utf8'));
 const languages = ['tr', 'en', 'ru', 'az', 'kk', 'uz', 'ku', 'ar', 'fa', 'ur', 'he'];
 const feedFile = (lang) => lang === 'tr' ? 'feed.xml' : `feed-${lang}.xml`;
 const site = await startStaticServer(root);
@@ -25,6 +27,9 @@ async function preparePage(context, lang = 'tr') {
     } catch { /* storage kapalı olabilir */ }
   }, lang);
   await page.route('**/*', async (route) => {
+    const url = new URL(route.request().url());
+    if (url.origin === baseOrigin && url.pathname === '/data.json') return route.fulfill({ json: data });
+    if (url.origin === baseOrigin && url.pathname === '/stats.json') return route.fulfill({ json: stats });
     // Font, site önizlemesi ve üçüncü taraf istekleri test ağını etkilemesin.
     await mockPlaywrightGithub(route, fixture, baseOrigin);
   });
@@ -61,6 +66,7 @@ try {
   const executablePath = process.env.CHROMIUM_EXECUTABLE_PATH || undefined;
   browser = await chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
   const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });
+  await context.clock.install({ time: new Date(data.generated) });
   const page = await preparePage(context);
   const pageErrors = [];
   page.on('pageerror', (error) => pageErrors.push(error.message));
@@ -197,6 +203,31 @@ try {
 
   assert.deepEqual(pageErrors, [], `sayfa JavaScript hataları: ${pageErrors.join(' | ')}`);
   await context.close();
+
+  // Canlı veri için ayrı küçük smoke: GitHub API erişilemezken gerçek data.json fallback'i render edilmeli.
+  const liveContext = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });
+  const livePage = await liveContext.newPage();
+  const livePageErrors = [];
+  livePage.on('pageerror', (error) => livePageErrors.push(error.message));
+  await livePage.route('**/*', (route) => {
+    const url = new URL(route.request().url());
+    return url.origin === baseOrigin ? route.continue() : route.abort();
+  });
+  const liveDataResponse = livePage.waitForResponse((response) => {
+    const url = new URL(response.url());
+    return url.origin === baseOrigin && url.pathname === '/data.json';
+  });
+  await livePage.goto(base, { waitUntil: 'domcontentloaded' });
+  const liveResponse = await liveDataResponse;
+  assert.equal(liveResponse.status(), 200, 'canlı data.json yanıtı');
+  const liveData = await liveResponse.json();
+  assert(Array.isArray(liveData.repos) && liveData.repos.length > 0, 'canlı data.json repos listesi');
+  await livePage.waitForFunction(() => document.querySelectorAll('#works .work').length > 0, undefined, { timeout: 20000 });
+  const liveNames = await livePage.locator('#works .work .ptitle').allTextContents();
+  assert(liveNames.some((name) => liveData.repos.some((repo) => repo.name === name)), 'canlı veri render edilmedi');
+  assert.deepEqual(livePageErrors, [], `canlı smoke JavaScript hataları: ${livePageErrors.join(' | ')}`);
+  console.log(`OK canlı data.json smoke (${liveNames.length} proje)`);
+  await liveContext.close();
 
   console.log('Tarayıcı smoke testi OK.');
 } finally {
