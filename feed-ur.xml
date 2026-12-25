@@ -4,28 +4,77 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-ur.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-25T01:49:20.000Z</updated>
+  <updated>2026-12-25T02:38:40.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TiniOS#guncelleme-2026-12-25T01:49:20Z</id>
-    <title>TiniOS اپ ڈیٹ ہوا</title>
-    <updated>2026-12-25T01:49:20.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TiniOS"/>
-    <summary>TiniOS ایک TypeScript پروجیکٹ ہے جس میں حیاتیاتی فریکوئنسیوں اور ڈیٹا کو دریافت کرنے کے لیے ڈیسک ٹاپ جیسا انٹرفیس شامل ہے۔</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T01:48:39Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T02:38:40Z</id>
     <title>HisseBildirimSistemi اپ ڈیٹ ہوا</title>
-    <updated>2026-12-25T01:48:39.000Z</updated>
+    <updated>2026-12-25T02:38:40.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>تمام امریکی ایکسچینجز (NASDAQ، NYSE، AMEX، OTC، CBOE) کو اسکین کر کے 10–50% حرکت کی حد سے تجاوز کرنے والے اسٹاکس کو سگنلز کے طور پر درج کرنے والا اور خبروں کی سرخیوں کو سینٹیمنٹ تجزیے سے گزارنے والا ترک، گہرا 'ٹریڈنگ ٹرمینل' تھیم والا اسٹیٹک ویب پینل۔ سرور لیس آرکیٹیکچر: GitHub Actions ہر 2 منٹ میں اسکین کرتا ہے اور data برانچ میں market.json لکھتا ہے جسے پینل پڑھتا ہے۔</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T01:45:52Z</id>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T02:36:18Z</id>
     <title>TikTok اپ ڈیٹ ہوا</title>
-    <updated>2026-12-25T01:45:52.000Z</updated>
+    <updated>2026-12-25T02:36:18.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTok"/>
     <summary>TikTok LIVE تخلیق کاروں کے لیے صندوق اور آمدنی ٹریکنگ پینل 'Sandık Radarı PRO' (GitHub Pages؛ /firsat/ اور /live/ ذیلی صفحات): ریڈار، آمدنی کیلکولیٹر (سکے → کٹوتیاں → خالص TL)، اکاؤنٹس، ایجنسیاں، صندوق/لفافہ/پورٹل ٹریکنگ (الٹی گنتی، QR، بلک شامل، بیک اپ)، Actions اسکینر (tiktok-live-connector)، ntfy اطلاعات، مقامی Docker اسٹیک، فون سے ان پٹ اور Electron ایپ۔</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-25T02:26:57Z</id>
+    <title>AoT-PNASF اپ ڈیٹ ہوا</title>
+    <updated>2026-12-25T02:26:57.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
+    <summary>Albion Online گیم کے لیے ترک ٹول سیٹ اور AI فیڈ: ریئل ٹائم مارکیٹ قیمتیں (AODP؛ EU/US/Asia، 11 مقامات)، قیمت کی تاریخ کے چارٹس، فلپ اور آربیٹریج، کرافٹنگ/ریفائننگ/فارمنگ منافع کیلکولیٹرز، بلڈ لائبریری اور میکر، کھلاڑی اور گلڈ پروفائلز، کل فیڈ، جنگی آرکائیو، PvP فیڈ، زون میپس، 9 زبانوں کی سپورٹ، 8 تھیمز اور Gemini AI گائیڈ۔ GitHub Pages اور ڈیسک ٹاپ (Electron/Tauri) ورژنز موجود ہیں۔</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-25T02:06:28Z</id>
+    <title>BabelOS اپ ڈیٹ ہوا</title>
+    <updated>2026-12-25T02:06:28.000Z</updated>
+    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
+    <summary>براؤزر میں چلنے والا، کثیر لسانی (70+) اور اوپن سورس AI ڈیسک ٹاپ ماحول: ونڈو مینیجر، پروسیس ٹیبل، مستقل ورچوئل ڈسک (babel-vfs)، سینڈ باکس، 40 سے زیادہ کمانڈز والا ٹرمینل، ایک جملے سے ایپ بنانے والی ایپ فیکٹری، .bapp ایپ پیکیجز، .bext براؤزر ایکسٹینشنز، دستخط شدہ ایکسٹینشن اسٹور (.bcatalog)، نیٹ ورک سروسز اور فائر وال (nftables)، اسٹور پروکسی، اسٹریمنگ چیٹ کے ساتھ Babel Intelligence (Ollama، Puter، Groq، Nucleus) اور ٹیسٹ سینٹر۔ ویب ڈیمو، ISO، Windows .exe اور Linux .deb پیکیجز اور Wayland (Hyprland) کیوسک شیل شامل ہے۔</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-25T02:05:59Z</id>
+    <title>ArenaSag اپ ڈیٹ ہوا</title>
+    <updated>2026-12-25T02:05:59.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
+    <summary>TikTok LIVE ایجنسی ریڈار 'Arena Live OS': ہر 10 منٹ میں Actions اسکین GitHub Pages پر لکھتا ہے (اسٹریمز، صندوق ریڈار، OBS overlay)؛ خودکار اپ ڈیٹ کے ساتھ Windows نوٹیفائر۔ مکمل پینل: لائیو اسٹوڈیو، اکاؤنٹس/ایجنسیاں/آمدنی CSV، چیٹ بوٹ اور الرٹس، AI کوچ (اختیاری OpenAI) اور مقامی ایجنٹ۔</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/NasaFTPWeb#guncelleme-2026-12-25T02:03:58Z</id>
+    <title>NasaFTPWeb اپ ڈیٹ ہوا</title>
+    <updated>2026-12-25T02:03:58.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/NasaFTPWeb/"/>
+    <summary>یہ NASA Goddard خلائی پرواز مرکز کے HEASARC ایکس رے اور گاما آرکائیو کے لیے سرور کے بغیر ایک صفحے کا انٹرایکٹو ڈیش بورڈ ہے؛ آسمان کا پروجیکشن، FPS/طیف/وقت کے حسابات اور مجازی FTP درخت براؤزر میں چلتے ہیں۔</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TiniOS#guncelleme-2026-12-25T01:57:01Z</id>
+    <title>TiniOS اپ ڈیٹ ہوا</title>
+    <updated>2026-12-25T01:57:01.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TiniOS"/>
+    <summary>TiniOS ایک TypeScript پروجیکٹ ہے جس میں حیاتیاتی فریکوئنسیوں اور ڈیٹا کو دریافت کرنے کے لیے ڈیسک ٹاپ جیسا انٹرفیس شامل ہے۔</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/NasaFTPOS#guncelleme-2026-12-25T01:55:19Z</id>
+    <title>NasaFTPOS اپ ڈیٹ ہوا</title>
+    <updated>2026-12-25T01:55:19.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/NasaFTPOS"/>
+    <summary>NasaFTPOS ایک TypeScript پر مبنی سٹاتیک، ڈیسک ٹاپ طرز کا ویب ایپلیکیشن ہے جو NASA HEASARC FTP آرکائیو دیکھنے، FITS فائلوں کا معائنہ اور ترمیم اور منتخب NASA ٹولز کو مقامی طور پر چلانے کے لیے ہے۔</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-25T01:55:04Z</id>
+    <title>ArenaViewer اپ ڈیٹ ہوا</title>
+    <updated>2026-12-25T01:55:04.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
+    <summary>تحقیق اور مظاہرے کے لیے ریڈیولوجی ورک اسٹیشن (کلینیکل استعمال کے لیے نہیں): DICOM دیکھنا، MPR/MIP، ہینگنگ پروٹوکولز، 3D STL، سیگمنٹیشن، RECIST، لوکل MONAI پھیپھڑوں کے نوڈول AI، کیلشیم اسکور، اسٹروک پرفیوژن، PET SUV، فیوژن، پچھلی تصاویر سے موازنہ، رپورٹنگ اور منظوری، ڈکٹیشن، اہم الرٹس، PACS (DICOMweb/DIMSE)، مریض CD، ڈی آئیڈنٹیفیکیشن، شیئرنگ، کوہورٹس، پیر ریویو، خوراک اور FHIR، KVKK آڈٹ کے ساتھ۔ Docker، Windows، Linux اور macOS پر چلتا ہے۔</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/DeepLearning#guncelleme-2026-12-25T01:53:23Z</id>
+    <title>DeepLearning اپ ڈیٹ ہوا</title>
+    <updated>2026-12-25T01:53:23.000Z</updated>
+    <link href="https://CehennemGibiyim.github.io/DeepLearning"/>
+    <summary>مختلف ڈیپ لرننگ کاموں کو ایک مقامی ورک اسپیس میں جمع کرنے والا ویب انٹرفیس پروٹوٹائپ 'Derinlik': لوکل چیٹ (اسٹریمنگ، Ollama)، تصویر کا تجزیہ، لائیو میڈیا (ویب کیم)، آڈیو پروسیسنگ (TTS اور Whisper ٹرانسکرپشن)، تربیتی تجربات (CSV درآمد، kNN، MLP، k-means، بے ضابطگی کی شناخت، ٹائم سیریز)، ماڈل لائبریری اور نتائج کی تاریخ۔ Python لوکل انجن (v0.6) کے ساتھ چلتا ہے۔</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-25T01:28:28Z</id>
@@ -40,55 +89,6 @@
     <updated>2026-12-25T00:06:38.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
     <summary>آسان صندوق ریڈار: اسکینر، اسٹیٹک پینل، Windows مقامی سرور، فی شخص سکے کا تناسب اور ہر 4 گھنٹے میں Actions اسکین۔</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-24T22:48:25Z</id>
-    <title>AoT-PNASF اپ ڈیٹ ہوا</title>
-    <updated>2026-12-24T22:48:25.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
-    <summary>Albion Online گیم کے لیے ترک ٹول سیٹ اور AI فیڈ: ریئل ٹائم مارکیٹ قیمتیں (AODP؛ EU/US/Asia، 11 مقامات)، قیمت کی تاریخ کے چارٹس، فلپ اور آربیٹریج، کرافٹنگ/ریفائننگ/فارمنگ منافع کیلکولیٹرز، بلڈ لائبریری اور میکر، کھلاڑی اور گلڈ پروفائلز، کل فیڈ، جنگی آرکائیو، PvP فیڈ، زون میپس، 9 زبانوں کی سپورٹ، 8 تھیمز اور Gemini AI گائیڈ۔ GitHub Pages اور ڈیسک ٹاپ (Electron/Tauri) ورژنز موجود ہیں۔</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-24T22:44:23Z</id>
-    <title>BabelOS اپ ڈیٹ ہوا</title>
-    <updated>2026-12-24T22:44:23.000Z</updated>
-    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
-    <summary>براؤزر میں چلنے والا، کثیر لسانی (70+) اور اوپن سورس AI ڈیسک ٹاپ ماحول: ونڈو مینیجر، پروسیس ٹیبل، مستقل ورچوئل ڈسک (babel-vfs)، سینڈ باکس، 40 سے زیادہ کمانڈز والا ٹرمینل، ایک جملے سے ایپ بنانے والی ایپ فیکٹری، .bapp ایپ پیکیجز، .bext براؤزر ایکسٹینشنز، دستخط شدہ ایکسٹینشن اسٹور (.bcatalog)، نیٹ ورک سروسز اور فائر وال (nftables)، اسٹور پروکسی، اسٹریمنگ چیٹ کے ساتھ Babel Intelligence (Ollama، Puter، Groq، Nucleus) اور ٹیسٹ سینٹر۔ ویب ڈیمو، ISO، Windows .exe اور Linux .deb پیکیجز اور Wayland (Hyprland) کیوسک شیل شامل ہے۔</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/NasaFTPOS#guncelleme-2026-12-24T22:34:53Z</id>
-    <title>NasaFTPOS اپ ڈیٹ ہوا</title>
-    <updated>2026-12-24T22:34:53.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/NasaFTPOS"/>
-    <summary>NasaFTPOS ایک TypeScript پر مبنی سٹاتیک، ڈیسک ٹاپ طرز کا ویب ایپلیکیشن ہے جو NASA HEASARC FTP آرکائیو دیکھنے، FITS فائلوں کا معائنہ اور ترمیم اور منتخب NASA ٹولز کو مقامی طور پر چلانے کے لیے ہے۔</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/NasaFTPWeb#guncelleme-2026-12-24T22:32:50Z</id>
-    <title>NasaFTPWeb اپ ڈیٹ ہوا</title>
-    <updated>2026-12-24T22:32:50.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/NasaFTPWeb/"/>
-    <summary>یہ NASA Goddard خلائی پرواز مرکز کے HEASARC ایکس رے اور گاما آرکائیو کے لیے سرور کے بغیر ایک صفحے کا انٹرایکٹو ڈیش بورڈ ہے؛ آسمان کا پروجیکشن، FPS/طیف/وقت کے حسابات اور مجازی FTP درخت براؤزر میں چلتے ہیں۔</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-24T22:28:02Z</id>
-    <title>ArenaViewer اپ ڈیٹ ہوا</title>
-    <updated>2026-12-24T22:28:02.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
-    <summary>تحقیق اور مظاہرے کے لیے ریڈیولوجی ورک اسٹیشن (کلینیکل استعمال کے لیے نہیں): DICOM دیکھنا، MPR/MIP، ہینگنگ پروٹوکولز، 3D STL، سیگمنٹیشن، RECIST، لوکل MONAI پھیپھڑوں کے نوڈول AI، کیلشیم اسکور، اسٹروک پرفیوژن، PET SUV، فیوژن، پچھلی تصاویر سے موازنہ، رپورٹنگ اور منظوری، ڈکٹیشن، اہم الرٹس، PACS (DICOMweb/DIMSE)، مریض CD، ڈی آئیڈنٹیفیکیشن، شیئرنگ، کوہورٹس، پیر ریویو، خوراک اور FHIR، KVKK آڈٹ کے ساتھ۔ Docker، Windows، Linux اور macOS پر چلتا ہے۔</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/DeepLearning#guncelleme-2026-12-24T22:27:02Z</id>
-    <title>DeepLearning اپ ڈیٹ ہوا</title>
-    <updated>2026-12-24T22:27:02.000Z</updated>
-    <link href="https://CehennemGibiyim.github.io/DeepLearning"/>
-    <summary>مختلف ڈیپ لرننگ کاموں کو ایک مقامی ورک اسپیس میں جمع کرنے والا ویب انٹرفیس پروٹوٹائپ 'Derinlik': لوکل چیٹ (اسٹریمنگ، Ollama)، تصویر کا تجزیہ، لائیو میڈیا (ویب کیم)، آڈیو پروسیسنگ (TTS اور Whisper ٹرانسکرپشن)، تربیتی تجربات (CSV درآمد، kNN، MLP، k-means، بے ضابطگی کی شناخت، ٹائم سیریز)، ماڈل لائبریری اور نتائج کی تاریخ۔ Python لوکل انجن (v0.6) کے ساتھ چلتا ہے۔</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-24T21:51:10Z</id>
-    <title>ArenaSag اپ ڈیٹ ہوا</title>
-    <updated>2026-12-24T21:51:10.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
-    <summary>TikTok LIVE ایجنسی ریڈار 'Arena Live OS': ہر 10 منٹ میں Actions اسکین GitHub Pages پر لکھتا ہے (اسٹریمز، صندوق ریڈار، OBS overlay)؛ خودکار اپ ڈیٹ کے ساتھ Windows نوٹیفائر۔ مکمل پینل: لائیو اسٹوڈیو، اکاؤنٹس/ایجنسیاں/آمدنی CSV، چیٹ بوٹ اور الرٹس، AI کوچ (اختیاری OpenAI) اور مقامی ایجنٹ۔</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/TreasureBox#guncelleme-2026-12-23T23:13:46Z</id>
