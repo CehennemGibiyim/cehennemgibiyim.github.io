@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T02:51:28.973Z",
+ "generated": "2026-12-25T09:33:06.771Z",
  "user": "CehennemGibiyim",
  "hide": [
   "test",
@@ -23,7 +23,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-06T04:26:08Z",
-   "pushed_at": "2026-12-25T02:50:39Z",
+   "pushed_at": "2026-12-25T09:31:05Z",
    "homepage": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
    "site": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
    "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/HisseBildirimSistemi@main/app/icon.svg",
@@ -56,179 +56,6 @@
     "fa": "پنل وب استاتیک ترکی با تم تیره «ترمینال معاملاتی» که همه بورس‌های آمریکا (NASDAQ، NYSE، AMEX، OTC، CBOE) را اسکن می‌کند، سهام‌هایی را که از آستانه حرکت ۱۰ تا ۵۰ درصد می‌گذرند به‌عنوان سیگنال فهرست می‌کند و تیترهای خبری را از تحلیل احساسات می‌گذراند. معماری بدون سرور: GitHub Actions هر ۲ دقیقه اسکن می‌کند و market.json را در شاخه data می‌نویسد که پنل آن را می‌خواند.",
     "ur": "تمام امریکی ایکسچینجز (NASDAQ، NYSE، AMEX، OTC، CBOE) کو اسکین کر کے 10–50% حرکت کی حد سے تجاوز کرنے والے اسٹاکس کو سگنلز کے طور پر درج کرنے والا اور خبروں کی سرخیوں کو سینٹیمنٹ تجزیے سے گزارنے والا ترک، گہرا 'ٹریڈنگ ٹرمینل' تھیم والا اسٹیٹک ویب پینل۔ سرور لیس آرکیٹیکچر: GitHub Actions ہر 2 منٹ میں اسکین کرتا ہے اور data برانچ میں market.json لکھتا ہے جسے پینل پڑھتا ہے۔",
     "he": "פאנל web סטטי טורקי בערכת נושא כהה של 'טרמינל מסחר', הסורק את כל הבורסות בארה\"ב (NASDAQ, NYSE, AMEX, OTC, CBOE), מציג מניות שחצו את סף התנועה של 10–50% כאותות ומעביר כותרות חדשות בניתוח סנטימנט. ארכיטקטורה ללא שרת: GitHub Actions סורק כל 2 דקות וכותב את market.json לענף data, שהפאנל קורא."
-   }
-  },
-  {
-   "name": "BabelOS",
-   "url": "https://github.com/CehennemGibiyim/BabelOS",
-   "description": "BabelOS Yapay Zeka Destekli İşletim Sistemi ",
-   "readme": "Sürümleme: sürümler vX.Y.Z git etiketiyle yayınlanır. Etiket push edilince release.yml ISO + .deb + .exe derler, SHA256SUMS üretir ve tek bir GitHub Release'e yükler.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 1724861,
-    "CSS": 54771,
-    "JavaScript": 41240,
-    "HTML": 2341
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-12T23:53:30Z",
-   "pushed_at": "2026-12-25T02:47:52Z",
-   "homepage": "CehennemGibiyim.github.io/BabelOS",
-   "site": "https://CehennemGibiyim.github.io/BabelOS",
-   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/build/icon.png",
-   "release": {
-    "tag": "v0.12.0",
-    "name": "BabelOS v0.12.0",
-    "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0",
-    "pre": false,
-    "date": "2026-12-22T14:45:13Z",
-    "notes": "What's Changed\n feat: gerçek BabelOS ikonu her yüzeyde — favicon, PWA (telefon kısayolu), OG, Windows/Linux by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/59\n feat(iso): install-smoke — babel-install UEFI uçtan uca + EFI boot entry fix + bootmodes UEFI by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/60\n perf(iso): ollama-cuda'yı çıkar (ölü ağırlık)…",
-    "downloadsTotal": 1,
-    "assets": [
-     {
-      "name": "babelos-desktop_0.12.0_amd64.deb",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.12.0/babelos-desktop_0.12.0_amd64.deb",
-      "size": 107898124,
-      "downloads": 0,
-      "os": "linux",
-      "sha256": "3b75eb8a2791e7acc1ebda7e6a968978530b3bde2b064da5a1d721b3f8a2f36d"
-     },
-     {
-      "name": "BabelOS.Setup.0.12.0.exe",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.12.0/BabelOS.Setup.0.12.0.exe",
-      "size": 127634646,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "eecd4800844a9260ea4a895ed09f0034af49e88cda3c055ca0db5fb3557a4b83"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v0.12.0",
-      "date": "2026-12-22T14:45:13Z",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0",
-      "pre": false,
-      "notes": "What's Changed\n feat: gerçek BabelOS ikonu her yüzeyde — favicon, PWA (telefon kısayolu), OG, Windows/Linux by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/59\n feat(iso): install-smoke — babel-install UEFI uçtan uca + EFI boot entry fix + bootmodes UEFI by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/60\n perf(iso): ollama-cuda'yı çıkar (ölü ağırlık)…"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [
-    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/src/assets/apps/babel.webp",
-    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/docs/babelos-desktop.webp"
-   ],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    264,
-    76
-   ],
-   "i18n": {
-    "tr": "Tarayıcıda çalışan, çok dilli (70+) ve açık kaynaklı yapay zekâ masaüstü ortamı: pencere yöneticisi, süreç tablosu, kalıcı sanal disk (babel-vfs), sandbox, 40'tan fazla komutlu terminal, tek cümleyle uygulama üreten Uygulama Fabrikası, .bapp uygulama paketleri, .bext tarayıcı eklentileri, imzalı eklenti mağazası (.bcatalog), ağ servisleri ve güvenlik duvarı (nftables), mağaza proxy'si, akışlı sohbetli Babel Zeka (Ollama, Puter, Groq, Nucleus) ve test merkezi. Web demosu, ISO, Windows .exe ve Linux .deb paketleri ile Wayland (Hyprland) kiosk kabuğu içerir.",
-    "en": "A multilingual (70+) open-source AI desktop environment that runs in the browser: window manager, process table, persistent virtual disk (babel-vfs), sandbox, terminal with 40+ commands, App Factory that builds an app from a single sentence, .bapp app packages, .bext browser extensions, signed extension store (.bcatalog), network services and firewall (nftables), store proxy, streaming-chat Babel Intelligence (Ollama, Puter, Groq, Nucleus) and a test centre. Includes a web demo, ISO, Windows .exe and Linux .deb packages and a Wayland (Hyprland) kiosk shell.",
-    "ru": "Многоязычная (70+) открытая среда ИИ-рабочего стола, работающая в браузере: менеджер окон, таблица процессов, постоянный виртуальный диск (babel-vfs), песочница, терминал с 40+ командами, фабрика приложений, создающая приложение из одного предложения, пакеты приложений .bapp, расширения браузера .bext, подписанный магазин расширений (.bcatalog), сетевые службы и межсетевой экран (nftables), прокси магазина, потоковый чат Babel Intelligence (Ollama, Puter, Groq, Nucleus) и центр тестирования. Включает веб-демо, ISO, пакеты Windows .exe и Linux .deb, а также киоск-оболочку Wayland (Hyprland).",
-    "az": "Brauzerdə işləyən, çoxdilli (70+) və açıq mənbəli süni intellekt masaüstü mühiti: pəncərə meneceri, proses cədvəli, qalıcı virtual disk (babel-vfs), sandbox, 40-dan çox əmrli terminal, tək cümlə ilə tətbiq yaradan Tətbiq Fabriki, .bapp tətbiq paketləri, .bext brauzer əlavələri, imzalı əlavə mağazası (.bcatalog), şəbəkə xidmətləri və firewall (nftables), mağaza proxy-si, axınlı çatlı Babel Zeka (Ollama, Puter, Groq, Nucleus) və test mərkəzi. Veb demo, ISO, Windows .exe və Linux .deb paketləri və Wayland (Hyprland) kiosk qabığı daxildir.",
-    "kk": "Браузерде жұмыс істейтін, көптілді (70+) және ашық бастапқы кодты жасанды интеллект жұмыс үстелі ортасы: терезе менеджері, процесс кестесі, тұрақты виртуалды диск (babel-vfs), құмсалғыш (sandbox), 40-тан астам бұйрықты терминал, бір сөйлеммен қосымша жасайтын Қосымша Фабрикасы, .bapp қосымша пакеттері, .bext браузер кеңейтімдері, қол қойылған кеңейтім дүкені (.bcatalog), желі қызметтері және брандмауэр (nftables), дүкен проксиі, ағынды чаты бар Babel Intelligence (Ollama, Puter, Groq, Nucleus) және тест орталығы. Веб-демо, ISO, Windows .exe және Linux .deb пакеттері және Wayland (Hyprland) киоск қабығы қамтылған.",
-    "uz": "Brauzerda ishlaydigan, ko'p tilli (70+) va ochiq kodli sun'iy intellekt ish stoli muhiti: oyna menejeri, jarayon jadvali, doimiy virtual disk (babel-vfs), sandbox, 40 dan ortiq buyruqli terminal, bitta jumla bilan ilova yaratadigan Ilova Fabrikasi, .bapp ilova paketlari, .bext brauzer kengaytmalari, imzolangan kengaytma do'koni (.bcatalog), tarmoq xizmatlari va xavfsizlik devori (nftables), do'kon proksisi, oqimli chatli Babel Intelligence (Ollama, Puter, Groq, Nucleus) va test markazi. Veb demo, ISO, Windows .exe va Linux .deb paketlari hamda Wayland (Hyprland) kiosk qobig'i o'z ichiga oladi.",
-    "ku": "Jîngeheke masaüstü ya AI ya pirzimanî (70+) û çavkaniya vekirî ku di gerokê de dixebite: rêveberê pencereyê, tabloya pêvajoyê, dîska virtual a mayinde (babel-vfs), sandbox, termînala bi zêdetirî 40 fermana, Fabrîkaya Sepanê ku bi hevokekê sepanekê çêdike, pakêtên sepanê .bapp, pêvekerên gerokê .bext, dikana pêvekeran a îmzekirî (.bcatalog), xizmetên torê û dîwarê ewlehiyê (nftables), proxy ya dikanê, Babel Intelligence ya bi sohbeta herikbar (Ollama, Puter, Groq, Nucleus) û navenda testê. Demo ya web, ISO, pakêtên Windows .exe û Linux .deb û qalikê kiosk a Wayland (Hyprland) dihewîne.",
-    "ar": "بيئة سطح مكتب ذكاء اصطناعي متعددة اللغات (70+) ومفتوحة المصدر تعمل في المتصفح: مدير نوافذ، جدول عمليات، قرص افتراضي دائم (babel-vfs)، صندوق رمل، طرفية بأكثر من 40 أمرًا، مصنع تطبيقات يبني تطبيقًا من جملة واحدة، حزم تطبيقات .bapp، إضافات متصفح .bext، متجر إضافات موقّع (.bcatalog)، خدمات شبكة وجدار ناري (nftables)، بروكسي متجر، Babel Intelligence بدردشة متدفقة (Ollama وPuter وGroq وNucleus) ومركز اختبار. يشمل عرضًا تجريبيًا للويب وISO وحزم Windows .exe وLinux .deb وقشرة كشك Wayland (Hyprland).",
-    "fa": "محیط دسکتاپ هوش مصنوعی چندزبانه (۷۰+) و متن‌باز که در مرورگر اجرا می‌شود: مدیر پنجره، جدول فرایندها، دیسک مجازی دائمی (babel-vfs)، سندباکس، ترمینال با بیش از ۴۰ دستور، کارخانه برنامه که از یک جمله برنامه می‌سازد، بسته‌های برنامه .bapp، افزونه‌های مرورگر .bext، فروشگاه افزونه امضاشده (.bcatalog)، خدمات شبکه و دیوار آتش (nftables)، پروکسی فروشگاه، Babel Intelligence با چت جریانی (Ollama، Puter، Groq، Nucleus) و مرکز آزمایش. شامل دمو وب، ISO، بسته‌های Windows .exe و Linux .deb و پوسته کیوسک Wayland (Hyprland) است.",
-    "ur": "براؤزر میں چلنے والا، کثیر لسانی (70+) اور اوپن سورس AI ڈیسک ٹاپ ماحول: ونڈو مینیجر، پروسیس ٹیبل، مستقل ورچوئل ڈسک (babel-vfs)، سینڈ باکس، 40 سے زیادہ کمانڈز والا ٹرمینل، ایک جملے سے ایپ بنانے والی ایپ فیکٹری، .bapp ایپ پیکیجز، .bext براؤزر ایکسٹینشنز، دستخط شدہ ایکسٹینشن اسٹور (.bcatalog)، نیٹ ورک سروسز اور فائر وال (nftables)، اسٹور پروکسی، اسٹریمنگ چیٹ کے ساتھ Babel Intelligence (Ollama، Puter، Groq، Nucleus) اور ٹیسٹ سینٹر۔ ویب ڈیمو، ISO، Windows .exe اور Linux .deb پیکیجز اور Wayland (Hyprland) کیوسک شیل شامل ہے۔",
-    "he": "סביבת שולחן עבודה של בינה מלאכותית רב-לשונית (70+) בקוד פתוח, הפועלת בדפדפן: מנהל חלונות, טבלת תהליכים, דיסק וירטואלי קבוע (babel-vfs), ארגז חול, טרמינל עם למעלה מ-40 פקודות, מפעל אפליקציות הבונה אפליקציה ממשפט אחד, חבילות אפליקציות .bapp, תוספי דפדפן .bext, חנות תוספים חתומה (.bcatalog), שירותי רשת וחומת אש (nftables), פרוקסי חנות, Babel Intelligence עם צ'אט זורם (Ollama, Puter, Groq, Nucleus) ומרכז בדיקות. כולל הדגמת web, ISO, חבילות Windows .exe ו-Linux .deb ומעטפת קיוסק Wayland (Hyprland)."
-   }
-  },
-  {
-   "name": "TikTok",
-   "url": "https://github.com/CehennemGibiyim/TikTok",
-   "description": "cehennemgibiyim.github.io/TikTok",
-   "readme": "Sunucu, Docker, API anahtarı gerekmez: her şey GitHub Pages üzerinde statik çalışır, veri tarayıcıda (IndexedDB / localStorage) durur.",
-   "language": "JavaScript",
-   "langs": {
-    "JavaScript": 890706,
-    "HTML": 116764,
-    "CSS": 35744,
-    "Python": 22621,
-    "Dockerfile": 659
-   },
-   "topics": [],
-   "stars": 1,
-   "created_at": "2026-02-14T20:53:52Z",
-   "pushed_at": "2026-12-25T02:46:22Z",
-   "homepage": "https://cehennemgibiyim.github.io/TikTok",
-   "site": "https://cehennemgibiyim.github.io/TikTok",
-   "icon": "",
-   "release": {
-    "tag": "v1.4.19",
-    "name": "1.4.19",
-    "url": "https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.4.19",
-    "pre": false,
-    "date": "2026-11-15T03:30:31Z",
-    "notes": "Panel v1.4.19\nDeğişiklikler\n- Windows uygulaması tam paneli açar; Fırsatlar aynı pencerede açılır.\n- Windows tarayıcısı GitHub ile aynı ayarlara geçti: 12 kalıcı oda, 2 saatlik oturum, dakikada 4 bağlantı ve 25/saat bütçe.\n- Canlı dinleme kalıcı bağlantıya geçti; sandık, zarf ve portal eski treasureBoxData alanları ve 0 jetonla da kaydediliyor.\n- Kimliksiz manuel hedefler ve kapalı odalar canlı…",
-    "downloadsTotal": 23,
-    "assets": [
-     {
-      "name": "TikTok-Sandik-Radari-1.4.19-x64.exe",
-      "url": "https://github.com/CehennemGibiyim/TikTok/releases/download/v1.4.19/TikTok-Sandik-Radari-1.4.19-x64.exe",
-      "size": 121985933,
-      "downloads": 3,
-      "os": "windows",
-      "sha256": "4857c81d855dae2382368b0a9f7df424037dd2864ee2c614864c7f21c2f18db6"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v1.4.19",
-      "date": "2026-11-15T03:30:31Z",
-      "url": "https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.4.19",
-      "pre": false,
-      "notes": "Panel v1.4.19\nDeğişiklikler\n- Windows uygulaması tam paneli açar; Fırsatlar aynı pencerede açılır.\n- Windows tarayıcısı GitHub ile aynı ayarlara geçti: 12 kalıcı oda, 2 saatlik oturum, dakikada 4 bağlantı ve 25/saat bütçe.\n- Canlı dinleme kalıcı bağlantıya geçti; sandık, zarf ve portal eski treasureBoxData alanları ve 0 jetonla da kaydediliyor.\n- Kimliksiz manuel hedefler ve kapalı odalar canlı…"
-     },
-     {
-      "tag": "v1.1.0",
-      "date": "2026-11-12T12:54:00Z",
-      "url": "https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.1.0",
-      "pre": false,
-      "notes": "Panel v1.1.0\nDeğişiklikler\n- Ayarlar'da Panel sürümü kartı: sürüm, yedek biçimi ve sürüm geçmişi listesi.\n- Yedek dosyasına appVersion eklendi; içe aktarma mesajı panel sürümünü gösteriyor.\n- README'de sürüm geçmişi, yayın sonrası kontroller ve tek komutluk sürüm betiği (scripts/release.mjs).\nWindows kurulum: TikTok-Sandik-Radari-1.1.0-x64.exe dosyasını indirip çalıştır; kurulu sürüm kendini ot…"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    1072,
-    986,
-    828,
-    590,
-    599,
-    730,
-    874
-   ],
-   "i18n": {
-    "tr": "TikTok LIVE yayıncıları için sandık ve gelir takip paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ ve /live/ alt sayfaları): radar, gelir hesaplayıcı (jeton → kesinti → net TL), hesaplar, ajanslar, sandık/zarf/portal takibi (geri sayım, QR, toplu ekleme, yedekleme), Actions tarayıcı (tiktok-live-connector), ntfy bildirimleri, yerel Docker yığını, telefon girişi ve Electron uygulaması.",
-    "en": "Loot box and revenue tracking panel 'Sandık Radarı PRO' for TikTok LIVE creators (GitHub Pages; /firsat/ and /live/ sub-pages): radar, revenue calculator (coins → cuts → net TL), accounts, agencies, loot box/envelope/portal tracking (countdown, QR, bulk add, backup), Actions scanner (tiktok-live-connector), ntfy notifications, local Docker stack, phone ingest and an Electron app.",
-    "ru": "Панель отслеживания сундуков и дохода «Sandık Radarı PRO» для авторов TikTok LIVE (GitHub Pages; подстраницы /firsat/ и /live/): радар, калькулятор дохода (монеты → удержания → чистые лиры), аккаунты, агентства, отслеживание сундуков/конвертов/порталов (обратный отсчёт, QR, массовое добавление, резервные копии), сканер Actions (tiktok-live-connector), уведомления ntfy, локальный стек Docker, ввод с телефона и приложение Electron.",
-    "az": "TikTok LIVE yayımçıları üçün sandıq və gəlir izləmə paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ və /live/ alt səhifələri): radar, gəlir kalkulyatoru (jeton → kəsmə → xalis TL), hesablar, agentliklər, sandıq/zərf/portal izləmə (geri sayım, QR, toplu əlavə, ehtiyat nüsxə), Actions skaneri (tiktok-live-connector), ntfy bildirişləri, yerli Docker yığını, telefon girişi və Electron tətbiqi.",
-    "kk": "TikTok LIVE авторларына арналған сандық және кірісті бақылау панелі «Sandık Radarı PRO» (GitHub Pages; /firsat/ және /live/ ішкі беттері): радар, кіріс калькуляторы (монета → ұсталым → таза TL), шоттар, агенттіктер, сандық/конверт/портал бақылау (кері санақ, QR, жаппай қосу, сақтық көшірме), Actions сканері (tiktok-live-connector), ntfy хабарландырулары, жергілікті Docker стегі, телефоннан енгізу және Electron қосымшасы.",
-    "uz": "TikTok LIVE mualliflari uchun sandiq va daromad kuzatuvi paneli «Sandık Radarı PRO» (GitHub Pages; /firsat/ va /live/ sahifalari): radar, daromad kalkulyatori (tangalar → chegirmalar → sof TL), hisoblar, agentliklar, sandiq/konvert/portal kuzatuvi (ortga hisob, QR, ommaviy qo'shish, zaxira nusxa), Actions skaneri (tiktok-live-connector), ntfy bildirishnomalari, lokal Docker stegi, telefondan kiritish va Electron ilovasi.",
-    "ku": "Panela şopandina sandiq û dahatê 'Sandık Radarı PRO' ji bo weşanerên TikTok LIVE (GitHub Pages; rûpelên /firsat/ û /live/): radar, hesabkerê dahatê (coin → birrîn → TL ya saf), hesab, ajans, şopandina sandiq/zarf/portal (hejmarina berevajî, QR, zêdekirina komî, kopiya yedek), skanera Actions (tiktok-live-connector), agahdariyên ntfy, steka Docker a herêmî, têxistina telefonê û sepana Electron.",
-    "ar": "لوحة تتبع الصناديق والإيرادات 'Sandık Radarı PRO' لناشري TikTok LIVE (GitHub Pages؛ صفحتا /firsat/ و/live/ الفرعيتان): رادار، حاسبة إيرادات (عملات → خصومات → صافي ليرة)، حسابات، وكالات، تتبع الصناديق/الأظرف/البوابات (عد تنازلي، QR، إضافة جماعية، نسخ احتياطي)، ماسح Actions (tiktok-live-connector)، إشعارات ntfy، حزمة Docker محلية، إدخال من الهاتف وتطبيق Electron.",
-    "fa": "پنل ردیابی صندوق و درآمد «Sandık Radarı PRO» برای پخش‌کنندگان TikTok LIVE (GitHub Pages؛ زیرصفحه‌های /firsat/ و /live/): رادار، ماشین‌حساب درآمد (سکه → کسر → لیر خالص)، حساب‌ها، آژانس‌ها، ردیابی صندوق/پاکت/پورتال (شمارش معکوس، QR، افزودن گروهی، پشتیبان‌گیری)، اسکنر Actions (tiktok-live-connector)، اعلان‌های ntfy، پشته Docker محلی، ورود از تلفن و برنامه Electron.",
-    "ur": "TikTok LIVE تخلیق کاروں کے لیے صندوق اور آمدنی ٹریکنگ پینل 'Sandık Radarı PRO' (GitHub Pages؛ /firsat/ اور /live/ ذیلی صفحات): ریڈار، آمدنی کیلکولیٹر (سکے → کٹوتیاں → خالص TL)، اکاؤنٹس، ایجنسیاں، صندوق/لفافہ/پورٹل ٹریکنگ (الٹی گنتی، QR، بلک شامل، بیک اپ)، Actions اسکینر (tiktok-live-connector)، ntfy اطلاعات، مقامی Docker اسٹیک، فون سے ان پٹ اور Electron ایپ۔",
-    "he": "פאנל מעקב אחר תיבות והכנסות 'Sandık Radarı PRO' ליוצרי TikTok LIVE (GitHub Pages; דפי משנה /firsat/ ו-/live/): רדאר, מחשבון הכנסות (מטבעות → ניכויים → לירות נטו), חשבונות, סוכנויות, מעקב אחר תיבות/מעטפות/פורטלים (ספירה לאחור, QR, הוספה מרובה, גיבוי), סורק Actions (tiktok-live-connector), התראות ntfy, מחסנית Docker מקומית, הזנה מהטלפון ואפליקציית Electron."
    }
   },
   {
@@ -265,7 +92,7 @@
    ],
    "stars": 5,
    "created_at": "2026-03-21T00:10:55Z",
-   "pushed_at": "2026-12-25T02:26:57Z",
+   "pushed_at": "2026-12-25T09:25:21Z",
    "homepage": "https://cehennemgibiyim.github.io/AoT-PNASF/",
    "site": "https://cehennemgibiyim.github.io/AoT-PNASF/",
    "icon": "https://raw.githubusercontent.com/CehennemGibiyim/AoT-PNASF/main/desktop/electron/build/icon.png",
@@ -366,7 +193,7 @@
     43,
     49,
     83,
-    84
+    86
    ],
    "i18n": {
     "tr": "Albion Online oyunu için Türkçe araç seti ve yapay zekâ akışı: gerçek zamanlı pazar fiyatları (AODP; EU/US/Asia, 11 lokasyon), fiyat geçmişi grafikleri, flip ve arbitraj, üretim/rafine/çiftlik kâr hesaplayıcıları, build kütüphanesi ve yapıcı, oyuncu ve lonca profilleri, kill feed, savaş arşivi, PvP akışı, zon haritaları, 9 dil desteği, 8 tema ve Gemini yapay zekâ rehberi. GitHub Pages ve masaüstü (Electron/Tauri) sürümleri vardır.",
@@ -400,7 +227,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-18T18:48:43Z",
-   "pushed_at": "2026-12-25T02:05:59Z",
+   "pushed_at": "2026-12-25T08:50:42Z",
    "homepage": "",
    "site": "https://cehennemgibiyim.github.io/ArenaSag/",
    "icon": "",
@@ -490,14 +317,414 @@
    }
   },
   {
+   "name": "ArenaSol",
+   "url": "https://github.com/CehennemGibiyim/ArenaSol",
+   "description": "",
+   "readme": "TikTok LIVE ajansları için uçtan uca işletim paneli: canlı stüdyo, sandık radarı, otomatik keşif, overlay kütüphanesi ve Windows kurulum paketi.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 607672,
+    "JavaScript": 60859,
+    "PowerShell": 6688,
+    "CSS": 6480,
+    "Batchfile": 5708,
+    "NSIS": 3985
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-18T19:13:49Z",
+   "pushed_at": "2026-12-25T08:01:31Z",
+   "homepage": "",
+   "site": "https://cehennemgibiyim.github.io/ArenaSol/",
+   "icon": "data:image/svg+xml,<svg xmlns=",
+   "release": {
+    "tag": "windows-v10",
+    "name": "Arena Live OS — Windows v10",
+    "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10",
+    "pre": false,
+    "date": "2026-11-27T19:47:45Z",
+    "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…",
+    "downloadsTotal": 21,
+    "assets": [
+     {
+      "name": "Arena-Live-OS-1.2.0-windows.zip",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/download/windows-v10/Arena-Live-OS-1.2.0-windows.zip",
+      "size": 172417314,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "4981ef86faa41190b74fce2344a80856a9cdd46702e7a2cb6783e12bc7858757"
+     },
+     {
+      "name": "ArenaLiveOS-Setup-1.2.0.exe",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/download/windows-v10/ArenaLiveOS-Setup-1.2.0.exe",
+      "size": 105143778,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "56fe905e42265bbc60c2b398eb4f9b84ee0cd7368eae30a1cf591fb6bbb0e531"
+     }
+    ],
+    "history": [
+     {
+      "tag": "windows-v10",
+      "date": "2026-11-27T19:47:45Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     },
+     {
+      "tag": "windows-v9",
+      "date": "2026-11-22T23:20:59Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v9",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     },
+     {
+      "tag": "windows-v8",
+      "date": "2026-11-19T23:01:18Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v8",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     },
+     {
+      "tag": "windows-v7",
+      "date": "2026-11-19T22:40:54Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v7",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     },
+     {
+      "tag": "windows-v6",
+      "date": "2026-11-19T03:44:10Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v6",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    31,
+    25,
+    14,
+    15,
+    22,
+    23
+   ],
+   "i18n": {
+    "tr": "TikTok LIVE ajans radarı 'Arena Live OS': canlı stüdyo, radar, sandık radarı (16 sekme, QR), 123 bölge taraması (anahtar gerekir), yayın açıp bildiren ajan (jeton toplamaz), overlay kütüphanesi, Windows kurulumu ve yardım.",
+    "en": "TikTok LIVE agency radar 'Arena Live OS': live studio, radar, loot box radar (16 tabs, QR), 123-region scan (needs a key), an agent that opens the stream and notifies (never collects coins), overlay library, Windows installer and help.",
+    "ru": "Радар агентств TikTok LIVE «Arena Live OS»: живая студия, радар, радар сундуков (16 вкладок, QR), сканирование 123 регионов (нужен ключ), агент, открывающий трансляцию и уведомляющий (монеты не собирает), библиотека оверлеев, установщик для Windows и справка.",
+    "az": "TikTok LIVE agentlik radarı 'Arena Live OS': canlı studiya, radar, sandıq radarı (16 sekme, QR), 123 region skanı (açar lazımdır), yayımı açıb xəbərdar edən agent (jeton toplamır), overlay kitabxanası, Windows quraşdırıcısı və kömək.",
+    "kk": "TikTok LIVE агенттік радар «Arena Live OS»: тікелей студия, радар, сандық радар (16 қойынды, QR), 123 өңір сканері (кілт қажет), трансляцияны ашып хабарлайтын агент (монета жинамайды), оверлей кітапханасы, Windows орнатушысы және көмек.",
+    "uz": "TikTok LIVE agentlik radari «Arena Live OS»: jonli studiya, radar, sandiq radari (16 tab, QR), 123 mintaqa skaneri (kalit kerak), efirni ochib xabar beradigan agent (tanga yig'maydi), overlay kutubxonasi, Windows o'rnatuvchisi va yordam.",
+    "ku": "Radara ajansa TikTok LIVE 'Arena Live OS': stûdyoya zindî, radar, radara sandiqê (16 tab, QR), skana 123 herêmî (kilît lazim e), ajanê weşanê vedike û agahdar dike (coin nagire), pirtûkxaneya overlay, sazkerê Windows û alîkarî.",
+    "ar": "رادار وكالات TikTok LIVE 'Arena Live OS': استوديو مباشر، رادار، رادار صناديق (16 علامة تبويب، QR)، مسح 123 منطقة (يتطلب مفتاحًا)، وكيل يفتح البث وينبّه (لا يجمع العملات أبدًا)، مكتبة overlays، منصّب Windows ومساعدة.",
+    "fa": "رادار آژانس‌های TikTok LIVE «Arena Live OS»: استودیوی زنده، رادار، رادار صندوق (۱۶ زبانه، QR)، اسکن ۱۲۳ منطقه (نیازمند کلید)، عاملی که پخش را باز می‌کند و اطلاع می‌دهد (هرگز سکه جمع نمی‌کند)، کتابخانه overlay، نصب‌کننده Windows و راهنما.",
+    "ur": "TikTok LIVE ایجنسی ریڈار 'Arena Live OS': لائیو اسٹوڈیو، ریڈار، صندوق ریڈار (16 ٹیبز، QR)، 123 علاقوں کا اسکین (کلید چاہیے)، اسٹریم کھولنے اور اطلاع دینے والا ایجنٹ (سکے کبھی نہیں جمع کرتا)، overlay لائبریری، Windows انسٹالر اور مدد۔",
+    "he": "רדאר סוכנויות TikTok LIVE 'Arena Live OS': אולפן חי, רדאר, רדאר תיבות (16 לשוניות, QR), סריקת 123 אזורים (נדרש מפתח), סוכן שפותח את השידור ומתריע (לעולם לא אוסף מטבעות), ספריית overlay, מתקין Windows ועזרה."
+   }
+  },
+  {
+   "name": "TreasureBox",
+   "url": "https://github.com/CehennemGibiyim/TreasureBox",
+   "description": "TreasureBox",
+   "readme": "Canlı yayınlardaki sandıkları listeleyen web paneli. Listedeki QR düğmesine basıp kodu telefonunla okutarak yayına geçebilirsin.",
+   "language": "JavaScript",
+   "langs": {
+    "JavaScript": 37290,
+    "HTML": 36286,
+    "Shell": 3323,
+    "Batchfile": 2960,
+    "Python": 1480
+   },
+   "topics": [
+    "tiktok",
+    "tiktok-api",
+    "tiktok-automation-script",
+    "tiktok-bot-2026",
+    "tiktok-bot-reporters",
+    "tiktok-downloader-app",
+    "tiktok-downloads",
+    "tiktok-editor",
+    "tiktok-live-games",
+    "tiktok-scraping"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-23T18:35:42Z",
+   "pushed_at": "2026-12-25T07:10:11Z",
+   "homepage": "https://cehennemgibiyim.github.io/TreasureBox/",
+   "site": "https://cehennemgibiyim.github.io/TreasureBox/",
+   "icon": "",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    19
+   ],
+   "i18n": {
+    "tr": "JavaScript ile geliştirilmiş, TikTok canlı yayınlarındaki sandıkları listeleyen ve QR kod üzerinden yayına yönlendiren bir web panelidir.",
+    "en": "A JavaScript web panel that lists treasure boxes in TikTok live streams and provides QR codes to open the streams.",
+    "ru": "Веб-панель на JavaScript, которая показывает сундуки в прямых эфирах TikTok и предоставляет QR-коды для перехода к трансляциям.",
+    "az": "JavaScript ilə hazırlanmış, TikTok canlı yayımlarında sandıqları göstərən və yayına keçmək üçün QR kodları təqdim edən bir web panelidir.",
+    "kk": "JavaScript тілінде жасалған, TikTok тікелей эфірлеріндегі сандықтарды көрсететін және эфирге өтуге арналған QR-кодтарды ұсынатын веб-панель.",
+    "uz": "JavaScript'da ishlab chiqilgan, TikTok jonli efirlaridagi xazinalarni ko'rsatuvchi va efirga o'tish uchun QR kodlarni taqdim etuvchi veb-panel.",
+    "ku": "Panelek webê ye ku bi JavaScript hatiye çêkirin û sandûqên di weşanên zindî yên TikTok de lîsteya dike, ligel QR kodên ji bo veguhestina berbi weşanê.",
+    "ar": "لوحة ويب مبنية بـ JavaScript تعرض الصناديق في البث المباشر على TikTok وتوفر رموز QR للانتقال إلى البث.",
+    "fa": "یک پنل وب مبتنی بر JavaScript است که صندوق‌ها را در پخش‌های زنده TikTok فهرست می‌کند و برای ورود به پخش‌ها کدهای QR ارائه می‌دهد.",
+    "ur": "یہ JavaScript پر مبنی ایک ویب پینل ہے جو TikTok کے لائیو پبلشرز میں تحائف کے بکس دکھاتا ہے اور پبلک لائیو میں منتقل ہونے کے لیے QR کوڈ فراہم کرتا ہے۔",
+    "he": "זוהי פאנל אינטרנט המבוסס על JavaScript, המציג תיבות בשידורים החיים של TikTok ומספק קודי QR למעבר לשידורים."
+   }
+  },
+  {
+   "name": "BabelOS",
+   "url": "https://github.com/CehennemGibiyim/BabelOS",
+   "description": "BabelOS Yapay Zeka Destekli İşletim Sistemi ",
+   "readme": "Sürümleme: sürümler vX.Y.Z git etiketiyle yayınlanır. Etiket push edilince release.yml ISO + .deb + .exe derler, SHA256SUMS üretir ve tek bir GitHub Release'e yükler.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 1820287,
+    "CSS": 56775,
+    "JavaScript": 42098,
+    "HTML": 2341
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-12T23:53:30Z",
+   "pushed_at": "2026-12-25T06:56:04Z",
+   "homepage": "CehennemGibiyim.github.io/BabelOS",
+   "site": "https://CehennemGibiyim.github.io/BabelOS",
+   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/build/icon.png",
+   "release": {
+    "tag": "v0.12.0",
+    "name": "BabelOS v0.12.0",
+    "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0",
+    "pre": false,
+    "date": "2026-12-22T14:45:13Z",
+    "notes": "What's Changed\n feat: gerçek BabelOS ikonu her yüzeyde — favicon, PWA (telefon kısayolu), OG, Windows/Linux by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/59\n feat(iso): install-smoke — babel-install UEFI uçtan uca + EFI boot entry fix + bootmodes UEFI by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/60\n perf(iso): ollama-cuda'yı çıkar (ölü ağırlık)…",
+    "downloadsTotal": 1,
+    "assets": [
+     {
+      "name": "babelos-desktop_0.12.0_amd64.deb",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.12.0/babelos-desktop_0.12.0_amd64.deb",
+      "size": 107898124,
+      "downloads": 0,
+      "os": "linux",
+      "sha256": "3b75eb8a2791e7acc1ebda7e6a968978530b3bde2b064da5a1d721b3f8a2f36d"
+     },
+     {
+      "name": "BabelOS.Setup.0.12.0.exe",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.12.0/BabelOS.Setup.0.12.0.exe",
+      "size": 127634646,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "eecd4800844a9260ea4a895ed09f0034af49e88cda3c055ca0db5fb3557a4b83"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v0.12.0",
+      "date": "2026-12-22T14:45:13Z",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0",
+      "pre": false,
+      "notes": "What's Changed\n feat: gerçek BabelOS ikonu her yüzeyde — favicon, PWA (telefon kısayolu), OG, Windows/Linux by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/59\n feat(iso): install-smoke — babel-install UEFI uçtan uca + EFI boot entry fix + bootmodes UEFI by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/60\n perf(iso): ollama-cuda'yı çıkar (ölü ağırlık)…"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [
+    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/src/assets/apps/babel.webp",
+    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/docs/babelos-desktop.webp"
+   ],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    264,
+    81
+   ],
+   "i18n": {
+    "tr": "Tarayıcıda çalışan, çok dilli (70+) ve açık kaynaklı yapay zekâ masaüstü ortamı: pencere yöneticisi, süreç tablosu, kalıcı sanal disk (babel-vfs), sandbox, 40'tan fazla komutlu terminal, tek cümleyle uygulama üreten Uygulama Fabrikası, .bapp uygulama paketleri, .bext tarayıcı eklentileri, imzalı eklenti mağazası (.bcatalog), ağ servisleri ve güvenlik duvarı (nftables), mağaza proxy'si, akışlı sohbetli Babel Zeka (Ollama, Puter, Groq, Nucleus) ve test merkezi. Web demosu, ISO, Windows .exe ve Linux .deb paketleri ile Wayland (Hyprland) kiosk kabuğu içerir.",
+    "en": "A multilingual (70+) open-source AI desktop environment that runs in the browser: window manager, process table, persistent virtual disk (babel-vfs), sandbox, terminal with 40+ commands, App Factory that builds an app from a single sentence, .bapp app packages, .bext browser extensions, signed extension store (.bcatalog), network services and firewall (nftables), store proxy, streaming-chat Babel Intelligence (Ollama, Puter, Groq, Nucleus) and a test centre. Includes a web demo, ISO, Windows .exe and Linux .deb packages and a Wayland (Hyprland) kiosk shell.",
+    "ru": "Многоязычная (70+) открытая среда ИИ-рабочего стола, работающая в браузере: менеджер окон, таблица процессов, постоянный виртуальный диск (babel-vfs), песочница, терминал с 40+ командами, фабрика приложений, создающая приложение из одного предложения, пакеты приложений .bapp, расширения браузера .bext, подписанный магазин расширений (.bcatalog), сетевые службы и межсетевой экран (nftables), прокси магазина, потоковый чат Babel Intelligence (Ollama, Puter, Groq, Nucleus) и центр тестирования. Включает веб-демо, ISO, пакеты Windows .exe и Linux .deb, а также киоск-оболочку Wayland (Hyprland).",
+    "az": "Brauzerdə işləyən, çoxdilli (70+) və açıq mənbəli süni intellekt masaüstü mühiti: pəncərə meneceri, proses cədvəli, qalıcı virtual disk (babel-vfs), sandbox, 40-dan çox əmrli terminal, tək cümlə ilə tətbiq yaradan Tətbiq Fabriki, .bapp tətbiq paketləri, .bext brauzer əlavələri, imzalı əlavə mağazası (.bcatalog), şəbəkə xidmətləri və firewall (nftables), mağaza proxy-si, axınlı çatlı Babel Zeka (Ollama, Puter, Groq, Nucleus) və test mərkəzi. Veb demo, ISO, Windows .exe və Linux .deb paketləri və Wayland (Hyprland) kiosk qabığı daxildir.",
+    "kk": "Браузерде жұмыс істейтін, көптілді (70+) және ашық бастапқы кодты жасанды интеллект жұмыс үстелі ортасы: терезе менеджері, процесс кестесі, тұрақты виртуалды диск (babel-vfs), құмсалғыш (sandbox), 40-тан астам бұйрықты терминал, бір сөйлеммен қосымша жасайтын Қосымша Фабрикасы, .bapp қосымша пакеттері, .bext браузер кеңейтімдері, қол қойылған кеңейтім дүкені (.bcatalog), желі қызметтері және брандмауэр (nftables), дүкен проксиі, ағынды чаты бар Babel Intelligence (Ollama, Puter, Groq, Nucleus) және тест орталығы. Веб-демо, ISO, Windows .exe және Linux .deb пакеттері және Wayland (Hyprland) киоск қабығы қамтылған.",
+    "uz": "Brauzerda ishlaydigan, ko'p tilli (70+) va ochiq kodli sun'iy intellekt ish stoli muhiti: oyna menejeri, jarayon jadvali, doimiy virtual disk (babel-vfs), sandbox, 40 dan ortiq buyruqli terminal, bitta jumla bilan ilova yaratadigan Ilova Fabrikasi, .bapp ilova paketlari, .bext brauzer kengaytmalari, imzolangan kengaytma do'koni (.bcatalog), tarmoq xizmatlari va xavfsizlik devori (nftables), do'kon proksisi, oqimli chatli Babel Intelligence (Ollama, Puter, Groq, Nucleus) va test markazi. Veb demo, ISO, Windows .exe va Linux .deb paketlari hamda Wayland (Hyprland) kiosk qobig'i o'z ichiga oladi.",
+    "ku": "Jîngeheke masaüstü ya AI ya pirzimanî (70+) û çavkaniya vekirî ku di gerokê de dixebite: rêveberê pencereyê, tabloya pêvajoyê, dîska virtual a mayinde (babel-vfs), sandbox, termînala bi zêdetirî 40 fermana, Fabrîkaya Sepanê ku bi hevokekê sepanekê çêdike, pakêtên sepanê .bapp, pêvekerên gerokê .bext, dikana pêvekeran a îmzekirî (.bcatalog), xizmetên torê û dîwarê ewlehiyê (nftables), proxy ya dikanê, Babel Intelligence ya bi sohbeta herikbar (Ollama, Puter, Groq, Nucleus) û navenda testê. Demo ya web, ISO, pakêtên Windows .exe û Linux .deb û qalikê kiosk a Wayland (Hyprland) dihewîne.",
+    "ar": "بيئة سطح مكتب ذكاء اصطناعي متعددة اللغات (70+) ومفتوحة المصدر تعمل في المتصفح: مدير نوافذ، جدول عمليات، قرص افتراضي دائم (babel-vfs)، صندوق رمل، طرفية بأكثر من 40 أمرًا، مصنع تطبيقات يبني تطبيقًا من جملة واحدة، حزم تطبيقات .bapp، إضافات متصفح .bext، متجر إضافات موقّع (.bcatalog)، خدمات شبكة وجدار ناري (nftables)، بروكسي متجر، Babel Intelligence بدردشة متدفقة (Ollama وPuter وGroq وNucleus) ومركز اختبار. يشمل عرضًا تجريبيًا للويب وISO وحزم Windows .exe وLinux .deb وقشرة كشك Wayland (Hyprland).",
+    "fa": "محیط دسکتاپ هوش مصنوعی چندزبانه (۷۰+) و متن‌باز که در مرورگر اجرا می‌شود: مدیر پنجره، جدول فرایندها، دیسک مجازی دائمی (babel-vfs)، سندباکس، ترمینال با بیش از ۴۰ دستور، کارخانه برنامه که از یک جمله برنامه می‌سازد، بسته‌های برنامه .bapp، افزونه‌های مرورگر .bext، فروشگاه افزونه امضاشده (.bcatalog)، خدمات شبکه و دیوار آتش (nftables)، پروکسی فروشگاه، Babel Intelligence با چت جریانی (Ollama، Puter، Groq، Nucleus) و مرکز آزمایش. شامل دمو وب، ISO، بسته‌های Windows .exe و Linux .deb و پوسته کیوسک Wayland (Hyprland) است.",
+    "ur": "براؤزر میں چلنے والا، کثیر لسانی (70+) اور اوپن سورس AI ڈیسک ٹاپ ماحول: ونڈو مینیجر، پروسیس ٹیبل، مستقل ورچوئل ڈسک (babel-vfs)، سینڈ باکس، 40 سے زیادہ کمانڈز والا ٹرمینل، ایک جملے سے ایپ بنانے والی ایپ فیکٹری، .bapp ایپ پیکیجز، .bext براؤزر ایکسٹینشنز، دستخط شدہ ایکسٹینشن اسٹور (.bcatalog)، نیٹ ورک سروسز اور فائر وال (nftables)، اسٹور پروکسی، اسٹریمنگ چیٹ کے ساتھ Babel Intelligence (Ollama، Puter، Groq، Nucleus) اور ٹیسٹ سینٹر۔ ویب ڈیمو، ISO، Windows .exe اور Linux .deb پیکیجز اور Wayland (Hyprland) کیوسک شیل شامل ہے۔",
+    "he": "סביבת שולחן עבודה של בינה מלאכותית רב-לשונית (70+) בקוד פתוח, הפועלת בדפדפן: מנהל חלונות, טבלת תהליכים, דיסק וירטואלי קבוע (babel-vfs), ארגז חול, טרמינל עם למעלה מ-40 פקודות, מפעל אפליקציות הבונה אפליקציה ממשפט אחד, חבילות אפליקציות .bapp, תוספי דפדפן .bext, חנות תוספים חתומה (.bcatalog), שירותי רשת וחומת אש (nftables), פרוקסי חנות, Babel Intelligence עם צ'אט זורם (Ollama, Puter, Groq, Nucleus) ומרכז בדיקות. כולל הדגמת web, ISO, חבילות Windows .exe ו-Linux .deb ומעטפת קיוסק Wayland (Hyprland)."
+   }
+  },
+  {
+   "name": "TikTokV1",
+   "url": "https://github.com/CehennemGibiyim/TikTokV1",
+   "description": "",
+   "readme": "TikTok LIVE'da düşen sandık / zarf / portal kutularını yakalar, filtreler ve geri sayımla listeler. Üç parça:",
+   "language": "JavaScript",
+   "langs": {
+    "JavaScript": 22324,
+    "CSS": 1796,
+    "HTML": 1237,
+    "Batchfile": 278
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-16T23:05:38Z",
+   "pushed_at": "2026-12-25T03:51:38Z",
+   "homepage": "",
+   "site": "https://cehennemgibiyim.github.io/TikTokV1/",
+   "icon": "",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    397,
+    478,
+    423,
+    243,
+    502,
+    364
+   ],
+   "i18n": {
+    "tr": "Daha sade sandık radarı: tarayıcı, statik panel, Windows yerel sunucusu, jeton/kişi oranı ve 4 saatte bir Actions taraması.",
+    "en": "A simpler loot box radar: scanner, static panel, Windows local server, coin-per-person ratio and an Actions scan every 4 hours.",
+    "ru": "Упрощённый радар сундуков: сканер, статическая панель, локальный сервер для Windows, соотношение монет на человека и сканирование Actions каждые 4 часа.",
+    "az": "Daha sadə sandıq radarı: skaner, statik panel, Windows yerli serveri, jeton/şəxs nisbəti və 4 saatda bir Actions skanı.",
+    "kk": "Ықшамдалған сандық радар: сканер, статикалық панель, Windows жергілікті сервері, адам басына монета қатынасы және 4 сағат сайын Actions сканері.",
+    "uz": "Soddalashtirilgan sandiq radari: skaner, statik panel, Windows lokal serveri, kishi boshiga tanga nisbati va har 4 soatda Actions skaneri.",
+    "ku": "Radara sandiqê ya sade: skaner, panela statîk, serverê herêmî yê Windows, rêjeya coin/kes û skaneke Actions her 4 saetan.",
+    "ar": "رادار صناديق أبسط: ماسح، لوحة ثابتة، خادم محلي لـ Windows، نسبة العملات لكل شخص ومسح Actions كل 4 ساعات.",
+    "fa": "رادار صندوق ساده‌تر: اسکنر، پنل ثابت، سرور محلی Windows، نسبت سکه به نفر و اسکن Actions هر ۴ ساعت.",
+    "ur": "آسان صندوق ریڈار: اسکینر، اسٹیٹک پینل، Windows مقامی سرور، فی شخص سکے کا تناسب اور ہر 4 گھنٹے میں Actions اسکین۔",
+    "he": "רדאר תיבות פשוט יותר: סורק, פאנל סטטי, שרת מקומי ל-Windows, יחס מטבעות לאדם וסריקת Actions כל 4 שעות."
+   }
+  },
+  {
+   "name": "TikTok",
+   "url": "https://github.com/CehennemGibiyim/TikTok",
+   "description": "cehennemgibiyim.github.io/TikTok",
+   "readme": "Sunucu, Docker, API anahtarı gerekmez: her şey GitHub Pages üzerinde statik çalışır, veri tarayıcıda (IndexedDB / localStorage) durur.",
+   "language": "JavaScript",
+   "langs": {
+    "JavaScript": 890706,
+    "HTML": 116764,
+    "CSS": 35744,
+    "Python": 22621,
+    "Dockerfile": 659
+   },
+   "topics": [],
+   "stars": 1,
+   "created_at": "2026-02-14T20:53:52Z",
+   "pushed_at": "2026-12-25T03:36:36Z",
+   "homepage": "https://cehennemgibiyim.github.io/TikTok",
+   "site": "https://cehennemgibiyim.github.io/TikTok",
+   "icon": "",
+   "release": {
+    "tag": "v1.4.19",
+    "name": "1.4.19",
+    "url": "https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.4.19",
+    "pre": false,
+    "date": "2026-11-15T03:30:31Z",
+    "notes": "Panel v1.4.19\nDeğişiklikler\n- Windows uygulaması tam paneli açar; Fırsatlar aynı pencerede açılır.\n- Windows tarayıcısı GitHub ile aynı ayarlara geçti: 12 kalıcı oda, 2 saatlik oturum, dakikada 4 bağlantı ve 25/saat bütçe.\n- Canlı dinleme kalıcı bağlantıya geçti; sandık, zarf ve portal eski treasureBoxData alanları ve 0 jetonla da kaydediliyor.\n- Kimliksiz manuel hedefler ve kapalı odalar canlı…",
+    "downloadsTotal": 23,
+    "assets": [
+     {
+      "name": "TikTok-Sandik-Radari-1.4.19-x64.exe",
+      "url": "https://github.com/CehennemGibiyim/TikTok/releases/download/v1.4.19/TikTok-Sandik-Radari-1.4.19-x64.exe",
+      "size": 121985933,
+      "downloads": 3,
+      "os": "windows",
+      "sha256": "4857c81d855dae2382368b0a9f7df424037dd2864ee2c614864c7f21c2f18db6"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v1.4.19",
+      "date": "2026-11-15T03:30:31Z",
+      "url": "https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.4.19",
+      "pre": false,
+      "notes": "Panel v1.4.19\nDeğişiklikler\n- Windows uygulaması tam paneli açar; Fırsatlar aynı pencerede açılır.\n- Windows tarayıcısı GitHub ile aynı ayarlara geçti: 12 kalıcı oda, 2 saatlik oturum, dakikada 4 bağlantı ve 25/saat bütçe.\n- Canlı dinleme kalıcı bağlantıya geçti; sandık, zarf ve portal eski treasureBoxData alanları ve 0 jetonla da kaydediliyor.\n- Kimliksiz manuel hedefler ve kapalı odalar canlı…"
+     },
+     {
+      "tag": "v1.1.0",
+      "date": "2026-11-12T12:54:00Z",
+      "url": "https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.1.0",
+      "pre": false,
+      "notes": "Panel v1.1.0\nDeğişiklikler\n- Ayarlar'da Panel sürümü kartı: sürüm, yedek biçimi ve sürüm geçmişi listesi.\n- Yedek dosyasına appVersion eklendi; içe aktarma mesajı panel sürümünü gösteriyor.\n- README'de sürüm geçmişi, yayın sonrası kontroller ve tek komutluk sürüm betiği (scripts/release.mjs).\nWindows kurulum: TikTok-Sandik-Radari-1.1.0-x64.exe dosyasını indirip çalıştır; kurulu sürüm kendini ot…"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1072,
+    986,
+    828,
+    590,
+    599,
+    730,
+    884
+   ],
+   "i18n": {
+    "tr": "TikTok LIVE yayıncıları için sandık ve gelir takip paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ ve /live/ alt sayfaları): radar, gelir hesaplayıcı (jeton → kesinti → net TL), hesaplar, ajanslar, sandık/zarf/portal takibi (geri sayım, QR, toplu ekleme, yedekleme), Actions tarayıcı (tiktok-live-connector), ntfy bildirimleri, yerel Docker yığını, telefon girişi ve Electron uygulaması.",
+    "en": "Loot box and revenue tracking panel 'Sandık Radarı PRO' for TikTok LIVE creators (GitHub Pages; /firsat/ and /live/ sub-pages): radar, revenue calculator (coins → cuts → net TL), accounts, agencies, loot box/envelope/portal tracking (countdown, QR, bulk add, backup), Actions scanner (tiktok-live-connector), ntfy notifications, local Docker stack, phone ingest and an Electron app.",
+    "ru": "Панель отслеживания сундуков и дохода «Sandık Radarı PRO» для авторов TikTok LIVE (GitHub Pages; подстраницы /firsat/ и /live/): радар, калькулятор дохода (монеты → удержания → чистые лиры), аккаунты, агентства, отслеживание сундуков/конвертов/порталов (обратный отсчёт, QR, массовое добавление, резервные копии), сканер Actions (tiktok-live-connector), уведомления ntfy, локальный стек Docker, ввод с телефона и приложение Electron.",
+    "az": "TikTok LIVE yayımçıları üçün sandıq və gəlir izləmə paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ və /live/ alt səhifələri): radar, gəlir kalkulyatoru (jeton → kəsmə → xalis TL), hesablar, agentliklər, sandıq/zərf/portal izləmə (geri sayım, QR, toplu əlavə, ehtiyat nüsxə), Actions skaneri (tiktok-live-connector), ntfy bildirişləri, yerli Docker yığını, telefon girişi və Electron tətbiqi.",
+    "kk": "TikTok LIVE авторларына арналған сандық және кірісті бақылау панелі «Sandık Radarı PRO» (GitHub Pages; /firsat/ және /live/ ішкі беттері): радар, кіріс калькуляторы (монета → ұсталым → таза TL), шоттар, агенттіктер, сандық/конверт/портал бақылау (кері санақ, QR, жаппай қосу, сақтық көшірме), Actions сканері (tiktok-live-connector), ntfy хабарландырулары, жергілікті Docker стегі, телефоннан енгізу және Electron қосымшасы.",
+    "uz": "TikTok LIVE mualliflari uchun sandiq va daromad kuzatuvi paneli «Sandık Radarı PRO» (GitHub Pages; /firsat/ va /live/ sahifalari): radar, daromad kalkulyatori (tangalar → chegirmalar → sof TL), hisoblar, agentliklar, sandiq/konvert/portal kuzatuvi (ortga hisob, QR, ommaviy qo'shish, zaxira nusxa), Actions skaneri (tiktok-live-connector), ntfy bildirishnomalari, lokal Docker stegi, telefondan kiritish va Electron ilovasi.",
+    "ku": "Panela şopandina sandiq û dahatê 'Sandık Radarı PRO' ji bo weşanerên TikTok LIVE (GitHub Pages; rûpelên /firsat/ û /live/): radar, hesabkerê dahatê (coin → birrîn → TL ya saf), hesab, ajans, şopandina sandiq/zarf/portal (hejmarina berevajî, QR, zêdekirina komî, kopiya yedek), skanera Actions (tiktok-live-connector), agahdariyên ntfy, steka Docker a herêmî, têxistina telefonê û sepana Electron.",
+    "ar": "لوحة تتبع الصناديق والإيرادات 'Sandık Radarı PRO' لناشري TikTok LIVE (GitHub Pages؛ صفحتا /firsat/ و/live/ الفرعيتان): رادار، حاسبة إيرادات (عملات → خصومات → صافي ليرة)، حسابات، وكالات، تتبع الصناديق/الأظرف/البوابات (عد تنازلي، QR، إضافة جماعية، نسخ احتياطي)، ماسح Actions (tiktok-live-connector)، إشعارات ntfy، حزمة Docker محلية، إدخال من الهاتف وتطبيق Electron.",
+    "fa": "پنل ردیابی صندوق و درآمد «Sandık Radarı PRO» برای پخش‌کنندگان TikTok LIVE (GitHub Pages؛ زیرصفحه‌های /firsat/ و /live/): رادار، ماشین‌حساب درآمد (سکه → کسر → لیر خالص)، حساب‌ها، آژانس‌ها، ردیابی صندوق/پاکت/پورتال (شمارش معکوس، QR، افزودن گروهی، پشتیبان‌گیری)، اسکنر Actions (tiktok-live-connector)، اعلان‌های ntfy، پشته Docker محلی، ورود از تلفن و برنامه Electron.",
+    "ur": "TikTok LIVE تخلیق کاروں کے لیے صندوق اور آمدنی ٹریکنگ پینل 'Sandık Radarı PRO' (GitHub Pages؛ /firsat/ اور /live/ ذیلی صفحات): ریڈار، آمدنی کیلکولیٹر (سکے → کٹوتیاں → خالص TL)، اکاؤنٹس، ایجنسیاں، صندوق/لفافہ/پورٹل ٹریکنگ (الٹی گنتی، QR، بلک شامل، بیک اپ)، Actions اسکینر (tiktok-live-connector)، ntfy اطلاعات، مقامی Docker اسٹیک، فون سے ان پٹ اور Electron ایپ۔",
+    "he": "פאנל מעקב אחר תיבות והכנסות 'Sandık Radarı PRO' ליוצרי TikTok LIVE (GitHub Pages; דפי משנה /firsat/ ו-/live/): רדאר, מחשבון הכנסות (מטבעות → ניכויים → לירות נטו), חשבונות, סוכנויות, מעקב אחר תיבות/מעטפות/פורטלים (ספירה לאחור, QR, הוספה מרובה, גיבוי), סורק Actions (tiktok-live-connector), התראות ntfy, מחסנית Docker מקומית, הזנה מהטלפון ואפליקציית Electron."
+   }
+  },
+  {
    "name": "NasaFTPWeb",
    "url": "https://github.com/CehennemGibiyim/NasaFTPWeb",
    "description": "",
    "readme": "NASA Goddard Uzay Uçuş Merkezi (HEASARC) X-ışını / gama ışını arşivi için hazırlanmış, sunucu gerektirmeyen tek sayfalık interaktif kontrol paneli.",
    "language": "TypeScript",
    "langs": {
-    "TypeScript": 549749,
-    "CSS": 3126,
+    "TypeScript": 608569,
+    "CSS": 3637,
     "JavaScript": 1348,
     "HTML": 665
    },
@@ -600,7 +827,7 @@
    "readme": "NasaFTPOS, NASA HEASARC FTP arşivini tarayıcıda gezen; FITS dosyalarını inceleyen, düzenleyen ve seçili NASA araçlarını yerel olarak çalıştıran statik bir masaüstü…",
    "language": "TypeScript",
    "langs": {
-    "TypeScript": 737973,
+    "TypeScript": 741958,
     "HTML": 297154,
     "Python": 100275,
     "JavaScript": 11207,
@@ -710,7 +937,7 @@
    "readme": "Derinlik, farklı derin öğrenme görevlerini tek bir yerel çalışma alanında toplamayı hedefleyen web arayüzü prototipidir.",
    "language": "JavaScript",
    "langs": {
-    "JavaScript": 203629,
+    "JavaScript": 210734,
     "Python": 72874,
     "HTML": 585
    },
@@ -750,233 +977,6 @@
     "fa": "نمونه اولیه رابط وب «Derinlik» که وظایف مختلف یادگیری عمیق را در یک فضای کاری محلی گرد می‌آورد: چت محلی (جریانی، Ollama)، تحلیل تصویر، رسانه زنده (وب‌کم)، پردازش صدا (TTS و رونویسی Whisper)، آزمایش‌های آموزش (درون‌ریزی CSV، kNN، MLP، k-means، تشخیص ناهنجاری، سری زمانی)، کتابخانه مدل و تاریخچه نتایج. با موتور محلی Python (v0.6) کار می‌کند.",
     "ur": "مختلف ڈیپ لرننگ کاموں کو ایک مقامی ورک اسپیس میں جمع کرنے والا ویب انٹرفیس پروٹوٹائپ 'Derinlik': لوکل چیٹ (اسٹریمنگ، Ollama)، تصویر کا تجزیہ، لائیو میڈیا (ویب کیم)، آڈیو پروسیسنگ (TTS اور Whisper ٹرانسکرپشن)، تربیتی تجربات (CSV درآمد، kNN، MLP، k-means، بے ضابطگی کی شناخت، ٹائم سیریز)، ماڈل لائبریری اور نتائج کی تاریخ۔ Python لوکل انجن (v0.6) کے ساتھ چلتا ہے۔",
     "he": "אב-טיפוס של ממשק web בשם 'Derinlik' המאגד משימות למידה עמוקה שונות במרחב עבודה מקומי אחד: צ'אט מקומי (זורם, Ollama), ניתוח תמונות, מדיה חיה (מצלמת רשת), עיבוד שמע (TTS ותמלול Whisper), ניסויי אימון (ייבוא CSV, kNN, MLP, k-means, זיהוי חריגות, סדרות זמן), ספריית מודלים והיסטוריית תוצאות. פועל עם מנוע מקומי ב-Python (v0.6)."
-   }
-  },
-  {
-   "name": "ArenaSol",
-   "url": "https://github.com/CehennemGibiyim/ArenaSol",
-   "description": "",
-   "readme": "TikTok LIVE ajansları için uçtan uca işletim paneli: canlı stüdyo, sandık radarı, otomatik keşif, overlay kütüphanesi ve Windows kurulum paketi.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 607672,
-    "JavaScript": 60859,
-    "PowerShell": 6688,
-    "CSS": 6480,
-    "Batchfile": 5708,
-    "NSIS": 3985
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-18T19:13:49Z",
-   "pushed_at": "2026-12-25T01:28:28Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/ArenaSol/",
-   "icon": "data:image/svg+xml,<svg xmlns=",
-   "release": {
-    "tag": "windows-v10",
-    "name": "Arena Live OS — Windows v10",
-    "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10",
-    "pre": false,
-    "date": "2026-11-27T19:47:45Z",
-    "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…",
-    "downloadsTotal": 21,
-    "assets": [
-     {
-      "name": "Arena-Live-OS-1.2.0-windows.zip",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/download/windows-v10/Arena-Live-OS-1.2.0-windows.zip",
-      "size": 172417314,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "4981ef86faa41190b74fce2344a80856a9cdd46702e7a2cb6783e12bc7858757"
-     },
-     {
-      "name": "ArenaLiveOS-Setup-1.2.0.exe",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/download/windows-v10/ArenaLiveOS-Setup-1.2.0.exe",
-      "size": 105143778,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "56fe905e42265bbc60c2b398eb4f9b84ee0cd7368eae30a1cf591fb6bbb0e531"
-     }
-    ],
-    "history": [
-     {
-      "tag": "windows-v10",
-      "date": "2026-11-27T19:47:45Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     },
-     {
-      "tag": "windows-v9",
-      "date": "2026-11-22T23:20:59Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v9",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     },
-     {
-      "tag": "windows-v8",
-      "date": "2026-11-19T23:01:18Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v8",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     },
-     {
-      "tag": "windows-v7",
-      "date": "2026-11-19T22:40:54Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v7",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     },
-     {
-      "tag": "windows-v6",
-      "date": "2026-11-19T03:44:10Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v6",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    31,
-    25,
-    14,
-    15,
-    22,
-    22
-   ],
-   "i18n": {
-    "tr": "TikTok LIVE ajans radarı 'Arena Live OS': canlı stüdyo, radar, sandık radarı (16 sekme, QR), 123 bölge taraması (anahtar gerekir), yayın açıp bildiren ajan (jeton toplamaz), overlay kütüphanesi, Windows kurulumu ve yardım.",
-    "en": "TikTok LIVE agency radar 'Arena Live OS': live studio, radar, loot box radar (16 tabs, QR), 123-region scan (needs a key), an agent that opens the stream and notifies (never collects coins), overlay library, Windows installer and help.",
-    "ru": "Радар агентств TikTok LIVE «Arena Live OS»: живая студия, радар, радар сундуков (16 вкладок, QR), сканирование 123 регионов (нужен ключ), агент, открывающий трансляцию и уведомляющий (монеты не собирает), библиотека оверлеев, установщик для Windows и справка.",
-    "az": "TikTok LIVE agentlik radarı 'Arena Live OS': canlı studiya, radar, sandıq radarı (16 sekme, QR), 123 region skanı (açar lazımdır), yayımı açıb xəbərdar edən agent (jeton toplamır), overlay kitabxanası, Windows quraşdırıcısı və kömək.",
-    "kk": "TikTok LIVE агенттік радар «Arena Live OS»: тікелей студия, радар, сандық радар (16 қойынды, QR), 123 өңір сканері (кілт қажет), трансляцияны ашып хабарлайтын агент (монета жинамайды), оверлей кітапханасы, Windows орнатушысы және көмек.",
-    "uz": "TikTok LIVE agentlik radari «Arena Live OS»: jonli studiya, radar, sandiq radari (16 tab, QR), 123 mintaqa skaneri (kalit kerak), efirni ochib xabar beradigan agent (tanga yig'maydi), overlay kutubxonasi, Windows o'rnatuvchisi va yordam.",
-    "ku": "Radara ajansa TikTok LIVE 'Arena Live OS': stûdyoya zindî, radar, radara sandiqê (16 tab, QR), skana 123 herêmî (kilît lazim e), ajanê weşanê vedike û agahdar dike (coin nagire), pirtûkxaneya overlay, sazkerê Windows û alîkarî.",
-    "ar": "رادار وكالات TikTok LIVE 'Arena Live OS': استوديو مباشر، رادار، رادار صناديق (16 علامة تبويب، QR)، مسح 123 منطقة (يتطلب مفتاحًا)، وكيل يفتح البث وينبّه (لا يجمع العملات أبدًا)، مكتبة overlays، منصّب Windows ومساعدة.",
-    "fa": "رادار آژانس‌های TikTok LIVE «Arena Live OS»: استودیوی زنده، رادار، رادار صندوق (۱۶ زبانه، QR)، اسکن ۱۲۳ منطقه (نیازمند کلید)، عاملی که پخش را باز می‌کند و اطلاع می‌دهد (هرگز سکه جمع نمی‌کند)، کتابخانه overlay، نصب‌کننده Windows و راهنما.",
-    "ur": "TikTok LIVE ایجنسی ریڈار 'Arena Live OS': لائیو اسٹوڈیو، ریڈار، صندوق ریڈار (16 ٹیبز، QR)، 123 علاقوں کا اسکین (کلید چاہیے)، اسٹریم کھولنے اور اطلاع دینے والا ایجنٹ (سکے کبھی نہیں جمع کرتا)، overlay لائبریری، Windows انسٹالر اور مدد۔",
-    "he": "רדאר סוכנויות TikTok LIVE 'Arena Live OS': אולפן חי, רדאר, רדאר תיבות (16 לשוניות, QR), סריקת 123 אזורים (נדרש מפתח), סוכן שפותח את השידור ומתריע (לעולם לא אוסף מטבעות), ספריית overlay, מתקין Windows ועזרה."
-   }
-  },
-  {
-   "name": "TikTokV1",
-   "url": "https://github.com/CehennemGibiyim/TikTokV1",
-   "description": "",
-   "readme": "TikTok LIVE'da düşen sandık / zarf / portal kutularını yakalar, filtreler ve geri sayımla listeler. Üç parça:",
-   "language": "JavaScript",
-   "langs": {
-    "JavaScript": 22324,
-    "CSS": 1796,
-    "HTML": 1237,
-    "Batchfile": 278
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-16T23:05:38Z",
-   "pushed_at": "2026-12-25T00:06:38Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/TikTokV1/",
-   "icon": "",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    397,
-    478,
-    423,
-    243,
-    502,
-    362
-   ],
-   "i18n": {
-    "tr": "Daha sade sandık radarı: tarayıcı, statik panel, Windows yerel sunucusu, jeton/kişi oranı ve 4 saatte bir Actions taraması.",
-    "en": "A simpler loot box radar: scanner, static panel, Windows local server, coin-per-person ratio and an Actions scan every 4 hours.",
-    "ru": "Упрощённый радар сундуков: сканер, статическая панель, локальный сервер для Windows, соотношение монет на человека и сканирование Actions каждые 4 часа.",
-    "az": "Daha sadə sandıq radarı: skaner, statik panel, Windows yerli serveri, jeton/şəxs nisbəti və 4 saatda bir Actions skanı.",
-    "kk": "Ықшамдалған сандық радар: сканер, статикалық панель, Windows жергілікті сервері, адам басына монета қатынасы және 4 сағат сайын Actions сканері.",
-    "uz": "Soddalashtirilgan sandiq radari: skaner, statik panel, Windows lokal serveri, kishi boshiga tanga nisbati va har 4 soatda Actions skaneri.",
-    "ku": "Radara sandiqê ya sade: skaner, panela statîk, serverê herêmî yê Windows, rêjeya coin/kes û skaneke Actions her 4 saetan.",
-    "ar": "رادار صناديق أبسط: ماسح، لوحة ثابتة، خادم محلي لـ Windows، نسبة العملات لكل شخص ومسح Actions كل 4 ساعات.",
-    "fa": "رادار صندوق ساده‌تر: اسکنر، پنل ثابت، سرور محلی Windows، نسبت سکه به نفر و اسکن Actions هر ۴ ساعت.",
-    "ur": "آسان صندوق ریڈار: اسکینر، اسٹیٹک پینل، Windows مقامی سرور، فی شخص سکے کا تناسب اور ہر 4 گھنٹے میں Actions اسکین۔",
-    "he": "רדאר תיבות פשוט יותר: סורק, פאנל סטטי, שרת מקומי ל-Windows, יחס מטבעות לאדם וסריקת Actions כל 4 שעות."
-   }
-  },
-  {
-   "name": "TreasureBox",
-   "url": "https://github.com/CehennemGibiyim/TreasureBox",
-   "description": "TreasureBox",
-   "readme": "Canlı yayınlardaki sandıkları listeleyen web paneli. Listedeki QR düğmesine basıp kodu telefonunla okutarak yayına geçebilirsin.",
-   "language": "HTML",
-   "langs": {
-    "HTML": 36286,
-    "JavaScript": 34328,
-    "Shell": 3323,
-    "Batchfile": 2960,
-    "Python": 1480
-   },
-   "topics": [
-    "tiktok",
-    "tiktok-api",
-    "tiktok-automation-script",
-    "tiktok-bot-2026",
-    "tiktok-bot-reporters",
-    "tiktok-downloader-app",
-    "tiktok-downloads",
-    "tiktok-editor",
-    "tiktok-live-games",
-    "tiktok-scraping"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-23T18:35:42Z",
-   "pushed_at": "2026-12-23T23:13:46Z",
-   "homepage": "https://cehennemgibiyim.github.io/TreasureBox/",
-   "site": "https://cehennemgibiyim.github.io/TreasureBox/",
-   "icon": "",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    17
-   ],
-   "i18n": {
-    "tr": "TikTok canlı yayınlarındaki sandıkları listeleyen ve yayına erişmek için QR düğmesi sunan bir web panelidir; README ayrıca yerel veya Codespaces üzerinden çalıştırmayı ve şifrelenmiş çoklu hesap kasasını açıklar.",
-    "en": "A web panel that lists chests in TikTok live streams and provides a QR button to access a stream; the README also describes local or Codespaces setup and an encrypted multi-account vault.",
-    "ru": "Веб-панель, которая показывает сундуки в прямых эфирах TikTok и предоставляет QR-кнопку для перехода к трансляции; в README также описаны запуск локально или в Codespaces и зашифрованное хранилище нескольких аккаунтов.",
-    "az": "TikTok canlı yayımlarındakı sandıqları siyahıya alan və yayıma keçmək üçün QR düyməsi təqdim edən veb paneldir; README-də həmçinin yerli və ya Codespaces üzərindən işə salınma və şifrələnmiş çoxhesablı seyf təsvir olunur.",
-    "kk": "TikTok тікелей эфирлеріндегі сандықтарды тізімдейтін және эфирге өтуге арналған QR түймесі бар веб-панель; README файлында жергілікті ортада не Codespaces арқылы іске қосу және бірнеше аккаунтқа арналған шифрланған қойма да сипатталған.",
-    "uz": "TikTok jonli efirlaridagi sandiqlarni ro‘yxatlaydigan va efirga o‘tish uchun QR tugmasini taqdim etadigan veb-panel; README’da uni mahalliy muhitda yoki Codespaces orqali ishga tushirish hamda bir nechta hisob uchun shifrlangan ombor ham tasvirlangan.",
-    "ku": "Panelekek webê ye ku sindoqên di weşanên zindî yên TikTok de rêz dike û ji bo gihîştina weşanê bişkojkek QR pêşkêş dike; README her weha destpêkirina wê li ser makîneyê an bi Codespaces û depoyek şîfrekirî ya ji bo gelek hesab tê ravekirin.",
-    "ar": "هذه لوحة ويب تعرض الصناديق في البثوث المباشرة على TikTok وتوفر زر QR للوصول إلى البث؛ ويشرح README أيضًا تشغيلها محليًا أو عبر Codespaces وخزنة مشفرة لعدة حسابات.",
-    "fa": "این یک پنل وب است که صندوق‌های پخش زندهٔ TikTok را فهرست می‌کند و برای رفتن به پخش دکمهٔ QR دارد؛ README همچنین راه‌اندازی محلی یا از طریق Codespaces و صندوق رمزگذاری‌شدهٔ چندحسابی را توضیح می‌دهد.",
-    "ur": "یہ ایک ویب پینل ہے جو TikTok لائیو اسٹریمز کے چیسٹ دکھاتا ہے اور اسٹریم تک رسائی کے لیے QR بٹن فراہم کرتا ہے؛ README میں مقامی یا Codespaces پر چلانے اور متعدد اکاؤنٹس کے لیے خفیہ کردہ والٹ کی وضاحت بھی ہے۔",
-    "he": "זהו לוח אינטרנט המציג תיבות בשידורים חיים של TikTok ומציע כפתור QR למעבר לשידור; README מתאר גם הפעלה מקומית או דרך Codespaces וכספת מוצפנת למספר חשבונות."
    }
   },
   {

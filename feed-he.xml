@@ -4,42 +4,63 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-he.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-25T02:50:39.000Z</updated>
+  <updated>2026-12-25T09:31:05.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T02:50:39Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T09:31:05Z</id>
     <title>HisseBildirimSistemi עודכן</title>
-    <updated>2026-12-25T02:50:39.000Z</updated>
+    <updated>2026-12-25T09:31:05.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>פאנל web סטטי טורקי בערכת נושא כהה של 'טרמינל מסחר', הסורק את כל הבורסות בארה&quot;ב (NASDAQ, NYSE, AMEX, OTC, CBOE), מציג מניות שחצו את סף התנועה של 10–50% כאותות ומעביר כותרות חדשות בניתוח סנטימנט. ארכיטקטורה ללא שרת: GitHub Actions סורק כל 2 דקות וכותב את market.json לענף data, שהפאנל קורא.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-25T02:47:52Z</id>
-    <title>BabelOS עודכן</title>
-    <updated>2026-12-25T02:47:52.000Z</updated>
-    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
-    <summary>סביבת שולחן עבודה של בינה מלאכותית רב-לשונית (70+) בקוד פתוח, הפועלת בדפדפן: מנהל חלונות, טבלת תהליכים, דיסק וירטואלי קבוע (babel-vfs), ארגז חול, טרמינל עם למעלה מ-40 פקודות, מפעל אפליקציות הבונה אפליקציה ממשפט אחד, חבילות אפליקציות .bapp, תוספי דפדפן .bext, חנות תוספים חתומה (.bcatalog), שירותי רשת וחומת אש (nftables), פרוקסי חנות, Babel Intelligence עם צ'אט זורם (Ollama, Puter, Groq, Nucleus) ומרכז בדיקות. כולל הדגמת web, ISO, חבילות Windows .exe ו-Linux .deb ומעטפת קיוסק Wayland (Hyprland).</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T02:46:22Z</id>
-    <title>TikTok עודכן</title>
-    <updated>2026-12-25T02:46:22.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTok"/>
-    <summary>פאנל מעקב אחר תיבות והכנסות 'Sandık Radarı PRO' ליוצרי TikTok LIVE (GitHub Pages; דפי משנה /firsat/ ו-/live/): רדאר, מחשבון הכנסות (מטבעות → ניכויים → לירות נטו), חשבונות, סוכנויות, מעקב אחר תיבות/מעטפות/פורטלים (ספירה לאחור, QR, הוספה מרובה, גיבוי), סורק Actions (tiktok-live-connector), התראות ntfy, מחסנית Docker מקומית, הזנה מהטלפון ואפליקציית Electron.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-25T02:26:57Z</id>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-25T09:25:21Z</id>
     <title>AoT-PNASF עודכן</title>
-    <updated>2026-12-25T02:26:57.000Z</updated>
+    <updated>2026-12-25T09:25:21.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
     <summary>ערכת כלים טורקית ופיד בינה מלאכותית למשחק Albion Online: מחירי שוק בזמן אמת (AODP; EU/US/Asia, 11 מיקומים), גרפי היסטוריית מחירים, פליפ וארביטראז', מחשבוני רווח ליצירה/זיקוק/חקלאות, ספריית בילדים ובונה, פרופילי שחקנים וגילדות, פיד הריגות, ארכיון קרבות, פיד PvP, מפות אזורים, תמיכה ב-9 שפות, 8 ערכות נושא ומדריך בינה מלאכותית Gemini. קיימות גרסאות GitHub Pages ושולחן עבודה (Electron/Tauri).</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-25T02:05:59Z</id>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-25T08:50:42Z</id>
     <title>ArenaSag עודכן</title>
-    <updated>2026-12-25T02:05:59.000Z</updated>
+    <updated>2026-12-25T08:50:42.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
     <summary>רדאר סוכנויות TikTok LIVE 'Arena Live OS': סריקת Actions כל 10 דקות כותבת ל-GitHub Pages (שידורים, רדאר תיבות, OBS overlay); מתריע Windows עם עדכון אוטומטי. פאנל מלא: אולפן חי, CSV של חשבונות/סוכנויות/הכנסות, בוט צ'אט והתראות, מאמן בינה מלאכותית (OpenAI אופציונלי) וסוכן מקומי.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-25T08:01:31Z</id>
+    <title>ArenaSol עודכן</title>
+    <updated>2026-12-25T08:01:31.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
+    <summary>רדאר סוכנויות TikTok LIVE 'Arena Live OS': אולפן חי, רדאר, רדאר תיבות (16 לשוניות, QR), סריקת 123 אזורים (נדרש מפתח), סוכן שפותח את השידור ומתריע (לעולם לא אוסף מטבעות), ספריית overlay, מתקין Windows ועזרה.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TreasureBox#guncelleme-2026-12-25T07:10:11Z</id>
+    <title>TreasureBox עודכן</title>
+    <updated>2026-12-25T07:10:11.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TreasureBox/"/>
+    <summary>זוהי פאנל אינטרנט המבוסס על JavaScript, המציג תיבות בשידורים החיים של TikTok ומספק קודי QR למעבר לשידורים.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-25T06:56:04Z</id>
+    <title>BabelOS עודכן</title>
+    <updated>2026-12-25T06:56:04.000Z</updated>
+    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
+    <summary>סביבת שולחן עבודה של בינה מלאכותית רב-לשונית (70+) בקוד פתוח, הפועלת בדפדפן: מנהל חלונות, טבלת תהליכים, דיסק וירטואלי קבוע (babel-vfs), ארגז חול, טרמינל עם למעלה מ-40 פקודות, מפעל אפליקציות הבונה אפליקציה ממשפט אחד, חבילות אפליקציות .bapp, תוספי דפדפן .bext, חנות תוספים חתומה (.bcatalog), שירותי רשת וחומת אש (nftables), פרוקסי חנות, Babel Intelligence עם צ'אט זורם (Ollama, Puter, Groq, Nucleus) ומרכז בדיקות. כולל הדגמת web, ISO, חבילות Windows .exe ו-Linux .deb ומעטפת קיוסק Wayland (Hyprland).</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-25T03:51:38Z</id>
+    <title>TikTokV1 עודכן</title>
+    <updated>2026-12-25T03:51:38.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
+    <summary>רדאר תיבות פשוט יותר: סורק, פאנל סטטי, שרת מקומי ל-Windows, יחס מטבעות לאדם וסריקת Actions כל 4 שעות.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T03:36:36Z</id>
+    <title>TikTok עודכן</title>
+    <updated>2026-12-25T03:36:36.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTok"/>
+    <summary>פאנל מעקב אחר תיבות והכנסות 'Sandık Radarı PRO' ליוצרי TikTok LIVE (GitHub Pages; דפי משנה /firsat/ ו-/live/): רדאר, מחשבון הכנסות (מטבעות → ניכויים → לירות נטו), חשבונות, סוכנויות, מעקב אחר תיבות/מעטפות/פורטלים (ספירה לאחור, QR, הוספה מרובה, גיבוי), סורק Actions (tiktok-live-connector), התראות ntfy, מחסנית Docker מקומית, הזנה מהטלפון ואפליקציית Electron.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/NasaFTPWeb#guncelleme-2026-12-25T02:03:58Z</id>
@@ -75,27 +96,6 @@
     <updated>2026-12-25T01:53:23.000Z</updated>
     <link href="https://CehennemGibiyim.github.io/DeepLearning"/>
     <summary>אב-טיפוס של ממשק web בשם 'Derinlik' המאגד משימות למידה עמוקה שונות במרחב עבודה מקומי אחד: צ'אט מקומי (זורם, Ollama), ניתוח תמונות, מדיה חיה (מצלמת רשת), עיבוד שמע (TTS ותמלול Whisper), ניסויי אימון (ייבוא CSV, kNN, MLP, k-means, זיהוי חריגות, סדרות זמן), ספריית מודלים והיסטוריית תוצאות. פועל עם מנוע מקומי ב-Python (v0.6).</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-25T01:28:28Z</id>
-    <title>ArenaSol עודכן</title>
-    <updated>2026-12-25T01:28:28.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
-    <summary>רדאר סוכנויות TikTok LIVE 'Arena Live OS': אולפן חי, רדאר, רדאר תיבות (16 לשוניות, QR), סריקת 123 אזורים (נדרש מפתח), סוכן שפותח את השידור ומתריע (לעולם לא אוסף מטבעות), ספריית overlay, מתקין Windows ועזרה.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-25T00:06:38Z</id>
-    <title>TikTokV1 עודכן</title>
-    <updated>2026-12-25T00:06:38.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
-    <summary>רדאר תיבות פשוט יותר: סורק, פאנל סטטי, שרת מקומי ל-Windows, יחס מטבעות לאדם וסריקת Actions כל 4 שעות.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TreasureBox#guncelleme-2026-12-23T23:13:46Z</id>
-    <title>TreasureBox עודכן</title>
-    <updated>2026-12-23T23:13:46.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TreasureBox/"/>
-    <summary>זהו לוח אינטרנט המציג תיבות בשידורים חיים של TikTok ומציע כפתור QR למעבר לשידור; README מתאר גם הפעלה מקומית או דרך Codespaces וכספת מוצפנת למספר חשבונות.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/AtikViewer#guncelleme-2026-12-22T17:24:53Z</id>
