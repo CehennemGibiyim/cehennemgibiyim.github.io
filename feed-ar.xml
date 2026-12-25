@@ -4,19 +4,19 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-ar.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-25T02:38:40.000Z</updated>
+  <updated>2026-12-25T02:42:40.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T02:38:40Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T02:42:40Z</id>
     <title>HisseBildirimSistemi حُدّث</title>
-    <updated>2026-12-25T02:38:40.000Z</updated>
+    <updated>2026-12-25T02:42:40.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>لوحة ويب ثابتة تركية داكنة السمة على طراز 'محطة التداول' تمسح جميع البورصات الأمريكية (NASDAQ وNYSE وAMEX وOTC وCBOE)، وتدرج الأسهم التي تتجاوز عتبة حركة 10–50% كإشارات، وتمرر عناوين الأخبار عبر تحليل المشاعر. بنية بلا خادم: يمسح GitHub Actions كل دقيقتين ويكتب market.json في فرع data الذي تقرأه اللوحة.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T02:36:18Z</id>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T02:41:20Z</id>
     <title>TikTok حُدّث</title>
-    <updated>2026-12-25T02:36:18.000Z</updated>
+    <updated>2026-12-25T02:41:20.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTok"/>
     <summary>لوحة تتبع الصناديق والإيرادات 'Sandık Radarı PRO' لناشري TikTok LIVE (GitHub Pages؛ صفحتا /firsat/ و/live/ الفرعيتان): رادار، حاسبة إيرادات (عملات → خصومات → صافي ليرة)، حسابات، وكالات، تتبع الصناديق/الأظرف/البوابات (عد تنازلي، QR، إضافة جماعية، نسخ احتياطي)، ماسح Actions (tiktok-live-connector)، إشعارات ntfy، حزمة Docker محلية، إدخال من الهاتف وتطبيق Electron.</summary>
   </entry>

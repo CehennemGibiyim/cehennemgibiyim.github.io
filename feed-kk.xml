@@ -4,19 +4,19 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-kk.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-25T02:38:40.000Z</updated>
+  <updated>2026-12-25T02:42:40.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T02:38:40Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T02:42:40Z</id>
     <title>HisseBildirimSistemi жаңартылды</title>
-    <updated>2026-12-25T02:38:40.000Z</updated>
+    <updated>2026-12-25T02:42:40.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>Барлық АҚШ биржаларын (NASDAQ, NYSE, AMEX, OTC, CBOE) сканерлеп, 10–50% қозғалыс шегінен өткен акцияларды сигнал ретінде тізімдейтін және жаңалық тақырыптарын көңіл-күй талдауынан өткізетін түрік, қою «сауда терминалы» тақырыпты статикалық веб-панель. Серверсіз архитектура: GitHub Actions әр 2 минут сайын сканерлеп, data тармағына market.json жазады, панель осы файлды оқиды.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T02:36:18Z</id>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T02:41:20Z</id>
     <title>TikTok жаңартылды</title>
-    <updated>2026-12-25T02:36:18.000Z</updated>
+    <updated>2026-12-25T02:41:20.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTok"/>
     <summary>TikTok LIVE авторларына арналған сандық және кірісті бақылау панелі «Sandık Radarı PRO» (GitHub Pages; /firsat/ және /live/ ішкі беттері): радар, кіріс калькуляторы (монета → ұсталым → таза TL), шоттар, агенттіктер, сандық/конверт/портал бақылау (кері санақ, QR, жаппай қосу, сақтық көшірме), Actions сканері (tiktok-live-connector), ntfy хабарландырулары, жергілікті Docker стегі, телефоннан енгізу және Electron қосымшасы.</summary>
   </entry>

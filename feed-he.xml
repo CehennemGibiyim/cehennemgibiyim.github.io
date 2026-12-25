@@ -4,19 +4,19 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-he.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-25T02:38:40.000Z</updated>
+  <updated>2026-12-25T02:42:40.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T02:38:40Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T02:42:40Z</id>
     <title>HisseBildirimSistemi עודכן</title>
-    <updated>2026-12-25T02:38:40.000Z</updated>
+    <updated>2026-12-25T02:42:40.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>פאנל web סטטי טורקי בערכת נושא כהה של 'טרמינל מסחר', הסורק את כל הבורסות בארה&quot;ב (NASDAQ, NYSE, AMEX, OTC, CBOE), מציג מניות שחצו את סף התנועה של 10–50% כאותות ומעביר כותרות חדשות בניתוח סנטימנט. ארכיטקטורה ללא שרת: GitHub Actions סורק כל 2 דקות וכותב את market.json לענף data, שהפאנל קורא.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T02:36:18Z</id>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T02:41:20Z</id>
     <title>TikTok עודכן</title>
-    <updated>2026-12-25T02:36:18.000Z</updated>
+    <updated>2026-12-25T02:41:20.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTok"/>
     <summary>פאנל מעקב אחר תיבות והכנסות 'Sandık Radarı PRO' ליוצרי TikTok LIVE (GitHub Pages; דפי משנה /firsat/ ו-/live/): רדאר, מחשבון הכנסות (מטבעות → ניכויים → לירות נטו), חשבונות, סוכנויות, מעקב אחר תיבות/מעטפות/פורטלים (ספירה לאחור, QR, הוספה מרובה, גיבוי), סורק Actions (tiktok-live-connector), התראות ntfy, מחסנית Docker מקומית, הזנה מהטלפון ואפליקציית Electron.</summary>
   </entry>

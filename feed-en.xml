@@ -4,19 +4,19 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-en.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-25T02:38:40.000Z</updated>
+  <updated>2026-12-25T02:42:40.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T02:38:40Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T02:42:40Z</id>
     <title>HisseBildirimSistemi updated</title>
-    <updated>2026-12-25T02:38:40.000Z</updated>
+    <updated>2026-12-25T02:42:40.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>Turkish, dark 'trading terminal'-themed static web panel that scans all US exchanges (NASDAQ, NYSE, AMEX, OTC, CBOE), lists stocks crossing the 10–50% move threshold as signals and runs news headlines through sentiment analysis. Serverless architecture: GitHub Actions scans every 2 minutes and writes market.json to the data branch, which the panel reads.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T02:36:18Z</id>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T02:41:20Z</id>
     <title>TikTok updated</title>
-    <updated>2026-12-25T02:36:18.000Z</updated>
+    <updated>2026-12-25T02:41:20.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTok"/>
     <summary>Loot box and revenue tracking panel 'Sandık Radarı PRO' for TikTok LIVE creators (GitHub Pages; /firsat/ and /live/ sub-pages): radar, revenue calculator (coins → cuts → net TL), accounts, agencies, loot box/envelope/portal tracking (countdown, QR, bulk add, backup), Actions scanner (tiktok-live-connector), ntfy notifications, local Docker stack, phone ingest and an Electron app.</summary>
   </entry>
