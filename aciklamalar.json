@@ -443,20 +443,20 @@
    }
   },
   "TreasureBox": {
-   "k": "3724f0d7dc04",
-   "at": "2026-12-25T09:32:52.063Z",
+   "k": "2169f34468e2",
+   "at": "2026-12-25T21:53:37.377Z",
    "d": {
-    "tr": "JavaScript ile geliştirilmiş, TikTok canlı yayınlarındaki sandıkları listeleyen ve QR kod üzerinden yayına yönlendiren bir web panelidir.",
-    "en": "A JavaScript web panel that lists treasure boxes in TikTok live streams and provides QR codes to open the streams.",
-    "ru": "Веб-панель на JavaScript, которая показывает сундуки в прямых эфирах TikTok и предоставляет QR-коды для перехода к трансляциям.",
-    "az": "JavaScript ilə hazırlanmış, TikTok canlı yayımlarında sandıqları göstərən və yayına keçmək üçün QR kodları təqdim edən bir web panelidir.",
-    "kk": "JavaScript тілінде жасалған, TikTok тікелей эфірлеріндегі сандықтарды көрсететін және эфирге өтуге арналған QR-кодтарды ұсынатын веб-панель.",
-    "uz": "JavaScript'da ishlab chiqilgan, TikTok jonli efirlaridagi xazinalarni ko'rsatuvchi va efirga o'tish uchun QR kodlarni taqdim etuvchi veb-panel.",
-    "ku": "Panelek webê ye ku bi JavaScript hatiye çêkirin û sandûqên di weşanên zindî yên TikTok de lîsteya dike, ligel QR kodên ji bo veguhestina berbi weşanê.",
-    "ar": "لوحة ويب مبنية بـ JavaScript تعرض الصناديق في البث المباشر على TikTok وتوفر رموز QR للانتقال إلى البث.",
-    "fa": "یک پنل وب مبتنی بر JavaScript است که صندوق‌ها را در پخش‌های زنده TikTok فهرست می‌کند و برای ورود به پخش‌ها کدهای QR ارائه می‌دهد.",
-    "ur": "یہ JavaScript پر مبنی ایک ویب پینل ہے جو TikTok کے لائیو پبلشرز میں تحائف کے بکس دکھاتا ہے اور پبلک لائیو میں منتقل ہونے کے لیے QR کوڈ فراہم کرتا ہے۔",
-    "he": "זוהי פאנל אינטרנט המבוסס על JavaScript, המציג תיבות בשידורים החיים של TikTok ומספק קודי QR למעבר לשידורים."
+    "tr": "Bu depo, HTML ve Node.js ile oluşturulmuş TokTik Panel adlı bir TikTok canlı yayınlarındaki sandıkları listeleyen web panelidir.",
+    "en": "This repository contains TreasureBox, a web panel built with HTML and Node.js that lists Treasure Boxes in TikTok live streams.",
+    "ru": "Этот репозиторий содержит TreasureBox — веб-панель на HTML и Node.js, которая показывает Treasure Box в прямых эфирах TikTok.",
+    "az": "Bu repozitoriya HTML və Node.js ilə hazırlanmış, TikTok canlı yayımlarında Treasure Box-ları göstərən TokTik Paneli ehtiva edir.",
+    "kk": "Бұл репозиторийде HTML және Node.js негізінде жасалған, TikTok тікелей эфірлеріндегі TreasureBox-тарды көрсететін TokTik Panel бар.",
+    "uz": "Bu repozitoriyda HTML va Node.js yordamida yaratilgan, TikTok jonli efirlardagi Treasure Box-larni ko'rsatuvchi TokTik Panel mavjud.",
+    "ku": "Ev depo panêleke webê ya TokTik Panelê dihewîne ku bi HTML û Node.js hatiye çêkirin û Treasure Box-ên weşanên zindî yên TikTok navnîş dike.",
+    "ar": "يتضمن هذا المستودع لوحة ويب باسم TokTik Panel مبنية باستخدام HTML وNode.js لعرض Treasure Box في بثوث TikTok المباشرة.",
+    "fa": "این مخزن شامل پنل وب TokTik Panel است که با HTML و Node.js ساخته شده و Treasure Box را در پخش‌های زنده TikTok فهرست می‌کند.",
+    "ur": "یہ ریپوزٹری HTML اور Node.js میں بنایا گیا TokTik Panel پر مشتمل ہے جو TikTok لائیو اسٹریمز میں Treasure Box دکھاتا ہے۔",
+    "he": "מאגר זה מכיל את TokTik Panel — פאנל אינטרנט שנבנה ב־HTML וב־Node.js ומציג Treasure Box בשידורים חיים של TikTok."
    }
   },
   "TiniOS": {
