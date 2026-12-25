@@ -1287,7 +1287,7 @@
 
   /* GitHub'daki herkese açık depolar */
   var worksEl = document.getElementById('works'), status = document.getElementById('repo-status'), stat = document.getElementById('statRepos');
-  var currentFilter = 'all', currentReleaseFilter = 'all', currentLanguageFilter = 'all', currentItems = [], extras = {};
+  var currentFilter = 'all', currentReleaseFilter = 'all', currentLanguageFilter = 'all', currentItems = [], extras = {}, filterUrlReady = false;
   var SITE_BASE = 'https://' + USER.toLowerCase() + '.github.io/';
   var TYPE_LABEL = { app: 'Uygulama', web: 'Web' };
   var OS_LABEL = { windows: 'Windows', macos: 'macOS', linux: 'Linux', android: 'Android', other: 'Paket' };
@@ -1528,12 +1528,35 @@
     return out;
   }
   function releaseState(it) { return !it.rel ? 'none' : (it.rel.pre ? 'prerelease' : 'released'); }
+  function readFilterUrl() {
+    var params = new URLSearchParams(location.search), type = params.get('type'), release = params.get('release'), code = (params.get('code') || '').trim();
+    currentFilter = 'all'; currentReleaseFilter = 'all'; currentLanguageFilter = 'all';
+    if (['all', 'app', 'web', 'dl'].indexOf(type) > -1) currentFilter = type;
+    if (['all', 'released', 'prerelease', 'none'].indexOf(release) > -1) currentReleaseFilter = release;
+    if (code) currentLanguageFilter = code;
+    if (searchEl) searchEl.value = params.has('q') ? (params.get('q') || '') : '';
+    document.querySelectorAll('.filters button[data-f]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.f === currentFilter)); });
+    if (releaseFilterEl) releaseFilterEl.value = currentReleaseFilter;
+    filterUrlReady = true;
+  }
+  function syncFilterUrl() {
+    if (!filterUrlReady) return;
+    var url = new URL(location.href);
+    ['type', 'release', 'code', 'q'].forEach(function (key) { url.searchParams.delete(key); });
+    if (currentFilter !== 'all') url.searchParams.set('type', currentFilter);
+    if (currentReleaseFilter !== 'all') url.searchParams.set('release', currentReleaseFilter);
+    if (currentLanguageFilter !== 'all') url.searchParams.set('code', currentLanguageFilter);
+    var query = searchEl && searchEl.value.trim();
+    if (query) url.searchParams.set('q', query);
+    try { history.replaceState(null, '', url.pathname + url.search + url.hash); } catch (e) {}
+  }
   function syncLanguageFilter() {
     if (!languageFilterEl) return;
     var selected = currentLanguageFilter || 'all', values = {}, list = ['all'];
     currentItems.forEach(function (it) { languagesOf(it).forEach(function (lang) { values[lang] = true; }); });
     Object.keys(values).sort(function (a, b) { return a.localeCompare(b, LOC); }).forEach(function (lang) { list.push(lang); });
-    if (list.indexOf(selected) < 0) selected = 'all';
+    // URL'den gelen seçim veri henüz gelmeden kaybolmasın; eşleşme yoksa boş sonuç gösterilir.
+    if (selected !== 'all' && list.indexOf(selected) < 0) list.push(selected);
     languageFilterEl.innerHTML = '';
     list.forEach(function (value) {
       var option = document.createElement('option');
@@ -1559,6 +1582,7 @@
     if (filterResetEl) filterResetEl.hidden = !filtersActive();
     if (!vis) { status.textContent = 'Bu filtreye uyan proje yok.'; status.hidden = false; }
     else if (status.textContent === 'Bu filtreye uyan proje yok.') status.hidden = true;
+    syncFilterUrl();
   }
   if (searchEl) searchEl.addEventListener('input', applyFilter);
   if (languageFilterEl) languageFilterEl.addEventListener('change', function () { currentLanguageFilter = languageFilterEl.value; applyFilter(); });
@@ -1638,7 +1662,8 @@
     });
   });
 
-  // GitHub gelene kadar bilinen projeleri göster
+  // GitHub gelene kadar bilinen projeleri göster; URL filtreleri ilk render'dan önce okunur.
+  readFilterUrl();
   renderWorks([knownItem('AoT-PNASF'), knownItem('Personel26'), knownItem('08Analiz')]);
   status.hidden = true;
 
@@ -1770,7 +1795,8 @@
     setTimeout(function () { button.textContent = previous; }, 1600);
   }
   function projectShareUrl(it) {
-    return location.href.split('#')[0].split('?')[0] + '#' + encodeURIComponent(it.name);
+    // Filtre query'si dahil mevcut görünümü paylaş; yalnızca hash proje odağını değiştirir.
+    return location.href.split('#')[0] + '#' + encodeURIComponent(it.name);
   }
   // data.json kompakt kalır; kullanıcı notu açtığında kesik metni GitHub'dan tamamla.
   function needsFullNotes(rel) {
@@ -2080,7 +2106,7 @@
     fillPreview(it);
     requestAnimationFrame(drawWires);
     if (pin) {
-      try { history.replaceState(null, '', '#' + encodeURIComponent(it.name)); pvHash = true; } catch (e) {}
+      try { history.replaceState(null, '', projectShareUrl(it)); pvHash = true; } catch (e) {}
       pvCloseButton.focus();
     }
     track('onizleme/' + it.name, 'Önizleme: ' + it.name);
@@ -2090,7 +2116,7 @@
     clearTimeout(pvTimer); clearTimeout(pvCloseT);
     pv.hidden = true; pvPinned = false; pvIdx = -1; pvReturnFocus = null;
     pvCard.removeAttribute('aria-modal');
-    if (pvHash) { try { history.replaceState(null, '', '#portfolio'); } catch (e) {} pvHash = false; }
+    if (pvHash) { try { history.replaceState(null, '', location.pathname + location.search + '#portfolio'); } catch (e) {} pvHash = false; }
     pvTok++;
     document.getElementById('pvSite').innerHTML = '';   // site önizlemelerini durdur
     document.getElementById('pvPages').innerHTML = '';
@@ -2177,6 +2203,11 @@
     return false;
   }
   window.addEventListener('hashchange', function () { hashHandled = openFromHash(); });
+  window.addEventListener('popstate', function () {
+    readFilterUrl(); syncLanguageFilter();
+    if (releaseFilterEl) releaseFilterEl.value = currentReleaseFilter;
+    applyFilter();
+  });
 
   /* ---------- Veri: data.json (GitHub Actions) + GitHub'dan canlı depo listesi ---------- */
   var CACHE_KEY = 'repos:' + USER, hasData = false, lastLoad = 0;
