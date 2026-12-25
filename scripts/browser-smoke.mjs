@@ -6,6 +6,7 @@ import { chromium } from 'playwright';
 import AxeBuilderImport from '@axe-core/playwright';
 import { startStaticServer } from './qa-server.mjs';
 import { createGithubFixture, mockPlaywrightGithub } from './github-fixture.mjs';
+import { decodeQRDataURL } from './qr-test-utils.mjs';
 
 const AxeBuilder = AxeBuilderImport.default || AxeBuilderImport;
 const root = process.cwd();
@@ -25,6 +26,10 @@ const uxLabels = {
   fa: { language: 'زبان برنامه‌نویسی', release: 'وضعیت انتشار', share: 'اشتراک‌گذاری' },
   ur: { language: 'کوڈ کی زبان', release: 'ریلیز کی حالت', share: 'شیئر کریں' },
   he: { language: 'שפת קוד', release: 'מצב גרסה', share: 'שיתוף' }
+};
+const qrLabels = {
+  tr: 'QR kod', en: 'QR code', ru: 'QR-код', az: 'QR kod', kk: 'QR коды', uz: 'QR kod',
+  ku: 'Koda QR', ar: 'رمز QR', fa: 'کد QR', ur: 'QR کوڈ', he: 'קוד QR'
 };
 const feedFile = (lang) => lang === 'tr' ? 'feed.xml' : `feed-${lang}.xml`;
 const site = await startStaticServer(root);
@@ -72,6 +77,89 @@ async function axeCheck(page, label) {
     for (const node of violation.nodes.slice(0, 4)) console.error(`  ${node.target.join(' ')}`);
   }
   throw new Error(`${label}: ${results.violations.length} erişilebilirlik ihlali`);
+}
+
+async function checkLocalQR(page, expectedPayload, expectedAlt) {
+  const button = page.locator('#pvDl button[aria-controls^="pv-qr-"]');
+  const image = page.locator('#pvDl img.pv-qr');
+  await button.waitFor({ state: 'visible' });
+  assert.equal(await button.count(), 1, 'yalnızca bir QR düğmesi olmalı');
+  const imageId = await image.getAttribute('id');
+  assert(imageId, 'QR görüntüsünün id’si olmalı');
+  assert.equal(await button.getAttribute('aria-controls'), imageId);
+  assert.equal(await button.getAttribute('aria-expanded'), 'false');
+  assert.equal(await image.isHidden(), true, 'QR başlangıçta gizli olmalı');
+  assert.equal(await image.getAttribute('alt'), expectedAlt, 'QR alt metni seçili dile çevrilmeli');
+
+  const requests = [];
+  const captureRequest = (request) => requests.push(request.url());
+  page.on('request', captureRequest);
+  let dataURL;
+  try {
+    await button.click();
+    await image.waitFor({ state: 'visible' });
+    await page.waitForFunction(() => {
+      const b = document.querySelector('#pvDl button[aria-controls^="pv-qr-"]');
+      return b && b.getAttribute('aria-expanded') === 'true' && !b.hasAttribute('aria-busy');
+    });
+    dataURL = await image.getAttribute('src');
+    assert.match(dataURL, /^data:image\/png;base64,/, 'QR lokal canvas PNG’si olmalı');
+    assert.equal(decodeQRDataURL(dataURL), expectedPayload, 'QR payload APK/deep-link ile eşleşmeli');
+    assert.equal(await button.getAttribute('aria-expanded'), 'true');
+    assert.equal(await image.getAttribute('alt'), expectedAlt);
+
+    await button.click();
+    assert.equal(await image.isHidden(), true, 'ikinci tıklama QR’yi kapatmalı');
+    assert.equal(await button.getAttribute('aria-expanded'), 'false');
+    await button.click();
+    await image.waitFor({ state: 'visible' });
+    assert.equal(await image.getAttribute('src'), dataURL, 'aç/kapat sonrasında aynı lokal QR kullanılmalı');
+    assert.equal(await button.getAttribute('aria-expanded'), 'true');
+  } finally {
+    page.off('request', captureRequest);
+  }
+
+  const externalRequests = requests.filter((url) => new URL(url).origin !== baseOrigin);
+  assert.deepEqual(externalRequests, [], `QR üretimi üçüncü taraf istek yapmamalı: ${externalRequests.join(', ')}`);
+  const libraryRequests = requests.filter((url) => new URL(url).pathname === '/assets/qrcode.js');
+  assert.equal(libraryRequests.length, 1, 'QR kütüphanesi aç/kapat boyunca yalnızca bir kez yüklenmeli');
+}
+
+async function checkQRPayloadCases(browser) {
+  const apkUrl = 'https://example.com/uygulama-Ş.apk';
+  for (const withApk of [false, true]) {
+    // Üretim fixture'ını değiştirmeden, site önizlemesi olmayan tek proje ile QR yolunu izole et.
+    const qrData = JSON.parse(JSON.stringify(data));
+    const repo = qrData.repos.find((item) => item.name === 'TikTok');
+    repo.name = 'QRFixture';
+    repo.url = 'https://github.com/CehennemGibiyim/QRFixture';
+    repo.site = '';
+    repo.homepage = '';
+    if (withApk) {
+      repo.release.assets = [{ name: 'QRFixture-1.0.0.apk', url: apkUrl, size: 1234, downloads: 1, os: 'android', sha256: '' }];
+    }
+    qrData.repos = [repo];
+    qrData.hide = [];
+    const qrFixture = createGithubFixture(qrData);
+    const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });
+    await context.clock.install({ time: new Date(data.generated) });
+    const qrPage = await preparePage(context, 'tr', qrData, qrFixture);
+    const qrErrors = [];
+    qrPage.on('pageerror', (error) => qrErrors.push(error.message));
+    try {
+      await qrPage.goto(base, { waitUntil: 'domcontentloaded' });
+      await qrPage.waitForFunction(() => document.querySelectorAll('#works .work').length === 1, null, { timeout: 20000 });
+      await qrPage.locator('#works .ptitle').filter({ hasText: /^QRFixture$/ }).click();
+      await qrPage.waitForFunction(() => !document.querySelector('#pv').hidden && document.querySelector('#pvTitle').textContent === 'QRFixture');
+      await qrPage.waitForLoadState('networkidle');
+      const expectedPayload = withApk ? apkUrl : `${base}#QRFixture`;
+      await checkLocalQR(qrPage, expectedPayload, qrLabels.tr);
+      assert.deepEqual(qrErrors, [], `QR JavaScript hataları: ${qrErrors.join(' | ')}`);
+    } finally {
+      await context.close();
+    }
+    console.log(`OK lokal QR ${withApk ? 'APK' : 'deep-link'} payload, decode, aç/kapat ve harici istek kontrolü`);
+  }
 }
 
 let browser;
@@ -260,6 +348,12 @@ try {
     assert.equal(await page.locator('#pvShare').textContent(), uxLabels[lang].share, `${lang} paylaşım etiketi`);
     await axeCheck(page, `${lang} masaüstü`);
 
+    await page.locator('#works .ptitle').filter({ hasText: /^TikTok$/ }).click();
+    await page.waitForFunction(() => !document.querySelector('#pv').hidden && document.querySelector('#pvTitle').textContent === 'TikTok');
+    assert.equal(await page.locator('#pvDl img.pv-qr').getAttribute('alt'), qrLabels[lang], `${lang} QR alt metni`);
+    await page.keyboard.press('Escape');
+    await page.waitForFunction(() => document.querySelector('#pv').hidden);
+
     await page.click('#cmdBtn');
     assert.equal(await page.locator('#cmd').evaluate((element) => element.open), true);
     await axeCheck(page, `${lang} hızlı arama dialogu`);
@@ -446,6 +540,8 @@ try {
   assert.deepEqual(vcardErrors, [], `vCard JavaScript hataları: ${vcardErrors.join(' | ')}`);
   await vcardContext.close();
   console.log('OK harici asset ile fotoğraflı vCard indirme');
+
+  await checkQRPayloadCases(browser);
 
   // Canlı veri için ayrı küçük smoke: GitHub API erişilemezken gerçek data.json fallback'i render edilmeli.
   const liveContext = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });

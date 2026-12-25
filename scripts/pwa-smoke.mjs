@@ -4,10 +4,16 @@ import { readFile } from 'node:fs/promises';
 import { chromium } from 'playwright';
 import { startStaticServer } from './qa-server.mjs';
 import { createGithubFixture, mockPlaywrightGithub } from './github-fixture.mjs';
+import { decodeQRDataURL } from './qr-test-utils.mjs';
 
 const data = JSON.parse(await readFile('data.json', 'utf8'));
 const site = await startStaticServer();
 const fixture = createGithubFixture(data);
+const tiktokRepo = data.repos.find((repo) => repo.name === 'TikTok');
+assert(tiktokRepo, 'offline QR testi için TikTok verisi gerekli');
+const tiktokAssets = [...((tiktokRepo.release && tiktokRepo.release.assets) || []), ...(tiktokRepo.files || [])];
+const androidAsset = tiktokAssets.find((asset) => asset.os === 'android' || /\.(apk|aab)$/i.test(asset.name || ''));
+const expectedOfflineQR = androidAsset ? androidAsset.url : `${site.base}#TikTok`;
 let browser;
 try {
   browser = await chromium.launch({
@@ -42,10 +48,10 @@ try {
   const installability = await cdp.send('Page.getInstallabilityErrors');
   assert.deepEqual(installability.installabilityErrors, [], `ana ekrana ekleme hataları: ${JSON.stringify(installability.installabilityErrors)}`);
   const cacheKeys = await page.evaluate(async () => {
-    const cache = await caches.open('portfolio-v5');
+    const cache = await caches.open('portfolio-v6');
     return (await cache.keys()).map((request) => new URL(request.url).pathname);
   });
-  for (const path of ['/', '/index.html', '/data.json', '/stats.json', '/manifest.webmanifest', '/assets/icon-64.png', '/assets/portrait.jpg', '/assets/apple-touch-icon.jpg']) {
+  for (const path of ['/', '/index.html', '/data.json', '/stats.json', '/manifest.webmanifest', '/assets/icon-64.png', '/assets/portrait.jpg', '/assets/apple-touch-icon.jpg', '/assets/qrcode.js']) {
     assert(cacheKeys.includes(path), `offline cache eksik: ${path}`);
   }
 
@@ -62,6 +68,20 @@ try {
   const expectedPhoto = (await readFile('assets/apple-touch-icon.jpg')).toString('base64');
   assert(offlineVcard.replace(/\r\n /g, '').includes(`PHOTO;ENCODING=b;TYPE=JPEG:${expectedPhoto}`), 'offline vCard fotoğrafı precache asset’ten korunmalı');
   console.log('OK offline fotoğraflı vCard indirme');
+
+  // QR kütüphanesi de precache edildiği için çevrimdışıyken lokal olarak üretilebilmeli.
+  await page.locator('#works .ptitle').filter({ hasText: /^TikTok$/ }).click();
+  await page.waitForFunction(() => !document.querySelector('#pv').hidden && document.querySelector('#pvTitle').textContent === 'TikTok');
+  const offlineQRButton = page.locator('#pvDl button[aria-controls^="pv-qr-"]');
+  const offlineQRImage = page.locator('#pvDl img.pv-qr');
+  await offlineQRButton.waitFor({ state: 'visible' });
+  await offlineQRButton.click();
+  await offlineQRImage.waitFor({ state: 'visible' });
+  const offlineQRDataURL = await offlineQRImage.getAttribute('src');
+  assert.equal(decodeQRDataURL(offlineQRDataURL), expectedOfflineQR, 'offline QR APK/deep-link payload’ı korunmalı');
+  assert.equal(await offlineQRButton.getAttribute('aria-expanded'), 'true');
+  assert.equal(await offlineQRImage.getAttribute('alt'), 'QR kod');
+  console.log('OK offline precache kütüphaneden lokal QR üretimi');
   await context.setOffline(false);
   await context.close();
   console.log(`OK PWA manifest, installability, service worker, cache ve offline reload (${data.repos.length} proje)`);
