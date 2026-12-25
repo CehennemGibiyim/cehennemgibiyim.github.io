@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:12:47.483Z",
+ "generated": "2026-12-25T01:50:31.241Z",
  "user": "CehennemGibiyim",
  "hide": [
   "test",
@@ -9,6 +9,60 @@
  ],
  "descriptions": {},
  "repos": [
+  {
+   "name": "TiniOS",
+   "url": "https://github.com/CehennemGibiyim/TiniOS",
+   "description": "Biological",
+   "readme": "Canlıların frekans kodlarını keşfedin, dinleyin ve araştırın. Bakteriden balinaya, karıncadan ağaca kadar her canlı için frekans aralığı, insana ve doğaya etkisi,…",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 607130,
+    "JavaScript": 10332,
+    "CSS": 3593
+   },
+   "topics": [
+    "biological",
+    "biological-data-analysis",
+    "biological-simulations",
+    "frequency"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-24T01:07:55Z",
+   "pushed_at": "2026-12-25T01:49:20Z",
+   "homepage": "cehennemgibiyim.github.io/TiniOS",
+   "site": "https://cehennemgibiyim.github.io/TiniOS",
+   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/TiniOS@main/src/app/icon.svg",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    23
+   ],
+   "i18n": {
+    "tr": "TiniOS, canlıların frekanslarını keşfetmek ve biyolojik verileri incelemek için TypeScript ile geliştirilmiş bir masaüstü benzeri web arayüzüdür.",
+    "en": "TiniOS is a TypeScript project with a desktop-style web interface for exploring biological frequencies and data.",
+    "ru": "TiniOS — проект на TypeScript с интерфейсом в стиле настольной системы для изучения биологических частот и данных.",
+    "az": "TiniOS, bioloji tezlikləri və məlumatları araşdırmaq üçün masaüstü üslublu interfeysi olan TypeScript layihəsidir.",
+    "kk": "TiniOS — биологиялық жиіліктер мен деректерді зерттеуге арналған үстел стиліндегі интерфейсі бар TypeScript жобасы.",
+    "uz": "TiniOS — biologik chastotalar va maʼlumotlarni o‘rganish uchun ish stoli uslubidagi interfeysga ega TypeScript loyihasi.",
+    "ku": "TiniOS projeyeke TypeScript e ku ji bo vekolîna frekans û daneyên biyolojîk têkiliyek wek maseyê peyda dike.",
+    "ar": "مشروع TiniOS مبني باستخدام TypeScript ويعرض واجهة تشبه أنظمة سطح المكتب لاستكشاف الترددات والبيانات البيولوجية.",
+    "fa": "پروژه TiniOS با TypeScript ساخته شده و رابطی شبیه دسکتاپ برای کاوش در فرکانس‌ها و داده‌های زیستی ارائه می‌دهد.",
+    "ur": "TiniOS ایک TypeScript پروجیکٹ ہے جس میں حیاتیاتی فریکوئنسیوں اور ڈیٹا کو دریافت کرنے کے لیے ڈیسک ٹاپ جیسا انٹرفیس شامل ہے۔",
+    "he": "פרויקט TiniOS נבנה ב-TypeScript ומציע ממשק בסגנון שולחני לחקר תדרים ומידע ביולוגי."
+   }
+  },
   {
    "name": "HisseBildirimSistemi",
    "url": "https://github.com/CehennemGibiyim/HisseBildirimSistemi",
@@ -23,7 +77,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-06T04:26:08Z",
-   "pushed_at": "2026-12-24T22:11:59Z",
+   "pushed_at": "2026-12-25T01:48:39Z",
    "homepage": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
    "site": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
    "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/HisseBildirimSistemi@main/app/icon.svg",
@@ -59,6 +113,206 @@
    }
   },
   {
+   "name": "TikTok",
+   "url": "https://github.com/CehennemGibiyim/TikTok",
+   "description": "cehennemgibiyim.github.io/TikTok",
+   "readme": "Sunucu, Docker, API anahtarı gerekmez: her şey GitHub Pages üzerinde statik çalışır, veri tarayıcıda (IndexedDB / localStorage) durur.",
+   "language": "JavaScript",
+   "langs": {
+    "JavaScript": 890706,
+    "HTML": 116764,
+    "CSS": 35744,
+    "Python": 22621,
+    "Dockerfile": 659
+   },
+   "topics": [],
+   "stars": 1,
+   "created_at": "2026-02-14T20:53:52Z",
+   "pushed_at": "2026-12-25T01:45:52Z",
+   "homepage": "https://cehennemgibiyim.github.io/TikTok",
+   "site": "https://cehennemgibiyim.github.io/TikTok",
+   "icon": "",
+   "release": {
+    "tag": "v1.4.19",
+    "name": "1.4.19",
+    "url": "https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.4.19",
+    "pre": false,
+    "date": "2026-11-15T03:30:31Z",
+    "notes": "Panel v1.4.19\nDeğişiklikler\n- Windows uygulaması tam paneli açar; Fırsatlar aynı pencerede açılır.\n- Windows tarayıcısı GitHub ile aynı ayarlara geçti: 12 kalıcı oda, 2 saatlik oturum, dakikada 4 bağlantı ve 25/saat bütçe.\n- Canlı dinleme kalıcı bağlantıya geçti; sandık, zarf ve portal eski treasureBoxData alanları ve 0 jetonla da kaydediliyor.\n- Kimliksiz manuel hedefler ve kapalı odalar canlı…",
+    "downloadsTotal": 23,
+    "assets": [
+     {
+      "name": "TikTok-Sandik-Radari-1.4.19-x64.exe",
+      "url": "https://github.com/CehennemGibiyim/TikTok/releases/download/v1.4.19/TikTok-Sandik-Radari-1.4.19-x64.exe",
+      "size": 121985933,
+      "downloads": 3,
+      "os": "windows",
+      "sha256": "4857c81d855dae2382368b0a9f7df424037dd2864ee2c614864c7f21c2f18db6"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v1.4.19",
+      "date": "2026-11-15T03:30:31Z",
+      "url": "https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.4.19",
+      "pre": false,
+      "notes": "Panel v1.4.19\nDeğişiklikler\n- Windows uygulaması tam paneli açar; Fırsatlar aynı pencerede açılır.\n- Windows tarayıcısı GitHub ile aynı ayarlara geçti: 12 kalıcı oda, 2 saatlik oturum, dakikada 4 bağlantı ve 25/saat bütçe.\n- Canlı dinleme kalıcı bağlantıya geçti; sandık, zarf ve portal eski treasureBoxData alanları ve 0 jetonla da kaydediliyor.\n- Kimliksiz manuel hedefler ve kapalı odalar canlı…"
+     },
+     {
+      "tag": "v1.1.0",
+      "date": "2026-11-12T12:54:00Z",
+      "url": "https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.1.0",
+      "pre": false,
+      "notes": "Panel v1.1.0\nDeğişiklikler\n- Ayarlar'da Panel sürümü kartı: sürüm, yedek biçimi ve sürüm geçmişi listesi.\n- Yedek dosyasına appVersion eklendi; içe aktarma mesajı panel sürümünü gösteriyor.\n- README'de sürüm geçmişi, yayın sonrası kontroller ve tek komutluk sürüm betiği (scripts/release.mjs).\nWindows kurulum: TikTok-Sandik-Radari-1.1.0-x64.exe dosyasını indirip çalıştır; kurulu sürüm kendini ot…"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1072,
+    986,
+    828,
+    590,
+    599,
+    730,
+    861
+   ],
+   "i18n": {
+    "tr": "TikTok LIVE yayıncıları için sandık ve gelir takip paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ ve /live/ alt sayfaları): radar, gelir hesaplayıcı (jeton → kesinti → net TL), hesaplar, ajanslar, sandık/zarf/portal takibi (geri sayım, QR, toplu ekleme, yedekleme), Actions tarayıcı (tiktok-live-connector), ntfy bildirimleri, yerel Docker yığını, telefon girişi ve Electron uygulaması.",
+    "en": "Loot box and revenue tracking panel 'Sandık Radarı PRO' for TikTok LIVE creators (GitHub Pages; /firsat/ and /live/ sub-pages): radar, revenue calculator (coins → cuts → net TL), accounts, agencies, loot box/envelope/portal tracking (countdown, QR, bulk add, backup), Actions scanner (tiktok-live-connector), ntfy notifications, local Docker stack, phone ingest and an Electron app.",
+    "ru": "Панель отслеживания сундуков и дохода «Sandık Radarı PRO» для авторов TikTok LIVE (GitHub Pages; подстраницы /firsat/ и /live/): радар, калькулятор дохода (монеты → удержания → чистые лиры), аккаунты, агентства, отслеживание сундуков/конвертов/порталов (обратный отсчёт, QR, массовое добавление, резервные копии), сканер Actions (tiktok-live-connector), уведомления ntfy, локальный стек Docker, ввод с телефона и приложение Electron.",
+    "az": "TikTok LIVE yayımçıları üçün sandıq və gəlir izləmə paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ və /live/ alt səhifələri): radar, gəlir kalkulyatoru (jeton → kəsmə → xalis TL), hesablar, agentliklər, sandıq/zərf/portal izləmə (geri sayım, QR, toplu əlavə, ehtiyat nüsxə), Actions skaneri (tiktok-live-connector), ntfy bildirişləri, yerli Docker yığını, telefon girişi və Electron tətbiqi.",
+    "kk": "TikTok LIVE авторларына арналған сандық және кірісті бақылау панелі «Sandık Radarı PRO» (GitHub Pages; /firsat/ және /live/ ішкі беттері): радар, кіріс калькуляторы (монета → ұсталым → таза TL), шоттар, агенттіктер, сандық/конверт/портал бақылау (кері санақ, QR, жаппай қосу, сақтық көшірме), Actions сканері (tiktok-live-connector), ntfy хабарландырулары, жергілікті Docker стегі, телефоннан енгізу және Electron қосымшасы.",
+    "uz": "TikTok LIVE mualliflari uchun sandiq va daromad kuzatuvi paneli «Sandık Radarı PRO» (GitHub Pages; /firsat/ va /live/ sahifalari): radar, daromad kalkulyatori (tangalar → chegirmalar → sof TL), hisoblar, agentliklar, sandiq/konvert/portal kuzatuvi (ortga hisob, QR, ommaviy qo'shish, zaxira nusxa), Actions skaneri (tiktok-live-connector), ntfy bildirishnomalari, lokal Docker stegi, telefondan kiritish va Electron ilovasi.",
+    "ku": "Panela şopandina sandiq û dahatê 'Sandık Radarı PRO' ji bo weşanerên TikTok LIVE (GitHub Pages; rûpelên /firsat/ û /live/): radar, hesabkerê dahatê (coin → birrîn → TL ya saf), hesab, ajans, şopandina sandiq/zarf/portal (hejmarina berevajî, QR, zêdekirina komî, kopiya yedek), skanera Actions (tiktok-live-connector), agahdariyên ntfy, steka Docker a herêmî, têxistina telefonê û sepana Electron.",
+    "ar": "لوحة تتبع الصناديق والإيرادات 'Sandık Radarı PRO' لناشري TikTok LIVE (GitHub Pages؛ صفحتا /firsat/ و/live/ الفرعيتان): رادار، حاسبة إيرادات (عملات → خصومات → صافي ليرة)، حسابات، وكالات، تتبع الصناديق/الأظرف/البوابات (عد تنازلي، QR، إضافة جماعية، نسخ احتياطي)، ماسح Actions (tiktok-live-connector)، إشعارات ntfy، حزمة Docker محلية، إدخال من الهاتف وتطبيق Electron.",
+    "fa": "پنل ردیابی صندوق و درآمد «Sandık Radarı PRO» برای پخش‌کنندگان TikTok LIVE (GitHub Pages؛ زیرصفحه‌های /firsat/ و /live/): رادار، ماشین‌حساب درآمد (سکه → کسر → لیر خالص)، حساب‌ها، آژانس‌ها، ردیابی صندوق/پاکت/پورتال (شمارش معکوس، QR، افزودن گروهی، پشتیبان‌گیری)، اسکنر Actions (tiktok-live-connector)، اعلان‌های ntfy، پشته Docker محلی، ورود از تلفن و برنامه Electron.",
+    "ur": "TikTok LIVE تخلیق کاروں کے لیے صندوق اور آمدنی ٹریکنگ پینل 'Sandık Radarı PRO' (GitHub Pages؛ /firsat/ اور /live/ ذیلی صفحات): ریڈار، آمدنی کیلکولیٹر (سکے → کٹوتیاں → خالص TL)، اکاؤنٹس، ایجنسیاں، صندوق/لفافہ/پورٹل ٹریکنگ (الٹی گنتی، QR، بلک شامل، بیک اپ)، Actions اسکینر (tiktok-live-connector)، ntfy اطلاعات، مقامی Docker اسٹیک، فون سے ان پٹ اور Electron ایپ۔",
+    "he": "פאנל מעקב אחר תיבות והכנסות 'Sandık Radarı PRO' ליוצרי TikTok LIVE (GitHub Pages; דפי משנה /firsat/ ו-/live/): רדאר, מחשבון הכנסות (מטבעות → ניכויים → לירות נטו), חשבונות, סוכנויות, מעקב אחר תיבות/מעטפות/פורטלים (ספירה לאחור, QR, הוספה מרובה, גיבוי), סורק Actions (tiktok-live-connector), התראות ntfy, מחסנית Docker מקומית, הזנה מהטלפון ואפליקציית Electron."
+   }
+  },
+  {
+   "name": "ArenaSol",
+   "url": "https://github.com/CehennemGibiyim/ArenaSol",
+   "description": "",
+   "readme": "TikTok LIVE ajansları için uçtan uca işletim paneli: canlı stüdyo, sandık radarı, otomatik keşif, overlay kütüphanesi ve Windows kurulum paketi.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 607672,
+    "JavaScript": 60859,
+    "PowerShell": 6688,
+    "CSS": 6480,
+    "Batchfile": 5708,
+    "NSIS": 3985
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-18T19:13:49Z",
+   "pushed_at": "2026-12-25T01:28:28Z",
+   "homepage": "",
+   "site": "https://cehennemgibiyim.github.io/ArenaSol/",
+   "icon": "data:image/svg+xml,<svg xmlns=",
+   "release": {
+    "tag": "windows-v10",
+    "name": "Arena Live OS — Windows v10",
+    "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10",
+    "pre": false,
+    "date": "2026-11-27T19:47:45Z",
+    "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…",
+    "downloadsTotal": 21,
+    "assets": [
+     {
+      "name": "Arena-Live-OS-1.2.0-windows.zip",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/download/windows-v10/Arena-Live-OS-1.2.0-windows.zip",
+      "size": 172417314,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "4981ef86faa41190b74fce2344a80856a9cdd46702e7a2cb6783e12bc7858757"
+     },
+     {
+      "name": "ArenaLiveOS-Setup-1.2.0.exe",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/download/windows-v10/ArenaLiveOS-Setup-1.2.0.exe",
+      "size": 105143778,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "56fe905e42265bbc60c2b398eb4f9b84ee0cd7368eae30a1cf591fb6bbb0e531"
+     }
+    ],
+    "history": [
+     {
+      "tag": "windows-v10",
+      "date": "2026-11-27T19:47:45Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     },
+     {
+      "tag": "windows-v9",
+      "date": "2026-11-22T23:20:59Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v9",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     },
+     {
+      "tag": "windows-v8",
+      "date": "2026-11-19T23:01:18Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v8",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     },
+     {
+      "tag": "windows-v7",
+      "date": "2026-11-19T22:40:54Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v7",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     },
+     {
+      "tag": "windows-v6",
+      "date": "2026-11-19T03:44:10Z",
+      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v6",
+      "pre": false,
+      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    31,
+    25,
+    14,
+    15,
+    22,
+    22
+   ],
+   "i18n": {
+    "tr": "TikTok LIVE ajans radarı 'Arena Live OS': canlı stüdyo, radar, sandık radarı (16 sekme, QR), 123 bölge taraması (anahtar gerekir), yayın açıp bildiren ajan (jeton toplamaz), overlay kütüphanesi, Windows kurulumu ve yardım.",
+    "en": "TikTok LIVE agency radar 'Arena Live OS': live studio, radar, loot box radar (16 tabs, QR), 123-region scan (needs a key), an agent that opens the stream and notifies (never collects coins), overlay library, Windows installer and help.",
+    "ru": "Радар агентств TikTok LIVE «Arena Live OS»: живая студия, радар, радар сундуков (16 вкладок, QR), сканирование 123 регионов (нужен ключ), агент, открывающий трансляцию и уведомляющий (монеты не собирает), библиотека оверлеев, установщик для Windows и справка.",
+    "az": "TikTok LIVE agentlik radarı 'Arena Live OS': canlı studiya, radar, sandıq radarı (16 sekme, QR), 123 region skanı (açar lazımdır), yayımı açıb xəbərdar edən agent (jeton toplamır), overlay kitabxanası, Windows quraşdırıcısı və kömək.",
+    "kk": "TikTok LIVE агенттік радар «Arena Live OS»: тікелей студия, радар, сандық радар (16 қойынды, QR), 123 өңір сканері (кілт қажет), трансляцияны ашып хабарлайтын агент (монета жинамайды), оверлей кітапханасы, Windows орнатушысы және көмек.",
+    "uz": "TikTok LIVE agentlik radari «Arena Live OS»: jonli studiya, radar, sandiq radari (16 tab, QR), 123 mintaqa skaneri (kalit kerak), efirni ochib xabar beradigan agent (tanga yig'maydi), overlay kutubxonasi, Windows o'rnatuvchisi va yordam.",
+    "ku": "Radara ajansa TikTok LIVE 'Arena Live OS': stûdyoya zindî, radar, radara sandiqê (16 tab, QR), skana 123 herêmî (kilît lazim e), ajanê weşanê vedike û agahdar dike (coin nagire), pirtûkxaneya overlay, sazkerê Windows û alîkarî.",
+    "ar": "رادار وكالات TikTok LIVE 'Arena Live OS': استوديو مباشر، رادار، رادار صناديق (16 علامة تبويب، QR)، مسح 123 منطقة (يتطلب مفتاحًا)، وكيل يفتح البث وينبّه (لا يجمع العملات أبدًا)، مكتبة overlays، منصّب Windows ومساعدة.",
+    "fa": "رادار آژانس‌های TikTok LIVE «Arena Live OS»: استودیوی زنده، رادار، رادار صندوق (۱۶ زبانه، QR)، اسکن ۱۲۳ منطقه (نیازمند کلید)، عاملی که پخش را باز می‌کند و اطلاع می‌دهد (هرگز سکه جمع نمی‌کند)، کتابخانه overlay، نصب‌کننده Windows و راهنما.",
+    "ur": "TikTok LIVE ایجنسی ریڈار 'Arena Live OS': لائیو اسٹوڈیو، ریڈار، صندوق ریڈار (16 ٹیبز، QR)، 123 علاقوں کا اسکین (کلید چاہیے)، اسٹریم کھولنے اور اطلاع دینے والا ایجنٹ (سکے کبھی نہیں جمع کرتا)، overlay لائبریری، Windows انسٹالر اور مدد۔",
+    "he": "רדאר סוכנויות TikTok LIVE 'Arena Live OS': אולפן חי, רדאר, רדאר תיבות (16 לשוניות, QR), סריקת 123 אזורים (נדרש מפתח), סוכן שפותח את השידור ומתריע (לעולם לא אוסף מטבעות), ספריית overlay, מתקין Windows ועזרה."
+   }
+  },
+  {
    "name": "TikTokV1",
    "url": "https://github.com/CehennemGibiyim/TikTokV1",
    "description": "",
@@ -73,7 +327,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-16T23:05:38Z",
-   "pushed_at": "2026-12-24T22:08:04Z",
+   "pushed_at": "2026-12-25T00:06:38Z",
    "homepage": "",
    "site": "https://cehennemgibiyim.github.io/TikTokV1/",
    "icon": "",
@@ -92,7 +346,7 @@
     423,
     243,
     502,
-    357
+    362
    ],
    "i18n": {
     "tr": "Daha sade sandık radarı: tarayıcı, statik panel, Windows yerel sunucusu, jeton/kişi oranı ve 4 saatte bir Actions taraması.",
@@ -106,60 +360,6 @@
     "fa": "رادار صندوق ساده‌تر: اسکنر، پنل ثابت، سرور محلی Windows، نسبت سکه به نفر و اسکن Actions هر ۴ ساعت.",
     "ur": "آسان صندوق ریڈار: اسکینر، اسٹیٹک پینل، Windows مقامی سرور، فی شخص سکے کا تناسب اور ہر 4 گھنٹے میں Actions اسکین۔",
     "he": "רדאר תיבות פשוט יותר: סורק, פאנל סטטי, שרת מקומי ל-Windows, יחס מטבעות לאדם וסריקת Actions כל 4 שעות."
-   }
-  },
-  {
-   "name": "TiniOS",
-   "url": "https://github.com/CehennemGibiyim/TiniOS",
-   "description": "Biological",
-   "readme": "Canlıların frekans kodlarını keşfedin, dinleyin ve araştırın. Bakteriden balinaya, karıncadan ağaca kadar her canlı için frekans aralığı, insana ve doğaya etkisi,…",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 602530,
-    "JavaScript": 9685,
-    "CSS": 3593
-   },
-   "topics": [
-    "biological",
-    "biological-data-analysis",
-    "biological-simulations",
-    "frequency"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-24T01:07:55Z",
-   "pushed_at": "2026-12-24T22:00:17Z",
-   "homepage": "cehennemgibiyim.github.io/TiniOS",
-   "site": "https://cehennemgibiyim.github.io/TiniOS",
-   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/TiniOS@main/src/app/icon.svg",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    19
-   ],
-   "i18n": {
-    "tr": "TiniOS, canlıların frekanslarını keşfetmek ve biyolojik verileri incelemek için TypeScript ile geliştirilmiş bir masaüstü benzeri web arayüzüdür.",
-    "en": "TiniOS is a TypeScript project with a desktop-style web interface for exploring biological frequencies and data.",
-    "ru": "TiniOS — проект на TypeScript с интерфейсом в стиле настольной системы для изучения биологических частот и данных.",
-    "az": "TiniOS, bioloji tezlikləri və məlumatları araşdırmaq üçün masaüstü üslublu interfeysi olan TypeScript layihəsidir.",
-    "kk": "TiniOS — биологиялық жиіліктер мен деректерді зерттеуге арналған үстел стиліндегі интерфейсі бар TypeScript жобасы.",
-    "uz": "TiniOS — biologik chastotalar va maʼlumotlarni o‘rganish uchun ish stoli uslubidagi interfeysga ega TypeScript loyihasi.",
-    "ku": "TiniOS projeyeke TypeScript e ku ji bo vekolîna frekans û daneyên biyolojîk têkiliyek wek maseyê peyda dike.",
-    "ar": "مشروع TiniOS مبني باستخدام TypeScript ويعرض واجهة تشبه أنظمة سطح المكتب لاستكشاف الترددات والبيانات البيولوجية.",
-    "fa": "پروژه TiniOS با TypeScript ساخته شده و رابطی شبیه دسکتاپ برای کاوش در فرکانس‌ها و داده‌های زیستی ارائه می‌دهد.",
-    "ur": "TiniOS ایک TypeScript پروجیکٹ ہے جس میں حیاتیاتی فریکوئنسیوں اور ڈیٹا کو دریافت کرنے کے لیے ڈیسک ٹاپ جیسا انٹرفیس شامل ہے۔",
-    "he": "פרויקט TiniOS נבנה ב-TypeScript ומציע ממשק בסגנון שולחני לחקר תדרים ומידע ביולוגי."
    }
   },
   {
@@ -196,7 +396,7 @@
    ],
    "stars": 5,
    "created_at": "2026-03-21T00:10:55Z",
-   "pushed_at": "2026-12-24T22:00:04Z",
+   "pushed_at": "2026-12-24T22:48:25Z",
    "homepage": "https://cehennemgibiyim.github.io/AoT-PNASF/",
    "site": "https://cehennemgibiyim.github.io/AoT-PNASF/",
    "icon": "https://raw.githubusercontent.com/CehennemGibiyim/AoT-PNASF/main/desktop/electron/build/icon.png",
@@ -297,7 +497,7 @@
     43,
     49,
     83,
-    82
+    83
    ],
    "i18n": {
     "tr": "Albion Online oyunu için Türkçe araç seti ve yapay zekâ akışı: gerçek zamanlı pazar fiyatları (AODP; EU/US/Asia, 11 lokasyon), fiyat geçmişi grafikleri, flip ve arbitraj, üretim/rafine/çiftlik kâr hesaplayıcıları, build kütüphanesi ve yapıcı, oyuncu ve lonca profilleri, kill feed, savaş arşivi, PvP akışı, zon haritaları, 9 dil desteği, 8 tema ve Gemini yapay zekâ rehberi. GitHub Pages ve masaüstü (Electron/Tauri) sürümleri vardır.",
@@ -311,6 +511,303 @@
     "fa": "مجموعه ابزار ترکی و فید هوش مصنوعی برای بازی Albion Online: قیمت‌های لحظه‌ای بازار (AODP؛ EU/US/Asia، ۱۱ مکان)، نمودارهای تاریخچه قیمت، فلیپ و آربیتراژ، ماشین‌حساب‌های سود ساخت/پالایش/کشاورزی، کتابخانه و سازنده بیلد، پروفایل بازیکنان و گیلدها، فید کشته‌ها، بایگانی نبردها، فید PvP، نقشه‌های زون، پشتیبانی از ۹ زبان، ۸ تم و راهنمای هوش مصنوعی Gemini. نسخه‌های GitHub Pages و دسکتاپ (Electron/Tauri) دارد.",
     "ur": "Albion Online گیم کے لیے ترک ٹول سیٹ اور AI فیڈ: ریئل ٹائم مارکیٹ قیمتیں (AODP؛ EU/US/Asia، 11 مقامات)، قیمت کی تاریخ کے چارٹس، فلپ اور آربیٹریج، کرافٹنگ/ریفائننگ/فارمنگ منافع کیلکولیٹرز، بلڈ لائبریری اور میکر، کھلاڑی اور گلڈ پروفائلز، کل فیڈ، جنگی آرکائیو، PvP فیڈ، زون میپس، 9 زبانوں کی سپورٹ، 8 تھیمز اور Gemini AI گائیڈ۔ GitHub Pages اور ڈیسک ٹاپ (Electron/Tauri) ورژنز موجود ہیں۔",
     "he": "ערכת כלים טורקית ופיד בינה מלאכותית למשחק Albion Online: מחירי שוק בזמן אמת (AODP; EU/US/Asia, 11 מיקומים), גרפי היסטוריית מחירים, פליפ וארביטראז', מחשבוני רווח ליצירה/זיקוק/חקלאות, ספריית בילדים ובונה, פרופילי שחקנים וגילדות, פיד הריגות, ארכיון קרבות, פיד PvP, מפות אזורים, תמיכה ב-9 שפות, 8 ערכות נושא ומדריך בינה מלאכותית Gemini. קיימות גרסאות GitHub Pages ושולחן עבודה (Electron/Tauri)."
+   }
+  },
+  {
+   "name": "BabelOS",
+   "url": "https://github.com/CehennemGibiyim/BabelOS",
+   "description": "BabelOS Yapay Zeka Destekli İşletim Sistemi ",
+   "readme": "Sürümleme: sürümler vX.Y.Z git etiketiyle yayınlanır. Etiket push edilince release.yml ISO + .deb + .exe derler, SHA256SUMS üretir ve tek bir GitHub Release'e yükler.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 1724861,
+    "CSS": 54771,
+    "JavaScript": 41240,
+    "HTML": 2341
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-12T23:53:30Z",
+   "pushed_at": "2026-12-24T22:44:23Z",
+   "homepage": "CehennemGibiyim.github.io/BabelOS",
+   "site": "https://CehennemGibiyim.github.io/BabelOS",
+   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/build/icon.png",
+   "release": {
+    "tag": "v0.12.0",
+    "name": "BabelOS v0.12.0",
+    "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0",
+    "pre": false,
+    "date": "2026-12-22T14:45:13Z",
+    "notes": "What's Changed\n feat: gerçek BabelOS ikonu her yüzeyde — favicon, PWA (telefon kısayolu), OG, Windows/Linux by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/59\n feat(iso): install-smoke — babel-install UEFI uçtan uca + EFI boot entry fix + bootmodes UEFI by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/60\n perf(iso): ollama-cuda'yı çıkar (ölü ağırlık)…",
+    "downloadsTotal": 1,
+    "assets": [
+     {
+      "name": "babelos-desktop_0.12.0_amd64.deb",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.12.0/babelos-desktop_0.12.0_amd64.deb",
+      "size": 107898124,
+      "downloads": 0,
+      "os": "linux",
+      "sha256": "3b75eb8a2791e7acc1ebda7e6a968978530b3bde2b064da5a1d721b3f8a2f36d"
+     },
+     {
+      "name": "BabelOS.Setup.0.12.0.exe",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.12.0/BabelOS.Setup.0.12.0.exe",
+      "size": 127634646,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "eecd4800844a9260ea4a895ed09f0034af49e88cda3c055ca0db5fb3557a4b83"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v0.12.0",
+      "date": "2026-12-22T14:45:13Z",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0",
+      "pre": false,
+      "notes": "What's Changed\n feat: gerçek BabelOS ikonu her yüzeyde — favicon, PWA (telefon kısayolu), OG, Windows/Linux by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/59\n feat(iso): install-smoke — babel-install UEFI uçtan uca + EFI boot entry fix + bootmodes UEFI by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/60\n perf(iso): ollama-cuda'yı çıkar (ölü ağırlık)…"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [
+    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/src/assets/apps/babel.webp",
+    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/docs/babelos-desktop.webp"
+   ],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    264,
+    75
+   ],
+   "i18n": {
+    "tr": "Tarayıcıda çalışan, çok dilli (70+) ve açık kaynaklı yapay zekâ masaüstü ortamı: pencere yöneticisi, süreç tablosu, kalıcı sanal disk (babel-vfs), sandbox, 40'tan fazla komutlu terminal, tek cümleyle uygulama üreten Uygulama Fabrikası, .bapp uygulama paketleri, .bext tarayıcı eklentileri, imzalı eklenti mağazası (.bcatalog), ağ servisleri ve güvenlik duvarı (nftables), mağaza proxy'si, akışlı sohbetli Babel Zeka (Ollama, Puter, Groq, Nucleus) ve test merkezi. Web demosu, ISO, Windows .exe ve Linux .deb paketleri ile Wayland (Hyprland) kiosk kabuğu içerir.",
+    "en": "A multilingual (70+) open-source AI desktop environment that runs in the browser: window manager, process table, persistent virtual disk (babel-vfs), sandbox, terminal with 40+ commands, App Factory that builds an app from a single sentence, .bapp app packages, .bext browser extensions, signed extension store (.bcatalog), network services and firewall (nftables), store proxy, streaming-chat Babel Intelligence (Ollama, Puter, Groq, Nucleus) and a test centre. Includes a web demo, ISO, Windows .exe and Linux .deb packages and a Wayland (Hyprland) kiosk shell.",
+    "ru": "Многоязычная (70+) открытая среда ИИ-рабочего стола, работающая в браузере: менеджер окон, таблица процессов, постоянный виртуальный диск (babel-vfs), песочница, терминал с 40+ командами, фабрика приложений, создающая приложение из одного предложения, пакеты приложений .bapp, расширения браузера .bext, подписанный магазин расширений (.bcatalog), сетевые службы и межсетевой экран (nftables), прокси магазина, потоковый чат Babel Intelligence (Ollama, Puter, Groq, Nucleus) и центр тестирования. Включает веб-демо, ISO, пакеты Windows .exe и Linux .deb, а также киоск-оболочку Wayland (Hyprland).",
+    "az": "Brauzerdə işləyən, çoxdilli (70+) və açıq mənbəli süni intellekt masaüstü mühiti: pəncərə meneceri, proses cədvəli, qalıcı virtual disk (babel-vfs), sandbox, 40-dan çox əmrli terminal, tək cümlə ilə tətbiq yaradan Tətbiq Fabriki, .bapp tətbiq paketləri, .bext brauzer əlavələri, imzalı əlavə mağazası (.bcatalog), şəbəkə xidmətləri və firewall (nftables), mağaza proxy-si, axınlı çatlı Babel Zeka (Ollama, Puter, Groq, Nucleus) və test mərkəzi. Veb demo, ISO, Windows .exe və Linux .deb paketləri və Wayland (Hyprland) kiosk qabığı daxildir.",
+    "kk": "Браузерде жұмыс істейтін, көптілді (70+) және ашық бастапқы кодты жасанды интеллект жұмыс үстелі ортасы: терезе менеджері, процесс кестесі, тұрақты виртуалды диск (babel-vfs), құмсалғыш (sandbox), 40-тан астам бұйрықты терминал, бір сөйлеммен қосымша жасайтын Қосымша Фабрикасы, .bapp қосымша пакеттері, .bext браузер кеңейтімдері, қол қойылған кеңейтім дүкені (.bcatalog), желі қызметтері және брандмауэр (nftables), дүкен проксиі, ағынды чаты бар Babel Intelligence (Ollama, Puter, Groq, Nucleus) және тест орталығы. Веб-демо, ISO, Windows .exe және Linux .deb пакеттері және Wayland (Hyprland) киоск қабығы қамтылған.",
+    "uz": "Brauzerda ishlaydigan, ko'p tilli (70+) va ochiq kodli sun'iy intellekt ish stoli muhiti: oyna menejeri, jarayon jadvali, doimiy virtual disk (babel-vfs), sandbox, 40 dan ortiq buyruqli terminal, bitta jumla bilan ilova yaratadigan Ilova Fabrikasi, .bapp ilova paketlari, .bext brauzer kengaytmalari, imzolangan kengaytma do'koni (.bcatalog), tarmoq xizmatlari va xavfsizlik devori (nftables), do'kon proksisi, oqimli chatli Babel Intelligence (Ollama, Puter, Groq, Nucleus) va test markazi. Veb demo, ISO, Windows .exe va Linux .deb paketlari hamda Wayland (Hyprland) kiosk qobig'i o'z ichiga oladi.",
+    "ku": "Jîngeheke masaüstü ya AI ya pirzimanî (70+) û çavkaniya vekirî ku di gerokê de dixebite: rêveberê pencereyê, tabloya pêvajoyê, dîska virtual a mayinde (babel-vfs), sandbox, termînala bi zêdetirî 40 fermana, Fabrîkaya Sepanê ku bi hevokekê sepanekê çêdike, pakêtên sepanê .bapp, pêvekerên gerokê .bext, dikana pêvekeran a îmzekirî (.bcatalog), xizmetên torê û dîwarê ewlehiyê (nftables), proxy ya dikanê, Babel Intelligence ya bi sohbeta herikbar (Ollama, Puter, Groq, Nucleus) û navenda testê. Demo ya web, ISO, pakêtên Windows .exe û Linux .deb û qalikê kiosk a Wayland (Hyprland) dihewîne.",
+    "ar": "بيئة سطح مكتب ذكاء اصطناعي متعددة اللغات (70+) ومفتوحة المصدر تعمل في المتصفح: مدير نوافذ، جدول عمليات، قرص افتراضي دائم (babel-vfs)، صندوق رمل، طرفية بأكثر من 40 أمرًا، مصنع تطبيقات يبني تطبيقًا من جملة واحدة، حزم تطبيقات .bapp، إضافات متصفح .bext، متجر إضافات موقّع (.bcatalog)، خدمات شبكة وجدار ناري (nftables)، بروكسي متجر، Babel Intelligence بدردشة متدفقة (Ollama وPuter وGroq وNucleus) ومركز اختبار. يشمل عرضًا تجريبيًا للويب وISO وحزم Windows .exe وLinux .deb وقشرة كشك Wayland (Hyprland).",
+    "fa": "محیط دسکتاپ هوش مصنوعی چندزبانه (۷۰+) و متن‌باز که در مرورگر اجرا می‌شود: مدیر پنجره، جدول فرایندها، دیسک مجازی دائمی (babel-vfs)، سندباکس، ترمینال با بیش از ۴۰ دستور، کارخانه برنامه که از یک جمله برنامه می‌سازد، بسته‌های برنامه .bapp، افزونه‌های مرورگر .bext، فروشگاه افزونه امضاشده (.bcatalog)، خدمات شبکه و دیوار آتش (nftables)، پروکسی فروشگاه، Babel Intelligence با چت جریانی (Ollama، Puter، Groq، Nucleus) و مرکز آزمایش. شامل دمو وب، ISO، بسته‌های Windows .exe و Linux .deb و پوسته کیوسک Wayland (Hyprland) است.",
+    "ur": "براؤزر میں چلنے والا، کثیر لسانی (70+) اور اوپن سورس AI ڈیسک ٹاپ ماحول: ونڈو مینیجر، پروسیس ٹیبل، مستقل ورچوئل ڈسک (babel-vfs)، سینڈ باکس، 40 سے زیادہ کمانڈز والا ٹرمینل، ایک جملے سے ایپ بنانے والی ایپ فیکٹری، .bapp ایپ پیکیجز، .bext براؤزر ایکسٹینشنز، دستخط شدہ ایکسٹینشن اسٹور (.bcatalog)، نیٹ ورک سروسز اور فائر وال (nftables)، اسٹور پروکسی، اسٹریمنگ چیٹ کے ساتھ Babel Intelligence (Ollama، Puter، Groq، Nucleus) اور ٹیسٹ سینٹر۔ ویب ڈیمو، ISO، Windows .exe اور Linux .deb پیکیجز اور Wayland (Hyprland) کیوسک شیل شامل ہے۔",
+    "he": "סביבת שולחן עבודה של בינה מלאכותית רב-לשונית (70+) בקוד פתוח, הפועלת בדפדפן: מנהל חלונות, טבלת תהליכים, דיסק וירטואלי קבוע (babel-vfs), ארגז חול, טרמינל עם למעלה מ-40 פקודות, מפעל אפליקציות הבונה אפליקציה ממשפט אחד, חבילות אפליקציות .bapp, תוספי דפדפן .bext, חנות תוספים חתומה (.bcatalog), שירותי רשת וחומת אש (nftables), פרוקסי חנות, Babel Intelligence עם צ'אט זורם (Ollama, Puter, Groq, Nucleus) ומרכז בדיקות. כולל הדגמת web, ISO, חבילות Windows .exe ו-Linux .deb ומעטפת קיוסק Wayland (Hyprland)."
+   }
+  },
+  {
+   "name": "NasaFTPOS",
+   "url": "https://github.com/CehennemGibiyim/NasaFTPOS",
+   "description": "NasaFTPOS",
+   "readme": "NasaFTPOS, NASA HEASARC FTP arşivini tarayıcıda gezen; FITS dosyalarını inceleyen, düzenleyen ve seçili NASA araçlarını yerel olarak çalıştıran statik bir masaüstü…",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 737973,
+    "HTML": 297154,
+    "Python": 100275,
+    "JavaScript": 11207,
+    "C": 7129,
+    "Shell": 7122,
+    "CSS": 2644,
+    "Forth": 909
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-24T09:36:25Z",
+   "pushed_at": "2026-12-24T22:34:53Z",
+   "homepage": "https://cehennemgibiyim.github.io/NasaFTPOS",
+   "site": "https://cehennemgibiyim.github.io/NasaFTPOS",
+   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/NasaFTPOS@main/public/favicon.svg",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    11
+   ],
+   "i18n": {
+    "tr": "NasaFTPOS, tarayıcıda NASA HEASARC FTP arşivini gezmeye, FITS dosyalarını incelemeye ve düzenlemeye ve seçili NASA araçlarını yerel olarak çalıştırmaya yönelik TypeScript tabanlı bir statik masaüstü benzeri web uygulamasıdır.",
+    "en": "NasaFTPOS is a TypeScript-based static desktop-style web application for browsing the NASA HEASARC FTP archive, inspecting and editing FITS files, and running selected NASA tools locally.",
+    "ru": "NasaFTPOS — это статическое веб-приложение в стиле настольного интерфейса на TypeScript для просмотра FTP-архива NASA HEASARC, анализа и редактирования FITS-файлов и локального запуска выбранных инструментов NASA.",
+    "az": "NasaFTPOS, NASA HEASARC FTP arxivinə baxmaq, FITS fayllarını yoxlamaq və redaktə etmək və seçilmiş NASA alətlərini lokal olaraq işə salmaq üçün TypeScript əsaslı, statik masaüstü tipli veb tətbiqdir.",
+    "kk": "NasaFTPOS — NASA HEASARC FTP мұрағатын көруге, FITS файлдарын тексеруге және өңдеуге және таңдалған NASA құралдарын жергілікті іске қосуға арналған TypeScript негізіндегі статикалық, үстел бағдарламасы стиліндегі веб-қосымша.",
+    "uz": "NasaFTPOS — NASA HEASARC FTP arxivini ko‘rish, FITS fayllarini tekshirish va tahrirlash hamda tanlangan NASA vositalarini lokal ishga tushirish uchun mo‘ljallangan TypeScript asosidagi statik desktop uslubidagi veb-ilova.",
+    "ku": "NasaFTPOS sepana webê ya statîk û mîna sermaseyê ye ku bi TypeScript hatiye nivîsandin û ji bo gerandina arşîva FTP ya NASA HEASARC, vekolîn û sererastkirina pelên FITS û xebitandina amûrên hilbijartî yên NASA bi cîhî hatiye çêkirin.",
+    "ar": "تطبيق NasaFTPOS تطبيق ويب ثابت بواجهة تشبه سطح المكتب مبني بـTypeScript لتصفح أرشيف NASA HEASARC عبر FTP وفحص ملفات FITS وتحريرها وتشغيل أدوات NASA المحددة محليًا.",
+    "fa": "NasaFTPOS یک وب‌اپلیکیشن ایستا و شبیه میزکار مبتنی بر TypeScript است که برای مرور بایگانی FTP ناسا HEASARC، بررسی و ویرایش فایل‌های FITS و اجرای ابزارهای منتخب ناسا به‌صورت محلی طراحی شده است.",
+    "ur": "NasaFTPOS ایک TypeScript پر مبنی سٹاتیک، ڈیسک ٹاپ طرز کا ویب ایپلیکیشن ہے جو NASA HEASARC FTP آرکائیو دیکھنے، FITS فائلوں کا معائنہ اور ترمیم اور منتخب NASA ٹولز کو مقامی طور پر چلانے کے لیے ہے۔",
+    "he": "האפליקציה NasaFTPOS היא אפליקציית רשת סטטית בסגנון שולחן עבודה המבוססת על TypeScript לצפייה בארכיון NASA HEASARC דרך FTP, בדיקה ועריכה של קובצי FITS והפעלת כלי NASA נבחרים באופן מקומי."
+   }
+  },
+  {
+   "name": "NasaFTPWeb",
+   "url": "https://github.com/CehennemGibiyim/NasaFTPWeb",
+   "description": "",
+   "readme": "NASA Goddard Uzay Uçuş Merkezi (HEASARC) X-ışını / gama ışını arşivi için hazırlanmış, sunucu gerektirmeyen tek sayfalık interaktif kontrol paneli.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 549749,
+    "CSS": 3126,
+    "JavaScript": 1348,
+    "HTML": 665
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-24T09:24:56Z",
+   "pushed_at": "2026-12-24T22:32:50Z",
+   "homepage": "",
+   "site": "https://cehennemgibiyim.github.io/NasaFTPWeb/",
+   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/NasaFTPWeb@main/public/icon.svg",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5
+   ],
+   "i18n": {
+    "tr": "NASA Goddard Uzay Uçuş Merkezi'nin HEASARC X-ışını ve gama ışını arşivi için hazırlanmış, sunucu gerektirmeyen tek sayfalık interaktif bir kontrol panelidir; gökyüzü projeksiyonu, FPS/spektrum/zamanlama hesaplamaları ve sanal FTP ağacı tarayıcıda çalışır.",
+    "en": "A serverless, single-page interactive dashboard for NASA Goddard Space Flight Center’s HEASARC X-ray and gamma-ray archive, with a sky projection, FPS/spectrum/timing calculations, and a virtual FTP tree that run in the browser.",
+    "ru": "Одностраничная интерактивная панель без необходимости в сервере для рентгеновского и гамма-архива HEASARC Центра космических полётов NASA Goddard; проекция неба, расчёты FPS, спектров и времени, а также виртуальное FTP-дерево работают в браузере.",
+    "az": "NASA Goddard Kosmik Uçuş Mərkəzinin HEASARC rentgen və qamma arxivi üçün server tələb etməyən, birsəhifəli interaktiv paneldir; səma proyeksiyası, FPS/spektr/zaman hesablamaları və virtual FTP ağacı brauzerdə işləyir.",
+    "kk": "NASA Goddard ғарыштық ұшу орталығының HEASARC рентген және гамма мұрағатына арналған серверді қажет етпейтін бір беттік интерактивті панель; аспан проекциясы, FPS/спектр/уақыт есептеулері және виртуалды FTP ағашы браузерде жұмыс істейді.",
+    "uz": "NASA Goddard kosmik parvozlar markazining HEASARC rentgen va gamma arxivi uchun server talab qilmaydigan bir sahifali interaktiv panel; osmon proyeksiyasi, FPS/spektr/vaqt hisob-kitoblari va virtual FTP daraxti brauzerda ishlaydi.",
+    "ku": "Panelek interaktîf a yek-rûpelî ye ku ji bo arşîva tîrêjên X û gamma ya HEASARC a NASA Goddard Space Flight Center hatiye çêkirin û serverê naxwaze; projeksiyona ezmanê, hesabên FPS/spektrum/demê û dara FTP ya xeyalî di gerokê de dixebitin.",
+    "ar": "هذه لوحة تفاعلية من صفحة واحدة لا تحتاج إلى خادم، ومخصصة لأرشيف الأشعة السينية وغاما HEASARC التابع لمركز NASA Goddard لرحلات الفضاء؛ وتعمل في المتصفح إسقاطات السماء وحسابات FPS والطيف والتوقيت وشجرة FTP افتراضية.",
+    "fa": "این یک داشبورد تعاملی تک‌صفحه‌ای و بدون نیاز به سرور برای آرشیو پرتو ایکس و گامای HEASARC در مرکز پروازهای فضایی NASA Goddard است؛ تصویرسازی آسمان، محاسبات FPS/طیف/زمان‌بندی و درخت FTP مجازی در مرورگر اجرا می‌شوند.",
+    "ur": "یہ NASA Goddard خلائی پرواز مرکز کے HEASARC ایکس رے اور گاما آرکائیو کے لیے سرور کے بغیر ایک صفحے کا انٹرایکٹو ڈیش بورڈ ہے؛ آسمان کا پروجیکشن، FPS/طیف/وقت کے حسابات اور مجازی FTP درخت براؤزر میں چلتے ہیں۔",
+    "he": "זהו לוח בקרה אינטראקטיבי בעמוד יחיד שאינו דורש שרת, עבור ארכיון קרני הרנטגן והגמא HEASARC של מרכז טיסות החלל NASA Goddard; הקרנת שמיים, חישובי FPS/ספקטרום/תזמון ועץ FTP וירטואלי פועלים בדפדפן."
+   }
+  },
+  {
+   "name": "ArenaViewer",
+   "url": "https://github.com/CehennemGibiyim/ArenaViewer",
+   "description": "WebLink",
+   "readme": "ATIKVIEWER; DICOM görüntüleme, kesit kesit yapay zekâ destekli inceleme ve yapısal radyoloji raporu üretimini tek ekranda toplayan, Next.js (App Router) + PostgreSQL…",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 9424901,
+    "Python": 303113,
+    "JavaScript": 200372,
+    "Shell": 48783,
+    "PowerShell": 46077,
+    "CSS": 15750,
+    "Dockerfile": 5270,
+    "Inno Setup": 2774,
+    "HTML": 1377,
+    "Batchfile": 1101
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-23T00:22:22Z",
+   "pushed_at": "2026-12-24T22:28:02Z",
+   "homepage": "https://cehennemgibiyim.github.io/ArenaViewer/",
+   "site": "https://cehennemgibiyim.github.io/ArenaViewer/",
+   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/ArenaViewer/main/public/icons/icon-192.png",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    213,
+    75,
+    124,
+    88,
+    34
+   ],
+   "i18n": {
+    "tr": "Araştırma ve gösterim amaçlı radyoloji iş istasyonu (klinik kullanım için değil): DICOM görüntüleme, MPR/MIP, asma protokolleri, 3D STL, segmentasyon, RECIST, yerel MONAI akciğer nodülü yapay zekâsı, kalsiyum skoru, inme perfüzyonu, PET SUV, füzyon, önceki görüntüyle karşılaştırma, raporlama ve onay, sesli yazdırma, kritik uyarılar, PACS (DICOMweb/DIMSE), hasta CD'si, kimliksizleştirme, paylaşım, kohortlar, akran incelemesi, doz ve FHIR ile KVKK denetimi. Docker, Windows, Linux ve macOS'ta çalışır.",
+    "en": "Research and demonstration radiology workstation (not for clinical use): DICOM viewing, MPR/MIP, hanging protocols, 3D STL, segmentation, RECIST, local MONAI lung-nodule AI, calcium score, stroke perfusion, PET SUV, fusion, prior comparison, reporting and approval, dictation, critical alerts, PACS (DICOMweb/DIMSE), patient CD, de-identification, sharing, cohorts, peer review, dose and FHIR with KVKK audit. Runs on Docker, Windows, Linux and macOS.",
+    "ru": "Радиологическая рабочая станция для исследований и демонстрации (не для клинического применения): просмотр DICOM, MPR/MIP, протоколы раскладки, 3D STL, сегментация, RECIST, локальный ИИ MONAI для лёгочных узелков, кальциевый индекс, перфузия при инсульте, PET SUV, слияние, сравнение с предыдущими снимками, отчёты и утверждение, диктовка, критические оповещения, PACS (DICOMweb/DIMSE), CD пациента, деидентификация, обмен, когорты, рецензирование, доза и FHIR с аудитом KVKK. Работает в Docker, Windows, Linux и macOS.",
+    "az": "Tədqiqat və nümayiş məqsədli radiologiya iş stansiyası (klinik istifadə üçün deyil): DICOM görüntüləmə, MPR/MIP, asma protokolları, 3D STL, seqmentasiya, RECIST, yerli MONAI ağciyər düyünü süni intellekti, kalsium skoru, insult perfuziyası, PET SUV, füzyon, əvvəlki görüntülərlə müqayisə, hesabat və təsdiq, səsli yazdırma, kritik xəbərdarlıqlar, PACS (DICOMweb/DIMSE), xəstə CD-si, şəxsiyyətsizləşdirmə, paylaşma, kohortlar, həmkar baxışı, doza və FHIR ilə KVKK auditi. Docker, Windows, Linux və macOS-da işləyir.",
+    "kk": "Зерттеу және көрсету мақсатындағы радиология жұмыс станциясы (клиникалық қолдануға арналмаған): DICOM көру, MPR/MIP, іліну хаттамалары, 3D STL, сегментация, RECIST, жергілікті MONAI өкпе түйіні жасанды интеллекті, кальций индексі, инсульт перфузиясы, PET SUV, біріктіру, бұрынғы суреттермен салыстыру, есеп беру және бекіту, диктовка, сыни ескертулер, PACS (DICOMweb/DIMSE), науқас CD-і, сәйкестендіруді жою, бөлісу, когорталар, сараптама, доза және FHIR, KVKK аудиті. Docker, Windows, Linux және macOS-та жұмыс істейді.",
+    "uz": "Tadqiqot va namoyish uchun radiologiya ish stansiyasi (klinik foydalanish uchun emas): DICOM ko'rish, MPR/MIP, osish protokollari, 3D STL, segmentatsiya, RECIST, lokal MONAI o'pka tuguni sun'iy intellekti, kalsiy indeksi, insult perfuziyasi, PET SUV, fyuziya, oldingi tasvirlar bilan taqqoslash, hisobot va tasdiqlash, diktant, kritik ogohlantirishlar, PACS (DICOMweb/DIMSE), bemor CD-si, shaxsiylashtirishni olib tashlash, ulashish, kohortalar, hamkasblar ekspertizasi, doza va FHIR, KVKK auditi. Docker, Windows, Linux va macOS'da ishlaydi.",
+    "ku": "Îstasyona karê radyolojiyê ji bo lêkolîn û nîşandanê (ne ji bo bikaranîna klînîkî): temaşekirina DICOM, MPR/MIP, protokolên daliqandinê, 3D STL, segmentasyon, RECIST, AI ya MONAI ya herêmî ji bo girêka pişikê, skora kalsiyûmê, perfüzyona felcê, PET SUV, fûzyon, berawirdkirina bi wêneyên berê, rapor û pejirandin, dîktasyon, hişyariyên krîtîk, PACS (DICOMweb/DIMSE), CD ya nexweş, bêşexsiyetkirin, parvekirin, kohort, nirxandina hevkar, doz û FHIR bi denetimê KVKK. Li ser Docker, Windows, Linux û macOS dixebite.",
+    "ar": "محطة عمل أشعة لأغراض البحث والعرض (ليست للاستخدام السريري): عرض DICOM، MPR/MIP، بروتوكولات التعليق، 3D STL، التجزئة، RECIST، ذكاء MONAI المحلي لعقيدات الرئة، درجة الكالسيوم، تروية السكتة، PET SUV، الدمج، المقارنة مع الصور السابقة، التقارير والاعتماد، الإملاء، التنبيهات الحرجة، PACS (DICOMweb/DIMSE)، قرص المريض، إزالة الهوية، المشاركة، الأفواج، مراجعة الأقران، الجرعة وFHIR مع تدقيق KVKK. يعمل على Docker وWindows وLinux وmacOS.",
+    "fa": "ایستگاه کاری رادیولوژی برای تحقیق و نمایش (نه برای استفاده بالینی): مشاهده DICOM، MPR/MIP، پروتکل‌های آویزان، 3D STL، قطعه‌بندی، RECIST، هوش مصنوعی محلی MONAI برای ندول‌های ریوی، امتیاز کلسیم، پرفیوژن سکته، PET SUV، فیوژن، مقایسه با تصاویر قبلی، گزارش و تأیید، دیکته، هشدارهای بحرانی، PACS (DICOMweb/DIMSE)، CD بیمار، ناشناس‌سازی، اشتراک‌گذاری، کوهورت‌ها، داوری همتا، دوز و FHIR با حسابرسی KVKK. روی Docker، Windows، Linux و macOS اجرا می‌شود.",
+    "ur": "تحقیق اور مظاہرے کے لیے ریڈیولوجی ورک اسٹیشن (کلینیکل استعمال کے لیے نہیں): DICOM دیکھنا، MPR/MIP، ہینگنگ پروٹوکولز، 3D STL، سیگمنٹیشن، RECIST، لوکل MONAI پھیپھڑوں کے نوڈول AI، کیلشیم اسکور، اسٹروک پرفیوژن، PET SUV، فیوژن، پچھلی تصاویر سے موازنہ، رپورٹنگ اور منظوری، ڈکٹیشن، اہم الرٹس، PACS (DICOMweb/DIMSE)، مریض CD، ڈی آئیڈنٹیفیکیشن، شیئرنگ، کوہورٹس، پیر ریویو، خوراک اور FHIR، KVKK آڈٹ کے ساتھ۔ Docker، Windows، Linux اور macOS پر چلتا ہے۔",
+    "he": "תחנת עבודה לרדיולוגיה למחקר והדגמה (לא לשימוש קליני): צפייה ב-DICOM, MPR/MIP, פרוטוקולי תלייה, 3D STL, סגמנטציה, RECIST, בינה מלאכותית מקומית MONAI לגושי ריאה, ציון סידן, פרפוזיה של שבץ, PET SUV, פיוז'ן, השוואה לתמונות קודמות, דיווח ואישור, הכתבה, התראות קריטיות, PACS (DICOMweb/DIMSE), תקליטור מטופל, הסרת זיהוי, שיתוף, קבוצות, ביקורת עמיתים, מינון ו-FHIR עם ביקורת KVKK. פועל ב-Docker, Windows, Linux ו-macOS."
+   }
+  },
+  {
+   "name": "DeepLearning",
+   "url": "https://github.com/CehennemGibiyim/DeepLearning",
+   "description": "CehennemGibiyim/DeepLearning",
+   "readme": "Derinlik, farklı derin öğrenme görevlerini tek bir yerel çalışma alanında toplamayı hedefleyen web arayüzü prototipidir.",
+   "language": "JavaScript",
+   "langs": {
+    "JavaScript": 203629,
+    "Python": 72874,
+    "HTML": 585
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-29T07:52:06Z",
+   "pushed_at": "2026-12-24T22:27:02Z",
+   "homepage": "CehennemGibiyim.github.io/DeepLearning",
+   "site": "https://CehennemGibiyim.github.io/DeepLearning",
+   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/DeepLearning@main/public/icon.svg",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    17,
+    7,
+    0,
+    2
+   ],
+   "i18n": {
+    "tr": "Farklı derin öğrenme görevlerini tek yerel çalışma alanında toplayan web arayüzü prototipi 'Derinlik': yerel sohbet (akışlı, Ollama), görüntü analizi, canlı medya (webcam), ses işleme (TTS ve Whisper deşifre), eğitim deneyi (CSV içe aktarma, kNN, MLP, k-means, anomali tespiti, zaman serisi), model kütüphanesi ve sonuç geçmişi. Python yerel motoru (v0.6) ile çalışır.",
+    "en": "Web-interface prototype 'Derinlik' that gathers different deep-learning tasks in a single local workspace: local chat (streaming, Ollama), image analysis, live media (webcam), audio processing (TTS and Whisper transcription), training experiments (CSV import, kNN, MLP, k-means, anomaly detection, time series), model library and result history. Runs with a Python local engine (v0.6).",
+    "ru": "Прототип веб-интерфейса «Derinlik», объединяющий разные задачи глубокого обучения в одном локальном рабочем пространстве: локальный чат (потоковый, Ollama), анализ изображений, живое медиа (веб-камера), обработка аудио (TTS и транскрибация Whisper), учебные эксперименты (импорт CSV, kNN, MLP, k-means, обнаружение аномалий, временные ряды), библиотека моделей и история результатов. Работает с локальным движком на Python (v0.6).",
+    "az": "Fərqli dərin öyrənmə tapşırıqlarını tək bir yerli iş sahəsində toplayan veb interfeysi prototipi 'Derinlik': yerli çat (axınlı, Ollama), görüntü analizi, canlı media (veb kamera), səs emalı (TTS və Whisper deşifrə), təlim eksperimenti (CSV idxalı, kNN, MLP, k-means, anomaliya aşkarlanması, zaman sırası), model kitabxanası və nəticə tarixçəsi. Python yerli mühərriki (v0.6) ilə işləyir.",
+    "kk": "Әртүрлі терең оқыту міндеттерін бір жергілікті жұмыс кеңістігінде біріктіретін веб-интерфейс прототипі «Derinlik»: жергілікті чат (ағынды, Ollama), кескін талдауы, тікелей медиа (веб-камера), дыбысты өңдеу (TTS және Whisper транскрипциясы), оқыту тәжірибесі (CSV импорт, kNN, MLP, k-means, аномалияны анықтау, уақыт қатары), модель кітапханасы және нәтижелер тарихы. Python жергілікті қозғалтқышы (v0.6) арқылы жұмыс істейді.",
+    "uz": "Turli chuqur o'rganish vazifalarini bitta lokal ish maydonida to'playdigan veb interfeys prototipi «Derinlik»: lokal chat (oqimli, Ollama), tasvir tahlili, jonli media (veb kamera), ovozga ishlov berish (TTS va Whisper transkripsiyasi), o'quv tajribasi (CSV importi, kNN, MLP, k-means, anomaliyalarni aniqlash, vaqt qatori), model kutubxonasi va natijalar tarixi. Python lokal dvigateli (v0.6) bilan ishlaydi.",
+    "ku": "Prototîpa navrûya webê 'Derinlik' ku karên fêrbûna kûr a cuda di yek qada karê herêmî de kom dike: sohbeta herêmî (herikbar, Ollama), analîza wêneyê, medyaya zindî (webcam), pêvajoya deng (TTS û transkrîpsiyona Whisper), ceribandina perwerdeyê (îthalata CSV, kNN, MLP, k-means, tespîtkirina anomaliyê, rêza demê), pirtûkxaneya modelê û dîroka encaman. Bi motorê herêmî yê Python (v0.6) dixebite.",
+    "ar": "نموذج أولي لواجهة ويب 'Derinlik' يجمع مهام تعلم عميق مختلفة في مساحة عمل محلية واحدة: دردشة محلية (متدفقة، Ollama)، تحليل الصور، وسائط حية (كاميرا ويب)، معالجة الصوت (TTS ونسخ Whisper)، تجارب تدريب (استيراد CSV، kNN، MLP، k-means، كشف الشذوذ، السلاسل الزمنية)، مكتبة النماذج وسجل النتائج. يعمل بمحرك Python محلي (v0.6).",
+    "fa": "نمونه اولیه رابط وب «Derinlik» که وظایف مختلف یادگیری عمیق را در یک فضای کاری محلی گرد می‌آورد: چت محلی (جریانی، Ollama)، تحلیل تصویر، رسانه زنده (وب‌کم)، پردازش صدا (TTS و رونویسی Whisper)، آزمایش‌های آموزش (درون‌ریزی CSV، kNN، MLP، k-means، تشخیص ناهنجاری، سری زمانی)، کتابخانه مدل و تاریخچه نتایج. با موتور محلی Python (v0.6) کار می‌کند.",
+    "ur": "مختلف ڈیپ لرننگ کاموں کو ایک مقامی ورک اسپیس میں جمع کرنے والا ویب انٹرفیس پروٹوٹائپ 'Derinlik': لوکل چیٹ (اسٹریمنگ، Ollama)، تصویر کا تجزیہ، لائیو میڈیا (ویب کیم)، آڈیو پروسیسنگ (TTS اور Whisper ٹرانسکرپشن)، تربیتی تجربات (CSV درآمد، kNN، MLP، k-means، بے ضابطگی کی شناخت، ٹائم سیریز)، ماڈل لائبریری اور نتائج کی تاریخ۔ Python لوکل انجن (v0.6) کے ساتھ چلتا ہے۔",
+    "he": "אב-טיפוס של ממשק web בשם 'Derinlik' המאגד משימות למידה עמוקה שונות במרחב עבודה מקומי אחד: צ'אט מקומי (זורם, Ollama), ניתוח תמונות, מדיה חיה (מצלמת רשת), עיבוד שמע (TTS ותמלול Whisper), ניסויי אימון (ייבוא CSV, kNN, MLP, k-means, זיהוי חריגות, סדרות זמן), ספריית מודלים והיסטוריית תוצאות. פועל עם מנוע מקומי ב-Python (v0.6)."
    }
   },
   {
@@ -421,297 +918,6 @@
    }
   },
   {
-   "name": "TikTok",
-   "url": "https://github.com/CehennemGibiyim/TikTok",
-   "description": "cehennemgibiyim.github.io/TikTok",
-   "readme": "Sunucu, Docker, API anahtarı gerekmez: her şey GitHub Pages üzerinde statik çalışır, veri tarayıcıda (IndexedDB / localStorage) durur.",
-   "language": "JavaScript",
-   "langs": {
-    "JavaScript": 890706,
-    "HTML": 116764,
-    "CSS": 35744,
-    "Python": 22621,
-    "Dockerfile": 659
-   },
-   "topics": [],
-   "stars": 1,
-   "created_at": "2026-02-14T20:53:52Z",
-   "pushed_at": "2026-12-24T21:45:54Z",
-   "homepage": "https://cehennemgibiyim.github.io/TikTok",
-   "site": "https://cehennemgibiyim.github.io/TikTok",
-   "icon": "",
-   "release": {
-    "tag": "v1.4.19",
-    "name": "1.4.19",
-    "url": "https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.4.19",
-    "pre": false,
-    "date": "2026-11-15T03:30:31Z",
-    "notes": "Panel v1.4.19\nDeğişiklikler\n- Windows uygulaması tam paneli açar; Fırsatlar aynı pencerede açılır.\n- Windows tarayıcısı GitHub ile aynı ayarlara geçti: 12 kalıcı oda, 2 saatlik oturum, dakikada 4 bağlantı ve 25/saat bütçe.\n- Canlı dinleme kalıcı bağlantıya geçti; sandık, zarf ve portal eski treasureBoxData alanları ve 0 jetonla da kaydediliyor.\n- Kimliksiz manuel hedefler ve kapalı odalar canlı…",
-    "downloadsTotal": 23,
-    "assets": [
-     {
-      "name": "TikTok-Sandik-Radari-1.4.19-x64.exe",
-      "url": "https://github.com/CehennemGibiyim/TikTok/releases/download/v1.4.19/TikTok-Sandik-Radari-1.4.19-x64.exe",
-      "size": 121985933,
-      "downloads": 3,
-      "os": "windows",
-      "sha256": "4857c81d855dae2382368b0a9f7df424037dd2864ee2c614864c7f21c2f18db6"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v1.4.19",
-      "date": "2026-11-15T03:30:31Z",
-      "url": "https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.4.19",
-      "pre": false,
-      "notes": "Panel v1.4.19\nDeğişiklikler\n- Windows uygulaması tam paneli açar; Fırsatlar aynı pencerede açılır.\n- Windows tarayıcısı GitHub ile aynı ayarlara geçti: 12 kalıcı oda, 2 saatlik oturum, dakikada 4 bağlantı ve 25/saat bütçe.\n- Canlı dinleme kalıcı bağlantıya geçti; sandık, zarf ve portal eski treasureBoxData alanları ve 0 jetonla da kaydediliyor.\n- Kimliksiz manuel hedefler ve kapalı odalar canlı…"
-     },
-     {
-      "tag": "v1.1.0",
-      "date": "2026-11-12T12:54:00Z",
-      "url": "https://github.com/CehennemGibiyim/TikTok/releases/tag/v1.1.0",
-      "pre": false,
-      "notes": "Panel v1.1.0\nDeğişiklikler\n- Ayarlar'da Panel sürümü kartı: sürüm, yedek biçimi ve sürüm geçmişi listesi.\n- Yedek dosyasına appVersion eklendi; içe aktarma mesajı panel sürümünü gösteriyor.\n- README'de sürüm geçmişi, yayın sonrası kontroller ve tek komutluk sürüm betiği (scripts/release.mjs).\nWindows kurulum: TikTok-Sandik-Radari-1.1.0-x64.exe dosyasını indirip çalıştır; kurulu sürüm kendini ot…"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    1072,
-    986,
-    828,
-    590,
-    599,
-    730,
-    836
-   ],
-   "i18n": {
-    "tr": "TikTok LIVE yayıncıları için sandık ve gelir takip paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ ve /live/ alt sayfaları): radar, gelir hesaplayıcı (jeton → kesinti → net TL), hesaplar, ajanslar, sandık/zarf/portal takibi (geri sayım, QR, toplu ekleme, yedekleme), Actions tarayıcı (tiktok-live-connector), ntfy bildirimleri, yerel Docker yığını, telefon girişi ve Electron uygulaması.",
-    "en": "Loot box and revenue tracking panel 'Sandık Radarı PRO' for TikTok LIVE creators (GitHub Pages; /firsat/ and /live/ sub-pages): radar, revenue calculator (coins → cuts → net TL), accounts, agencies, loot box/envelope/portal tracking (countdown, QR, bulk add, backup), Actions scanner (tiktok-live-connector), ntfy notifications, local Docker stack, phone ingest and an Electron app.",
-    "ru": "Панель отслеживания сундуков и дохода «Sandık Radarı PRO» для авторов TikTok LIVE (GitHub Pages; подстраницы /firsat/ и /live/): радар, калькулятор дохода (монеты → удержания → чистые лиры), аккаунты, агентства, отслеживание сундуков/конвертов/порталов (обратный отсчёт, QR, массовое добавление, резервные копии), сканер Actions (tiktok-live-connector), уведомления ntfy, локальный стек Docker, ввод с телефона и приложение Electron.",
-    "az": "TikTok LIVE yayımçıları üçün sandıq və gəlir izləmə paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ və /live/ alt səhifələri): radar, gəlir kalkulyatoru (jeton → kəsmə → xalis TL), hesablar, agentliklər, sandıq/zərf/portal izləmə (geri sayım, QR, toplu əlavə, ehtiyat nüsxə), Actions skaneri (tiktok-live-connector), ntfy bildirişləri, yerli Docker yığını, telefon girişi və Electron tətbiqi.",
-    "kk": "TikTok LIVE авторларына арналған сандық және кірісті бақылау панелі «Sandık Radarı PRO» (GitHub Pages; /firsat/ және /live/ ішкі беттері): радар, кіріс калькуляторы (монета → ұсталым → таза TL), шоттар, агенттіктер, сандық/конверт/портал бақылау (кері санақ, QR, жаппай қосу, сақтық көшірме), Actions сканері (tiktok-live-connector), ntfy хабарландырулары, жергілікті Docker стегі, телефоннан енгізу және Electron қосымшасы.",
-    "uz": "TikTok LIVE mualliflari uchun sandiq va daromad kuzatuvi paneli «Sandık Radarı PRO» (GitHub Pages; /firsat/ va /live/ sahifalari): radar, daromad kalkulyatori (tangalar → chegirmalar → sof TL), hisoblar, agentliklar, sandiq/konvert/portal kuzatuvi (ortga hisob, QR, ommaviy qo'shish, zaxira nusxa), Actions skaneri (tiktok-live-connector), ntfy bildirishnomalari, lokal Docker stegi, telefondan kiritish va Electron ilovasi.",
-    "ku": "Panela şopandina sandiq û dahatê 'Sandık Radarı PRO' ji bo weşanerên TikTok LIVE (GitHub Pages; rûpelên /firsat/ û /live/): radar, hesabkerê dahatê (coin → birrîn → TL ya saf), hesab, ajans, şopandina sandiq/zarf/portal (hejmarina berevajî, QR, zêdekirina komî, kopiya yedek), skanera Actions (tiktok-live-connector), agahdariyên ntfy, steka Docker a herêmî, têxistina telefonê û sepana Electron.",
-    "ar": "لوحة تتبع الصناديق والإيرادات 'Sandık Radarı PRO' لناشري TikTok LIVE (GitHub Pages؛ صفحتا /firsat/ و/live/ الفرعيتان): رادار، حاسبة إيرادات (عملات → خصومات → صافي ليرة)، حسابات، وكالات، تتبع الصناديق/الأظرف/البوابات (عد تنازلي، QR، إضافة جماعية، نسخ احتياطي)، ماسح Actions (tiktok-live-connector)، إشعارات ntfy، حزمة Docker محلية، إدخال من الهاتف وتطبيق Electron.",
-    "fa": "پنل ردیابی صندوق و درآمد «Sandık Radarı PRO» برای پخش‌کنندگان TikTok LIVE (GitHub Pages؛ زیرصفحه‌های /firsat/ و /live/): رادار، ماشین‌حساب درآمد (سکه → کسر → لیر خالص)، حساب‌ها، آژانس‌ها، ردیابی صندوق/پاکت/پورتال (شمارش معکوس، QR، افزودن گروهی، پشتیبان‌گیری)، اسکنر Actions (tiktok-live-connector)، اعلان‌های ntfy، پشته Docker محلی، ورود از تلفن و برنامه Electron.",
-    "ur": "TikTok LIVE تخلیق کاروں کے لیے صندوق اور آمدنی ٹریکنگ پینل 'Sandık Radarı PRO' (GitHub Pages؛ /firsat/ اور /live/ ذیلی صفحات): ریڈار، آمدنی کیلکولیٹر (سکے → کٹوتیاں → خالص TL)، اکاؤنٹس، ایجنسیاں، صندوق/لفافہ/پورٹل ٹریکنگ (الٹی گنتی، QR، بلک شامل، بیک اپ)، Actions اسکینر (tiktok-live-connector)، ntfy اطلاعات، مقامی Docker اسٹیک، فون سے ان پٹ اور Electron ایپ۔",
-    "he": "פאנל מעקב אחר תיבות והכנסות 'Sandık Radarı PRO' ליוצרי TikTok LIVE (GitHub Pages; דפי משנה /firsat/ ו-/live/): רדאר, מחשבון הכנסות (מטבעות → ניכויים → לירות נטו), חשבונות, סוכנויות, מעקב אחר תיבות/מעטפות/פורטלים (ספירה לאחור, QR, הוספה מרובה, גיבוי), סורק Actions (tiktok-live-connector), התראות ntfy, מחסנית Docker מקומית, הזנה מהטלפון ואפליקציית Electron."
-   }
-  },
-  {
-   "name": "ArenaSol",
-   "url": "https://github.com/CehennemGibiyim/ArenaSol",
-   "description": "",
-   "readme": "TikTok LIVE ajansları için uçtan uca işletim paneli: canlı stüdyo, sandık radarı, otomatik keşif, overlay kütüphanesi ve Windows kurulum paketi.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 607672,
-    "JavaScript": 60859,
-    "PowerShell": 6688,
-    "CSS": 6480,
-    "Batchfile": 5708,
-    "NSIS": 3985
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-18T19:13:49Z",
-   "pushed_at": "2026-12-24T21:15:22Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/ArenaSol/",
-   "icon": "data:image/svg+xml,<svg xmlns=",
-   "release": {
-    "tag": "windows-v10",
-    "name": "Arena Live OS — Windows v10",
-    "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10",
-    "pre": false,
-    "date": "2026-11-27T19:47:45Z",
-    "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…",
-    "downloadsTotal": 21,
-    "assets": [
-     {
-      "name": "Arena-Live-OS-1.2.0-windows.zip",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/download/windows-v10/Arena-Live-OS-1.2.0-windows.zip",
-      "size": 172417314,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "4981ef86faa41190b74fce2344a80856a9cdd46702e7a2cb6783e12bc7858757"
-     },
-     {
-      "name": "ArenaLiveOS-Setup-1.2.0.exe",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/download/windows-v10/ArenaLiveOS-Setup-1.2.0.exe",
-      "size": 105143778,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "56fe905e42265bbc60c2b398eb4f9b84ee0cd7368eae30a1cf591fb6bbb0e531"
-     }
-    ],
-    "history": [
-     {
-      "tag": "windows-v10",
-      "date": "2026-11-27T19:47:45Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v10",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     },
-     {
-      "tag": "windows-v9",
-      "date": "2026-11-22T23:20:59Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v9",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     },
-     {
-      "tag": "windows-v8",
-      "date": "2026-11-19T23:01:18Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v8",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     },
-     {
-      "tag": "windows-v7",
-      "date": "2026-11-19T22:40:54Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v7",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     },
-     {
-      "tag": "windows-v6",
-      "date": "2026-11-19T03:44:10Z",
-      "url": "https://github.com/CehennemGibiyim/ArenaSol/releases/tag/windows-v6",
-      "pre": false,
-      "notes": "Windows kurulum paketi otomatik olarak derlendi.\nKurulum: ArenaLiveOS-Setup-.exe indir → çalıştır → masaüstündeki \"Arena Live OS\" kısayolu.\nTaşınabilir: Arena-Live-OS--windows.zip arşivini aç → KURULUM.bat.\n- Gereksinim: Node.js 22 LTS + PostgreSQL 14+\n- Panel açılışında GitHub'daki güncellemeler otomatik algılanır (agent/update.mjs)\n- Tarama GitHub Actions üzerinde 7/24 çalışır; panel kapalı o…"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    31,
-    25,
-    14,
-    15,
-    22,
-    21
-   ],
-   "i18n": {
-    "tr": "TikTok LIVE ajans radarı 'Arena Live OS': canlı stüdyo, radar, sandık radarı (16 sekme, QR), 123 bölge taraması (anahtar gerekir), yayın açıp bildiren ajan (jeton toplamaz), overlay kütüphanesi, Windows kurulumu ve yardım.",
-    "en": "TikTok LIVE agency radar 'Arena Live OS': live studio, radar, loot box radar (16 tabs, QR), 123-region scan (needs a key), an agent that opens the stream and notifies (never collects coins), overlay library, Windows installer and help.",
-    "ru": "Радар агентств TikTok LIVE «Arena Live OS»: живая студия, радар, радар сундуков (16 вкладок, QR), сканирование 123 регионов (нужен ключ), агент, открывающий трансляцию и уведомляющий (монеты не собирает), библиотека оверлеев, установщик для Windows и справка.",
-    "az": "TikTok LIVE agentlik radarı 'Arena Live OS': canlı studiya, radar, sandıq radarı (16 sekme, QR), 123 region skanı (açar lazımdır), yayımı açıb xəbərdar edən agent (jeton toplamır), overlay kitabxanası, Windows quraşdırıcısı və kömək.",
-    "kk": "TikTok LIVE агенттік радар «Arena Live OS»: тікелей студия, радар, сандық радар (16 қойынды, QR), 123 өңір сканері (кілт қажет), трансляцияны ашып хабарлайтын агент (монета жинамайды), оверлей кітапханасы, Windows орнатушысы және көмек.",
-    "uz": "TikTok LIVE agentlik radari «Arena Live OS»: jonli studiya, radar, sandiq radari (16 tab, QR), 123 mintaqa skaneri (kalit kerak), efirni ochib xabar beradigan agent (tanga yig'maydi), overlay kutubxonasi, Windows o'rnatuvchisi va yordam.",
-    "ku": "Radara ajansa TikTok LIVE 'Arena Live OS': stûdyoya zindî, radar, radara sandiqê (16 tab, QR), skana 123 herêmî (kilît lazim e), ajanê weşanê vedike û agahdar dike (coin nagire), pirtûkxaneya overlay, sazkerê Windows û alîkarî.",
-    "ar": "رادار وكالات TikTok LIVE 'Arena Live OS': استوديو مباشر، رادار، رادار صناديق (16 علامة تبويب، QR)، مسح 123 منطقة (يتطلب مفتاحًا)، وكيل يفتح البث وينبّه (لا يجمع العملات أبدًا)، مكتبة overlays، منصّب Windows ومساعدة.",
-    "fa": "رادار آژانس‌های TikTok LIVE «Arena Live OS»: استودیوی زنده، رادار، رادار صندوق (۱۶ زبانه، QR)، اسکن ۱۲۳ منطقه (نیازمند کلید)، عاملی که پخش را باز می‌کند و اطلاع می‌دهد (هرگز سکه جمع نمی‌کند)، کتابخانه overlay، نصب‌کننده Windows و راهنما.",
-    "ur": "TikTok LIVE ایجنسی ریڈار 'Arena Live OS': لائیو اسٹوڈیو، ریڈار، صندوق ریڈار (16 ٹیبز، QR)، 123 علاقوں کا اسکین (کلید چاہیے)، اسٹریم کھولنے اور اطلاع دینے والا ایجنٹ (سکے کبھی نہیں جمع کرتا)، overlay لائبریری، Windows انسٹالر اور مدد۔",
-    "he": "רדאר סוכנויות TikTok LIVE 'Arena Live OS': אולפן חי, רדאר, רדאר תיבות (16 לשוניות, QR), סריקת 123 אזורים (נדרש מפתח), סוכן שפותח את השידור ומתריע (לעולם לא אוסף מטבעות), ספריית overlay, מתקין Windows ועזרה."
-   }
-  },
-  {
-   "name": "NasaFTPOS",
-   "url": "https://github.com/CehennemGibiyim/NasaFTPOS",
-   "description": "NasaFTPOS",
-   "readme": "NasaFTPOS, NASA HEASARC FTP arşivini tarayıcıda gezen; FITS dosyalarını inceleyen, düzenleyen ve seçili NASA araçlarını yerel olarak çalıştıran statik bir masaüstü…",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 732068,
-    "HTML": 297154,
-    "Python": 100275,
-    "JavaScript": 10574,
-    "C": 7129,
-    "Shell": 7122,
-    "CSS": 2644,
-    "Forth": 909
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-24T09:36:25Z",
-   "pushed_at": "2026-12-24T20:42:47Z",
-   "homepage": "https://cehennemgibiyim.github.io/NasaFTPOS",
-   "site": "https://cehennemgibiyim.github.io/NasaFTPOS",
-   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/NasaFTPOS@main/public/favicon.svg",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    10
-   ]
-  },
-  {
-   "name": "NasaFTPWeb",
-   "url": "https://github.com/CehennemGibiyim/NasaFTPWeb",
-   "description": "",
-   "readme": "NASA Goddard Uzay Uçuş Merkezi (HEASARC) X-ışını / gama ışını arşivi için hazırlanmış, sunucu gerektirmeyen tek sayfalık interaktif kontrol paneli.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 519949,
-    "CSS": 3126,
-    "JavaScript": 1348,
-    "HTML": 665
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-24T09:24:56Z",
-   "pushed_at": "2026-12-24T10:17:07Z",
-   "homepage": "",
-   "site": "https://cehennemgibiyim.github.io/NasaFTPWeb/",
-   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/NasaFTPWeb@main/public/icon.svg",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    4
-   ],
-   "i18n": {
-    "tr": "NASA Goddard Uzay Uçuş Merkezi'nin HEASARC X-ışını ve gama ışını arşivi için hazırlanmış, sunucu gerektirmeyen tek sayfalık interaktif bir kontrol panelidir; gökyüzü projeksiyonu, FPS/spektrum/zamanlama hesaplamaları ve sanal FTP ağacı tarayıcıda çalışır.",
-    "en": "A serverless, single-page interactive dashboard for NASA Goddard Space Flight Center’s HEASARC X-ray and gamma-ray archive, with a sky projection, FPS/spectrum/timing calculations, and a virtual FTP tree that run in the browser.",
-    "ru": "Одностраничная интерактивная панель без необходимости в сервере для рентгеновского и гамма-архива HEASARC Центра космических полётов NASA Goddard; проекция неба, расчёты FPS, спектров и времени, а также виртуальное FTP-дерево работают в браузере.",
-    "az": "NASA Goddard Kosmik Uçuş Mərkəzinin HEASARC rentgen və qamma arxivi üçün server tələb etməyən, birsəhifəli interaktiv paneldir; səma proyeksiyası, FPS/spektr/zaman hesablamaları və virtual FTP ağacı brauzerdə işləyir.",
-    "kk": "NASA Goddard ғарыштық ұшу орталығының HEASARC рентген және гамма мұрағатына арналған серверді қажет етпейтін бір беттік интерактивті панель; аспан проекциясы, FPS/спектр/уақыт есептеулері және виртуалды FTP ағашы браузерде жұмыс істейді.",
-    "uz": "NASA Goddard kosmik parvozlar markazining HEASARC rentgen va gamma arxivi uchun server talab qilmaydigan bir sahifali interaktiv panel; osmon proyeksiyasi, FPS/spektr/vaqt hisob-kitoblari va virtual FTP daraxti brauzerda ishlaydi.",
-    "ku": "Panelek interaktîf a yek-rûpelî ye ku ji bo arşîva tîrêjên X û gamma ya HEASARC a NASA Goddard Space Flight Center hatiye çêkirin û serverê naxwaze; projeksiyona ezmanê, hesabên FPS/spektrum/demê û dara FTP ya xeyalî di gerokê de dixebitin.",
-    "ar": "هذه لوحة تفاعلية من صفحة واحدة لا تحتاج إلى خادم، ومخصصة لأرشيف الأشعة السينية وغاما HEASARC التابع لمركز NASA Goddard لرحلات الفضاء؛ وتعمل في المتصفح إسقاطات السماء وحسابات FPS والطيف والتوقيت وشجرة FTP افتراضية.",
-    "fa": "این یک داشبورد تعاملی تک‌صفحه‌ای و بدون نیاز به سرور برای آرشیو پرتو ایکس و گامای HEASARC در مرکز پروازهای فضایی NASA Goddard است؛ تصویرسازی آسمان، محاسبات FPS/طیف/زمان‌بندی و درخت FTP مجازی در مرورگر اجرا می‌شوند.",
-    "ur": "یہ NASA Goddard خلائی پرواز مرکز کے HEASARC ایکس رے اور گاما آرکائیو کے لیے سرور کے بغیر ایک صفحے کا انٹرایکٹو ڈیش بورڈ ہے؛ آسمان کا پروجیکشن، FPS/طیف/وقت کے حسابات اور مجازی FTP درخت براؤزر میں چلتے ہیں۔",
-    "he": "זהו לוח בקרה אינטראקטיבי בעמוד יחיד שאינו דורש שרת, עבור ארכיון קרני הרנטגן והגמא HEASARC של מרכז טיסות החלל NASA Goddard; הקרנת שמיים, חישובי FPS/ספקטרום/תזמון ועץ FTP וירטואלי פועלים בדפדפן."
-   }
-  },
-  {
    "name": "TreasureBox",
    "url": "https://github.com/CehennemGibiyim/TreasureBox",
    "description": "TreasureBox",
@@ -771,150 +977,6 @@
     "fa": "این یک پنل وب است که صندوق‌های پخش زندهٔ TikTok را فهرست می‌کند و برای رفتن به پخش دکمهٔ QR دارد؛ README همچنین راه‌اندازی محلی یا از طریق Codespaces و صندوق رمزگذاری‌شدهٔ چندحسابی را توضیح می‌دهد.",
     "ur": "یہ ایک ویب پینل ہے جو TikTok لائیو اسٹریمز کے چیسٹ دکھاتا ہے اور اسٹریم تک رسائی کے لیے QR بٹن فراہم کرتا ہے؛ README میں مقامی یا Codespaces پر چلانے اور متعدد اکاؤنٹس کے لیے خفیہ کردہ والٹ کی وضاحت بھی ہے۔",
     "he": "זהו לוח אינטרנט המציג תיבות בשידורים חיים של TikTok ומציע כפתור QR למעבר לשידור; README מתאר גם הפעלה מקומית או דרך Codespaces וכספת מוצפנת למספר חשבונות."
-   }
-  },
-  {
-   "name": "ArenaViewer",
-   "url": "https://github.com/CehennemGibiyim/ArenaViewer",
-   "description": "WebLink",
-   "readme": "ATIKVIEWER; DICOM görüntüleme, kesit kesit yapay zekâ destekli inceleme ve yapısal radyoloji raporu üretimini tek ekranda toplayan, Next.js (App Router) + PostgreSQL…",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 9424814,
-    "Python": 303113,
-    "JavaScript": 200372,
-    "Shell": 48783,
-    "PowerShell": 46077,
-    "CSS": 15750,
-    "Dockerfile": 5270,
-    "Inno Setup": 2774,
-    "HTML": 1377,
-    "Batchfile": 1101
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-23T00:22:22Z",
-   "pushed_at": "2026-12-23T06:58:43Z",
-   "homepage": "https://cehennemgibiyim.github.io/ArenaViewer/",
-   "site": "https://cehennemgibiyim.github.io/ArenaViewer/",
-   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/ArenaViewer/main/public/icons/icon-192.png",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    213,
-    75,
-    124,
-    88,
-    33
-   ],
-   "i18n": {
-    "tr": "Araştırma ve gösterim amaçlı radyoloji iş istasyonu (klinik kullanım için değil): DICOM görüntüleme, MPR/MIP, asma protokolleri, 3D STL, segmentasyon, RECIST, yerel MONAI akciğer nodülü yapay zekâsı, kalsiyum skoru, inme perfüzyonu, PET SUV, füzyon, önceki görüntüyle karşılaştırma, raporlama ve onay, sesli yazdırma, kritik uyarılar, PACS (DICOMweb/DIMSE), hasta CD'si, kimliksizleştirme, paylaşım, kohortlar, akran incelemesi, doz ve FHIR ile KVKK denetimi. Docker, Windows, Linux ve macOS'ta çalışır.",
-    "en": "Research and demonstration radiology workstation (not for clinical use): DICOM viewing, MPR/MIP, hanging protocols, 3D STL, segmentation, RECIST, local MONAI lung-nodule AI, calcium score, stroke perfusion, PET SUV, fusion, prior comparison, reporting and approval, dictation, critical alerts, PACS (DICOMweb/DIMSE), patient CD, de-identification, sharing, cohorts, peer review, dose and FHIR with KVKK audit. Runs on Docker, Windows, Linux and macOS.",
-    "ru": "Радиологическая рабочая станция для исследований и демонстрации (не для клинического применения): просмотр DICOM, MPR/MIP, протоколы раскладки, 3D STL, сегментация, RECIST, локальный ИИ MONAI для лёгочных узелков, кальциевый индекс, перфузия при инсульте, PET SUV, слияние, сравнение с предыдущими снимками, отчёты и утверждение, диктовка, критические оповещения, PACS (DICOMweb/DIMSE), CD пациента, деидентификация, обмен, когорты, рецензирование, доза и FHIR с аудитом KVKK. Работает в Docker, Windows, Linux и macOS.",
-    "az": "Tədqiqat və nümayiş məqsədli radiologiya iş stansiyası (klinik istifadə üçün deyil): DICOM görüntüləmə, MPR/MIP, asma protokolları, 3D STL, seqmentasiya, RECIST, yerli MONAI ağciyər düyünü süni intellekti, kalsium skoru, insult perfuziyası, PET SUV, füzyon, əvvəlki görüntülərlə müqayisə, hesabat və təsdiq, səsli yazdırma, kritik xəbərdarlıqlar, PACS (DICOMweb/DIMSE), xəstə CD-si, şəxsiyyətsizləşdirmə, paylaşma, kohortlar, həmkar baxışı, doza və FHIR ilə KVKK auditi. Docker, Windows, Linux və macOS-da işləyir.",
-    "kk": "Зерттеу және көрсету мақсатындағы радиология жұмыс станциясы (клиникалық қолдануға арналмаған): DICOM көру, MPR/MIP, іліну хаттамалары, 3D STL, сегментация, RECIST, жергілікті MONAI өкпе түйіні жасанды интеллекті, кальций индексі, инсульт перфузиясы, PET SUV, біріктіру, бұрынғы суреттермен салыстыру, есеп беру және бекіту, диктовка, сыни ескертулер, PACS (DICOMweb/DIMSE), науқас CD-і, сәйкестендіруді жою, бөлісу, когорталар, сараптама, доза және FHIR, KVKK аудиті. Docker, Windows, Linux және macOS-та жұмыс істейді.",
-    "uz": "Tadqiqot va namoyish uchun radiologiya ish stansiyasi (klinik foydalanish uchun emas): DICOM ko'rish, MPR/MIP, osish protokollari, 3D STL, segmentatsiya, RECIST, lokal MONAI o'pka tuguni sun'iy intellekti, kalsiy indeksi, insult perfuziyasi, PET SUV, fyuziya, oldingi tasvirlar bilan taqqoslash, hisobot va tasdiqlash, diktant, kritik ogohlantirishlar, PACS (DICOMweb/DIMSE), bemor CD-si, shaxsiylashtirishni olib tashlash, ulashish, kohortalar, hamkasblar ekspertizasi, doza va FHIR, KVKK auditi. Docker, Windows, Linux va macOS'da ishlaydi.",
-    "ku": "Îstasyona karê radyolojiyê ji bo lêkolîn û nîşandanê (ne ji bo bikaranîna klînîkî): temaşekirina DICOM, MPR/MIP, protokolên daliqandinê, 3D STL, segmentasyon, RECIST, AI ya MONAI ya herêmî ji bo girêka pişikê, skora kalsiyûmê, perfüzyona felcê, PET SUV, fûzyon, berawirdkirina bi wêneyên berê, rapor û pejirandin, dîktasyon, hişyariyên krîtîk, PACS (DICOMweb/DIMSE), CD ya nexweş, bêşexsiyetkirin, parvekirin, kohort, nirxandina hevkar, doz û FHIR bi denetimê KVKK. Li ser Docker, Windows, Linux û macOS dixebite.",
-    "ar": "محطة عمل أشعة لأغراض البحث والعرض (ليست للاستخدام السريري): عرض DICOM، MPR/MIP، بروتوكولات التعليق، 3D STL، التجزئة، RECIST، ذكاء MONAI المحلي لعقيدات الرئة، درجة الكالسيوم، تروية السكتة، PET SUV، الدمج، المقارنة مع الصور السابقة، التقارير والاعتماد، الإملاء، التنبيهات الحرجة، PACS (DICOMweb/DIMSE)، قرص المريض، إزالة الهوية، المشاركة، الأفواج، مراجعة الأقران، الجرعة وFHIR مع تدقيق KVKK. يعمل على Docker وWindows وLinux وmacOS.",
-    "fa": "ایستگاه کاری رادیولوژی برای تحقیق و نمایش (نه برای استفاده بالینی): مشاهده DICOM، MPR/MIP، پروتکل‌های آویزان، 3D STL، قطعه‌بندی، RECIST، هوش مصنوعی محلی MONAI برای ندول‌های ریوی، امتیاز کلسیم، پرفیوژن سکته، PET SUV، فیوژن، مقایسه با تصاویر قبلی، گزارش و تأیید، دیکته، هشدارهای بحرانی، PACS (DICOMweb/DIMSE)، CD بیمار، ناشناس‌سازی، اشتراک‌گذاری، کوهورت‌ها، داوری همتا، دوز و FHIR با حسابرسی KVKK. روی Docker، Windows، Linux و macOS اجرا می‌شود.",
-    "ur": "تحقیق اور مظاہرے کے لیے ریڈیولوجی ورک اسٹیشن (کلینیکل استعمال کے لیے نہیں): DICOM دیکھنا، MPR/MIP، ہینگنگ پروٹوکولز، 3D STL، سیگمنٹیشن، RECIST، لوکل MONAI پھیپھڑوں کے نوڈول AI، کیلشیم اسکور، اسٹروک پرفیوژن، PET SUV، فیوژن، پچھلی تصاویر سے موازنہ، رپورٹنگ اور منظوری، ڈکٹیشن، اہم الرٹس، PACS (DICOMweb/DIMSE)، مریض CD، ڈی آئیڈنٹیفیکیشن، شیئرنگ، کوہورٹس، پیر ریویو، خوراک اور FHIR، KVKK آڈٹ کے ساتھ۔ Docker، Windows، Linux اور macOS پر چلتا ہے۔",
-    "he": "תחנת עבודה לרדיולוגיה למחקר והדגמה (לא לשימוש קליני): צפייה ב-DICOM, MPR/MIP, פרוטוקולי תלייה, 3D STL, סגמנטציה, RECIST, בינה מלאכותית מקומית MONAI לגושי ריאה, ציון סידן, פרפוזיה של שבץ, PET SUV, פיוז'ן, השוואה לתמונות קודמות, דיווח ואישור, הכתבה, התראות קריטיות, PACS (DICOMweb/DIMSE), תקליטור מטופל, הסרת זיהוי, שיתוף, קבוצות, ביקורת עמיתים, מינון ו-FHIR עם ביקורת KVKK. פועל ב-Docker, Windows, Linux ו-macOS."
-   }
-  },
-  {
-   "name": "BabelOS",
-   "url": "https://github.com/CehennemGibiyim/BabelOS",
-   "description": "BabelOS Yapay Zeka Destekli İşletim Sistemi ",
-   "readme": "Sürümleme: sürümler vX.Y.Z git etiketiyle yayınlanır. Etiket push edilince release.yml ISO + .deb + .exe derler, SHA256SUMS üretir ve tek bir GitHub Release'e yükler.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 1714553,
-    "CSS": 54771,
-    "JavaScript": 41240,
-    "HTML": 2341
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-12T23:53:30Z",
-   "pushed_at": "2026-12-23T03:01:17Z",
-   "homepage": "CehennemGibiyim.github.io/BabelOS",
-   "site": "https://CehennemGibiyim.github.io/BabelOS",
-   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/build/icon.png",
-   "release": {
-    "tag": "v0.12.0",
-    "name": "BabelOS v0.12.0",
-    "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0",
-    "pre": false,
-    "date": "2026-12-22T14:45:13Z",
-    "notes": "What's Changed\n feat: gerçek BabelOS ikonu her yüzeyde — favicon, PWA (telefon kısayolu), OG, Windows/Linux by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/59\n feat(iso): install-smoke — babel-install UEFI uçtan uca + EFI boot entry fix + bootmodes UEFI by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/60\n perf(iso): ollama-cuda'yı çıkar (ölü ağırlık)…",
-    "downloadsTotal": 1,
-    "assets": [
-     {
-      "name": "babelos-desktop_0.12.0_amd64.deb",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.12.0/babelos-desktop_0.12.0_amd64.deb",
-      "size": 107898124,
-      "downloads": 0,
-      "os": "linux",
-      "sha256": "3b75eb8a2791e7acc1ebda7e6a968978530b3bde2b064da5a1d721b3f8a2f36d"
-     },
-     {
-      "name": "BabelOS.Setup.0.12.0.exe",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.12.0/BabelOS.Setup.0.12.0.exe",
-      "size": 127634646,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "eecd4800844a9260ea4a895ed09f0034af49e88cda3c055ca0db5fb3557a4b83"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v0.12.0",
-      "date": "2026-12-22T14:45:13Z",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0",
-      "pre": false,
-      "notes": "What's Changed\n feat: gerçek BabelOS ikonu her yüzeyde — favicon, PWA (telefon kısayolu), OG, Windows/Linux by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/59\n feat(iso): install-smoke — babel-install UEFI uçtan uca + EFI boot entry fix + bootmodes UEFI by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/60\n perf(iso): ollama-cuda'yı çıkar (ölü ağırlık)…"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [
-    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/src/assets/apps/babel.webp",
-    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/docs/babelos-desktop.webp"
-   ],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    264,
-    73
-   ],
-   "i18n": {
-    "tr": "Tarayıcıda çalışan, çok dilli (70+) ve açık kaynaklı yapay zekâ masaüstü ortamı: pencere yöneticisi, süreç tablosu, kalıcı sanal disk (babel-vfs), sandbox, 40'tan fazla komutlu terminal, tek cümleyle uygulama üreten Uygulama Fabrikası, .bapp uygulama paketleri, .bext tarayıcı eklentileri, imzalı eklenti mağazası (.bcatalog), ağ servisleri ve güvenlik duvarı (nftables), mağaza proxy'si, akışlı sohbetli Babel Zeka (Ollama, Puter, Groq, Nucleus) ve test merkezi. Web demosu, ISO, Windows .exe ve Linux .deb paketleri ile Wayland (Hyprland) kiosk kabuğu içerir.",
-    "en": "A multilingual (70+) open-source AI desktop environment that runs in the browser: window manager, process table, persistent virtual disk (babel-vfs), sandbox, terminal with 40+ commands, App Factory that builds an app from a single sentence, .bapp app packages, .bext browser extensions, signed extension store (.bcatalog), network services and firewall (nftables), store proxy, streaming-chat Babel Intelligence (Ollama, Puter, Groq, Nucleus) and a test centre. Includes a web demo, ISO, Windows .exe and Linux .deb packages and a Wayland (Hyprland) kiosk shell.",
-    "ru": "Многоязычная (70+) открытая среда ИИ-рабочего стола, работающая в браузере: менеджер окон, таблица процессов, постоянный виртуальный диск (babel-vfs), песочница, терминал с 40+ командами, фабрика приложений, создающая приложение из одного предложения, пакеты приложений .bapp, расширения браузера .bext, подписанный магазин расширений (.bcatalog), сетевые службы и межсетевой экран (nftables), прокси магазина, потоковый чат Babel Intelligence (Ollama, Puter, Groq, Nucleus) и центр тестирования. Включает веб-демо, ISO, пакеты Windows .exe и Linux .deb, а также киоск-оболочку Wayland (Hyprland).",
-    "az": "Brauzerdə işləyən, çoxdilli (70+) və açıq mənbəli süni intellekt masaüstü mühiti: pəncərə meneceri, proses cədvəli, qalıcı virtual disk (babel-vfs), sandbox, 40-dan çox əmrli terminal, tək cümlə ilə tətbiq yaradan Tətbiq Fabriki, .bapp tətbiq paketləri, .bext brauzer əlavələri, imzalı əlavə mağazası (.bcatalog), şəbəkə xidmətləri və firewall (nftables), mağaza proxy-si, axınlı çatlı Babel Zeka (Ollama, Puter, Groq, Nucleus) və test mərkəzi. Veb demo, ISO, Windows .exe və Linux .deb paketləri və Wayland (Hyprland) kiosk qabığı daxildir.",
-    "kk": "Браузерде жұмыс істейтін, көптілді (70+) және ашық бастапқы кодты жасанды интеллект жұмыс үстелі ортасы: терезе менеджері, процесс кестесі, тұрақты виртуалды диск (babel-vfs), құмсалғыш (sandbox), 40-тан астам бұйрықты терминал, бір сөйлеммен қосымша жасайтын Қосымша Фабрикасы, .bapp қосымша пакеттері, .bext браузер кеңейтімдері, қол қойылған кеңейтім дүкені (.bcatalog), желі қызметтері және брандмауэр (nftables), дүкен проксиі, ағынды чаты бар Babel Intelligence (Ollama, Puter, Groq, Nucleus) және тест орталығы. Веб-демо, ISO, Windows .exe және Linux .deb пакеттері және Wayland (Hyprland) киоск қабығы қамтылған.",
-    "uz": "Brauzerda ishlaydigan, ko'p tilli (70+) va ochiq kodli sun'iy intellekt ish stoli muhiti: oyna menejeri, jarayon jadvali, doimiy virtual disk (babel-vfs), sandbox, 40 dan ortiq buyruqli terminal, bitta jumla bilan ilova yaratadigan Ilova Fabrikasi, .bapp ilova paketlari, .bext brauzer kengaytmalari, imzolangan kengaytma do'koni (.bcatalog), tarmoq xizmatlari va xavfsizlik devori (nftables), do'kon proksisi, oqimli chatli Babel Intelligence (Ollama, Puter, Groq, Nucleus) va test markazi. Veb demo, ISO, Windows .exe va Linux .deb paketlari hamda Wayland (Hyprland) kiosk qobig'i o'z ichiga oladi.",
-    "ku": "Jîngeheke masaüstü ya AI ya pirzimanî (70+) û çavkaniya vekirî ku di gerokê de dixebite: rêveberê pencereyê, tabloya pêvajoyê, dîska virtual a mayinde (babel-vfs), sandbox, termînala bi zêdetirî 40 fermana, Fabrîkaya Sepanê ku bi hevokekê sepanekê çêdike, pakêtên sepanê .bapp, pêvekerên gerokê .bext, dikana pêvekeran a îmzekirî (.bcatalog), xizmetên torê û dîwarê ewlehiyê (nftables), proxy ya dikanê, Babel Intelligence ya bi sohbeta herikbar (Ollama, Puter, Groq, Nucleus) û navenda testê. Demo ya web, ISO, pakêtên Windows .exe û Linux .deb û qalikê kiosk a Wayland (Hyprland) dihewîne.",
-    "ar": "بيئة سطح مكتب ذكاء اصطناعي متعددة اللغات (70+) ومفتوحة المصدر تعمل في المتصفح: مدير نوافذ، جدول عمليات، قرص افتراضي دائم (babel-vfs)، صندوق رمل، طرفية بأكثر من 40 أمرًا، مصنع تطبيقات يبني تطبيقًا من جملة واحدة، حزم تطبيقات .bapp، إضافات متصفح .bext، متجر إضافات موقّع (.bcatalog)، خدمات شبكة وجدار ناري (nftables)، بروكسي متجر، Babel Intelligence بدردشة متدفقة (Ollama وPuter وGroq وNucleus) ومركز اختبار. يشمل عرضًا تجريبيًا للويب وISO وحزم Windows .exe وLinux .deb وقشرة كشك Wayland (Hyprland).",
-    "fa": "محیط دسکتاپ هوش مصنوعی چندزبانه (۷۰+) و متن‌باز که در مرورگر اجرا می‌شود: مدیر پنجره، جدول فرایندها، دیسک مجازی دائمی (babel-vfs)، سندباکس، ترمینال با بیش از ۴۰ دستور، کارخانه برنامه که از یک جمله برنامه می‌سازد، بسته‌های برنامه .bapp، افزونه‌های مرورگر .bext، فروشگاه افزونه امضاشده (.bcatalog)، خدمات شبکه و دیوار آتش (nftables)، پروکسی فروشگاه، Babel Intelligence با چت جریانی (Ollama، Puter، Groq، Nucleus) و مرکز آزمایش. شامل دمو وب، ISO، بسته‌های Windows .exe و Linux .deb و پوسته کیوسک Wayland (Hyprland) است.",
-    "ur": "براؤزر میں چلنے والا، کثیر لسانی (70+) اور اوپن سورس AI ڈیسک ٹاپ ماحول: ونڈو مینیجر، پروسیس ٹیبل، مستقل ورچوئل ڈسک (babel-vfs)، سینڈ باکس، 40 سے زیادہ کمانڈز والا ٹرمینل، ایک جملے سے ایپ بنانے والی ایپ فیکٹری، .bapp ایپ پیکیجز، .bext براؤزر ایکسٹینشنز، دستخط شدہ ایکسٹینشن اسٹور (.bcatalog)، نیٹ ورک سروسز اور فائر وال (nftables)، اسٹور پروکسی، اسٹریمنگ چیٹ کے ساتھ Babel Intelligence (Ollama، Puter، Groq، Nucleus) اور ٹیسٹ سینٹر۔ ویب ڈیمو، ISO، Windows .exe اور Linux .deb پیکیجز اور Wayland (Hyprland) کیوسک شیل شامل ہے۔",
-    "he": "סביבת שולחן עבודה של בינה מלאכותית רב-לשונית (70+) בקוד פתוח, הפועלת בדפדפן: מנהל חלונות, טבלת תהליכים, דיסק וירטואלי קבוע (babel-vfs), ארגז חול, טרמינל עם למעלה מ-40 פקודות, מפעל אפליקציות הבונה אפליקציה ממשפט אחד, חבילות אפליקציות .bapp, תוספי דפדפן .bext, חנות תוספים חתומה (.bcatalog), שירותי רשת וחומת אש (nftables), פרוקסי חנות, Babel Intelligence עם צ'אט זורם (Ollama, Puter, Groq, Nucleus) ומרכז בדיקות. כולל הדגמת web, ISO, חבילות Windows .exe ו-Linux .deb ומעטפת קיוסק Wayland (Hyprland)."
    }
   },
   {
@@ -1177,55 +1239,6 @@
     "fa": "سیستم برنامه‌ریزی شیفت و ثبت ساعات کاری برای بیمارستان‌ها و سازمان‌ها. بر پایه Next.js و PostgreSQL؛ به‌صورت نصب‌کننده Windows (Electron) یا در مرورگر روی GitHub Pages (PGlite) اجرا می‌شود. شامل جدول شیفت، جدول حضور، حقوق و دستمزد (مالیات، SGK، BES، اضافه‌کاری)، قالب‌های شیفت، مدیریت پرسنل (درون‌ریزی Excel، ماسک‌کردن TC)، ۹ نوع مرخصی با تأیید سه‌مرحله‌ای، درخواست‌های تعویض، تحلیل عدالت (ضریب جینی)، هشدارهای قانون کار (۱۱ ساعت استراحت، هفته ۴۵/۴۰ ساعته، محدودیت‌های شبانه)، اطلاعیه‌ها، پشتیبان‌گیری و راهنما. ساعات خالص خودکار، ضرایب آخر هفته ×۱٫۵ و تعطیلات رسمی ×۲، قفل دوره، خروجی‌های Excel/CSV/PDF امضاشده و جست‌وجوی /personel بدون رمز.",
     "ur": "اسپتالوں اور اداروں کے لیے ڈیوٹی روسٹر اور حاضری کے نظام۔ Next.js اور PostgreSQL پر مبنی؛ Windows انسٹالر (Electron) یا GitHub Pages پر براؤزر میں (PGlite) چلتا ہے۔ ڈیوٹی چارٹ، حاضری، تنخواہ (ٹیکس، SGK، BES، اوورٹائم)، شفٹ ٹیمپلیٹس، عملے کی انتظامیہ (Excel درآمد، TC ماسکنگ)، 3 مرحلوں کی منظوری کے ساتھ 9 اقسام کی چھٹیاں، تبادلے کی درخواستیں، انصاف کا تجزیہ (Gini گتانک)، مزدوری قانون کی تنبیہات (11 گھنٹے آرام، 45/40 گھنٹے ہفتہ، رات کی حدود)، اعلانات، بیک اپ اور مدد شامل ہے۔ خودکار خالص گھنٹے، اختتام ہفتہ ×1.5 اور سرکاری تعطیل ×2 گتانک، مدت کی لاک، دستخط شدہ Excel/CSV/PDF آؤٹ پٹ اور بغیر پاس ورڈ /personel تلاش شامل ہے۔",
     "he": "מערכת ניהול תורנויות ודוחות נוכחות לבתי חולים ומוסדות. מבוססת על Next.js ו-PostgreSQL; פועלת כמתקין Windows (Electron) או בדפדפן ב-GitHub Pages (PGlite). כוללת לוח תורנויות, דוח נוכחות, שכר (מסים, SGK, BES, שעות נוספות), תבניות משמרות, ניהול כוח אדם (ייבוא Excel, מיסוך TC), 9 סוגי חופשות באישור בשלושה שלבים, בקשות החלפה, ניתוח הוגנות (מקדם ג'יני), התראות דיני עבודה (11 שעות מנוחה, שבוע של 45/40 שעות, מגבלות לילה), הודעות, גיבוי ועזרה. שעות נטו אוטומטיות, מקדמים של ×1.5 בסוף שבוע ו-×2 בחגים רשמיים, נעילת תקופה, פלטי Excel/CSV/PDF חתומים וחיפוש /personel ללא סיסמה."
-   }
-  },
-  {
-   "name": "DeepLearning",
-   "url": "https://github.com/CehennemGibiyim/DeepLearning",
-   "description": "CehennemGibiyim/DeepLearning",
-   "readme": "Derinlik, farklı derin öğrenme görevlerini tek bir yerel çalışma alanında toplamayı hedefleyen web arayüzü prototipidir.",
-   "language": "JavaScript",
-   "langs": {
-    "JavaScript": 184869,
-    "Python": 72874,
-    "HTML": 585
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-29T07:52:06Z",
-   "pushed_at": "2026-12-10T15:45:08Z",
-   "homepage": "CehennemGibiyim.github.io/DeepLearning",
-   "site": "https://CehennemGibiyim.github.io/DeepLearning",
-   "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/DeepLearning@main/public/icon.svg",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    17,
-    7,
-    0,
-    0
-   ],
-   "i18n": {
-    "tr": "Farklı derin öğrenme görevlerini tek yerel çalışma alanında toplayan web arayüzü prototipi 'Derinlik': yerel sohbet (akışlı, Ollama), görüntü analizi, canlı medya (webcam), ses işleme (TTS ve Whisper deşifre), eğitim deneyi (CSV içe aktarma, kNN, MLP, k-means, anomali tespiti, zaman serisi), model kütüphanesi ve sonuç geçmişi. Python yerel motoru (v0.6) ile çalışır.",
-    "en": "Web-interface prototype 'Derinlik' that gathers different deep-learning tasks in a single local workspace: local chat (streaming, Ollama), image analysis, live media (webcam), audio processing (TTS and Whisper transcription), training experiments (CSV import, kNN, MLP, k-means, anomaly detection, time series), model library and result history. Runs with a Python local engine (v0.6).",
-    "ru": "Прототип веб-интерфейса «Derinlik», объединяющий разные задачи глубокого обучения в одном локальном рабочем пространстве: локальный чат (потоковый, Ollama), анализ изображений, живое медиа (веб-камера), обработка аудио (TTS и транскрибация Whisper), учебные эксперименты (импорт CSV, kNN, MLP, k-means, обнаружение аномалий, временные ряды), библиотека моделей и история результатов. Работает с локальным движком на Python (v0.6).",
-    "az": "Fərqli dərin öyrənmə tapşırıqlarını tək bir yerli iş sahəsində toplayan veb interfeysi prototipi 'Derinlik': yerli çat (axınlı, Ollama), görüntü analizi, canlı media (veb kamera), səs emalı (TTS və Whisper deşifrə), təlim eksperimenti (CSV idxalı, kNN, MLP, k-means, anomaliya aşkarlanması, zaman sırası), model kitabxanası və nəticə tarixçəsi. Python yerli mühərriki (v0.6) ilə işləyir.",
-    "kk": "Әртүрлі терең оқыту міндеттерін бір жергілікті жұмыс кеңістігінде біріктіретін веб-интерфейс прототипі «Derinlik»: жергілікті чат (ағынды, Ollama), кескін талдауы, тікелей медиа (веб-камера), дыбысты өңдеу (TTS және Whisper транскрипциясы), оқыту тәжірибесі (CSV импорт, kNN, MLP, k-means, аномалияны анықтау, уақыт қатары), модель кітапханасы және нәтижелер тарихы. Python жергілікті қозғалтқышы (v0.6) арқылы жұмыс істейді.",
-    "uz": "Turli chuqur o'rganish vazifalarini bitta lokal ish maydonida to'playdigan veb interfeys prototipi «Derinlik»: lokal chat (oqimli, Ollama), tasvir tahlili, jonli media (veb kamera), ovozga ishlov berish (TTS va Whisper transkripsiyasi), o'quv tajribasi (CSV importi, kNN, MLP, k-means, anomaliyalarni aniqlash, vaqt qatori), model kutubxonasi va natijalar tarixi. Python lokal dvigateli (v0.6) bilan ishlaydi.",
-    "ku": "Prototîpa navrûya webê 'Derinlik' ku karên fêrbûna kûr a cuda di yek qada karê herêmî de kom dike: sohbeta herêmî (herikbar, Ollama), analîza wêneyê, medyaya zindî (webcam), pêvajoya deng (TTS û transkrîpsiyona Whisper), ceribandina perwerdeyê (îthalata CSV, kNN, MLP, k-means, tespîtkirina anomaliyê, rêza demê), pirtûkxaneya modelê û dîroka encaman. Bi motorê herêmî yê Python (v0.6) dixebite.",
-    "ar": "نموذج أولي لواجهة ويب 'Derinlik' يجمع مهام تعلم عميق مختلفة في مساحة عمل محلية واحدة: دردشة محلية (متدفقة، Ollama)، تحليل الصور، وسائط حية (كاميرا ويب)، معالجة الصوت (TTS ونسخ Whisper)، تجارب تدريب (استيراد CSV، kNN، MLP، k-means، كشف الشذوذ، السلاسل الزمنية)، مكتبة النماذج وسجل النتائج. يعمل بمحرك Python محلي (v0.6).",
-    "fa": "نمونه اولیه رابط وب «Derinlik» که وظایف مختلف یادگیری عمیق را در یک فضای کاری محلی گرد می‌آورد: چت محلی (جریانی، Ollama)، تحلیل تصویر، رسانه زنده (وب‌کم)، پردازش صدا (TTS و رونویسی Whisper)، آزمایش‌های آموزش (درون‌ریزی CSV، kNN، MLP، k-means، تشخیص ناهنجاری، سری زمانی)، کتابخانه مدل و تاریخچه نتایج. با موتور محلی Python (v0.6) کار می‌کند.",
-    "ur": "مختلف ڈیپ لرننگ کاموں کو ایک مقامی ورک اسپیس میں جمع کرنے والا ویب انٹرفیس پروٹوٹائپ 'Derinlik': لوکل چیٹ (اسٹریمنگ، Ollama)، تصویر کا تجزیہ، لائیو میڈیا (ویب کیم)، آڈیو پروسیسنگ (TTS اور Whisper ٹرانسکرپشن)، تربیتی تجربات (CSV درآمد، kNN، MLP، k-means، بے ضابطگی کی شناخت، ٹائم سیریز)، ماڈل لائبریری اور نتائج کی تاریخ۔ Python لوکل انجن (v0.6) کے ساتھ چلتا ہے۔",
-    "he": "אב-טיפוס של ממשק web בשם 'Derinlik' המאגד משימות למידה עמוקה שונות במרחב עבודה מקומי אחד: צ'אט מקומי (זורם, Ollama), ניתוח תמונות, מדיה חיה (מצלמת רשת), עיבוד שמע (TTS ותמלול Whisper), ניסויי אימון (ייבוא CSV, kNN, MLP, k-means, זיהוי חריגות, סדרות זמן), ספריית מודלים והיסטוריית תוצאות. פועל עם מנוע מקומי ב-Python (v0.6)."
    }
   },
   {

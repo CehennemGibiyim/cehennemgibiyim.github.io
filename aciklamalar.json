@@ -494,7 +494,21 @@
    }
   },
   "NasaFTPOS": {
-   "at": "2026-12-24T10:59:28.800Z"
+   "k": "eda976af6a58",
+   "at": "2026-12-25T01:50:13.456Z",
+   "d": {
+    "tr": "NasaFTPOS, tarayıcıda NASA HEASARC FTP arşivini gezmeye, FITS dosyalarını incelemeye ve düzenlemeye ve seçili NASA araçlarını yerel olarak çalıştırmaya yönelik TypeScript tabanlı bir statik masaüstü benzeri web uygulamasıdır.",
+    "en": "NasaFTPOS is a TypeScript-based static desktop-style web application for browsing the NASA HEASARC FTP archive, inspecting and editing FITS files, and running selected NASA tools locally.",
+    "ru": "NasaFTPOS — это статическое веб-приложение в стиле настольного интерфейса на TypeScript для просмотра FTP-архива NASA HEASARC, анализа и редактирования FITS-файлов и локального запуска выбранных инструментов NASA.",
+    "az": "NasaFTPOS, NASA HEASARC FTP arxivinə baxmaq, FITS fayllarını yoxlamaq və redaktə etmək və seçilmiş NASA alətlərini lokal olaraq işə salmaq üçün TypeScript əsaslı, statik masaüstü tipli veb tətbiqdir.",
+    "kk": "NasaFTPOS — NASA HEASARC FTP мұрағатын көруге, FITS файлдарын тексеруге және өңдеуге және таңдалған NASA құралдарын жергілікті іске қосуға арналған TypeScript негізіндегі статикалық, үстел бағдарламасы стиліндегі веб-қосымша.",
+    "uz": "NasaFTPOS — NASA HEASARC FTP arxivini ko‘rish, FITS fayllarini tekshirish va tahrirlash hamda tanlangan NASA vositalarini lokal ishga tushirish uchun mo‘ljallangan TypeScript asosidagi statik desktop uslubidagi veb-ilova.",
+    "ku": "NasaFTPOS sepana webê ya statîk û mîna sermaseyê ye ku bi TypeScript hatiye nivîsandin û ji bo gerandina arşîva FTP ya NASA HEASARC, vekolîn û sererastkirina pelên FITS û xebitandina amûrên hilbijartî yên NASA bi cîhî hatiye çêkirin.",
+    "ar": "تطبيق NasaFTPOS تطبيق ويب ثابت بواجهة تشبه سطح المكتب مبني بـTypeScript لتصفح أرشيف NASA HEASARC عبر FTP وفحص ملفات FITS وتحريرها وتشغيل أدوات NASA المحددة محليًا.",
+    "fa": "NasaFTPOS یک وب‌اپلیکیشن ایستا و شبیه میزکار مبتنی بر TypeScript است که برای مرور بایگانی FTP ناسا HEASARC، بررسی و ویرایش فایل‌های FITS و اجرای ابزارهای منتخب ناسا به‌صورت محلی طراحی شده است.",
+    "ur": "NasaFTPOS ایک TypeScript پر مبنی سٹاتیک، ڈیسک ٹاپ طرز کا ویب ایپلیکیشن ہے جو NASA HEASARC FTP آرکائیو دیکھنے، FITS فائلوں کا معائنہ اور ترمیم اور منتخب NASA ٹولز کو مقامی طور پر چلانے کے لیے ہے۔",
+    "he": "האפליקציה NasaFTPOS היא אפליקציית רשת סטטית בסגנון שולחן עבודה המבוססת על TypeScript לצפייה בארכיון NASA HEASARC דרך FTP, בדיקה ועריכה של קובצי FITS והפעלת כלי NASA נבחרים באופן מקומי."
+   }
   }
  }
 }
