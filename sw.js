@@ -1,5 +1,5 @@
 // Önce ağdan dener (her zaman güncel), çevrimdışıysa son kaydedilen kopyayı gösterir.
-const CACHE = 'portfolio-v4';
+const CACHE = 'portfolio-v5';
 const keyFor = (req) => {
   const url = new URL(req.url);
   return url.origin === location.origin ? url.pathname : req;
@@ -8,7 +8,8 @@ const offlineResponse = () => new Response('Offline', { status: 503, headers: { 
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll([
-    './', 'index.html', 'manifest.webmanifest', 'data.json', 'stats.json', 'icon-192.png', 'icon-512.png'
+    './', 'index.html', 'manifest.webmanifest', 'data.json', 'stats.json', 'icon-192.png', 'icon-512.png',
+    'assets/icon-64.png', 'assets/portrait.jpg', 'assets/apple-touch-icon.jpg'
   ])).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', (e) => {

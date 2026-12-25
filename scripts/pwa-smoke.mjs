@@ -14,7 +14,7 @@ try {
     headless: true,
     ...(process.env.CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.CHROMIUM_EXECUTABLE_PATH } : {})
   });
-  const context = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'allow' });
+  const context = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'allow', acceptDownloads: true });
   const page = await context.newPage();
   await page.route('**/*', (route) => mockPlaywrightGithub(route, fixture, site.origin));
   const errors = [];
@@ -42,10 +42,10 @@ try {
   const installability = await cdp.send('Page.getInstallabilityErrors');
   assert.deepEqual(installability.installabilityErrors, [], `ana ekrana ekleme hataları: ${JSON.stringify(installability.installabilityErrors)}`);
   const cacheKeys = await page.evaluate(async () => {
-    const cache = await caches.open('portfolio-v4');
+    const cache = await caches.open('portfolio-v5');
     return (await cache.keys()).map((request) => new URL(request.url).pathname);
   });
-  for (const path of ['/', '/index.html', '/data.json', '/stats.json', '/manifest.webmanifest']) {
+  for (const path of ['/', '/index.html', '/data.json', '/stats.json', '/manifest.webmanifest', '/assets/icon-64.png', '/assets/portrait.jpg', '/assets/apple-touch-icon.jpg']) {
     assert(cacheKeys.includes(path), `offline cache eksik: ${path}`);
   }
 
@@ -55,6 +55,13 @@ try {
   assert.equal(await page.locator('html').getAttribute('lang'), 'tr');
   assert.equal(await page.locator('#works .work').count(), data.repos.length);
   assert.deepEqual(errors, [], `PWA sayfa hataları: ${errors.join(' | ')}`);
+  const offlineDownloadPromise = page.waitForEvent('download');
+  await page.click('#vcardBtn');
+  const offlineDownload = await offlineDownloadPromise;
+  const offlineVcard = await readFile(await offlineDownload.path(), 'utf8');
+  const expectedPhoto = (await readFile('assets/apple-touch-icon.jpg')).toString('base64');
+  assert(offlineVcard.replace(/\r\n /g, '').includes(`PHOTO;ENCODING=b;TYPE=JPEG:${expectedPhoto}`), 'offline vCard fotoğrafı precache asset’ten korunmalı');
+  console.log('OK offline fotoğraflı vCard indirme');
   await context.setOffline(false);
   await context.close();
   console.log(`OK PWA manifest, installability, service worker, cache ve offline reload (${data.repos.length} proje)`);

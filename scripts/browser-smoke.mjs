@@ -429,6 +429,24 @@ try {
   await cacheContext.close();
   console.log('OK TTL ve ağ hatasında eski tam-not cache fallback');
 
+  // Harici apple-touch-icon asset'i vCard fotoğrafını korumalı.
+  const vcardContext = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block', acceptDownloads: true });
+  const vcardPage = await preparePage(vcardContext);
+  const vcardErrors = [];
+  vcardPage.on('pageerror', (error) => vcardErrors.push(error.message));
+  await vcardPage.goto(base, { waitUntil: 'domcontentloaded' });
+  await waitForProjects(vcardPage);
+  const vcardDownloadPromise = vcardPage.waitForEvent('download');
+  await vcardPage.click('#vcardBtn');
+  const vcardDownload = await vcardDownloadPromise;
+  assert.equal(vcardDownload.suggestedFilename(), 'Mustafa-UYGUR.vcf');
+  const vcard = await readFile(await vcardDownload.path(), 'utf8');
+  const expectedPhoto = (await readFile('assets/apple-touch-icon.jpg')).toString('base64');
+  assert(vcard.replace(/\r\n /g, '').includes(`PHOTO;ENCODING=b;TYPE=JPEG:${expectedPhoto}`), 'vCard fotoğrafı harici asset’ten korunmalı');
+  assert.deepEqual(vcardErrors, [], `vCard JavaScript hataları: ${vcardErrors.join(' | ')}`);
+  await vcardContext.close();
+  console.log('OK harici asset ile fotoğraflı vCard indirme');
+
   // Canlı veri için ayrı küçük smoke: GitHub API erişilemezken gerçek data.json fallback'i render edilmeli.
   const liveContext = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });
   const livePage = await liveContext.newPage();
