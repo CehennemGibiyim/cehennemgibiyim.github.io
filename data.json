@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T09:33:06.771Z",
+ "generated": "2026-12-25T16:51:05.326Z",
  "user": "CehennemGibiyim",
  "hide": [
   "test",
@@ -23,7 +23,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-06T04:26:08Z",
-   "pushed_at": "2026-12-25T09:31:05Z",
+   "pushed_at": "2026-12-25T16:49:38Z",
    "homepage": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
    "site": "https://cehennemgibiyim.github.io/HisseBildirimSistemi/",
    "icon": "https://cdn.jsdelivr.net/gh/CehennemGibiyim/HisseBildirimSistemi@main/app/icon.svg",
@@ -92,7 +92,7 @@
    ],
    "stars": 5,
    "created_at": "2026-03-21T00:10:55Z",
-   "pushed_at": "2026-12-25T09:25:21Z",
+   "pushed_at": "2026-12-25T16:46:43Z",
    "homepage": "https://cehennemgibiyim.github.io/AoT-PNASF/",
    "site": "https://cehennemgibiyim.github.io/AoT-PNASF/",
    "icon": "https://raw.githubusercontent.com/CehennemGibiyim/AoT-PNASF/main/desktop/electron/build/icon.png",
@@ -193,7 +193,7 @@
     43,
     49,
     83,
-    86
+    90
    ],
    "i18n": {
     "tr": "Albion Online oyunu için Türkçe araç seti ve yapay zekâ akışı: gerçek zamanlı pazar fiyatları (AODP; EU/US/Asia, 11 lokasyon), fiyat geçmişi grafikleri, flip ve arbitraj, üretim/rafine/çiftlik kâr hesaplayıcıları, build kütüphanesi ve yapıcı, oyuncu ve lonca profilleri, kill feed, savaş arşivi, PvP akışı, zon haritaları, 9 dil desteği, 8 tema ve Gemini yapay zekâ rehberi. GitHub Pages ve masaüstü (Electron/Tauri) sürümleri vardır.",
@@ -207,6 +207,94 @@
     "fa": "مجموعه ابزار ترکی و فید هوش مصنوعی برای بازی Albion Online: قیمت‌های لحظه‌ای بازار (AODP؛ EU/US/Asia، ۱۱ مکان)، نمودارهای تاریخچه قیمت، فلیپ و آربیتراژ، ماشین‌حساب‌های سود ساخت/پالایش/کشاورزی، کتابخانه و سازنده بیلد، پروفایل بازیکنان و گیلدها، فید کشته‌ها، بایگانی نبردها، فید PvP، نقشه‌های زون، پشتیبانی از ۹ زبان، ۸ تم و راهنمای هوش مصنوعی Gemini. نسخه‌های GitHub Pages و دسکتاپ (Electron/Tauri) دارد.",
     "ur": "Albion Online گیم کے لیے ترک ٹول سیٹ اور AI فیڈ: ریئل ٹائم مارکیٹ قیمتیں (AODP؛ EU/US/Asia، 11 مقامات)، قیمت کی تاریخ کے چارٹس، فلپ اور آربیٹریج، کرافٹنگ/ریفائننگ/فارمنگ منافع کیلکولیٹرز، بلڈ لائبریری اور میکر، کھلاڑی اور گلڈ پروفائلز، کل فیڈ، جنگی آرکائیو، PvP فیڈ، زون میپس، 9 زبانوں کی سپورٹ، 8 تھیمز اور Gemini AI گائیڈ۔ GitHub Pages اور ڈیسک ٹاپ (Electron/Tauri) ورژنز موجود ہیں۔",
     "he": "ערכת כלים טורקית ופיד בינה מלאכותית למשחק Albion Online: מחירי שוק בזמן אמת (AODP; EU/US/Asia, 11 מיקומים), גרפי היסטוריית מחירים, פליפ וארביטראז', מחשבוני רווח ליצירה/זיקוק/חקלאות, ספריית בילדים ובונה, פרופילי שחקנים וגילדות, פיד הריגות, ארכיון קרבות, פיד PvP, מפות אזורים, תמיכה ב-9 שפות, 8 ערכות נושא ומדריך בינה מלאכותית Gemini. קיימות גרסאות GitHub Pages ושולחן עבודה (Electron/Tauri)."
+   }
+  },
+  {
+   "name": "BabelOS",
+   "url": "https://github.com/CehennemGibiyim/BabelOS",
+   "description": "BabelOS Yapay Zeka Destekli İşletim Sistemi ",
+   "readme": "Sürümleme: sürümler vX.Y.Z git etiketiyle yayınlanır. Etiket push edilince release.yml ISO + .deb + .exe derler, SHA256SUMS üretir ve tek bir GitHub Release'e yükler.",
+   "language": "TypeScript",
+   "langs": {
+    "TypeScript": 1861665,
+    "CSS": 61359,
+    "JavaScript": 42098,
+    "HTML": 2341
+   },
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-12T23:53:30Z",
+   "pushed_at": "2026-12-25T16:30:37Z",
+   "homepage": "CehennemGibiyim.github.io/BabelOS",
+   "site": "https://CehennemGibiyim.github.io/BabelOS",
+   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/build/icon.png",
+   "release": {
+    "tag": "v0.12.0",
+    "name": "BabelOS v0.12.0",
+    "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0",
+    "pre": false,
+    "date": "2026-12-22T14:45:13Z",
+    "notes": "What's Changed\n feat: gerçek BabelOS ikonu her yüzeyde — favicon, PWA (telefon kısayolu), OG, Windows/Linux by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/59\n feat(iso): install-smoke — babel-install UEFI uçtan uca + EFI boot entry fix + bootmodes UEFI by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/60\n perf(iso): ollama-cuda'yı çıkar (ölü ağırlık)…",
+    "downloadsTotal": 1,
+    "assets": [
+     {
+      "name": "babelos-desktop_0.12.0_amd64.deb",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.12.0/babelos-desktop_0.12.0_amd64.deb",
+      "size": 107898124,
+      "downloads": 0,
+      "os": "linux",
+      "sha256": "3b75eb8a2791e7acc1ebda7e6a968978530b3bde2b064da5a1d721b3f8a2f36d"
+     },
+     {
+      "name": "BabelOS.Setup.0.12.0.exe",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.12.0/BabelOS.Setup.0.12.0.exe",
+      "size": 127634646,
+      "downloads": 1,
+      "os": "windows",
+      "sha256": "eecd4800844a9260ea4a895ed09f0034af49e88cda3c055ca0db5fb3557a4b83"
+     }
+    ],
+    "history": [
+     {
+      "tag": "v0.12.0",
+      "date": "2026-12-22T14:45:13Z",
+      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0",
+      "pre": false,
+      "notes": "What's Changed\n feat: gerçek BabelOS ikonu her yüzeyde — favicon, PWA (telefon kısayolu), OG, Windows/Linux by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/59\n feat(iso): install-smoke — babel-install UEFI uçtan uca + EFI boot entry fix + bootmodes UEFI by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/60\n perf(iso): ollama-cuda'yı çıkar (ölü ağırlık)…"
+     }
+    ]
+   },
+   "files": [],
+   "shots": [
+    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/src/assets/apps/babel.webp",
+    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/docs/babelos-desktop.webp"
+   ],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    264,
+    93
+   ],
+   "i18n": {
+    "tr": "Tarayıcıda çalışan, çok dilli (70+) ve açık kaynaklı yapay zekâ masaüstü ortamı: pencere yöneticisi, süreç tablosu, kalıcı sanal disk (babel-vfs), sandbox, 40'tan fazla komutlu terminal, tek cümleyle uygulama üreten Uygulama Fabrikası, .bapp uygulama paketleri, .bext tarayıcı eklentileri, imzalı eklenti mağazası (.bcatalog), ağ servisleri ve güvenlik duvarı (nftables), mağaza proxy'si, akışlı sohbetli Babel Zeka (Ollama, Puter, Groq, Nucleus) ve test merkezi. Web demosu, ISO, Windows .exe ve Linux .deb paketleri ile Wayland (Hyprland) kiosk kabuğu içerir.",
+    "en": "A multilingual (70+) open-source AI desktop environment that runs in the browser: window manager, process table, persistent virtual disk (babel-vfs), sandbox, terminal with 40+ commands, App Factory that builds an app from a single sentence, .bapp app packages, .bext browser extensions, signed extension store (.bcatalog), network services and firewall (nftables), store proxy, streaming-chat Babel Intelligence (Ollama, Puter, Groq, Nucleus) and a test centre. Includes a web demo, ISO, Windows .exe and Linux .deb packages and a Wayland (Hyprland) kiosk shell.",
+    "ru": "Многоязычная (70+) открытая среда ИИ-рабочего стола, работающая в браузере: менеджер окон, таблица процессов, постоянный виртуальный диск (babel-vfs), песочница, терминал с 40+ командами, фабрика приложений, создающая приложение из одного предложения, пакеты приложений .bapp, расширения браузера .bext, подписанный магазин расширений (.bcatalog), сетевые службы и межсетевой экран (nftables), прокси магазина, потоковый чат Babel Intelligence (Ollama, Puter, Groq, Nucleus) и центр тестирования. Включает веб-демо, ISO, пакеты Windows .exe и Linux .deb, а также киоск-оболочку Wayland (Hyprland).",
+    "az": "Brauzerdə işləyən, çoxdilli (70+) və açıq mənbəli süni intellekt masaüstü mühiti: pəncərə meneceri, proses cədvəli, qalıcı virtual disk (babel-vfs), sandbox, 40-dan çox əmrli terminal, tək cümlə ilə tətbiq yaradan Tətbiq Fabriki, .bapp tətbiq paketləri, .bext brauzer əlavələri, imzalı əlavə mağazası (.bcatalog), şəbəkə xidmətləri və firewall (nftables), mağaza proxy-si, axınlı çatlı Babel Zeka (Ollama, Puter, Groq, Nucleus) və test mərkəzi. Veb demo, ISO, Windows .exe və Linux .deb paketləri və Wayland (Hyprland) kiosk qabığı daxildir.",
+    "kk": "Браузерде жұмыс істейтін, көптілді (70+) және ашық бастапқы кодты жасанды интеллект жұмыс үстелі ортасы: терезе менеджері, процесс кестесі, тұрақты виртуалды диск (babel-vfs), құмсалғыш (sandbox), 40-тан астам бұйрықты терминал, бір сөйлеммен қосымша жасайтын Қосымша Фабрикасы, .bapp қосымша пакеттері, .bext браузер кеңейтімдері, қол қойылған кеңейтім дүкені (.bcatalog), желі қызметтері және брандмауэр (nftables), дүкен проксиі, ағынды чаты бар Babel Intelligence (Ollama, Puter, Groq, Nucleus) және тест орталығы. Веб-демо, ISO, Windows .exe және Linux .deb пакеттері және Wayland (Hyprland) киоск қабығы қамтылған.",
+    "uz": "Brauzerda ishlaydigan, ko'p tilli (70+) va ochiq kodli sun'iy intellekt ish stoli muhiti: oyna menejeri, jarayon jadvali, doimiy virtual disk (babel-vfs), sandbox, 40 dan ortiq buyruqli terminal, bitta jumla bilan ilova yaratadigan Ilova Fabrikasi, .bapp ilova paketlari, .bext brauzer kengaytmalari, imzolangan kengaytma do'koni (.bcatalog), tarmoq xizmatlari va xavfsizlik devori (nftables), do'kon proksisi, oqimli chatli Babel Intelligence (Ollama, Puter, Groq, Nucleus) va test markazi. Veb demo, ISO, Windows .exe va Linux .deb paketlari hamda Wayland (Hyprland) kiosk qobig'i o'z ichiga oladi.",
+    "ku": "Jîngeheke masaüstü ya AI ya pirzimanî (70+) û çavkaniya vekirî ku di gerokê de dixebite: rêveberê pencereyê, tabloya pêvajoyê, dîska virtual a mayinde (babel-vfs), sandbox, termînala bi zêdetirî 40 fermana, Fabrîkaya Sepanê ku bi hevokekê sepanekê çêdike, pakêtên sepanê .bapp, pêvekerên gerokê .bext, dikana pêvekeran a îmzekirî (.bcatalog), xizmetên torê û dîwarê ewlehiyê (nftables), proxy ya dikanê, Babel Intelligence ya bi sohbeta herikbar (Ollama, Puter, Groq, Nucleus) û navenda testê. Demo ya web, ISO, pakêtên Windows .exe û Linux .deb û qalikê kiosk a Wayland (Hyprland) dihewîne.",
+    "ar": "بيئة سطح مكتب ذكاء اصطناعي متعددة اللغات (70+) ومفتوحة المصدر تعمل في المتصفح: مدير نوافذ، جدول عمليات، قرص افتراضي دائم (babel-vfs)، صندوق رمل، طرفية بأكثر من 40 أمرًا، مصنع تطبيقات يبني تطبيقًا من جملة واحدة، حزم تطبيقات .bapp، إضافات متصفح .bext، متجر إضافات موقّع (.bcatalog)، خدمات شبكة وجدار ناري (nftables)، بروكسي متجر، Babel Intelligence بدردشة متدفقة (Ollama وPuter وGroq وNucleus) ومركز اختبار. يشمل عرضًا تجريبيًا للويب وISO وحزم Windows .exe وLinux .deb وقشرة كشك Wayland (Hyprland).",
+    "fa": "محیط دسکتاپ هوش مصنوعی چندزبانه (۷۰+) و متن‌باز که در مرورگر اجرا می‌شود: مدیر پنجره، جدول فرایندها، دیسک مجازی دائمی (babel-vfs)، سندباکس، ترمینال با بیش از ۴۰ دستور، کارخانه برنامه که از یک جمله برنامه می‌سازد، بسته‌های برنامه .bapp، افزونه‌های مرورگر .bext، فروشگاه افزونه امضاشده (.bcatalog)، خدمات شبکه و دیوار آتش (nftables)، پروکسی فروشگاه، Babel Intelligence با چت جریانی (Ollama، Puter، Groq، Nucleus) و مرکز آزمایش. شامل دمو وب، ISO، بسته‌های Windows .exe و Linux .deb و پوسته کیوسک Wayland (Hyprland) است.",
+    "ur": "براؤزر میں چلنے والا، کثیر لسانی (70+) اور اوپن سورس AI ڈیسک ٹاپ ماحول: ونڈو مینیجر، پروسیس ٹیبل، مستقل ورچوئل ڈسک (babel-vfs)، سینڈ باکس، 40 سے زیادہ کمانڈز والا ٹرمینل، ایک جملے سے ایپ بنانے والی ایپ فیکٹری، .bapp ایپ پیکیجز، .bext براؤزر ایکسٹینشنز، دستخط شدہ ایکسٹینشن اسٹور (.bcatalog)، نیٹ ورک سروسز اور فائر وال (nftables)، اسٹور پروکسی، اسٹریمنگ چیٹ کے ساتھ Babel Intelligence (Ollama، Puter، Groq، Nucleus) اور ٹیسٹ سینٹر۔ ویب ڈیمو، ISO، Windows .exe اور Linux .deb پیکیجز اور Wayland (Hyprland) کیوسک شیل شامل ہے۔",
+    "he": "סביבת שולחן עבודה של בינה מלאכותית רב-לשונית (70+) בקוד פתוח, הפועלת בדפדפן: מנהל חלונות, טבלת תהליכים, דיסק וירטואלי קבוע (babel-vfs), ארגז חול, טרמינל עם למעלה מ-40 פקודות, מפעל אפליקציות הבונה אפליקציה ממשפט אחד, חבילות אפליקציות .bapp, תוספי דפדפן .bext, חנות תוספים חתומה (.bcatalog), שירותי רשת וחומת אש (nftables), פרוקסי חנות, Babel Intelligence עם צ'אט זורם (Ollama, Puter, Groq, Nucleus) ומרכז בדיקות. כולל הדגמת web, ISO, חבילות Windows .exe ו-Linux .deb ומעטפת קיוסק Wayland (Hyprland)."
    }
   },
   {
@@ -227,7 +315,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-18T18:48:43Z",
-   "pushed_at": "2026-12-25T08:50:42Z",
+   "pushed_at": "2026-12-25T16:10:44Z",
    "homepage": "",
    "site": "https://cehennemgibiyim.github.io/ArenaSag/",
    "icon": "",
@@ -317,6 +405,68 @@
    }
   },
   {
+   "name": "TreasureBox",
+   "url": "https://github.com/CehennemGibiyim/TreasureBox",
+   "description": "TreasureBox",
+   "readme": "Canlı yayınlardaki sandıkları listeleyen web paneli. Listedeki QR düğmesine basıp kodu telefonunla okutarak yayına geçebilirsin.",
+   "language": "JavaScript",
+   "langs": {
+    "JavaScript": 45661,
+    "HTML": 44691,
+    "Batchfile": 4753,
+    "Shell": 3323,
+    "Python": 1480
+   },
+   "topics": [
+    "tiktok",
+    "tiktok-api",
+    "tiktok-automation-script",
+    "tiktok-bot-2026",
+    "tiktok-bot-reporters",
+    "tiktok-downloader-app",
+    "tiktok-downloads",
+    "tiktok-editor",
+    "tiktok-live-games",
+    "tiktok-scraping"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-23T18:35:42Z",
+   "pushed_at": "2026-12-25T15:41:21Z",
+   "homepage": "https://cehennemgibiyim.github.io/TreasureBox/",
+   "site": "https://cehennemgibiyim.github.io/TreasureBox/",
+   "icon": "",
+   "release": null,
+   "files": [],
+   "shots": [],
+   "activity": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    30
+   ],
+   "i18n": {
+    "tr": "JavaScript ile geliştirilmiş, TikTok canlı yayınlarındaki sandıkları listeleyen ve QR kod üzerinden yayına yönlendiren bir web panelidir.",
+    "en": "A JavaScript web panel that lists treasure boxes in TikTok live streams and provides QR codes to open the streams.",
+    "ru": "Веб-панель на JavaScript, которая показывает сундуки в прямых эфирах TikTok и предоставляет QR-коды для перехода к трансляциям.",
+    "az": "JavaScript ilə hazırlanmış, TikTok canlı yayımlarında sandıqları göstərən və yayına keçmək üçün QR kodları təqdim edən bir web panelidir.",
+    "kk": "JavaScript тілінде жасалған, TikTok тікелей эфірлеріндегі сандықтарды көрсететін және эфирге өтуге арналған QR-кодтарды ұсынатын веб-панель.",
+    "uz": "JavaScript'da ishlab chiqilgan, TikTok jonli efirlaridagi xazinalarni ko'rsatuvchi va efirga o'tish uchun QR kodlarni taqdim etuvchi veb-panel.",
+    "ku": "Panelek webê ye ku bi JavaScript hatiye çêkirin û sandûqên di weşanên zindî yên TikTok de lîsteya dike, ligel QR kodên ji bo veguhestina berbi weşanê.",
+    "ar": "لوحة ويب مبنية بـ JavaScript تعرض الصناديق في البث المباشر على TikTok وتوفر رموز QR للانتقال إلى البث.",
+    "fa": "یک پنل وب مبتنی بر JavaScript است که صندوق‌ها را در پخش‌های زنده TikTok فهرست می‌کند و برای ورود به پخش‌ها کدهای QR ارائه می‌دهد.",
+    "ur": "یہ JavaScript پر مبنی ایک ویب پینل ہے جو TikTok کے لائیو پبلشرز میں تحائف کے بکس دکھاتا ہے اور پبلک لائیو میں منتقل ہونے کے لیے QR کوڈ فراہم کرتا ہے۔",
+    "he": "זוהי פאנל אינטרנט המבוסס על JavaScript, המציג תיבות בשידורים החיים של TikTok ומספק קודי QR למעבר לשידורים."
+   }
+  },
+  {
    "name": "ArenaSol",
    "url": "https://github.com/CehennemGibiyim/ArenaSol",
    "description": "",
@@ -333,7 +483,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-18T19:13:49Z",
-   "pushed_at": "2026-12-25T08:01:31Z",
+   "pushed_at": "2026-12-25T15:39:56Z",
    "homepage": "",
    "site": "https://cehennemgibiyim.github.io/ArenaSol/",
    "icon": "data:image/svg+xml,<svg xmlns=",
@@ -415,7 +565,7 @@
     14,
     15,
     22,
-    23
+    24
    ],
    "i18n": {
     "tr": "TikTok LIVE ajans radarı 'Arena Live OS': canlı stüdyo, radar, sandık radarı (16 sekme, QR), 123 bölge taraması (anahtar gerekir), yayın açıp bildiren ajan (jeton toplamaz), overlay kütüphanesi, Windows kurulumu ve yardım.",
@@ -429,156 +579,6 @@
     "fa": "رادار آژانس‌های TikTok LIVE «Arena Live OS»: استودیوی زنده، رادار، رادار صندوق (۱۶ زبانه، QR)، اسکن ۱۲۳ منطقه (نیازمند کلید)، عاملی که پخش را باز می‌کند و اطلاع می‌دهد (هرگز سکه جمع نمی‌کند)، کتابخانه overlay، نصب‌کننده Windows و راهنما.",
     "ur": "TikTok LIVE ایجنسی ریڈار 'Arena Live OS': لائیو اسٹوڈیو، ریڈار، صندوق ریڈار (16 ٹیبز، QR)، 123 علاقوں کا اسکین (کلید چاہیے)، اسٹریم کھولنے اور اطلاع دینے والا ایجنٹ (سکے کبھی نہیں جمع کرتا)، overlay لائبریری، Windows انسٹالر اور مدد۔",
     "he": "רדאר סוכנויות TikTok LIVE 'Arena Live OS': אולפן חי, רדאר, רדאר תיבות (16 לשוניות, QR), סריקת 123 אזורים (נדרש מפתח), סוכן שפותח את השידור ומתריע (לעולם לא אוסף מטבעות), ספריית overlay, מתקין Windows ועזרה."
-   }
-  },
-  {
-   "name": "TreasureBox",
-   "url": "https://github.com/CehennemGibiyim/TreasureBox",
-   "description": "TreasureBox",
-   "readme": "Canlı yayınlardaki sandıkları listeleyen web paneli. Listedeki QR düğmesine basıp kodu telefonunla okutarak yayına geçebilirsin.",
-   "language": "JavaScript",
-   "langs": {
-    "JavaScript": 37290,
-    "HTML": 36286,
-    "Shell": 3323,
-    "Batchfile": 2960,
-    "Python": 1480
-   },
-   "topics": [
-    "tiktok",
-    "tiktok-api",
-    "tiktok-automation-script",
-    "tiktok-bot-2026",
-    "tiktok-bot-reporters",
-    "tiktok-downloader-app",
-    "tiktok-downloads",
-    "tiktok-editor",
-    "tiktok-live-games",
-    "tiktok-scraping"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-23T18:35:42Z",
-   "pushed_at": "2026-12-25T07:10:11Z",
-   "homepage": "https://cehennemgibiyim.github.io/TreasureBox/",
-   "site": "https://cehennemgibiyim.github.io/TreasureBox/",
-   "icon": "",
-   "release": null,
-   "files": [],
-   "shots": [],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    19
-   ],
-   "i18n": {
-    "tr": "JavaScript ile geliştirilmiş, TikTok canlı yayınlarındaki sandıkları listeleyen ve QR kod üzerinden yayına yönlendiren bir web panelidir.",
-    "en": "A JavaScript web panel that lists treasure boxes in TikTok live streams and provides QR codes to open the streams.",
-    "ru": "Веб-панель на JavaScript, которая показывает сундуки в прямых эфирах TikTok и предоставляет QR-коды для перехода к трансляциям.",
-    "az": "JavaScript ilə hazırlanmış, TikTok canlı yayımlarında sandıqları göstərən və yayına keçmək üçün QR kodları təqdim edən bir web panelidir.",
-    "kk": "JavaScript тілінде жасалған, TikTok тікелей эфірлеріндегі сандықтарды көрсететін және эфирге өтуге арналған QR-кодтарды ұсынатын веб-панель.",
-    "uz": "JavaScript'da ishlab chiqilgan, TikTok jonli efirlaridagi xazinalarni ko'rsatuvchi va efirga o'tish uchun QR kodlarni taqdim etuvchi veb-panel.",
-    "ku": "Panelek webê ye ku bi JavaScript hatiye çêkirin û sandûqên di weşanên zindî yên TikTok de lîsteya dike, ligel QR kodên ji bo veguhestina berbi weşanê.",
-    "ar": "لوحة ويب مبنية بـ JavaScript تعرض الصناديق في البث المباشر على TikTok وتوفر رموز QR للانتقال إلى البث.",
-    "fa": "یک پنل وب مبتنی بر JavaScript است که صندوق‌ها را در پخش‌های زنده TikTok فهرست می‌کند و برای ورود به پخش‌ها کدهای QR ارائه می‌دهد.",
-    "ur": "یہ JavaScript پر مبنی ایک ویب پینل ہے جو TikTok کے لائیو پبلشرز میں تحائف کے بکس دکھاتا ہے اور پبلک لائیو میں منتقل ہونے کے لیے QR کوڈ فراہم کرتا ہے۔",
-    "he": "זוהי פאנל אינטרנט המבוסס על JavaScript, המציג תיבות בשידורים החיים של TikTok ומספק קודי QR למעבר לשידורים."
-   }
-  },
-  {
-   "name": "BabelOS",
-   "url": "https://github.com/CehennemGibiyim/BabelOS",
-   "description": "BabelOS Yapay Zeka Destekli İşletim Sistemi ",
-   "readme": "Sürümleme: sürümler vX.Y.Z git etiketiyle yayınlanır. Etiket push edilince release.yml ISO + .deb + .exe derler, SHA256SUMS üretir ve tek bir GitHub Release'e yükler.",
-   "language": "TypeScript",
-   "langs": {
-    "TypeScript": 1820287,
-    "CSS": 56775,
-    "JavaScript": 42098,
-    "HTML": 2341
-   },
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-12T23:53:30Z",
-   "pushed_at": "2026-12-25T06:56:04Z",
-   "homepage": "CehennemGibiyim.github.io/BabelOS",
-   "site": "https://CehennemGibiyim.github.io/BabelOS",
-   "icon": "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/build/icon.png",
-   "release": {
-    "tag": "v0.12.0",
-    "name": "BabelOS v0.12.0",
-    "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0",
-    "pre": false,
-    "date": "2026-12-22T14:45:13Z",
-    "notes": "What's Changed\n feat: gerçek BabelOS ikonu her yüzeyde — favicon, PWA (telefon kısayolu), OG, Windows/Linux by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/59\n feat(iso): install-smoke — babel-install UEFI uçtan uca + EFI boot entry fix + bootmodes UEFI by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/60\n perf(iso): ollama-cuda'yı çıkar (ölü ağırlık)…",
-    "downloadsTotal": 1,
-    "assets": [
-     {
-      "name": "babelos-desktop_0.12.0_amd64.deb",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.12.0/babelos-desktop_0.12.0_amd64.deb",
-      "size": 107898124,
-      "downloads": 0,
-      "os": "linux",
-      "sha256": "3b75eb8a2791e7acc1ebda7e6a968978530b3bde2b064da5a1d721b3f8a2f36d"
-     },
-     {
-      "name": "BabelOS.Setup.0.12.0.exe",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/download/v0.12.0/BabelOS.Setup.0.12.0.exe",
-      "size": 127634646,
-      "downloads": 1,
-      "os": "windows",
-      "sha256": "eecd4800844a9260ea4a895ed09f0034af49e88cda3c055ca0db5fb3557a4b83"
-     }
-    ],
-    "history": [
-     {
-      "tag": "v0.12.0",
-      "date": "2026-12-22T14:45:13Z",
-      "url": "https://github.com/CehennemGibiyim/BabelOS/releases/tag/v0.12.0",
-      "pre": false,
-      "notes": "What's Changed\n feat: gerçek BabelOS ikonu her yüzeyde — favicon, PWA (telefon kısayolu), OG, Windows/Linux by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/59\n feat(iso): install-smoke — babel-install UEFI uçtan uca + EFI boot entry fix + bootmodes UEFI by @CehennemGibiyim in https://github.com/CehennemGibiyim/BabelOS/pull/60\n perf(iso): ollama-cuda'yı çıkar (ölü ağırlık)…"
-     }
-    ]
-   },
-   "files": [],
-   "shots": [
-    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/src/assets/apps/babel.webp",
-    "https://raw.githubusercontent.com/CehennemGibiyim/BabelOS/main/docs/babelos-desktop.webp"
-   ],
-   "activity": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    264,
-    81
-   ],
-   "i18n": {
-    "tr": "Tarayıcıda çalışan, çok dilli (70+) ve açık kaynaklı yapay zekâ masaüstü ortamı: pencere yöneticisi, süreç tablosu, kalıcı sanal disk (babel-vfs), sandbox, 40'tan fazla komutlu terminal, tek cümleyle uygulama üreten Uygulama Fabrikası, .bapp uygulama paketleri, .bext tarayıcı eklentileri, imzalı eklenti mağazası (.bcatalog), ağ servisleri ve güvenlik duvarı (nftables), mağaza proxy'si, akışlı sohbetli Babel Zeka (Ollama, Puter, Groq, Nucleus) ve test merkezi. Web demosu, ISO, Windows .exe ve Linux .deb paketleri ile Wayland (Hyprland) kiosk kabuğu içerir.",
-    "en": "A multilingual (70+) open-source AI desktop environment that runs in the browser: window manager, process table, persistent virtual disk (babel-vfs), sandbox, terminal with 40+ commands, App Factory that builds an app from a single sentence, .bapp app packages, .bext browser extensions, signed extension store (.bcatalog), network services and firewall (nftables), store proxy, streaming-chat Babel Intelligence (Ollama, Puter, Groq, Nucleus) and a test centre. Includes a web demo, ISO, Windows .exe and Linux .deb packages and a Wayland (Hyprland) kiosk shell.",
-    "ru": "Многоязычная (70+) открытая среда ИИ-рабочего стола, работающая в браузере: менеджер окон, таблица процессов, постоянный виртуальный диск (babel-vfs), песочница, терминал с 40+ командами, фабрика приложений, создающая приложение из одного предложения, пакеты приложений .bapp, расширения браузера .bext, подписанный магазин расширений (.bcatalog), сетевые службы и межсетевой экран (nftables), прокси магазина, потоковый чат Babel Intelligence (Ollama, Puter, Groq, Nucleus) и центр тестирования. Включает веб-демо, ISO, пакеты Windows .exe и Linux .deb, а также киоск-оболочку Wayland (Hyprland).",
-    "az": "Brauzerdə işləyən, çoxdilli (70+) və açıq mənbəli süni intellekt masaüstü mühiti: pəncərə meneceri, proses cədvəli, qalıcı virtual disk (babel-vfs), sandbox, 40-dan çox əmrli terminal, tək cümlə ilə tətbiq yaradan Tətbiq Fabriki, .bapp tətbiq paketləri, .bext brauzer əlavələri, imzalı əlavə mağazası (.bcatalog), şəbəkə xidmətləri və firewall (nftables), mağaza proxy-si, axınlı çatlı Babel Zeka (Ollama, Puter, Groq, Nucleus) və test mərkəzi. Veb demo, ISO, Windows .exe və Linux .deb paketləri və Wayland (Hyprland) kiosk qabığı daxildir.",
-    "kk": "Браузерде жұмыс істейтін, көптілді (70+) және ашық бастапқы кодты жасанды интеллект жұмыс үстелі ортасы: терезе менеджері, процесс кестесі, тұрақты виртуалды диск (babel-vfs), құмсалғыш (sandbox), 40-тан астам бұйрықты терминал, бір сөйлеммен қосымша жасайтын Қосымша Фабрикасы, .bapp қосымша пакеттері, .bext браузер кеңейтімдері, қол қойылған кеңейтім дүкені (.bcatalog), желі қызметтері және брандмауэр (nftables), дүкен проксиі, ағынды чаты бар Babel Intelligence (Ollama, Puter, Groq, Nucleus) және тест орталығы. Веб-демо, ISO, Windows .exe және Linux .deb пакеттері және Wayland (Hyprland) киоск қабығы қамтылған.",
-    "uz": "Brauzerda ishlaydigan, ko'p tilli (70+) va ochiq kodli sun'iy intellekt ish stoli muhiti: oyna menejeri, jarayon jadvali, doimiy virtual disk (babel-vfs), sandbox, 40 dan ortiq buyruqli terminal, bitta jumla bilan ilova yaratadigan Ilova Fabrikasi, .bapp ilova paketlari, .bext brauzer kengaytmalari, imzolangan kengaytma do'koni (.bcatalog), tarmoq xizmatlari va xavfsizlik devori (nftables), do'kon proksisi, oqimli chatli Babel Intelligence (Ollama, Puter, Groq, Nucleus) va test markazi. Veb demo, ISO, Windows .exe va Linux .deb paketlari hamda Wayland (Hyprland) kiosk qobig'i o'z ichiga oladi.",
-    "ku": "Jîngeheke masaüstü ya AI ya pirzimanî (70+) û çavkaniya vekirî ku di gerokê de dixebite: rêveberê pencereyê, tabloya pêvajoyê, dîska virtual a mayinde (babel-vfs), sandbox, termînala bi zêdetirî 40 fermana, Fabrîkaya Sepanê ku bi hevokekê sepanekê çêdike, pakêtên sepanê .bapp, pêvekerên gerokê .bext, dikana pêvekeran a îmzekirî (.bcatalog), xizmetên torê û dîwarê ewlehiyê (nftables), proxy ya dikanê, Babel Intelligence ya bi sohbeta herikbar (Ollama, Puter, Groq, Nucleus) û navenda testê. Demo ya web, ISO, pakêtên Windows .exe û Linux .deb û qalikê kiosk a Wayland (Hyprland) dihewîne.",
-    "ar": "بيئة سطح مكتب ذكاء اصطناعي متعددة اللغات (70+) ومفتوحة المصدر تعمل في المتصفح: مدير نوافذ، جدول عمليات، قرص افتراضي دائم (babel-vfs)، صندوق رمل، طرفية بأكثر من 40 أمرًا، مصنع تطبيقات يبني تطبيقًا من جملة واحدة، حزم تطبيقات .bapp، إضافات متصفح .bext، متجر إضافات موقّع (.bcatalog)، خدمات شبكة وجدار ناري (nftables)، بروكسي متجر، Babel Intelligence بدردشة متدفقة (Ollama وPuter وGroq وNucleus) ومركز اختبار. يشمل عرضًا تجريبيًا للويب وISO وحزم Windows .exe وLinux .deb وقشرة كشك Wayland (Hyprland).",
-    "fa": "محیط دسکتاپ هوش مصنوعی چندزبانه (۷۰+) و متن‌باز که در مرورگر اجرا می‌شود: مدیر پنجره، جدول فرایندها، دیسک مجازی دائمی (babel-vfs)، سندباکس، ترمینال با بیش از ۴۰ دستور، کارخانه برنامه که از یک جمله برنامه می‌سازد، بسته‌های برنامه .bapp، افزونه‌های مرورگر .bext، فروشگاه افزونه امضاشده (.bcatalog)، خدمات شبکه و دیوار آتش (nftables)، پروکسی فروشگاه، Babel Intelligence با چت جریانی (Ollama، Puter، Groq، Nucleus) و مرکز آزمایش. شامل دمو وب، ISO، بسته‌های Windows .exe و Linux .deb و پوسته کیوسک Wayland (Hyprland) است.",
-    "ur": "براؤزر میں چلنے والا، کثیر لسانی (70+) اور اوپن سورس AI ڈیسک ٹاپ ماحول: ونڈو مینیجر، پروسیس ٹیبل، مستقل ورچوئل ڈسک (babel-vfs)، سینڈ باکس، 40 سے زیادہ کمانڈز والا ٹرمینل، ایک جملے سے ایپ بنانے والی ایپ فیکٹری، .bapp ایپ پیکیجز، .bext براؤزر ایکسٹینشنز، دستخط شدہ ایکسٹینشن اسٹور (.bcatalog)، نیٹ ورک سروسز اور فائر وال (nftables)، اسٹور پروکسی، اسٹریمنگ چیٹ کے ساتھ Babel Intelligence (Ollama، Puter، Groq، Nucleus) اور ٹیسٹ سینٹر۔ ویب ڈیمو، ISO، Windows .exe اور Linux .deb پیکیجز اور Wayland (Hyprland) کیوسک شیل شامل ہے۔",
-    "he": "סביבת שולחן עבודה של בינה מלאכותית רב-לשונית (70+) בקוד פתוח, הפועלת בדפדפן: מנהל חלונות, טבלת תהליכים, דיסק וירטואלי קבוע (babel-vfs), ארגז חול, טרמינל עם למעלה מ-40 פקודות, מפעל אפליקציות הבונה אפליקציה ממשפט אחד, חבילות אפליקציות .bapp, תוספי דפדפן .bext, חנות תוספים חתומה (.bcatalog), שירותי רשת וחומת אש (nftables), פרוקסי חנות, Babel Intelligence עם צ'אט זורם (Ollama, Puter, Groq, Nucleus) ומרכז בדיקות. כולל הדגמת web, ISO, חבילות Windows .exe ו-Linux .deb ומעטפת קיוסק Wayland (Hyprland)."
    }
   },
   {
@@ -596,7 +596,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-16T23:05:38Z",
-   "pushed_at": "2026-12-25T03:51:38Z",
+   "pushed_at": "2026-12-25T15:16:33Z",
    "homepage": "",
    "site": "https://cehennemgibiyim.github.io/TikTokV1/",
    "icon": "",
@@ -615,7 +615,7 @@
     423,
     243,
     502,
-    364
+    367
    ],
    "i18n": {
     "tr": "Daha sade sandık radarı: tarayıcı, statik panel, Windows yerel sunucusu, jeton/kişi oranı ve 4 saatte bir Actions taraması.",
@@ -647,7 +647,7 @@
    "topics": [],
    "stars": 1,
    "created_at": "2026-02-14T20:53:52Z",
-   "pushed_at": "2026-12-25T03:36:36Z",
+   "pushed_at": "2026-12-25T15:02:46Z",
    "homepage": "https://cehennemgibiyim.github.io/TikTok",
    "site": "https://cehennemgibiyim.github.io/TikTok",
    "icon": "",
@@ -700,7 +700,7 @@
     590,
     599,
     730,
-    884
+    932
    ],
    "i18n": {
     "tr": "TikTok LIVE yayıncıları için sandık ve gelir takip paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ ve /live/ alt sayfaları): radar, gelir hesaplayıcı (jeton → kesinti → net TL), hesaplar, ajanslar, sandık/zarf/portal takibi (geri sayım, QR, toplu ekleme, yedekleme), Actions tarayıcı (tiktok-live-connector), ntfy bildirimleri, yerel Docker yığını, telefon girişi ve Electron uygulaması.",
