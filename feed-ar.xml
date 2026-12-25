@@ -4,19 +4,26 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-ar.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-25T02:42:40.000Z</updated>
+  <updated>2026-12-25T02:50:39.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T02:42:40Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T02:50:39Z</id>
     <title>HisseBildirimSistemi حُدّث</title>
-    <updated>2026-12-25T02:42:40.000Z</updated>
+    <updated>2026-12-25T02:50:39.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>لوحة ويب ثابتة تركية داكنة السمة على طراز 'محطة التداول' تمسح جميع البورصات الأمريكية (NASDAQ وNYSE وAMEX وOTC وCBOE)، وتدرج الأسهم التي تتجاوز عتبة حركة 10–50% كإشارات، وتمرر عناوين الأخبار عبر تحليل المشاعر. بنية بلا خادم: يمسح GitHub Actions كل دقيقتين ويكتب market.json في فرع data الذي تقرأه اللوحة.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T02:41:20Z</id>
+    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-25T02:47:52Z</id>
+    <title>BabelOS حُدّث</title>
+    <updated>2026-12-25T02:47:52.000Z</updated>
+    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
+    <summary>بيئة سطح مكتب ذكاء اصطناعي متعددة اللغات (70+) ومفتوحة المصدر تعمل في المتصفح: مدير نوافذ، جدول عمليات، قرص افتراضي دائم (babel-vfs)، صندوق رمل، طرفية بأكثر من 40 أمرًا، مصنع تطبيقات يبني تطبيقًا من جملة واحدة، حزم تطبيقات .bapp، إضافات متصفح .bext، متجر إضافات موقّع (.bcatalog)، خدمات شبكة وجدار ناري (nftables)، بروكسي متجر، Babel Intelligence بدردشة متدفقة (Ollama وPuter وGroq وNucleus) ومركز اختبار. يشمل عرضًا تجريبيًا للويب وISO وحزم Windows .exe وLinux .deb وقشرة كشك Wayland (Hyprland).</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T02:46:22Z</id>
     <title>TikTok حُدّث</title>
-    <updated>2026-12-25T02:41:20.000Z</updated>
+    <updated>2026-12-25T02:46:22.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTok"/>
     <summary>لوحة تتبع الصناديق والإيرادات 'Sandık Radarı PRO' لناشري TikTok LIVE (GitHub Pages؛ صفحتا /firsat/ و/live/ الفرعيتان): رادار، حاسبة إيرادات (عملات → خصومات → صافي ليرة)، حسابات، وكالات، تتبع الصناديق/الأظرف/البوابات (عد تنازلي، QR، إضافة جماعية، نسخ احتياطي)، ماسح Actions (tiktok-live-connector)، إشعارات ntfy، حزمة Docker محلية، إدخال من الهاتف وتطبيق Electron.</summary>
   </entry>
@@ -26,13 +33,6 @@
     <updated>2026-12-25T02:26:57.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
     <summary>مجموعة أدوات تركية وخلاصة ذكاء اصطناعي للعبة Albion Online: أسعار سوق فورية (AODP؛ EU/US/Asia، 11 موقعًا)، رسوم تاريخ الأسعار، المضاربة والمراجحة، حاسبات ربح التصنيع/التكرير/المزرعة، مكتبة البناء وصانعه، ملفات اللاعبين والنقابات، خلاصة القتلى، أرشيف المعارك، خلاصة PvP، خرائط المناطق، دعم 9 لغات، 8 سمات ودليل ذكاء اصطناعي Gemini. توجد إصدارات GitHub Pages وسطح المكتب (Electron/Tauri).</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-25T02:06:28Z</id>
-    <title>BabelOS حُدّث</title>
-    <updated>2026-12-25T02:06:28.000Z</updated>
-    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
-    <summary>بيئة سطح مكتب ذكاء اصطناعي متعددة اللغات (70+) ومفتوحة المصدر تعمل في المتصفح: مدير نوافذ، جدول عمليات، قرص افتراضي دائم (babel-vfs)، صندوق رمل، طرفية بأكثر من 40 أمرًا، مصنع تطبيقات يبني تطبيقًا من جملة واحدة، حزم تطبيقات .bapp، إضافات متصفح .bext، متجر إضافات موقّع (.bcatalog)، خدمات شبكة وجدار ناري (nftables)، بروكسي متجر، Babel Intelligence بدردشة متدفقة (Ollama وPuter وGroq وNucleus) ومركز اختبار. يشمل عرضًا تجريبيًا للويب وISO وحزم Windows .exe وLinux .deb وقشرة كشك Wayland (Hyprland).</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-25T02:05:59Z</id>

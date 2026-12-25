@@ -4,19 +4,26 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-ru.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-25T02:42:40.000Z</updated>
+  <updated>2026-12-25T02:50:39.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T02:42:40Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T02:50:39Z</id>
     <title>HisseBildirimSistemi обновлён</title>
-    <updated>2026-12-25T02:42:40.000Z</updated>
+    <updated>2026-12-25T02:50:39.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>Турецкая статическая веб-панель в тёмной теме «торгового терминала», сканирующая все биржи США (NASDAQ, NYSE, AMEX, OTC, CBOE), выводящая акции, преодолевшие порог движения 10–50%, как сигналы, и прогоняющая новостные заголовки через анализ настроений. Бессерверная архитектура: GitHub Actions сканирует каждые 2 минуты и записывает market.json в ветку data, которую читает панель.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T02:41:20Z</id>
+    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-25T02:47:52Z</id>
+    <title>BabelOS обновлён</title>
+    <updated>2026-12-25T02:47:52.000Z</updated>
+    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
+    <summary>Многоязычная (70+) открытая среда ИИ-рабочего стола, работающая в браузере: менеджер окон, таблица процессов, постоянный виртуальный диск (babel-vfs), песочница, терминал с 40+ командами, фабрика приложений, создающая приложение из одного предложения, пакеты приложений .bapp, расширения браузера .bext, подписанный магазин расширений (.bcatalog), сетевые службы и межсетевой экран (nftables), прокси магазина, потоковый чат Babel Intelligence (Ollama, Puter, Groq, Nucleus) и центр тестирования. Включает веб-демо, ISO, пакеты Windows .exe и Linux .deb, а также киоск-оболочку Wayland (Hyprland).</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T02:46:22Z</id>
     <title>TikTok обновлён</title>
-    <updated>2026-12-25T02:41:20.000Z</updated>
+    <updated>2026-12-25T02:46:22.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TikTok"/>
     <summary>Панель отслеживания сундуков и дохода «Sandık Radarı PRO» для авторов TikTok LIVE (GitHub Pages; подстраницы /firsat/ и /live/): радар, калькулятор дохода (монеты → удержания → чистые лиры), аккаунты, агентства, отслеживание сундуков/конвертов/порталов (обратный отсчёт, QR, массовое добавление, резервные копии), сканер Actions (tiktok-live-connector), уведомления ntfy, локальный стек Docker, ввод с телефона и приложение Electron.</summary>
   </entry>
@@ -26,13 +33,6 @@
     <updated>2026-12-25T02:26:57.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
     <summary>Турецкий набор инструментов и ИИ-лента для Albion Online: цены рынка в реальном времени (AODP; EU/US/Asia, 11 локаций), графики истории цен, флип и арбитраж, калькуляторы прибыли крафта/переработки/фермерства, библиотека и конструктор билдов, профили игроков и гильдий, kill feed, архив боёв, PvP-лента, карты зон, поддержка 9 языков, 8 тем и ИИ-гид Gemini. Есть версии для GitHub Pages и рабочего стола (Electron/Tauri).</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-25T02:06:28Z</id>
-    <title>BabelOS обновлён</title>
-    <updated>2026-12-25T02:06:28.000Z</updated>
-    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
-    <summary>Многоязычная (70+) открытая среда ИИ-рабочего стола, работающая в браузере: менеджер окон, таблица процессов, постоянный виртуальный диск (babel-vfs), песочница, терминал с 40+ командами, фабрика приложений, создающая приложение из одного предложения, пакеты приложений .bapp, расширения браузера .bext, подписанный магазин расширений (.bcatalog), сетевые службы и межсетевой экран (nftables), прокси магазина, потоковый чат Babel Intelligence (Ollama, Puter, Groq, Nucleus) и центр тестирования. Включает веб-демо, ISO, пакеты Windows .exe и Linux .deb, а также киоск-оболочку Wayland (Hyprland).</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-25T02:05:59Z</id>
