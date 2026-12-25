@@ -284,6 +284,63 @@ try {
   assert.deepEqual(pageErrors, [], `sayfa JavaScript hataları: ${pageErrors.join(' | ')}`);
   await context.close();
 
+  // Filtre durumu URL'den geri yüklenmeli ve paylaşılabilir görünüm olarak korunmalı.
+  const urlContext = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });
+  await urlContext.clock.install({ time: new Date(data.generated) });
+  const urlPage = await preparePage(urlContext);
+  const urlPageErrors = [];
+  urlPage.on('pageerror', (error) => urlPageErrors.push(error.message));
+  const filterQuery = '?campaign=portfolio&type=web&release=released&code=Python&q=TikTok';
+  await urlPage.goto(`${base}${filterQuery}#TikTok`, { waitUntil: 'domcontentloaded' });
+  await waitForProjects(urlPage);
+  await urlPage.waitForFunction(() => !document.querySelector('#pv').hidden && document.querySelector('#pvTitle').textContent === 'TikTok');
+  assert.equal(await urlPage.locator('#languageFilter').inputValue(), 'Python');
+  assert.equal(await urlPage.locator('#releaseFilter').inputValue(), 'released');
+  assert.equal(await urlPage.locator('#q').inputValue(), 'TikTok');
+  assert.equal(await urlPage.locator('.filters button[data-f="web"]').getAttribute('aria-pressed'), 'true');
+  assert.equal(await urlPage.locator('#works .work:not(.hide)').count(), 1);
+  const loadedUrl = new URL(await urlPage.evaluate(() => location.href));
+  assert.equal(loadedUrl.searchParams.get('type'), 'web');
+  assert.equal(loadedUrl.searchParams.get('release'), 'released');
+  assert.equal(loadedUrl.searchParams.get('code'), 'Python');
+  assert.equal(loadedUrl.searchParams.get('q'), 'TikTok');
+  assert.equal(loadedUrl.searchParams.get('campaign'), 'portfolio', 'ilgisiz query parametresi korunmalı');
+  assert.equal(loadedUrl.hash, '#TikTok');
+  await urlPage.evaluate(() => {
+    window.__urlShare = null;
+    Object.defineProperty(navigator, 'share', {
+      configurable: true,
+      value: (shareData) => { window.__urlShare = shareData; return Promise.resolve(); }
+    });
+  });
+  await urlPage.click('#pvShare');
+  await urlPage.waitForFunction(() => window.__urlShare);
+  const sharedUrl = new URL((await urlPage.evaluate(() => window.__urlShare)).url);
+  assert.equal(sharedUrl.searchParams.get('type'), 'web', 'paylaşım tür filtresini korumalı');
+  assert.equal(sharedUrl.searchParams.get('release'), 'released', 'paylaşım sürüm filtresini korumalı');
+  assert.equal(sharedUrl.searchParams.get('code'), 'Python', 'paylaşım dil filtresini korumalı');
+  assert.equal(sharedUrl.searchParams.get('q'), 'TikTok', 'paylaşım aramayı korumalı');
+  assert.equal(sharedUrl.searchParams.get('campaign'), 'portfolio', 'paylaşımda ilgisiz query parametresi de korunmalı');
+  assert.equal(sharedUrl.hash, '#TikTok');
+  await urlPage.keyboard.press('Escape');
+  await urlPage.waitForFunction(() => document.querySelector('#pv').hidden);
+  assert.equal(new URL(await urlPage.evaluate(() => location.href)).searchParams.get('code'), 'Python', 'önizleme kapanırken filtre query’si korunmalı');
+  await urlPage.selectOption('#releaseFilter', 'none');
+  assert.equal(new URL(await urlPage.evaluate(() => location.href)).searchParams.get('release'), 'none', 'filtre değişikliği URL’i güncellemeli');
+  await urlPage.click('#filterReset');
+  assert.equal(await urlPage.evaluate(() => location.search), '?campaign=portfolio', 'sıfırlama yalnızca filtre query’lerini kaldırmalı');
+  assert.equal(await urlPage.locator('#works .work:not(.hide)').count(), expectedProjects);
+  await urlPage.fill('#q', 'TikTok');
+  const searchUrl = new URL(await urlPage.evaluate(() => location.href));
+  assert.equal(searchUrl.searchParams.get('q'), 'TikTok', 'arama metni URL’e yazılmalı');
+  assert.equal(searchUrl.searchParams.get('campaign'), 'portfolio', 'arama query güncellemesi ilgisiz parametreyi korumalı');
+  assert.equal(searchUrl.searchParams.has('type'), false, 'varsayılan tür URL’de tutulmamalı');
+  await urlPage.fill('#q', '');
+  assert.equal(new URL(await urlPage.evaluate(() => location.href)).searchParams.has('q'), false, 'boş arama query’den kaldırılmalı');
+  assert.deepEqual(urlPageErrors, [], `URL smoke JavaScript hataları: ${urlPageErrors.join(' | ')}`);
+  await urlContext.close();
+  console.log('OK filtre URL geri yükleme, paylaşılabilir görünüm ve URL sıfırlama');
+
   // Sabit fixture'ı değiştirmeden, 400 karakterden uzun notun tam metin olarak saklandığını doğrula.
   const longData = JSON.parse(JSON.stringify(data));
   const fullApiData = JSON.parse(JSON.stringify(data));
