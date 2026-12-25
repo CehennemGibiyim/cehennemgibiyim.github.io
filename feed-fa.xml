@@ -4,14 +4,49 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-fa.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-25T16:49:38.000Z</updated>
+  <updated>2026-12-25T20:33:30.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T16:49:38Z</id>
+    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-25T20:33:30Z</id>
+    <title>ArenaViewer به‌روزرسانی شد</title>
+    <updated>2026-12-25T20:33:30.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
+    <summary>ایستگاه کاری رادیولوژی برای تحقیق و نمایش (نه برای استفاده بالینی): مشاهده DICOM، MPR/MIP، پروتکل‌های آویزان، 3D STL، قطعه‌بندی، RECIST، هوش مصنوعی محلی MONAI برای ندول‌های ریوی، امتیاز کلسیم، پرفیوژن سکته، PET SUV، فیوژن، مقایسه با تصاویر قبلی، گزارش و تأیید، دیکته، هشدارهای بحرانی، PACS (DICOMweb/DIMSE)، CD بیمار، ناشناس‌سازی، اشتراک‌گذاری، کوهورت‌ها، داوری همتا، دوز و FHIR با حسابرسی KVKK. روی Docker، Windows، Linux و macOS اجرا می‌شود.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-25T20:33:16Z</id>
+    <title>TikTokV1 به‌روزرسانی شد</title>
+    <updated>2026-12-25T20:33:16.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
+    <summary>رادار صندوق ساده‌تر: اسکنر، پنل ثابت، سرور محلی Windows، نسبت سکه به نفر و اسکن Actions هر ۴ ساعت.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T20:32:04Z</id>
     <title>HisseBildirimSistemi به‌روزرسانی شد</title>
-    <updated>2026-12-25T16:49:38.000Z</updated>
+    <updated>2026-12-25T20:32:04.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>پنل وب استاتیک ترکی با تم تیره «ترمینال معاملاتی» که همه بورس‌های آمریکا (NASDAQ، NYSE، AMEX، OTC، CBOE) را اسکن می‌کند، سهام‌هایی را که از آستانه حرکت ۱۰ تا ۵۰ درصد می‌گذرند به‌عنوان سیگنال فهرست می‌کند و تیترهای خبری را از تحلیل احساسات می‌گذراند. معماری بدون سرور: GitHub Actions هر ۲ دقیقه اسکن می‌کند و market.json را در شاخه data می‌نویسد که پنل آن را می‌خواند.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T20:29:36Z</id>
+    <title>TikTok به‌روزرسانی شد</title>
+    <updated>2026-12-25T20:29:36.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTok"/>
+    <summary>پنل ردیابی صندوق و درآمد «Sandık Radarı PRO» برای پخش‌کنندگان TikTok LIVE (GitHub Pages؛ زیرصفحه‌های /firsat/ و /live/): رادار، ماشین‌حساب درآمد (سکه → کسر → لیر خالص)، حساب‌ها، آژانس‌ها، ردیابی صندوق/پاکت/پورتال (شمارش معکوس، QR، افزودن گروهی، پشتیبان‌گیری)، اسکنر Actions (tiktok-live-connector)، اعلان‌های ntfy، پشته Docker محلی، ورود از تلفن و برنامه Electron.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-25T20:26:19Z</id>
+    <title>BabelOS به‌روزرسانی شد</title>
+    <updated>2026-12-25T20:26:19.000Z</updated>
+    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
+    <summary>محیط دسکتاپ هوش مصنوعی چندزبانه (۷۰+) و متن‌باز که در مرورگر اجرا می‌شود: مدیر پنجره، جدول فرایندها، دیسک مجازی دائمی (babel-vfs)، سندباکس، ترمینال با بیش از ۴۰ دستور، کارخانه برنامه که از یک جمله برنامه می‌سازد، بسته‌های برنامه .bapp، افزونه‌های مرورگر .bext، فروشگاه افزونه امضاشده (.bcatalog)، خدمات شبکه و دیوار آتش (nftables)، پروکسی فروشگاه، Babel Intelligence با چت جریانی (Ollama، Puter، Groq، Nucleus) و مرکز آزمایش. شامل دمو وب، ISO، بسته‌های Windows .exe و Linux .deb و پوسته کیوسک Wayland (Hyprland) است.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TreasureBox#guncelleme-2026-12-25T19:58:12Z</id>
+    <title>TreasureBox به‌روزرسانی شد</title>
+    <updated>2026-12-25T19:58:12.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TreasureBox/"/>
+    <summary>یک پنل وب مبتنی بر JavaScript است که صندوق‌ها را در پخش‌های زنده TikTok فهرست می‌کند و برای ورود به پخش‌ها کدهای QR ارائه می‌دهد.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-25T16:46:43Z</id>
@@ -21,13 +56,6 @@
     <summary>مجموعه ابزار ترکی و فید هوش مصنوعی برای بازی Albion Online: قیمت‌های لحظه‌ای بازار (AODP؛ EU/US/Asia، ۱۱ مکان)، نمودارهای تاریخچه قیمت، فلیپ و آربیتراژ، ماشین‌حساب‌های سود ساخت/پالایش/کشاورزی، کتابخانه و سازنده بیلد، پروفایل بازیکنان و گیلدها، فید کشته‌ها، بایگانی نبردها، فید PvP، نقشه‌های زون، پشتیبانی از ۹ زبان، ۸ تم و راهنمای هوش مصنوعی Gemini. نسخه‌های GitHub Pages و دسکتاپ (Electron/Tauri) دارد.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-25T16:30:37Z</id>
-    <title>BabelOS به‌روزرسانی شد</title>
-    <updated>2026-12-25T16:30:37.000Z</updated>
-    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
-    <summary>محیط دسکتاپ هوش مصنوعی چندزبانه (۷۰+) و متن‌باز که در مرورگر اجرا می‌شود: مدیر پنجره، جدول فرایندها، دیسک مجازی دائمی (babel-vfs)، سندباکس، ترمینال با بیش از ۴۰ دستور، کارخانه برنامه که از یک جمله برنامه می‌سازد، بسته‌های برنامه .bapp، افزونه‌های مرورگر .bext، فروشگاه افزونه امضاشده (.bcatalog)، خدمات شبکه و دیوار آتش (nftables)، پروکسی فروشگاه، Babel Intelligence با چت جریانی (Ollama، Puter، Groq، Nucleus) و مرکز آزمایش. شامل دمو وب، ISO، بسته‌های Windows .exe و Linux .deb و پوسته کیوسک Wayland (Hyprland) است.</summary>
-  </entry>
-  <entry>
     <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-25T16:10:44Z</id>
     <title>ArenaSag به‌روزرسانی شد</title>
     <updated>2026-12-25T16:10:44.000Z</updated>
@@ -35,32 +63,11 @@
     <summary>رادار آژانس‌های TikTok LIVE «Arena Live OS»: اسکن Actions هر ۱۰ دقیقه در GitHub Pages می‌نویسد (پخش‌ها، رادار صندوق، OBS overlay)؛ اعلان‌گر Windows با به‌روزرسانی خودکار. پنل کامل: استودیوی زنده، CSV حساب‌ها/آژانس‌ها/درآمد، ربات چت و هشدارها، مربی هوش مصنوعی (OpenAI اختیاری) و عامل محلی.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TreasureBox#guncelleme-2026-12-25T15:41:21Z</id>
-    <title>TreasureBox به‌روزرسانی شد</title>
-    <updated>2026-12-25T15:41:21.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TreasureBox/"/>
-    <summary>یک پنل وب مبتنی بر JavaScript است که صندوق‌ها را در پخش‌های زنده TikTok فهرست می‌کند و برای ورود به پخش‌ها کدهای QR ارائه می‌دهد.</summary>
-  </entry>
-  <entry>
     <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-25T15:39:56Z</id>
     <title>ArenaSol به‌روزرسانی شد</title>
     <updated>2026-12-25T15:39:56.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
     <summary>رادار آژانس‌های TikTok LIVE «Arena Live OS»: استودیوی زنده، رادار، رادار صندوق (۱۶ زبانه، QR)، اسکن ۱۲۳ منطقه (نیازمند کلید)، عاملی که پخش را باز می‌کند و اطلاع می‌دهد (هرگز سکه جمع نمی‌کند)، کتابخانه overlay، نصب‌کننده Windows و راهنما.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-25T15:16:33Z</id>
-    <title>TikTokV1 به‌روزرسانی شد</title>
-    <updated>2026-12-25T15:16:33.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
-    <summary>رادار صندوق ساده‌تر: اسکنر، پنل ثابت، سرور محلی Windows، نسبت سکه به نفر و اسکن Actions هر ۴ ساعت.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T15:02:46Z</id>
-    <title>TikTok به‌روزرسانی شد</title>
-    <updated>2026-12-25T15:02:46.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTok"/>
-    <summary>پنل ردیابی صندوق و درآمد «Sandık Radarı PRO» برای پخش‌کنندگان TikTok LIVE (GitHub Pages؛ زیرصفحه‌های /firsat/ و /live/): رادار، ماشین‌حساب درآمد (سکه → کسر → لیر خالص)، حساب‌ها، آژانس‌ها، ردیابی صندوق/پاکت/پورتال (شمارش معکوس، QR، افزودن گروهی، پشتیبان‌گیری)، اسکنر Actions (tiktok-live-connector)، اعلان‌های ntfy، پشته Docker محلی، ورود از تلفن و برنامه Electron.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/NasaFTPWeb#guncelleme-2026-12-25T02:03:58Z</id>
@@ -82,13 +89,6 @@
     <updated>2026-12-25T01:55:19.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/NasaFTPOS"/>
     <summary>NasaFTPOS یک وب‌اپلیکیشن ایستا و شبیه میزکار مبتنی بر TypeScript است که برای مرور بایگانی FTP ناسا HEASARC، بررسی و ویرایش فایل‌های FITS و اجرای ابزارهای منتخب ناسا به‌صورت محلی طراحی شده است.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-25T01:55:04Z</id>
-    <title>ArenaViewer به‌روزرسانی شد</title>
-    <updated>2026-12-25T01:55:04.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
-    <summary>ایستگاه کاری رادیولوژی برای تحقیق و نمایش (نه برای استفاده بالینی): مشاهده DICOM، MPR/MIP، پروتکل‌های آویزان، 3D STL، قطعه‌بندی، RECIST، هوش مصنوعی محلی MONAI برای ندول‌های ریوی، امتیاز کلسیم، پرفیوژن سکته، PET SUV، فیوژن، مقایسه با تصاویر قبلی، گزارش و تأیید، دیکته، هشدارهای بحرانی، PACS (DICOMweb/DIMSE)، CD بیمار، ناشناس‌سازی، اشتراک‌گذاری، کوهورت‌ها، داوری همتا، دوز و FHIR با حسابرسی KVKK. روی Docker، Windows، Linux و macOS اجرا می‌شود.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/DeepLearning#guncelleme-2026-12-25T01:53:23Z</id>

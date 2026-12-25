@@ -4,14 +4,49 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-ru.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-25T16:49:38.000Z</updated>
+  <updated>2026-12-25T20:33:30.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T16:49:38Z</id>
+    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-25T20:33:30Z</id>
+    <title>ArenaViewer обновлён</title>
+    <updated>2026-12-25T20:33:30.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
+    <summary>Радиологическая рабочая станция для исследований и демонстрации (не для клинического применения): просмотр DICOM, MPR/MIP, протоколы раскладки, 3D STL, сегментация, RECIST, локальный ИИ MONAI для лёгочных узелков, кальциевый индекс, перфузия при инсульте, PET SUV, слияние, сравнение с предыдущими снимками, отчёты и утверждение, диктовка, критические оповещения, PACS (DICOMweb/DIMSE), CD пациента, деидентификация, обмен, когорты, рецензирование, доза и FHIR с аудитом KVKK. Работает в Docker, Windows, Linux и macOS.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-25T20:33:16Z</id>
+    <title>TikTokV1 обновлён</title>
+    <updated>2026-12-25T20:33:16.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
+    <summary>Упрощённый радар сундуков: сканер, статическая панель, локальный сервер для Windows, соотношение монет на человека и сканирование Actions каждые 4 часа.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-25T20:32:04Z</id>
     <title>HisseBildirimSistemi обновлён</title>
-    <updated>2026-12-25T16:49:38.000Z</updated>
+    <updated>2026-12-25T20:32:04.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>Турецкая статическая веб-панель в тёмной теме «торгового терминала», сканирующая все биржи США (NASDAQ, NYSE, AMEX, OTC, CBOE), выводящая акции, преодолевшие порог движения 10–50%, как сигналы, и прогоняющая новостные заголовки через анализ настроений. Бессерверная архитектура: GitHub Actions сканирует каждые 2 минуты и записывает market.json в ветку data, которую читает панель.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T20:29:36Z</id>
+    <title>TikTok обновлён</title>
+    <updated>2026-12-25T20:29:36.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTok"/>
+    <summary>Панель отслеживания сундуков и дохода «Sandık Radarı PRO» для авторов TikTok LIVE (GitHub Pages; подстраницы /firsat/ и /live/): радар, калькулятор дохода (монеты → удержания → чистые лиры), аккаунты, агентства, отслеживание сундуков/конвертов/порталов (обратный отсчёт, QR, массовое добавление, резервные копии), сканер Actions (tiktok-live-connector), уведомления ntfy, локальный стек Docker, ввод с телефона и приложение Electron.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-25T20:26:19Z</id>
+    <title>BabelOS обновлён</title>
+    <updated>2026-12-25T20:26:19.000Z</updated>
+    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
+    <summary>Многоязычная (70+) открытая среда ИИ-рабочего стола, работающая в браузере: менеджер окон, таблица процессов, постоянный виртуальный диск (babel-vfs), песочница, терминал с 40+ командами, фабрика приложений, создающая приложение из одного предложения, пакеты приложений .bapp, расширения браузера .bext, подписанный магазин расширений (.bcatalog), сетевые службы и межсетевой экран (nftables), прокси магазина, потоковый чат Babel Intelligence (Ollama, Puter, Groq, Nucleus) и центр тестирования. Включает веб-демо, ISO, пакеты Windows .exe и Linux .deb, а также киоск-оболочку Wayland (Hyprland).</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TreasureBox#guncelleme-2026-12-25T19:58:12Z</id>
+    <title>TreasureBox обновлён</title>
+    <updated>2026-12-25T19:58:12.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TreasureBox/"/>
+    <summary>Веб-панель на JavaScript, которая показывает сундуки в прямых эфирах TikTok и предоставляет QR-коды для перехода к трансляциям.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-25T16:46:43Z</id>
@@ -21,13 +56,6 @@
     <summary>Турецкий набор инструментов и ИИ-лента для Albion Online: цены рынка в реальном времени (AODP; EU/US/Asia, 11 локаций), графики истории цен, флип и арбитраж, калькуляторы прибыли крафта/переработки/фермерства, библиотека и конструктор билдов, профили игроков и гильдий, kill feed, архив боёв, PvP-лента, карты зон, поддержка 9 языков, 8 тем и ИИ-гид Gemini. Есть версии для GitHub Pages и рабочего стола (Electron/Tauri).</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-25T16:30:37Z</id>
-    <title>BabelOS обновлён</title>
-    <updated>2026-12-25T16:30:37.000Z</updated>
-    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
-    <summary>Многоязычная (70+) открытая среда ИИ-рабочего стола, работающая в браузере: менеджер окон, таблица процессов, постоянный виртуальный диск (babel-vfs), песочница, терминал с 40+ командами, фабрика приложений, создающая приложение из одного предложения, пакеты приложений .bapp, расширения браузера .bext, подписанный магазин расширений (.bcatalog), сетевые службы и межсетевой экран (nftables), прокси магазина, потоковый чат Babel Intelligence (Ollama, Puter, Groq, Nucleus) и центр тестирования. Включает веб-демо, ISO, пакеты Windows .exe и Linux .deb, а также киоск-оболочку Wayland (Hyprland).</summary>
-  </entry>
-  <entry>
     <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-25T16:10:44Z</id>
     <title>ArenaSag обновлён</title>
     <updated>2026-12-25T16:10:44.000Z</updated>
@@ -35,32 +63,11 @@
     <summary>Радар агентств TikTok LIVE «Arena Live OS»: сканирование Actions каждые 10 минут записывает данные на GitHub Pages (трансляции, радар сундуков, OBS overlay); уведомления для Windows с автообновлением. Полная панель: живая студия, CSV аккаунтов/агентств/дохода, чат-бот и оповещения, ИИ-тренер (опционально OpenAI) и локальный агент.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TreasureBox#guncelleme-2026-12-25T15:41:21Z</id>
-    <title>TreasureBox обновлён</title>
-    <updated>2026-12-25T15:41:21.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TreasureBox/"/>
-    <summary>Веб-панель на JavaScript, которая показывает сундуки в прямых эфирах TikTok и предоставляет QR-коды для перехода к трансляциям.</summary>
-  </entry>
-  <entry>
     <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-25T15:39:56Z</id>
     <title>ArenaSol обновлён</title>
     <updated>2026-12-25T15:39:56.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
     <summary>Радар агентств TikTok LIVE «Arena Live OS»: живая студия, радар, радар сундуков (16 вкладок, QR), сканирование 123 регионов (нужен ключ), агент, открывающий трансляцию и уведомляющий (монеты не собирает), библиотека оверлеев, установщик для Windows и справка.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-25T15:16:33Z</id>
-    <title>TikTokV1 обновлён</title>
-    <updated>2026-12-25T15:16:33.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
-    <summary>Упрощённый радар сундуков: сканер, статическая панель, локальный сервер для Windows, соотношение монет на человека и сканирование Actions каждые 4 часа.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-25T15:02:46Z</id>
-    <title>TikTok обновлён</title>
-    <updated>2026-12-25T15:02:46.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTok"/>
-    <summary>Панель отслеживания сундуков и дохода «Sandık Radarı PRO» для авторов TikTok LIVE (GitHub Pages; подстраницы /firsat/ и /live/): радар, калькулятор дохода (монеты → удержания → чистые лиры), аккаунты, агентства, отслеживание сундуков/конвертов/порталов (обратный отсчёт, QR, массовое добавление, резервные копии), сканер Actions (tiktok-live-connector), уведомления ntfy, локальный стек Docker, ввод с телефона и приложение Electron.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/NasaFTPWeb#guncelleme-2026-12-25T02:03:58Z</id>
@@ -82,13 +89,6 @@
     <updated>2026-12-25T01:55:19.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/NasaFTPOS"/>
     <summary>NasaFTPOS — это статическое веб-приложение в стиле настольного интерфейса на TypeScript для просмотра FTP-архива NASA HEASARC, анализа и редактирования FITS-файлов и локального запуска выбранных инструментов NASA.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-25T01:55:04Z</id>
-    <title>ArenaViewer обновлён</title>
-    <updated>2026-12-25T01:55:04.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaViewer/"/>
-    <summary>Радиологическая рабочая станция для исследований и демонстрации (не для клинического применения): просмотр DICOM, MPR/MIP, протоколы раскладки, 3D STL, сегментация, RECIST, локальный ИИ MONAI для лёгочных узелков, кальциевый индекс, перфузия при инсульте, PET SUV, слияние, сравнение с предыдущими снимками, отчёты и утверждение, диктовка, критические оповещения, PACS (DICOMweb/DIMSE), CD пациента, деидентификация, обмен, когорты, рецензирование, доза и FHIR с аудитом KVKK. Работает в Docker, Windows, Linux и macOS.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/DeepLearning#guncelleme-2026-12-25T01:53:23Z</id>
