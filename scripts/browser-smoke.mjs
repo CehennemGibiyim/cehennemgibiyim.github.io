@@ -42,6 +42,11 @@ const qrRetryLabels = {
   uz: 'Qayta urinish', ku: 'care din biceribîne', ar: 'حاول مرة أخرى', fa: 'تلاش دوباره',
   ur: 'دوبارہ کوشش کریں', he: 'נסו שוב'
 };
+const qrDownloadLabels = {
+  tr: 'QR indir', en: 'Download QR code', ru: 'Скачать QR-код', az: 'QR kodu yüklə',
+  kk: 'QR кодын жүктеу', uz: 'QR kodni yuklab olish', ku: 'Koda QR daxîne',
+  ar: 'تنزيل رمز QR', fa: 'دانلود کد QR', ur: 'کیو آر کوڈ ڈاؤن لوڈ کریں', he: 'הורד קוד QR'
+};
 const feedFile = (lang) => lang === 'tr' ? 'feed.xml' : `feed-${lang}.xml`;
 const site = await startStaticServer(root);
 const base = site.base;
@@ -90,9 +95,10 @@ async function axeCheck(page, label) {
   throw new Error(`${label}: ${results.violations.length} erişilebilirlik ihlali`);
 }
 
-async function checkLocalQR(page, expectedPayload, expectedAlt) {
+async function checkLocalQR(page, expectedPayload, expectedAlt, expectedDownloadLabel = 'QR indir') {
   const button = page.locator('#pvDl button[aria-controls^="pv-qr-"]');
   const image = page.locator('#pvDl img.pv-qr');
+  const downloadLink = page.locator('#pvDl a.pv-qr-download');
   await button.waitFor({ state: 'visible' });
   assert.equal(await button.count(), 1, 'yalnızca bir QR düğmesi olmalı');
   const imageId = await image.getAttribute('id');
@@ -108,6 +114,11 @@ async function checkLocalQR(page, expectedPayload, expectedAlt) {
   assert.equal(await status.getAttribute('aria-live'), 'polite');
   assert.equal(await status.getAttribute('aria-atomic'), 'true');
   assert.equal(await button.getAttribute('aria-describedby'), await status.getAttribute('id'));
+  assert.equal(await downloadLink.count(), 1, 'yalnızca bir QR indirme bağlantısı olmalı');
+  assert.equal(await downloadLink.isHidden(), true, 'QR indirme bağlantısı başlangıçta gizli olmalı');
+  assert.equal(await downloadLink.getAttribute('href'), null);
+  assert.equal(await downloadLink.getAttribute('download'), 'qr-code.png');
+  assert.equal(await downloadLink.textContent(), expectedDownloadLabel);
 
   const requests = [];
   const captureRequest = (request) => requests.push(request.url());
@@ -127,14 +138,20 @@ async function checkLocalQR(page, expectedPayload, expectedAlt) {
     assert.equal(await image.getAttribute('alt'), expectedAlt);
     assert.equal(await status.textContent(), '', 'başarılı üretim hata durumunu temizlemeli');
     assert.equal(await button.getAttribute('aria-busy'), null);
+    assert.equal(await downloadLink.isHidden(), false, 'başarılı QR ile indirme bağlantısı görünür olmalı');
+    assert.equal(await downloadLink.getAttribute('href'), dataURL);
+    assert.equal(await downloadLink.textContent(), expectedDownloadLabel);
 
     await button.click();
     assert.equal(await image.isHidden(), true, 'ikinci tıklama QR’yi kapatmalı');
     assert.equal(await button.getAttribute('aria-expanded'), 'false');
+    assert.equal(await downloadLink.isHidden(), true, 'QR kapanınca indirme bağlantısı da kapanmalı');
     await button.click();
     await image.waitFor({ state: 'visible' });
     assert.equal(await image.getAttribute('src'), dataURL, 'aç/kapat sonrasında aynı lokal QR kullanılmalı');
     assert.equal(await button.getAttribute('aria-expanded'), 'true');
+    assert.equal(await downloadLink.isHidden(), false);
+    assert.equal(await downloadLink.getAttribute('href'), dataURL);
   } finally {
     page.off('request', captureRequest);
   }
@@ -143,6 +160,16 @@ async function checkLocalQR(page, expectedPayload, expectedAlt) {
   assert.deepEqual(externalRequests, [], `QR üretimi üçüncü taraf istek yapmamalı: ${externalRequests.join(', ')}`);
   const libraryRequests = requests.filter((url) => new URL(url).pathname === '/assets/qrcode.js');
   assert.equal(libraryRequests.length, 1, 'QR kütüphanesi aç/kapat boyunca yalnızca bir kez yüklenmeli');
+
+  await downloadLink.waitFor({ state: 'visible' });
+  const downloadPromise = page.waitForEvent('download');
+  await downloadLink.click();
+  const download = await downloadPromise;
+  assert.equal(download.suggestedFilename(), 'qr-code.png');
+  const downloadPath = await download.path();
+  assert(downloadPath, 'indirilen QR dosyası okunabilmeli');
+  const downloadedPng = await readFile(downloadPath);
+  assert(downloadedPng.equals(Buffer.from(dataURL.split(',')[1], 'base64')), 'indirilen dosya canvas PNG baytlarıyla eşleşmeli');
 }
 
 async function checkQRPayloadCases(browser) {
@@ -161,7 +188,7 @@ async function checkQRPayloadCases(browser) {
     qrData.repos = [repo];
     qrData.hide = [];
     const qrFixture = createGithubFixture(qrData);
-    const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });
+    const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block', acceptDownloads: true });
     await context.clock.install({ time: new Date(data.generated) });
     const qrPage = await preparePage(context, 'tr', qrData, qrFixture);
     const qrErrors = [];
@@ -206,7 +233,7 @@ async function checkQRErrorRetry(browser) {
     if (mode === 'load' || mode === 'timeout') {
       let firstRequestGate = Promise.resolve();
       if (mode === 'timeout') firstRequestGate = new Promise((resolve) => { releaseFirstRequest = resolve; });
-      await qrPage.route('**/assets/qrcode.js', async (route) => {
+      await qrPage.route('**/assets/qrcode.js*', async (route) => {
         libraryAttempts += 1;
         if (mode === 'load' && libraryAttempts === 1) {
           await route.abort('failed');
@@ -246,7 +273,7 @@ async function checkQRErrorRetry(browser) {
         await qrPage.clock.resume();
         releaseFirstRequest();
         await firstRequestFinished;
-        assert.equal(await qrPage.locator('script[src$="assets/qrcode.js"]').count(), 0, 'zaman aşımında script kaldırılmalı');
+        assert.equal(await qrPage.locator('script[src*="assets/qrcode.js"]').count(), 0, 'zaman aşımında script kaldırılmalı');
       }
       await qrPage.waitForFunction((message) => document.querySelector('#pvDl .pv-qr-status')?.textContent === message, qrErrorLabels.tr);
       assert.equal(await status.textContent(), qrErrorLabels.tr, `${mode}: kalıcı çevirili hata`);
@@ -287,6 +314,183 @@ async function checkQRErrorRetry(browser) {
       console.log(`OK QR ${mode === 'load' ? 'yükleme' : mode === 'timeout' ? 'zaman aşımı' : 'PNG üretimi'} hatası, kalıcı erişilebilir bildirim ve temiz retry`);
     } finally {
       releaseFirstRequest();
+      await context.close();
+    }
+  }
+}
+
+async function checkQRRaceConditions(browser) {
+  const source = data.repos.find((item) => item.name === 'TikTok');
+  assert(source && source.release, 'race testleri için TikTok release fixture’ı gerekli');
+  const makeRepo = (name, apkUrl) => {
+    const repo = JSON.parse(JSON.stringify(source));
+    repo.name = name;
+    repo.url = `https://github.com/CehennemGibiyim/${name}`;
+    repo.site = '';
+    repo.homepage = '';
+    repo.release.assets = [{ name: `${name}.apk`, url: apkUrl, size: 1234, downloads: 1, os: 'android', sha256: '' }];
+    repo.files = [];
+    return repo;
+  };
+  const raceData = JSON.parse(JSON.stringify(data));
+  raceData.repos = [
+    makeRepo('QRFixtureA', 'https://example.com/QRFixtureA.apk'),
+    makeRepo('QRFixtureB', 'https://example.com/QRFixtureB.apk')
+  ];
+  raceData.hide = [];
+  const raceFixture = createGithubFixture(raceData);
+  const deferred = () => {
+    let resolve;
+    const promise = new Promise((r) => { resolve = r; });
+    return { promise, resolve: () => resolve() };
+  };
+  const continueRoute = async (route) => {
+    try { await route.continue(); } catch { /* context zaten kapanmış olabilir */ }
+  };
+  async function setup(context) {
+    const page = await preparePage(context, 'tr', raceData, raceFixture);
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+    await page.goto(base, { waitUntil: 'domcontentloaded' });
+    await page.waitForFunction(() => document.querySelectorAll('#works .work').length === 2, null, { timeout: 20000 });
+    return { page, errors };
+  }
+  async function openProject(page, name) {
+    await page.locator('#works .ptitle').filter({ hasText: new RegExp(`^${name}$`) }).click();
+    await page.waitForFunction((expected) => !document.querySelector('#pv').hidden && document.querySelector('#pvTitle').textContent === expected, name);
+    const button = page.locator('#pvDl button[aria-controls^="pv-qr-"]');
+    await button.waitFor({ state: 'visible' });
+    return {
+      button,
+      image: page.locator('#pvDl img.pv-qr'),
+      status: page.locator('#pvDl .pv-qr-status')
+    };
+  }
+  async function closeProject(page) {
+    await page.keyboard.press('Escape');
+    await page.waitForFunction(() => document.querySelector('#pv').hidden);
+  }
+
+  // Aynı yükleme sürerken iki tıklama yalnızca bir script isteği üretmeli.
+  {
+    const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });
+    const gate = deferred();
+    let requests = 0;
+    try {
+      const { page, errors } = await setup(context);
+      await page.route('**/assets/qrcode.js*', async (route) => {
+        requests += 1;
+        await gate.promise;
+        await continueRoute(route);
+      });
+      const { button, image, status } = await openProject(page, 'QRFixtureA');
+      const requestSeen = page.waitForRequest('**/assets/qrcode.js*');
+      await button.evaluate((element) => { element.click(); element.click(); });
+      await requestSeen;
+      assert.equal(requests, 1, 'çift tıklamada duplicate script isteği olmamalı');
+      assert.equal(await button.getAttribute('aria-busy'), 'true');
+      gate.resolve();
+      await image.waitFor({ state: 'visible' });
+      await page.waitForFunction(() => !document.querySelector('#pvDl button[aria-controls^="pv-qr-"]').hasAttribute('aria-busy'));
+      assert.equal(requests, 1);
+      assert.equal(await status.textContent(), '');
+      assert.equal(decodeQRDataURL(await image.getAttribute('src')), 'https://example.com/QRFixtureA.apk');
+      assert.deepEqual(errors, [], `çift tıklama JavaScript hataları: ${errors.join(' | ')}`);
+      console.log('OK QR çift tıklamada tek istek ve kilitsiz başarılı durum');
+    } finally {
+      gate.resolve();
+      await context.close();
+    }
+  }
+
+  // A önizlemesindeki gecikmeli yanıt, B önizlemesinin durumunu değiştirmemeli.
+  {
+    const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });
+    const gate = deferred();
+    let requests = 0;
+    try {
+      const { page, errors } = await setup(context);
+      await page.route('**/assets/qrcode.js*', async (route) => {
+        requests += 1;
+        await gate.promise;
+        await continueRoute(route);
+      });
+      const a = await openProject(page, 'QRFixtureA');
+      const requestSeen = page.waitForRequest('**/assets/qrcode.js*');
+      await a.button.click();
+      await requestSeen;
+      await closeProject(page);
+      const b = await openProject(page, 'QRFixtureB');
+      assert.equal(await b.image.isHidden(), true);
+      gate.resolve();
+      await page.waitForFunction(() => typeof window.qrcode === 'function');
+      assert.equal(await page.locator('#pvTitle').textContent(), 'QRFixtureB');
+      assert.equal(await b.image.isHidden(), true, 'eski önizlemenin QR’ı yeni önizlemede görünmemeli');
+      assert.equal(await b.status.textContent(), '');
+      assert.equal(await b.button.getAttribute('aria-busy'), null);
+      await b.button.click();
+      await b.image.waitFor({ state: 'visible' });
+      assert.equal(decodeQRDataURL(await b.image.getAttribute('src')), 'https://example.com/QRFixtureB.apk');
+      assert.equal(requests, 1, 'önizleme değişiminde kütüphane yeniden istenmemeli');
+      assert.deepEqual(errors, [], `önizleme değişimi JavaScript hataları: ${errors.join(' | ')}`);
+      console.log('OK QR önizleme değişiminde stale durum ve duplicate istek kontrolü');
+    } finally {
+      gate.resolve();
+      await context.close();
+    }
+  }
+
+  // Timeout sonrası retry başlarken eski isteğin geç tamamlanması yeni durumu bozmamalı.
+  {
+    const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });
+    await context.clock.install({ time: new Date(data.generated) });
+    const firstGate = deferred(), secondGate = deferred(), firstFinished = deferred();
+    let requests = 0;
+    try {
+      const { page, errors } = await setup(context);
+      await page.route('**/assets/qrcode.js*', async (route) => {
+        requests += 1;
+        if (requests === 1) {
+          await firstGate.promise;
+          await continueRoute(route);
+          firstFinished.resolve();
+        } else {
+          await secondGate.promise;
+          await continueRoute(route);
+        }
+      });
+      const a = await openProject(page, 'QRFixtureA');
+      const firstRequest = page.waitForRequest('**/assets/qrcode.js*');
+      await a.button.click();
+      await firstRequest;
+      await page.clock.runFor(10000);
+      await page.clock.resume();
+      await page.waitForFunction((message) => document.querySelector('#pvDl .pv-qr-status')?.textContent === message, qrErrorLabels.tr);
+      await page.waitForFunction(() => !document.querySelector('#pvDl button[aria-controls^="pv-qr-"]').hasAttribute('aria-busy'));
+
+      const secondRequest = page.waitForRequest('**/assets/qrcode.js*');
+      await a.button.click();
+      await secondRequest;
+      assert.equal(requests, 2, 'timeout retry’i yeni bir istek başlamalı');
+      assert.equal(await a.button.getAttribute('aria-busy'), 'true');
+      firstGate.resolve();
+      await firstFinished.promise;
+      await page.waitForTimeout(100);
+      assert.equal(await a.button.getAttribute('aria-busy'), 'true', 'eski yanıt retry busy durumunu kaldırmamalı');
+      assert.equal(await a.status.textContent(), 'QR kod yükleniyor…');
+      assert.equal(await a.image.isHidden(), true);
+
+      secondGate.resolve();
+      await a.image.waitFor({ state: 'visible' });
+      await page.waitForFunction(() => !document.querySelector('#pvDl button[aria-controls^="pv-qr-"]').hasAttribute('aria-busy'));
+      assert.equal(await a.status.textContent(), '');
+      assert.equal(decodeQRDataURL(await a.image.getAttribute('src')), 'https://example.com/QRFixtureA.apk');
+      assert.equal(requests, 2);
+      assert.deepEqual(errors, [], `timeout retry yarışı JavaScript hataları: ${errors.join(' | ')}`);
+      console.log('OK QR timeout sonrası geç yanıt ve retry yarışı kontrolü');
+    } finally {
+      firstGate.resolve();
+      secondGate.resolve();
       await context.close();
     }
   }
@@ -467,7 +671,7 @@ try {
 
   const rtlLanguages = new Set(['ar', 'fa', 'ur', 'he']);
   // Dil döngüsünde QR hatasını her seçili dilde doğrula; başarılı yol ayrı context'lerde test edilir.
-  await page.route('**/assets/qrcode.js', (route) => route.abort('failed'));
+  await page.route('**/assets/qrcode.js*', (route) => route.abort('failed'));
   for (const lang of languages) {
     await page.setViewportSize({ width: 1280, height: 900 });
     await selectLanguage(page, lang);
@@ -485,12 +689,15 @@ try {
     assert.equal(await page.locator('#pvDl img.pv-qr').getAttribute('alt'), qrLabels[lang], `${lang} QR alt metni`);
     const qrButton = page.locator('#pvDl button[aria-controls^="pv-qr-"]');
     const qrStatus = page.locator('#pvDl .pv-qr-status');
+    const qrDownload = page.locator('#pvDl a.pv-qr-download');
     await qrButton.click();
     await page.waitForFunction((message) => document.querySelector('#pvDl .pv-qr-status')?.textContent === message, qrErrorLabels[lang]);
     assert.equal(await qrStatus.textContent(), qrErrorLabels[lang], `${lang} QR hata metni`);
     assert.equal(await qrStatus.getAttribute('aria-live'), 'polite');
     assert.equal(await qrButton.textContent(), qrRetryLabels[lang], `${lang} QR retry etiketi`);
     assert.equal(await page.locator('#pvDl img.pv-qr').isHidden(), true, `${lang} başarısız QR gizli kalmalı`);
+    assert.equal(await qrDownload.textContent(), qrDownloadLabels[lang], `${lang} QR indirme etiketi`);
+    assert.equal(await qrDownload.isHidden(), true, `${lang} hata durumunda indirme bağlantısı gizli kalmalı`);
     await page.keyboard.press('Escape');
     await page.waitForFunction(() => document.querySelector('#pv').hidden);
 
@@ -683,6 +890,7 @@ try {
 
   await checkQRPayloadCases(browser);
   await checkQRErrorRetry(browser);
+  await checkQRRaceConditions(browser);
 
   // Canlı veri için ayrı küçük smoke: GitHub API erişilemezken gerçek data.json fallback'i render edilmeli.
   const liveContext = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });

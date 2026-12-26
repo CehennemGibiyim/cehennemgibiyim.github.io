@@ -51,7 +51,7 @@ try {
     const cache = await caches.open('portfolio-v6');
     return (await cache.keys()).map((request) => new URL(request.url).pathname);
   });
-  for (const path of ['/', '/index.html', '/data.json', '/stats.json', '/manifest.webmanifest', '/assets/icon-64.png', '/assets/portrait.jpg', '/assets/apple-touch-icon.jpg', '/assets/qrcode.js']) {
+  for (const path of ['/', '/index.html', '/data.json', '/stats.json', '/manifest.webmanifest', '/assets/icon-64.png', '/assets/portrait.jpg', '/assets/apple-touch-icon.jpg', '/assets/qrcode.js', '/assets/app.js']) {
     assert(cacheKeys.includes(path), `offline cache eksik: ${path}`);
   }
 
@@ -81,7 +81,17 @@ try {
   assert.equal(decodeQRDataURL(offlineQRDataURL), expectedOfflineQR, 'offline QR APK/deep-link payload’ı korunmalı');
   assert.equal(await offlineQRButton.getAttribute('aria-expanded'), 'true');
   assert.equal(await offlineQRImage.getAttribute('alt'), 'QR kod');
-  console.log('OK offline precache kütüphaneden lokal QR üretimi');
+  const offlineQRDownloadLink = page.locator('#pvDl a.pv-qr-download');
+  await offlineQRDownloadLink.waitFor({ state: 'visible' });
+  const offlineQRDownloadPromise = page.waitForEvent('download');
+  await offlineQRDownloadLink.click();
+  const offlineQRDownload = await offlineQRDownloadPromise;
+  assert.equal(offlineQRDownload.suggestedFilename(), 'qr-code.png');
+  const offlineQRDownloadPath = await offlineQRDownload.path();
+  assert(offlineQRDownloadPath, 'offline indirilen QR dosyası okunabilmeli');
+  const offlineQRBytes = await readFile(offlineQRDownloadPath);
+  assert(offlineQRBytes.equals(Buffer.from(offlineQRDataURL.split(',')[1], 'base64')), 'offline indirilen dosya canvas PNG baytlarıyla eşleşmeli');
+  console.log('OK offline precache kütüphaneden lokal QR üretimi ve PNG indirme');
   await context.setOffline(false);
   await context.close();
   console.log(`OK PWA manifest, installability, service worker, cache ve offline reload (${data.repos.length} proje)`);

@@ -9,7 +9,7 @@ const offlineResponse = () => new Response('Offline', { status: 503, headers: { 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll([
     './', 'index.html', 'manifest.webmanifest', 'data.json', 'stats.json', 'icon-192.png', 'icon-512.png',
-    'assets/icon-64.png', 'assets/portrait.jpg', 'assets/apple-touch-icon.jpg', 'assets/qrcode.js'
+    'assets/icon-64.png', 'assets/portrait.jpg', 'assets/apple-touch-icon.jpg', 'assets/qrcode.js', 'assets/app.js'
   ])).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', (e) => {
