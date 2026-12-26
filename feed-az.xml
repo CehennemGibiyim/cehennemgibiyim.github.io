@@ -4,49 +4,70 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed-az.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-26T08:37:26.000Z</updated>
+  <updated>2026-12-26T11:51:48.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-26T08:37:26Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-26T11:51:48Z</id>
     <title>HisseBildirimSistemi yeniləndi</title>
-    <updated>2026-12-26T08:37:26.000Z</updated>
+    <updated>2026-12-26T11:51:48.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>Bütün ABŞ birjalarını (NASDAQ, NYSE, AMEX, OTC, CBOE) skan edib 10–50% hərəkət həddini keçən səhmləri siqnal kimi sadalayan və xəbər manşetlərini əhval-ruhiyyə təhlilindən keçirən türk, tünd 'treydinq terminalı' temalı statik veb panel. Serverless arxitektura: GitHub Actions hər 2 dəqiqədən bir skan edib data qoluna market.json yazır, panel bu faylı oxuyur.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-26T08:34:36Z</id>
-    <title>TikTokV1 yeniləndi</title>
-    <updated>2026-12-26T08:34:36.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
-    <summary>Daha sadə sandıq radarı: skaner, statik panel, Windows yerli serveri, jeton/şəxs nisbəti və 4 saatda bir Actions skanı.</summary>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-26T11:49:11Z</id>
+    <title>TikTok yeniləndi</title>
+    <updated>2026-12-26T11:49:11.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTok"/>
+    <summary>TikTok LIVE yayımçıları üçün sandıq və gəlir izləmə paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ və /live/ alt səhifələri): radar, gəlir kalkulyatoru (jeton → kəsmə → xalis TL), hesablar, agentliklər, sandıq/zərf/portal izləmə (geri sayım, QR, toplu əlavə, ehtiyat nüsxə), Actions skaneri (tiktok-live-connector), ntfy bildirişləri, yerli Docker yığını, telefon girişi və Electron tətbiqi.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/NasaFTPOS#guncelleme-2026-12-26T08:14:42Z</id>
-    <title>NasaFTPOS yeniləndi</title>
-    <updated>2026-12-26T08:14:42.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/NasaFTPOS"/>
-    <summary>NasaFTPOS, NASA HEASARC FTP arxivinə baxmaq, FITS fayllarını yoxlamaq və redaktə etmək və seçilmiş NASA alətlərini lokal olaraq işə salmaq üçün TypeScript əsaslı, statik masaüstü tipli veb tətbiqdir.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-26T08:14:20Z</id>
+    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-26T11:47:47Z</id>
     <title>BabelOS yeniləndi</title>
-    <updated>2026-12-26T08:14:20.000Z</updated>
+    <updated>2026-12-26T11:47:47.000Z</updated>
     <link href="https://CehennemGibiyim.github.io/BabelOS"/>
     <summary>Brauzerdə işləyən, çoxdilli (70+) və açıq mənbəli süni intellekt masaüstü mühiti: pəncərə meneceri, proses cədvəli, qalıcı virtual disk (babel-vfs), sandbox, 40-dan çox əmrli terminal, tək cümlə ilə tətbiq yaradan Tətbiq Fabriki, .bapp tətbiq paketləri, .bext brauzer əlavələri, imzalı əlavə mağazası (.bcatalog), şəbəkə xidmətləri və firewall (nftables), mağaza proxy-si, axınlı çatlı Babel Zeka (Ollama, Puter, Groq, Nucleus) və test mərkəzi. Veb demo, ISO, Windows .exe və Linux .deb paketləri və Wayland (Hyprland) kiosk qabığı daxildir.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TiniOS#guncelleme-2026-12-26T08:08:56Z</id>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-26T11:42:53Z</id>
+    <title>AoT-PNASF yeniləndi</title>
+    <updated>2026-12-26T11:42:53.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
+    <summary>Albion Online oyunu üçün türk alətlər dəsti və süni intellekt axını: real vaxt bazar qiymətləri (AODP; EU/US/Asia, 11 məkan), qiymət tarixçəsi qrafikləri, flip və arbitraj, istehsal/emal/ferma mənfəət kalkulyatorları, build kitabxanası və konstruktoru, oyunçu və lonca profilləri, kill feed, döyüş arxivi, PvP axını, zona xəritələri, 9 dil dəstəyi, 8 tema və Gemini süni intellekt bələdçisi. GitHub Pages və masaüstü (Electron/Tauri) versiyaları var.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TiniOS#guncelleme-2026-12-26T11:35:24Z</id>
     <title>TiniOS yeniləndi</title>
-    <updated>2026-12-26T08:08:56.000Z</updated>
+    <updated>2026-12-26T11:35:24.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/TiniOS"/>
     <summary>TiniOS, bioloji tezlikləri və məlumatları araşdırmaq üçün masaüstü üslublu interfeysi olan TypeScript layihəsidir.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-26T08:00:12Z</id>
-    <title>AoT-PNASF yeniləndi</title>
-    <updated>2026-12-26T08:00:12.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
-    <summary>Albion Online oyunu üçün türk alətlər dəsti və süni intellekt axını: real vaxt bazar qiymətləri (AODP; EU/US/Asia, 11 məkan), qiymət tarixçəsi qrafikləri, flip və arbitraj, istehsal/emal/ferma mənfəət kalkulyatorları, build kitabxanası və konstruktoru, oyunçu və lonca profilləri, kill feed, döyüş arxivi, PvP axını, zona xəritələri, 9 dil dəstəyi, 8 tema və Gemini süni intellekt bələdçisi. GitHub Pages və masaüstü (Electron/Tauri) versiyaları var.</summary>
+    <id>https://github.com/CehennemGibiyim/DeepLearning#guncelleme-2026-12-26T11:14:27Z</id>
+    <title>DeepLearning yeniləndi</title>
+    <updated>2026-12-26T11:14:27.000Z</updated>
+    <link href="https://CehennemGibiyim.github.io/DeepLearning"/>
+    <summary>Fərqli dərin öyrənmə tapşırıqlarını tək bir yerli iş sahəsində toplayan veb interfeysi prototipi 'Derinlik': yerli çat (axınlı, Ollama), görüntü analizi, canlı media (veb kamera), səs emalı (TTS və Whisper deşifrə), təlim eksperimenti (CSV idxalı, kNN, MLP, k-means, anomaliya aşkarlanması, zaman sırası), model kitabxanası və nəticə tarixçəsi. Python yerli mühərriki (v0.6) ilə işləyir.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/NasaFTPWeb#guncelleme-2026-12-26T09:45:22Z</id>
+    <title>NasaFTPWeb yeniləndi</title>
+    <updated>2026-12-26T09:45:22.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/NasaFTPWeb/"/>
+    <summary>NASA Goddard Kosmik Uçuş Mərkəzinin HEASARC rentgen və qamma arxivi üçün server tələb etməyən, birsəhifəli interaktiv paneldir; səma proyeksiyası, FPS/spektr/zaman hesablamaları və virtual FTP ağacı brauzerdə işləyir.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/NasaFTPOS#guncelleme-2026-12-26T09:44:34Z</id>
+    <title>NasaFTPOS yeniləndi</title>
+    <updated>2026-12-26T09:44:34.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/NasaFTPOS"/>
+    <summary>NasaFTPOS, NASA HEASARC FTP arxivinə baxmaq, FITS fayllarını yoxlamaq və redaktə etmək və seçilmiş NASA alətlərini lokal olaraq işə salmaq üçün TypeScript əsaslı, statik masaüstü tipli veb tətbiqdir.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-26T09:23:45Z</id>
+    <title>TikTokV1 yeniləndi</title>
+    <updated>2026-12-26T09:23:45.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
+    <summary>Daha sadə sandıq radarı: skaner, statik panel, Windows yerli serveri, jeton/şəxs nisbəti və 4 saatda bir Actions skanı.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-26T07:46:22Z</id>
@@ -56,32 +77,11 @@
     <summary>TikTok LIVE agentlik radarı 'Arena Live OS': 10 dəqiqədən bir Actions skanı GitHub Pages-ə (yayımlar, sandıq radarı, OBS overlay) yazır; avtomatik yeniləməli Windows bildiricisi. Tam panel: canlı studiya, hesab/agentlik/gəlir CSV, çat botu və xəbərdarlıqlar, süni intellekt məşqçisi (isteğe bağlı OpenAI) və yerli agent.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-26T07:17:55Z</id>
-    <title>TikTok yeniləndi</title>
-    <updated>2026-12-26T07:17:55.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTok"/>
-    <summary>TikTok LIVE yayımçıları üçün sandıq və gəlir izləmə paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ və /live/ alt səhifələri): radar, gəlir kalkulyatoru (jeton → kəsmə → xalis TL), hesablar, agentliklər, sandıq/zərf/portal izləmə (geri sayım, QR, toplu əlavə, ehtiyat nüsxə), Actions skaneri (tiktok-live-connector), ntfy bildirişləri, yerli Docker yığını, telefon girişi və Electron tətbiqi.</summary>
-  </entry>
-  <entry>
     <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-26T07:11:41Z</id>
     <title>ArenaSol yeniləndi</title>
     <updated>2026-12-26T07:11:41.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
     <summary>TikTok LIVE agentlik radarı 'Arena Live OS': canlı studiya, radar, sandıq radarı (16 sekme, QR), 123 region skanı (açar lazımdır), yayımı açıb xəbərdar edən agent (jeton toplamır), overlay kitabxanası, Windows quraşdırıcısı və kömək.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/DeepLearning#guncelleme-2026-12-25T22:42:52Z</id>
-    <title>DeepLearning yeniləndi</title>
-    <updated>2026-12-25T22:42:52.000Z</updated>
-    <link href="https://CehennemGibiyim.github.io/DeepLearning"/>
-    <summary>Fərqli dərin öyrənmə tapşırıqlarını tək bir yerli iş sahəsində toplayan veb interfeysi prototipi 'Derinlik': yerli çat (axınlı, Ollama), görüntü analizi, canlı media (veb kamera), səs emalı (TTS və Whisper deşifrə), təlim eksperimenti (CSV idxalı, kNN, MLP, k-means, anomaliya aşkarlanması, zaman sırası), model kitabxanası və nəticə tarixçəsi. Python yerli mühərriki (v0.6) ilə işləyir.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/NasaFTPWeb#guncelleme-2026-12-25T22:29:59Z</id>
-    <title>NasaFTPWeb yeniləndi</title>
-    <updated>2026-12-25T22:29:59.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/NasaFTPWeb/"/>
-    <summary>NASA Goddard Kosmik Uçuş Mərkəzinin HEASARC rentgen və qamma arxivi üçün server tələb etməyən, birsəhifəli interaktiv paneldir; səma proyeksiyası, FPS/spektr/zaman hesablamaları və virtual FTP ağacı brauzerdə işləyir.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-25T21:50:20Z</id>
