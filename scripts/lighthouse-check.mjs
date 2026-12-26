@@ -2,15 +2,18 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
+import { basename } from 'node:path';
 import puppeteer from 'puppeteer-core';
 import lighthouse from 'lighthouse';
 import { chromium as playwrightChromium } from 'playwright';
 import { startStaticServer } from './qa-server.mjs';
 import { createGithubFixture } from './github-fixture.mjs';
+import { createFontFixture } from './font-fixture.mjs';
 
 const budget = JSON.parse(readFileSync('lighthouse-budget.json', 'utf8'));
 const data = JSON.parse(await readFile('data.json', 'utf8'));
 const fixture = createGithubFixture(data);
+const fontFixture = await createFontFixture();
 const site = await startStaticServer();
 const executablePath = process.env.CHROMIUM_EXECUTABLE_PATH || playwrightChromium.executablePath();
 const results = {};
@@ -30,6 +33,19 @@ async function makePage() {
           contentType: 'application/json',
           headers: { 'Access-Control-Allow-Origin': '*' },
           body: JSON.stringify(fixture.payload(url.pathname))
+        });
+      }
+      // Fontları abort etmek üretim LCP'sini yanıltır; gerçek baytları mock'la.
+      if (url.hostname === 'fonts.googleapis.com') {
+        return await request.respond({ status: 200, contentType: 'text/css', body: fontFixture.css });
+      }
+      if (url.hostname === 'fonts.gstatic.com') {
+        const fontPath = fontFixture.files.get(basename(url.pathname));
+        if (fontPath) return await request.respond({
+          status: 200,
+          contentType: 'font/woff2',
+          headers: { 'Access-Control-Allow-Origin': '*' },
+          body: await readFile(fontPath)
         });
       }
       return await request.abort();
