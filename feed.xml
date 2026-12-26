@@ -4,49 +4,70 @@
   <id>https://cehennemgibiyim.github.io/</id>
   <link href="https://cehennemgibiyim.github.io/feed.xml" rel="self"/>
   <link href="https://cehennemgibiyim.github.io/"/>
-  <updated>2026-12-26T02:06:26.000Z</updated>
+  <updated>2026-12-26T08:37:26.000Z</updated>
   <author><name>Mustafa UYGUR</name></author>
   <entry>
-    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-26T02:06:26Z</id>
+    <id>https://github.com/CehennemGibiyim/HisseBildirimSistemi#guncelleme-2026-12-26T08:37:26Z</id>
     <title>HisseBildirimSistemi güncellendi</title>
-    <updated>2026-12-26T02:06:26.000Z</updated>
+    <updated>2026-12-26T08:37:26.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/HisseBildirimSistemi/"/>
     <summary>Tüm ABD borsalarını (NASDAQ, NYSE, AMEX, OTC, CBOE) tarayıp %10–%50 hareket eşiğini aşan hisseleri sinyal olarak listeleyen ve haber manşetlerini duygu analizinden geçiren Türkçe, koyu 'trading terminal' temalı statik web paneli. Sunucusuz mimari: GitHub Actions 2 dakikada bir tarama yapıp data dalına market.json yazar, panel bu dosyayı okur.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-26T02:05:27Z</id>
-    <title>TikTok güncellendi</title>
-    <updated>2026-12-26T02:05:27.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTok"/>
-    <summary>TikTok LIVE yayıncıları için sandık ve gelir takip paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ ve /live/ alt sayfaları): radar, gelir hesaplayıcı (jeton → kesinti → net TL), hesaplar, ajanslar, sandık/zarf/portal takibi (geri sayım, QR, toplu ekleme, yedekleme), Actions tarayıcı (tiktok-live-connector), ntfy bildirimleri, yerel Docker yığını, telefon girişi ve Electron uygulaması.</summary>
+    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-26T08:34:36Z</id>
+    <title>TikTokV1 güncellendi</title>
+    <updated>2026-12-26T08:34:36.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
+    <summary>Daha sade sandık radarı: tarayıcı, statik panel, Windows yerel sunucusu, jeton/kişi oranı ve 4 saatte bir Actions taraması.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-26T01:50:12Z</id>
+    <id>https://github.com/CehennemGibiyim/NasaFTPOS#guncelleme-2026-12-26T08:14:42Z</id>
+    <title>NasaFTPOS güncellendi</title>
+    <updated>2026-12-26T08:14:42.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/NasaFTPOS"/>
+    <summary>NasaFTPOS, tarayıcıda NASA HEASARC FTP arşivini gezmeye, FITS dosyalarını incelemeye ve düzenlemeye ve seçili NASA araçlarını yerel olarak çalıştırmaya yönelik TypeScript tabanlı bir statik masaüstü benzeri web uygulamasıdır.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-26T08:14:20Z</id>
+    <title>BabelOS güncellendi</title>
+    <updated>2026-12-26T08:14:20.000Z</updated>
+    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
+    <summary>Tarayıcıda çalışan, çok dilli (70+) ve açık kaynaklı yapay zekâ masaüstü ortamı: pencere yöneticisi, süreç tablosu, kalıcı sanal disk (babel-vfs), sandbox, 40'tan fazla komutlu terminal, tek cümleyle uygulama üreten Uygulama Fabrikası, .bapp uygulama paketleri, .bext tarayıcı eklentileri, imzalı eklenti mağazası (.bcatalog), ağ servisleri ve güvenlik duvarı (nftables), mağaza proxy'si, akışlı sohbetli Babel Zeka (Ollama, Puter, Groq, Nucleus) ve test merkezi. Web demosu, ISO, Windows .exe ve Linux .deb paketleri ile Wayland (Hyprland) kiosk kabuğu içerir.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/TiniOS#guncelleme-2026-12-26T08:08:56Z</id>
+    <title>TiniOS güncellendi</title>
+    <updated>2026-12-26T08:08:56.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TiniOS"/>
+    <summary>TiniOS, canlıların frekanslarını keşfetmek ve biyolojik verileri incelemek için TypeScript ile geliştirilmiş bir masaüstü benzeri web arayüzüdür.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/CehennemGibiyim/AoT-PNASF#guncelleme-2026-12-26T08:00:12Z</id>
     <title>AoT-PNASF güncellendi</title>
-    <updated>2026-12-26T01:50:12.000Z</updated>
+    <updated>2026-12-26T08:00:12.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/AoT-PNASF/"/>
     <summary>Albion Online oyunu için Türkçe araç seti ve yapay zekâ akışı: gerçek zamanlı pazar fiyatları (AODP; EU/US/Asia, 11 lokasyon), fiyat geçmişi grafikleri, flip ve arbitraj, üretim/rafine/çiftlik kâr hesaplayıcıları, build kütüphanesi ve yapıcı, oyuncu ve lonca profilleri, kill feed, savaş arşivi, PvP akışı, zon haritaları, 9 dil desteği, 8 tema ve Gemini yapay zekâ rehberi. GitHub Pages ve masaüstü (Electron/Tauri) sürümleri vardır.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-26T01:32:47Z</id>
+    <id>https://github.com/CehennemGibiyim/ArenaSag#guncelleme-2026-12-26T07:46:22Z</id>
     <title>ArenaSag güncellendi</title>
-    <updated>2026-12-26T01:32:47.000Z</updated>
+    <updated>2026-12-26T07:46:22.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/ArenaSag/"/>
     <summary>TikTok LIVE ajans radarı 'Arena Live OS': 10 dakikada bir Actions taraması GitHub Pages'e (yayınlar, sandık radarı, OBS overlay) yazar; otomatik güncellemeli Windows bildirici. Tam panel: canlı stüdyo, hesap/ajans/gelir CSV, sohbet botu ve uyarılar, yapay zekâ koçu (isteğe bağlı OpenAI) ve yerel ajan.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-26T00:58:37Z</id>
-    <title>ArenaSol güncellendi</title>
-    <updated>2026-12-26T00:58:37.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
-    <summary>TikTok LIVE ajans radarı 'Arena Live OS': canlı stüdyo, radar, sandık radarı (16 sekme, QR), 123 bölge taraması (anahtar gerekir), yayın açıp bildiren ajan (jeton toplamaz), overlay kütüphanesi, Windows kurulumu ve yardım.</summary>
+    <id>https://github.com/CehennemGibiyim/TikTok#guncelleme-2026-12-26T07:17:55Z</id>
+    <title>TikTok güncellendi</title>
+    <updated>2026-12-26T07:17:55.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/TikTok"/>
+    <summary>TikTok LIVE yayıncıları için sandık ve gelir takip paneli 'Sandık Radarı PRO' (GitHub Pages; /firsat/ ve /live/ alt sayfaları): radar, gelir hesaplayıcı (jeton → kesinti → net TL), hesaplar, ajanslar, sandık/zarf/portal takibi (geri sayım, QR, toplu ekleme, yedekleme), Actions tarayıcı (tiktok-live-connector), ntfy bildirimleri, yerel Docker yığını, telefon girişi ve Electron uygulaması.</summary>
   </entry>
   <entry>
-    <id>https://github.com/CehennemGibiyim/TikTokV1#guncelleme-2026-12-26T00:00:26Z</id>
-    <title>TikTokV1 güncellendi</title>
-    <updated>2026-12-26T00:00:26.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TikTokV1/"/>
-    <summary>Daha sade sandık radarı: tarayıcı, statik panel, Windows yerel sunucusu, jeton/kişi oranı ve 4 saatte bir Actions taraması.</summary>
+    <id>https://github.com/CehennemGibiyim/ArenaSol#guncelleme-2026-12-26T07:11:41Z</id>
+    <title>ArenaSol güncellendi</title>
+    <updated>2026-12-26T07:11:41.000Z</updated>
+    <link href="https://cehennemgibiyim.github.io/ArenaSol/"/>
+    <summary>TikTok LIVE ajans radarı 'Arena Live OS': canlı stüdyo, radar, sandık radarı (16 sekme, QR), 123 bölge taraması (anahtar gerekir), yayın açıp bildiren ajan (jeton toplamaz), overlay kütüphanesi, Windows kurulumu ve yardım.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/DeepLearning#guncelleme-2026-12-25T22:42:52Z</id>
@@ -61,27 +82,6 @@
     <updated>2026-12-25T22:29:59.000Z</updated>
     <link href="https://cehennemgibiyim.github.io/NasaFTPWeb/"/>
     <summary>NASA Goddard Uzay Uçuş Merkezi'nin HEASARC X-ışını ve gama ışını arşivi için hazırlanmış, sunucu gerektirmeyen tek sayfalık interaktif bir kontrol panelidir; gökyüzü projeksiyonu, FPS/spektrum/zamanlama hesaplamaları ve sanal FTP ağacı tarayıcıda çalışır.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/BabelOS#guncelleme-2026-12-25T22:15:55Z</id>
-    <title>BabelOS güncellendi</title>
-    <updated>2026-12-25T22:15:55.000Z</updated>
-    <link href="https://CehennemGibiyim.github.io/BabelOS"/>
-    <summary>Tarayıcıda çalışan, çok dilli (70+) ve açık kaynaklı yapay zekâ masaüstü ortamı: pencere yöneticisi, süreç tablosu, kalıcı sanal disk (babel-vfs), sandbox, 40'tan fazla komutlu terminal, tek cümleyle uygulama üreten Uygulama Fabrikası, .bapp uygulama paketleri, .bext tarayıcı eklentileri, imzalı eklenti mağazası (.bcatalog), ağ servisleri ve güvenlik duvarı (nftables), mağaza proxy'si, akışlı sohbetli Babel Zeka (Ollama, Puter, Groq, Nucleus) ve test merkezi. Web demosu, ISO, Windows .exe ve Linux .deb paketleri ile Wayland (Hyprland) kiosk kabuğu içerir.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/TiniOS#guncelleme-2026-12-25T22:10:13Z</id>
-    <title>TiniOS güncellendi</title>
-    <updated>2026-12-25T22:10:13.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/TiniOS"/>
-    <summary>TiniOS, canlıların frekanslarını keşfetmek ve biyolojik verileri incelemek için TypeScript ile geliştirilmiş bir masaüstü benzeri web arayüzüdür.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/CehennemGibiyim/NasaFTPOS#guncelleme-2026-12-25T21:55:51Z</id>
-    <title>NasaFTPOS güncellendi</title>
-    <updated>2026-12-25T21:55:51.000Z</updated>
-    <link href="https://cehennemgibiyim.github.io/NasaFTPOS"/>
-    <summary>NasaFTPOS, tarayıcıda NASA HEASARC FTP arşivini gezmeye, FITS dosyalarını incelemeye ve düzenlemeye ve seçili NASA araçlarını yerel olarak çalıştırmaya yönelik TypeScript tabanlı bir statik masaüstü benzeri web uygulamasıdır.</summary>
   </entry>
   <entry>
     <id>https://github.com/CehennemGibiyim/ArenaViewer#guncelleme-2026-12-25T21:50:20Z</id>
