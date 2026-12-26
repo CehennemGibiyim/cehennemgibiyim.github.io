@@ -389,6 +389,8 @@
   .pv-help div { margin-top: 4px; }
   .pv-qr { display: block; margin-top: 10px; width: 160px; height: 160px; border-radius: 8px; background: #fff; }
   .pv-qr[hidden] { display: none; }
+  .pv-qr-status { display: block; margin: 8px 0 0; color: var(--ember2); font-size: 13px; line-height: 1.4; overflow-wrap: anywhere; }
+  .pv-qr-status:empty { margin: 0; }
   .feed { list-style: none; border-top: 1px solid var(--line); }
   .feed li { border-bottom: 1px solid var(--line); }
   .feed a { display: flex; gap: 14px; padding: 11px 4px; text-decoration: none; color: var(--text); font-size: 15px; }
@@ -1938,28 +1940,41 @@
   }
 
   var qrLibraryPromise = null;
+  var QR_LIBRARY_TIMEOUT = 10000;
   function loadQRCodeLibrary() {
     if (typeof window.qrcode === 'function') return Promise.resolve(window.qrcode);
     if (!qrLibraryPromise) {
-      qrLibraryPromise = new Promise(function (resolve, reject) {
-        var script = document.createElement('script');
+      var script = document.createElement('script'), timer = null, settled = false, request, failRequest;
+      function cleanup() {
+        if (timer !== null) { clearTimeout(timer); timer = null; }
+        script.onload = null;
+        script.onerror = null;
+      }
+      request = new Promise(function (resolve, reject) {
+        failRequest = function (message) {
+          if (settled) return;
+          settled = true;
+          cleanup();
+          script.remove();
+          if (qrLibraryPromise === request) qrLibraryPromise = null;
+          reject(new Error(message));
+        };
         script.src = 'assets/qrcode.js';
         script.async = true;
         script.onload = function () {
-          if (typeof window.qrcode === 'function') resolve(window.qrcode);
-          else {
-            qrLibraryPromise = null;
-            script.remove();
-            reject(new Error('QR library unavailable'));
-          }
+          if (settled) return;
+          if (typeof window.qrcode === 'function') {
+            settled = true;
+            cleanup();
+            resolve(window.qrcode);
+          } else failRequest('QR library unavailable');
         };
-        script.onerror = function () {
-          qrLibraryPromise = null;
-          script.remove();
-          reject(new Error('QR library could not be loaded'));
-        };
-        document.head.appendChild(script);
+        script.onerror = function () { failRequest('QR library could not be loaded'); };
+        timer = setTimeout(function () { failRequest('QR library timed out'); }, QR_LIBRARY_TIMEOUT);
       });
+      qrLibraryPromise = request;
+      try { document.head.appendChild(script); } catch (e) { failRequest('QR library could not be loaded'); }
+      return request;
     }
     return qrLibraryPromise;
   }
@@ -1983,7 +1998,9 @@
     context.translate(margin, margin);
     qr.renderTo2dContext(context, cellSize);
     context.restore();
-    return canvas.toDataURL('image/png');
+    var dataURL = canvas.toDataURL('image/png');
+    if (!/^data:image\/png;base64,.+/.test(dataURL)) throw new Error('QR PNG could not be created');
+    return dataURL;
   }
 
   function fillPreview(it) {
@@ -2072,31 +2089,40 @@
       }
       var apk = list.filter(function (a) { return a.os === 'android'; })[0];
       var qrUrl = apk ? apk.url : location.href.split('#')[0] + '#' + encodeURIComponent(it.name);
-      var qb = T(p, 'button', 'lbtn', 'Telefona QR'), qi = T(p, 'img', 'pv-qr');
+      var qb = T(p, 'button', 'lbtn', 'Telefona QR'), qi = T(p, 'img', 'pv-qr'), qs = T(p, 'span', 'pv-qr-status');
       var qrReady = false, qrLoading = false;
       // Önbellekten deep-link açılışı çeviri sözlüklerinden önce çalışabilir.
       qb.type = 'button'; qb.style.marginTop = '10px'; qi.hidden = true; qi.alt = typeof DICT === 'undefined' ? 'QR kod' : tx('QR kod');
       qb.setAttribute('aria-expanded', 'false');
       qi.id = 'pv-qr-' + pvIdx;
+      qs.id = 'pv-qr-status-' + pvIdx;
+      qs.setAttribute('role', 'status');
+      qs.setAttribute('aria-live', 'polite');
+      qs.setAttribute('aria-atomic', 'true');
       qb.setAttribute('aria-controls', qi.id);
+      qb.setAttribute('aria-describedby', qs.id);
       function setQRVisible(visible) {
         qi.hidden = !visible;
         qb.setAttribute('aria-expanded', String(visible));
       }
+      function setQRStatus(message) { qs.textContent = message || ''; }
       qb.onclick = function () {
         if (!qi.hidden) { setQRVisible(false); return; }
         if (qrReady) { setQRVisible(true); return; }
         if (qrLoading) return;
         qrLoading = true;
+        setQRStatus(tx('QR kod yükleniyor…'));
         qb.setAttribute('aria-busy', 'true');
         loadQRCodeLibrary().then(function () {
           qi.src = makeQRCodeDataURL(qrUrl);
           qrReady = true;
+          qb.textContent = tx('Telefona QR');
+          setQRStatus('');
           setQRVisible(true);
         }).catch(function () {
           setQRVisible(false);
-          qb.textContent = tx('QR kod') + ' ✕';
-          setTimeout(function () { if (!qrReady) qb.textContent = tx('Telefona QR'); }, 2000);
+          qb.textContent = tx('Tekrar dene');
+          setQRStatus(tx('QR kodu oluşturulamadı'));
         }).then(function () {
           qrLoading = false;
           qb.removeAttribute('aria-busy');
@@ -2981,6 +3007,9 @@
     'E-posta adresi henüz eklenmedi. Şimdilik GitHub üzerinden ulaşabilirsin.': { en: 'No email address yet. For now, you can reach me on GitHub.', ru: 'Адрес эл. почты пока не добавлен. Пока можно связаться через GitHub.', az: 'E-poçt ünvanı hələ əlavə edilməyib. Hələlik GitHub vasitəsilə əlaqə saxlaya bilərsən.', ar: 'لم يُضَف عنوان بريد إلكتروني بعد. يمكنك التواصل معي عبر GitHub حالياً.', fa: 'هنوز نشانی ایمیلی اضافه نشده است. فعلاً می‌توانید از طریق GitHub با من در تماس باشید.', kk: 'Электрондық пошта әлі қосылмаған. Әзірге GitHub арқылы хабарласуға болады.', uz: 'E-pochta manzili hali qo‘shilmagan. Hozircha GitHub orqali bog‘lanishingiz mumkin.', ku: 'Navnîşana e-nameyê hêj nehatiye zêdekirin. Niha tu dikarî bi rêya GitHubê bigihîjî min.', ur: 'ابھی ای میل پتہ شامل نہیں کیا گیا۔ فی الحال آپ GitHub کے ذریعے رابطہ کر سکتے ہیں۔', he: 'כתובת דוא״ל עדיין לא נוספה. בינתיים אפשר ליצור קשר דרך GitHub.' }
   };
   // Yeni filtre, sürüm özeti ve paylaşım metinleri (Türkçe kaynak metin).
+  LATE['QR kodu oluşturulamadı'] = { en: 'QR code could not be created', ru: 'Не удалось создать QR-код', az: 'QR kodu yaradıla bilmədi', kk: 'QR кодын жасай алмады', uz: 'QR kod yaratib bo‘lmadi', fa: 'ایجاد کد QR انجام نشد', ar: 'تعذر إنشاء رمز QR', he: 'לא ניתן ליצור קוד QR', ur: 'کیو آر کوڈ نہیں بنایا جا سکا', ku: 'Koda QR çênedibe' };
+  LATE['QR kod yükleniyor…'] = { en: 'Loading QR code…', ru: 'Загрузка QR-кода…', az: 'QR kodu yüklənir…', kk: 'QR код жүктелуде…', uz: 'QR kod yuklanmoqda…', fa: 'در حال بارگذاری کد QR…', ar: 'جارٍ تحميل رمز الاستجابة السريعة…', he: 'טוען קוד QR…', ur: 'کیو آر کوڈ لوڈ ہو رہا ہے…', ku: 'Koda QR tê barkirin…' };
+  LATE['Tekrar dene'] = { en: 'Try again', ru: 'Повторить', az: 'Yenidən cəhd et', kk: 'Қайта көру', uz: 'Qayta urinish', fa: 'تلاش دوباره', ar: 'حاول مرة أخرى', he: 'נסו שוב', ur: 'دوبارہ کوشش کریں', ku: 'care din biceribîne' };
   var UX = {
     "Kod dili": { en: "Code language", ru: "Язык кода", az: "Kod dili", kk: "Код тілі", uz: "Kod tili", ku: "Zimanê kodê", ar: "لغة البرمجة", fa: "زبان برنامه‌نویسی", ur: "کوڈ کی زبان", he: "שפת קוד" },
     "Tüm kod dilleri": { en: "All code languages", ru: "Все языки кода", az: "Bütün kod dilləri", kk: "Барлық код тілдері", uz: "Barcha kod tillari", ku: "Hemî zimanên kodê", ar: "جميع لغات البرمجة", fa: "همه زبان‌های برنامه‌نویسی", ur: "تمام کوڈ کی زبانیں", he: "כל שפות הקוד" },

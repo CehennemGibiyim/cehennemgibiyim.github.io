@@ -31,6 +31,17 @@ const qrLabels = {
   tr: 'QR kod', en: 'QR code', ru: 'QR-код', az: 'QR kod', kk: 'QR коды', uz: 'QR kod',
   ku: 'Koda QR', ar: 'رمز QR', fa: 'کد QR', ur: 'QR کوڈ', he: 'קוד QR'
 };
+const qrErrorLabels = {
+  tr: 'QR kodu oluşturulamadı', en: 'QR code could not be created', ru: 'Не удалось создать QR-код',
+  az: 'QR kodu yaradıla bilmədi', kk: 'QR кодын жасай алмады', uz: 'QR kod yaratib bo‘lmadi',
+  ku: 'Koda QR çênedibe', ar: 'تعذر إنشاء رمز QR', fa: 'ایجاد کد QR انجام نشد',
+  ur: 'کیو آر کوڈ نہیں بنایا جا سکا', he: 'לא ניתן ליצור קוד QR'
+};
+const qrRetryLabels = {
+  tr: 'Tekrar dene', en: 'Try again', ru: 'Повторить', az: 'Yenidən cəhd et', kk: 'Қайта көру',
+  uz: 'Qayta urinish', ku: 'care din biceribîne', ar: 'حاول مرة أخرى', fa: 'تلاش دوباره',
+  ur: 'دوبارہ کوشش کریں', he: 'נסו שוב'
+};
 const feedFile = (lang) => lang === 'tr' ? 'feed.xml' : `feed-${lang}.xml`;
 const site = await startStaticServer(root);
 const base = site.base;
@@ -90,6 +101,13 @@ async function checkLocalQR(page, expectedPayload, expectedAlt) {
   assert.equal(await button.getAttribute('aria-expanded'), 'false');
   assert.equal(await image.isHidden(), true, 'QR başlangıçta gizli olmalı');
   assert.equal(await image.getAttribute('alt'), expectedAlt, 'QR alt metni seçili dile çevrilmeli');
+  const status = page.locator('#pvDl .pv-qr-status');
+  assert.equal(await status.count(), 1, 'yalnızca bir QR durum alanı olmalı');
+  assert.equal(await status.textContent(), '', 'QR durum alanı başlangıçta boş olmalı');
+  assert.equal(await status.getAttribute('role'), 'status');
+  assert.equal(await status.getAttribute('aria-live'), 'polite');
+  assert.equal(await status.getAttribute('aria-atomic'), 'true');
+  assert.equal(await button.getAttribute('aria-describedby'), await status.getAttribute('id'));
 
   const requests = [];
   const captureRequest = (request) => requests.push(request.url());
@@ -107,6 +125,8 @@ async function checkLocalQR(page, expectedPayload, expectedAlt) {
     assert.equal(decodeQRDataURL(dataURL), expectedPayload, 'QR payload APK/deep-link ile eşleşmeli');
     assert.equal(await button.getAttribute('aria-expanded'), 'true');
     assert.equal(await image.getAttribute('alt'), expectedAlt);
+    assert.equal(await status.textContent(), '', 'başarılı üretim hata durumunu temizlemeli');
+    assert.equal(await button.getAttribute('aria-busy'), null);
 
     await button.click();
     assert.equal(await image.isHidden(), true, 'ikinci tıklama QR’yi kapatmalı');
@@ -159,6 +179,116 @@ async function checkQRPayloadCases(browser) {
       await context.close();
     }
     console.log(`OK lokal QR ${withApk ? 'APK' : 'deep-link'} payload, decode, aç/kapat ve harici istek kontrolü`);
+  }
+}
+
+async function checkQRErrorRetry(browser) {
+  const qrData = JSON.parse(JSON.stringify(data));
+  const repo = qrData.repos.find((item) => item.name === 'TikTok');
+  repo.name = 'QRFixture';
+  repo.url = 'https://github.com/CehennemGibiyim/QRFixture';
+  repo.site = '';
+  repo.homepage = '';
+  qrData.repos = [repo];
+  qrData.hide = [];
+  const qrFixture = createGithubFixture(qrData);
+
+  for (const mode of ['load', 'timeout', 'generate', 'generate-invalid']) {
+    const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });
+    if (mode === 'timeout') await context.clock.install({ time: new Date(data.generated) });
+    const qrPage = await preparePage(context, 'tr', qrData, qrFixture);
+    const qrErrors = [];
+    qrPage.on('pageerror', (error) => qrErrors.push(error.message));
+    let libraryAttempts = 0;
+    let releaseFirstRequest = () => {};
+    let markFirstRequestFinished = () => {};
+    const firstRequestFinished = new Promise((resolve) => { markFirstRequestFinished = resolve; });
+    if (mode === 'load' || mode === 'timeout') {
+      let firstRequestGate = Promise.resolve();
+      if (mode === 'timeout') firstRequestGate = new Promise((resolve) => { releaseFirstRequest = resolve; });
+      await qrPage.route('**/assets/qrcode.js', async (route) => {
+        libraryAttempts += 1;
+        if (mode === 'load' && libraryAttempts === 1) {
+          await route.abort('failed');
+        } else if (mode === 'timeout' && libraryAttempts === 1) {
+          await firstRequestGate;
+          try { await route.abort('failed'); } catch { /* context zaten kapanmış olabilir */ }
+          markFirstRequestFinished();
+        } else {
+          await route.continue();
+        }
+      });
+    }
+    try {
+      await qrPage.goto(base, { waitUntil: 'domcontentloaded' });
+      await qrPage.waitForFunction(() => document.querySelectorAll('#works .work').length === 1, null, { timeout: 20000 });
+      await qrPage.locator('#works .ptitle').filter({ hasText: /^QRFixture$/ }).click();
+      await qrPage.waitForFunction(() => !document.querySelector('#pv').hidden && document.querySelector('#pvTitle').textContent === 'QRFixture');
+
+      const button = qrPage.locator('#pvDl button[aria-controls^="pv-qr-"]');
+      const image = qrPage.locator('#pvDl img.pv-qr');
+      const status = qrPage.locator('#pvDl .pv-qr-status');
+      await button.waitFor({ state: 'visible' });
+      assert.equal(await status.textContent(), '');
+      if (mode === 'generate' || mode === 'generate-invalid') {
+        await qrPage.evaluate((invalid) => {
+          window.__qrOriginalToDataURL = HTMLCanvasElement.prototype.toDataURL;
+          HTMLCanvasElement.prototype.toDataURL = function () {
+            if (invalid) return 'data:image/png;base64,';
+            throw new Error('Forced QR PNG failure');
+          };
+        }, mode === 'generate-invalid');
+      }
+
+      await button.click();
+      if (mode === 'timeout') {
+        await qrPage.clock.runFor(10000);
+        await qrPage.clock.resume();
+        releaseFirstRequest();
+        await firstRequestFinished;
+        assert.equal(await qrPage.locator('script[src$="assets/qrcode.js"]').count(), 0, 'zaman aşımında script kaldırılmalı');
+      }
+      await qrPage.waitForFunction((message) => document.querySelector('#pvDl .pv-qr-status')?.textContent === message, qrErrorLabels.tr);
+      assert.equal(await status.textContent(), qrErrorLabels.tr, `${mode}: kalıcı çevirili hata`);
+      assert.equal(await status.isVisible(), true, `${mode}: hata metni görünür olmalı`);
+      assert.equal(await status.getAttribute('role'), 'status');
+      assert.equal(await status.getAttribute('aria-live'), 'polite');
+      assert.equal(await status.getAttribute('aria-atomic'), 'true');
+      assert.equal(await button.getAttribute('aria-describedby'), await status.getAttribute('id'));
+      assert.equal(await button.textContent(), qrRetryLabels.tr, `${mode}: retry etiketi`);
+      assert.equal(await button.getAttribute('aria-expanded'), 'false');
+      assert.equal(await button.getAttribute('aria-busy'), null);
+      assert.equal(await image.isHidden(), true, `${mode}: başarısız QR görüntülenmemeli`);
+
+      // Eski davranıştaki iki saniyelik geçici hata metni geri dönmemeli.
+      await qrPage.waitForTimeout(2200);
+      assert.equal(await status.textContent(), qrErrorLabels.tr, `${mode}: hata kalıcı olmalı`);
+      assert.equal(await button.textContent(), qrRetryLabels.tr);
+
+      if (mode === 'generate' || mode === 'generate-invalid') {
+        await qrPage.evaluate(() => {
+          HTMLCanvasElement.prototype.toDataURL = window.__qrOriginalToDataURL;
+          delete window.__qrOriginalToDataURL;
+        });
+      }
+      await button.click();
+      await image.waitFor({ state: 'visible' });
+      await qrPage.waitForFunction(() => {
+        const b = document.querySelector('#pvDl button[aria-controls^="pv-qr-"]');
+        const s = document.querySelector('#pvDl .pv-qr-status');
+        return b && s && !b.hasAttribute('aria-busy') && s.textContent === '';
+      });
+      assert.equal(await status.textContent(), '', `${mode}: retry öncesi hata temizlenmeli`);
+      assert.equal(await button.textContent(), 'Telefona QR');
+      assert.equal(await button.getAttribute('aria-expanded'), 'true');
+      assert.equal(decodeQRDataURL(await image.getAttribute('src')), `${base}#QRFixture`, `${mode}: retry sonrası payload`);
+      if (mode === 'load' || mode === 'timeout') assert.equal(libraryAttempts, 2, 'yükleme hatasından sonra kütüphane yeniden denenmeli');
+      assert.deepEqual(qrErrors, [], `${mode}: QR JavaScript hataları: ${qrErrors.join(' | ')}`);
+      console.log(`OK QR ${mode === 'load' ? 'yükleme' : mode === 'timeout' ? 'zaman aşımı' : 'PNG üretimi'} hatası, kalıcı erişilebilir bildirim ve temiz retry`);
+    } finally {
+      releaseFirstRequest();
+      await context.close();
+    }
   }
 }
 
@@ -336,6 +466,8 @@ try {
   console.log('OK mobil menü ve yatay taşma');
 
   const rtlLanguages = new Set(['ar', 'fa', 'ur', 'he']);
+  // Dil döngüsünde QR hatasını her seçili dilde doğrula; başarılı yol ayrı context'lerde test edilir.
+  await page.route('**/assets/qrcode.js', (route) => route.abort('failed'));
   for (const lang of languages) {
     await page.setViewportSize({ width: 1280, height: 900 });
     await selectLanguage(page, lang);
@@ -351,6 +483,14 @@ try {
     await page.locator('#works .ptitle').filter({ hasText: /^TikTok$/ }).click();
     await page.waitForFunction(() => !document.querySelector('#pv').hidden && document.querySelector('#pvTitle').textContent === 'TikTok');
     assert.equal(await page.locator('#pvDl img.pv-qr').getAttribute('alt'), qrLabels[lang], `${lang} QR alt metni`);
+    const qrButton = page.locator('#pvDl button[aria-controls^="pv-qr-"]');
+    const qrStatus = page.locator('#pvDl .pv-qr-status');
+    await qrButton.click();
+    await page.waitForFunction((message) => document.querySelector('#pvDl .pv-qr-status')?.textContent === message, qrErrorLabels[lang]);
+    assert.equal(await qrStatus.textContent(), qrErrorLabels[lang], `${lang} QR hata metni`);
+    assert.equal(await qrStatus.getAttribute('aria-live'), 'polite');
+    assert.equal(await qrButton.textContent(), qrRetryLabels[lang], `${lang} QR retry etiketi`);
+    assert.equal(await page.locator('#pvDl img.pv-qr').isHidden(), true, `${lang} başarısız QR gizli kalmalı`);
     await page.keyboard.press('Escape');
     await page.waitForFunction(() => document.querySelector('#pv').hidden);
 
@@ -542,6 +682,7 @@ try {
   console.log('OK harici asset ile fotoğraflı vCard indirme');
 
   await checkQRPayloadCases(browser);
+  await checkQRErrorRetry(browser);
 
   // Canlı veri için ayrı küçük smoke: GitHub API erişilemezken gerçek data.json fallback'i render edilmeli.
   const liveContext = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });
