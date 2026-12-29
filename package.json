@@ -20,7 +20,7 @@
     "@fontsource/noto-nastaliq-urdu": "5.3.1",
     "@fontsource/noto-sans-arabic": "5.3.1",
     "@fontsource/noto-sans-hebrew": "5.3.1",
-    "fast-xml-parser": "5.12.1",
+    "fast-xml-parser": "5.12.2",
     "jsqr": "^1.4.0",
     "lighthouse": "13.9.1",
     "pixelmatch": "8.0.0",
